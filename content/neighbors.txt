@@ -1,0 +1,44 @@
+farmer
+The children planted their potatoes close together. Should I help them spread the plants out?|Grow a second row beside it.|I'll give each one plenty of room so we can compare them.|Both rows grew, but the second gave us much bigger potatoes. The children know why now.|Let the children move them.|Good idea. I'll show them how to lift the roots gently.|They've replanted the whole row and put up a sign with all their names on it.|Let them learn the hard way.|They've worked so hard on that patch. I'd hate to see them disappointed.|We dug up a few together. The little potatoes were just right for soup.
+
+fisherman
+A little gray cat keeps climbing into my boat. She won't budge when I push off.|Make her a dry seat.|I've got an old scarf that'll do nicely.|The cat has a cushion now. I still sit on a crate.|Hire a first mate.|A share of the catch for keeping watch, then.|First Mate Puddle spotted a shoal before I did.|Chase her off.|It's a lonely crossing on my own.|I missed her company. She came back the moment I opened my lunch.
+
+armorer
+My apprentice made her first helmet too small. She's embarrassed. How can I encourage her?|Show her your first one.|Mine barely fits an apple. Maybe we could put the two on display together.|She brought her parents to see the little helmet.|Find someone smaller to wear it.|My nephew's been begging for a helmet of his own. I'll ask her to fit it to him.|He wore it all the way home and came back to thank her himself.|Melt it down.|I'd sooner keep it. That's a good seam.|I kept the seam as a sample. It's better than mine.
+
+butcher
+My brother's coming home after years away. What if I can't remember how he likes his stew?|Cook it together.|He always stole the spoon anyway.|We argued over the onions. It felt like he never left.|Let him season his own bowl.|Aye, I can leave the pepper on the table. He always had a heavy hand with it.|He added so much pepper we both started sneezing. Just like old times.|It's only stew.|It's his first meal home in years. I want it to be right.|He asked for seconds and took the rest home for later.
+
+cartographer
+My niece has drawn a map of all the places she feels safe. My shop is right in the middle.|Frame it by the door.|I'll use the good birch frame.|People add their own safe places now. We need a bigger map.|Mark the biscuit tin.|We'd best mark the kettle, too.|The tin made the map. The biscuits didn't last the day.|That's no real map.|It tells her how to get home.|I still think it's the best map in my shop.
+
+cleric
+Someone keeps leaving a single flower on the steps before dawn. I'd like to say thank you.|Leave a little note.|I'll tuck it under the flowerpot.|I got a drawing of a bee in reply. It's above my desk.|Leave a flower in return.|The lavender's in bloom. I'll tie a few sprigs together.|I caught a little girl picking up the lavender. Now we trade flowers every week.|It's just a flower.|Some mornings it makes all the difference.|I pressed that flower between the pages of my prayer book.
+
+fletcher
+My grandson wants to learn my trade, but he only wants to work with bright pink feathers.|Let him pick the colors.|I'll clear a space on my bench.|We sold out of pink by noon. He was right.|Make a pink sign for his stall.|He loves drawing birds. I'll ask him to paint a phoenix.|He's drawn a pink phoenix for the stall. The children love it.|He's wasting your time.|Someone had to give me a chance once.|I'm glad I made time. He's a careful little worker.
+
+leatherworker
+I made my friend a travel bag. Giving it to her makes the goodbye feel awfully real.|Slip a letter inside.|She can read it on her first night away.|A letter came back from the coast. She found mine at the inn.|Give her a matching purse.|I've got just enough leather left for two. I'll keep the other.|There's a silver piece in mine. She slipped it in when I wasn't looking.|She'll forget you.|I wish you hadn't said that.|She wrote yesterday. She hasn't forgotten.
+
+librarian
+A reader keeps leaving flower petals between the pages of the same adventure story.|Offer a pressed bookmark.|I have just the heavy book for pressing flowers.|The reader made me a bookmark in return. It's a little fern.|Perhaps it's a message.|Come to think of it, the petals are always on the same page.|I asked about that page. It's where the prince meets the gardener, their favorite part.|Ban them.|That seems a bit much for a daisy.|We talked. They're bringing a bookmark next time.
+
+mason
+I have one smooth stone left from our old house. Where would you put it?|By the new doorstep.|That way we step on familiar ground every morning.|The doorstep looks just like home in the rain.|Set it beside the garden path.|I could put it right where the morning sun falls.|I sit there with my tea most mornings now. It reminds me of the old garden.|Throw it away.|My father cut that stone.|I kept it. You can still see his mark on the side.
+
+shepherd
+The flock won't cross the new bridge unless I sing. I'm running out of songs.|Try the same tune every day.|A familiar sound might help them feel safe.|They started across as soon as I hummed the first few notes.|Let the oldest ewe lead.|The lambs follow her everywhere. I'll take her across first.|She went straight across for a handful of grain. The others followed close behind.|Let them get wet.|Even the little ones? No, I think I'll sing.|The lambs crossed dry. My boots weren't so lucky.
+
+toolsmith
+I've worn a hollow in the handle of my first hammer. Should I replace it?|Keep it above the bench.|It'll remind me how my hands have grown.|My apprentice asked about that old handle. We talked for an hour.|Pass it on to your apprentice.|His hands are about the size mine were when I started.|He brought it to the forge before sunup. I've never seen him so eager.|It's just scrap.|It paid for this roof.|I saved it. It's a good reminder of where I started.
+
+weaponsmith
+My daughter wants a spoon for her birthday. A fancy one, with a little fish on the end.|Let her sketch the fish.|I've got a piece of charcoal she can use to draw it.|She drew a little trout. I put every last spot on the handle for her.|Could you make a matching bowl?|My brother turns bowls. We could make it a present from both of us.|He carved waves around the rim. She makes the little fish swim in her soup.|Buy one and be done.|She asked me to make it.|I made it after all. She uses it for every meal.
+
+none
+I'm bringing something to the village supper for the first time. Everyone else has a specialty.|Bring your favorite dish.|My grandmother's soup, then. I know it by heart.|Three people asked for the recipe. I wrote it out last night.|Volunteer to taste it all.|I could start with the baker's pies.|They handed me a spoon, then a dishcloth. Fair enough.|Stay home.|I was looking forward to going.|I went anyway. Someone had saved me a chair.
+
+nitwit
+I've been collecting pebbles that look like little loaves of bread. Want to see my favorite?|Show me!|See the crack down the middle? Just like the loaves at the bakery.|I showed the baker. He put it next to the till for luck.|Where did you find it?|By the ford. There are dozens of smooth stones down there.|I went back to the ford yesterday. I found one that looks just like a little brown bun.|I've got better things to do.|Oh. I'll put it away, then.|The village children liked them. We spent the afternoon looking for more.

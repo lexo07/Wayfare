@@ -1,0 +1,105 @@
+neighborly
+Well met, friend!|Nice to see a friendly face.|It's good to find a cook on the road.|I've got a little time if you do.
+Good to see you again!|I was hoping our paths would cross.|Hello again. You're looking well.|I'm glad I caught you.
+I've missed our little talks.|There you are, my friend.|My day's looking better already.|I was hoping I'd find you here.
+You made me feel right at home.|Good food tastes better with someone to talk to.|That was a treat, and so was the company.|I'll be smiling the whole way back.
+shy
+Oh, hi. I hope this is all right.|I nearly walked past without saying hello.|Excuse me. I won't keep you long.|Hello. I hope I caught you at a good time.
+You remember me? Oh, good.|Saying hello gets a little easier each time.|I was quite hoping I'd see you.|I nearly turned back. I'm glad I didn't.
+I used to practice what I'd say to you.|I was hoping we'd get a little time together.|It's nice that we don't have to talk the whole time.|I missed you. There, I said it.
+I'm glad I found the courage to ask. Thank you.|I felt right at home for a minute there.|You made it so easy to ask. Thank you.|I don't usually feel so at home with someone. Thank you.
+grand
+A pleasure to meet you.|A good day to you.|I've brought a fine appetite with me.|I hope you'll indulge a hungry traveler.
+How delightful to see you again.|I trust I haven't come too early for a meal.|It seems I have developed a taste for your cooking.|I have come to pay my compliments in person.
+Ah, my dear friend!|I've missed you, old friend.|Between us, I came as much for the company as for the food.|My favorite cook! No need for ceremony today.
+My compliments. Every bite was exquisite.|A splendid meal. I shall speak very highly of it.|I should've taken smaller bites. That went far too quickly.|I am thoroughly spoiled. Thank you.
+rude
+Finally, someone who looks like they can cook.|I'm hungry. Let's keep this simple.|Good. You're here.|I haven't got all day.
+I'm back. Try not to look so surprised.|All right, I liked it enough to come back.|I couldn't find anyone better.|Let's see if you can do that again.
+I might've missed you a little. Don't make a fuss.|You're the only one I'll wait for.|I came to see you. Keep that to yourself.|You know, I quite like it here.
+Fine. That was good. Very good.|I tried to find something wrong with it. I couldn't.|I'd have said thanks sooner, but my mouth was full.|You can cook. I'll give you that.
+curious
+I followed the smell of something good.|I hear you know a thing or two about cooking.|Hello! What's that lovely smell?|I wonder if you can help me.
+I thought of something else to ask you.|Guess who found the way back?|I wanted to see what you'd make today.|I've been wondering how you do it.
+I wondered if I'd find you here again.|I had a feeling I'd see you today.|I have so much to tell you.|I've been thinking about your cooking all day.
+I tried to work out how you made it. Then I forgot to pay attention.|How did you make that taste so good?|I'm going to be thinking about that last bite all day.|I've got ten questions, but first, thank you!
+dry
+I was told to follow my nose. Here we are.|I've been living on hard bread since the last inn.|I lost a bet with my stomach. We've stopped for a meal.|Hello. I'll be brief. I'm hungry.
+Here I am again. You can guess why.|This time I found you without getting lost.|I came back to check the first meal wasn't luck.|I followed the same path. Even recognized the wrong turn.
+I missed you. A little more than I expected.|You're still my favorite person to bother.|I came for the company. The food is an excellent excuse.|I thought of a good excuse to visit, then forgot it.
+I meant to leave some. You can see how that went.|There goes my plan to complain.|I regret to report that I enjoyed every bite.|I see why the merchants keep this place to themselves.
+cat
+I was passing by. Very slowly.|I followed the smell. I hope you don't mind.|Don't mind the staring. It's how I ask.|I brought my very best purr.
+I knew your voice before I saw you.|I meant to walk up slowly. My tail gave me away.|I thought I'd come and keep you company.|I only had to stop for one little nap on the way.
+You can hear me purring already, can't you?|I've been looking forward to a scratch behind the ears.|Will you stay close while I eat?|I missed you. You can tell by the purring.
+If I get any happier you'll hear me purr from miles away.|That little rumble means thank you.|You got a purr and a slow blink for that.|I licked my whiskers twice. That's how good it was.
+wolf
+I'm trying very hard to keep my tail still.|I could smell something good a long way off.|Hello. Is my nose too close?|I got here as fast as my paws would go.
+I picked up your scent and came straight over.|I'd know your scent anywhere.|I ran the last bit when I saw you.|I think my tail knew you before I did.
+Look at my tail. I've missed you!|My paws know the way to you by now.|If I lean on you for a minute, is that all right?|You're my favorite part of this walk.
+My tail's been going the whole time.|I'm going to dream about that. You might see my paws twitch.|Thank you. I got every last crumb.|If you want a friend on your next walk, I'm yours.
+fox
+I meant to sneak up and say hello. Then my stomach growled.|Did you see me coming? Be honest.|I picked up the scent a little way back.|I can be very polite when I'm hungry.
+I knew I'd find you if I followed that smell.|I took the long way round this time.|My ears picked up your voice and here I am.|I didn't sneak up on you this time, did I?
+I like you enough to turn my back and curl up here.|I'm saving the soft side of my tail for you.|I missed that voice.|I didn't even try to sneak up on you today.
+I nearly saved a bit for later. Nearly.|I'd hide some for tomorrow if there were any left.|I usually hide a bite for later. You nearly caught me licking the crumbs.|Now I'm full enough to curl up in my tail.
+cow
+I'll mind my hooves.|I hope you don't mind a little chewing.|I followed the nicest smell.|I have time for a good long meal.
+I came at my own pace. I got here eventually.|I recognized you and hurried a little.|Hello again. I've been looking forward to this.|I could hear you from quite a way off.
+I like having you close by.|I'm happy to stand here listening to you.|I was hoping for a good long chat.|I do like being near you.
+I liked it so much I took my time with every bite.|If you hear a long, low moo on the way home, that'll be me.|I'm going to enjoy the taste a little longer.|I could stand here quite contentedly all day now.
+polar_bear
+Am I standing too close?|I promise I'm gentler than I look.|I can be patient. I'm very good at waiting.|I could smell something good all the way over there.
+I hurried a bit. You may have heard me coming.|I remembered your scent.|I came back with a bigger appetite.|There's a familiar face.
+I've missed having someone to lean on.|I'll try not to knock you over saying hello.|I could use a little time with an old friend.|I've missed you. Even the long swim felt short today.
+I could nap for ages after that.|Thank you. That warmed me right to my paws.|It takes a lot to fill a bear. You managed it.|I enjoyed that enough to forget about my nap.
+pig
+I followed my nose.|Excuse the snuffling. I'm curious.|Did I hear something about food?|I could smell supper a mile away.
+I knew I'd smelled something familiar.|That happy little snort was me.|I came running. Could you tell?|I haven't forgotten the way.
+I knew it was you. Nobody else smells quite so much like home.|I'm grinning so much my snout hurts.|Hear that little snort? That's for you.|I just wanted to be near you a while.
+I checked for crumbs. Twice.|I'm full enough for a very good roll.|That last little snuffle meant thank you.|I'm glad I followed my nose.
+sheep
+I hope I'm not taking up too much space.|Don't mind the burrs. I came through a hedge.|I didn't mean to bleat so loudly.|I came as quickly as I could.
+I recognized you at once.|I'm glad you heard me this time.|I found my way back all by myself.|I made a little detour to see you.
+I've picked all the burrs out in case you want a cuddle.|Lean on me if you're tired.|I missed your voice.|I'm happy just standing close to you.
+I'm warm all the way through now.|I'd share my softest wool for another meal like that.|That was worth every step.|I could curl right up beside you now.
+rabbit
+Down here!|I'll sit very still so you can see me.|I got here in just a few hops.|You probably saw my ears first.
+I recognized your steps.|I took a shortcut through the bracken.|I was listening for you.|I came right over when I saw you.
+My nose always twitches when I'm glad to see you.|You make it easy to be brave.|You can scratch behind my ears if you like.|I did a little hop when I saw you. I couldn't help it.
+I may need a minute before I hop away.|That was a very good reason to come out.|I think my ears relaxed halfway through.|I could nibble that for hours.
+chicken
+Pardon me, coming through!|Hello! Down here!|I hurried as fast as these little legs go.|I have a very big appetite for my size.
+I remembered your face.|You can hear me coming, can't you?|I came right back as soon as I could.|Back again, feathers and all.
+I like being close enough to hear you laugh.|I've told the whole flock about you.|I've missed you. I flapped most of the way.|I thought you'd like a little company.
+I made sure there wasn't a crumb left.|That was worth ruffling a few feathers for.|I'm full right up to my beak.|I could peck at that all day.
+zombie
+It's hard to say hello without a little groan.|I'll keep my hands to myself.|Thank you for giving me a moment.|I mean you no harm. I'm just hungry.
+I remember you. That means a lot to me.|I found my way back before morning.|You know me by my shuffle now.|It's a relief to see a familiar face.
+I remember your voice even when I forget other things.|You make the nights feel less lonely.|I practiced saying your name on the way.|You're a good reason to come out at night.
+For a moment I remembered exactly how it felt to be warm.|A meal like that stays with me.|You gave me something good to remember.|Thank you for treating me like an old friend.
+skeleton
+Pardon the rattle.|I hope you heard my hello over all that clacking.|I tried to arrive quietly.|I'm here on friendly terms.
+I think you heard me coming that time.|I remembered the way, even in the dark.|Another night on the road, and here I am.|It's good to see a familiar face.
+You know my footsteps, don't you?|I've missed the sound of your voice.|The nights go by faster when we talk.|I've got a little time for my favorite person.
+I felt that one in my bones.|I'll be rattling a happy tune all the way back.|That was a meal fit for a king. Thank you.|That made a cold night a little warmer.
+creeper
+I thought I'd announce myself for once.|Hello. I hope I didn't startle you.|I'm trying to make a little noise so you hear me coming.|Just here for something to eat.
+I remembered to say hello from a little farther away.|Hello again. Did you see me coming?|I like that you recognize me now.|It's good to be welcome.
+I don't worry about startling you anymore.|I missed how you smile when you see me.|I came to spend a little time with you.|I'm trying to smile back. Can you tell?
+You make it easy to relax.|I like how quiet we can be together.|I almost forgot to thank you. That was delicious.|A quiet meal with good company. Perfect.
+villager
+I'm looking for a fair trade.|I've brought some goods to trade.|I thought we'd talk over a meal.|I've been meaning to stop by.
+I'm glad our paths crossed again.|I liked our last trade.|I've got time for more than a quick hello.|I hoped I'd find you today.
+I came for a visit as much as a meal.|I missed your stories.|I always leave our talks in a better mood.|My favorite part of the day is catching up with you.
+I'd call that a very fair trade.|That was worth every bit I brought.|I'll remember that next time somebody asks where to eat.|An excellent meal, my compliments.
+traveler
+I hope I'm welcome here.|I'd be grateful for a bite to eat.|I have a little time before I move on.|I came looking for a good meal.
+Well met again, friend.|I remembered the way back.|We meet again.|It's good to see you doing well.
+I came because I missed your company.|The miles go by quicker when I'm coming to see you.|You always make me feel welcome.|I can rest a little when I'm with you.
+Thank you. I feel ready to go on.|I'll carry the memory of this meal with me.|It was worth the journey.|I hope I can return the kindness someday.
+pet
+I came to say hello.|I think I smell something good.|I'm a little hungry.|Can I stay close for a bit?
+I found you again!|I'm glad to see you.|I came to see how you're doing.|I've been looking forward to this.
+I missed you so much.|You're my favorite person to spend time with.|I like being near you.|I wanted a little time with you.
+I loved that. Can I stay a little longer?|I feel so happy and full.|That was delicious. Thank you!|I liked every bite.

@@ -1,0 +1,168 @@
+"""Generate the data pack, language file and textures from the editable sources."""
+from pathlib import Path
+import json
+import struct
+import sys
+import zlib
+
+root = Path(__file__).resolve().parent
+files = {}
+
+
+def put(path,obj):
+    files[path+'.json']=json.dumps(obj,indent=2,ensure_ascii=False).encode()
+files['META-INF/neoforge.mods.toml']=f'''modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/lexo07/Wayfare/issues"
+
+[[mods]]
+displayURL="https://github.com/lexo07/Wayfare"
+modId="wayfare"
+displayName="Wayfare"
+authors="Ember & Iron"
+description="Feed travelers, share village gossip, and tend a roadside serving table."
+version="{sys.argv[2]}"
+[[mixins]]
+config="wayfare.mixins.json"
+'''.encode()
+for key,v in [('minecraft','[1.21.1,1.21.2)'),('neoforge','[21.1.244,21.2)'),('rpg_dialogue','[1.1.4,2)'),('rpg_villagers','[1.3.3,2)')]:
+    files['META-INF/neoforge.mods.toml']+=f'''[[dependencies.wayfare]]
+modId="{key}"
+versionRange="{v}"
+type="required"
+ordering="AFTER"
+side="BOTH"
+'''.encode()
+files['pack.mcmeta']=b'{"pack":{"pack_format":34,"description":"Wayfare"}}'
+put('wayfare.mixins',dict(required=True,package='iron.wayfare.mixin',compatibilityLevel='JAVA_21',mixins=['GuestAI','ContainerLock'],client=['PadScene','GuestPortrait'],injectors={'defaultRequire':1}))
+a='assets/wayfare/'
+d='data/wayfare/'
+lang={'block.wayfare.food_stand':'Serving Table','wayfare.say':'%s','wayfare.give':'Give %s','wayfare.remember':'Order: %s','wayfare.hungry':'Any chance of %s today?',
+      'wayfare.petpay':"You get my company. And all my attention, for at least a minute.",
+      'wayfare.shared':'About what we shared…'}
+def tr(key):return dict(translate='wayfare.'+key)
+def value(name):return dict(value='wayfare:line',part=name)
+def branch(label,to):return dict(label=label,actions=[dict(type='rpg_dialogue:open_dialogue',dialogue='wayfare:'+to)])
+def answer(label,op):return dict(label=label,actions=[dict(type='wayfare:respond',choice=op)])
+def dialogue(name,page,choices):
+    put(d+'dialogues/'+name,{'pages':[tr('say')],'with':[value(page)],'choices':choices})
+def groups(name):
+    entries={}
+    for section in (root/name).read_text(encoding='utf8').strip().split('\n\n'):
+        key,*lines=section.strip().splitlines()
+        assert key not in entries
+        entries[key]=lines
+    return entries
+moods=['neighborly','shy','grand','rude','curious','dry']
+for key,lines in groups('voices.txt').items():
+    assert key in moods and len(lines)==9,key
+    for line in lines:
+        part,*versions=line.split('|')
+        assert len(versions)==3 and all(v.count('%s')==int(part in ('ask','remind')) for v in versions)
+        for i,text in enumerate(versions):lang[f'wayfare.{key}.{part}.{i}']=text
+for kind,lines in groups('stories.txt').items():
+    assert len(lines)==6,kind
+    for mood,text in zip(moods,lines):lang[f'wayfare.story.{kind}.{mood}']=text
+v=groups('village.txt')
+assert len(v)==15
+assert len({s for lines in v.values() for s in lines})==240
+for job,lines in v.items():
+    assert len(lines)==16,job
+    for i,t in enumerate(lines):lang[f'wayfare.village.{job}.{i}']=t
+    put(d+'murmurs/kitchen/'+job,dict(speakers=['minecraft:villager'],priority=10,
+        requires=[{'condition':'rpg_dialogue:profession','is':['minecraft:'+job]},dict(condition='rpg_dialogue:doing',**{'is':'calm'})],
+        lines=[dict(text=tr(f'village.{job}.{i}')) for i in range(0 if job=='nitwit' else 12,16)]))
+from pages import pages
+pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root)
+lang.update({'item.wayfare.order_pad':'Order Ticket','wayfare.empty':'No open orders',
+    'wayfare.read':'Right-click to read. Click the arrows to turn pages.','wayfare.full':'Make room in your pack for the Order Ticket.'})
+for score,rank in enumerate(['Stranger','Acquaintance','Regular','Friend','Close Friend','Best Friend','Favorite']):
+    lang[f'wayfare.friendship.{score}']=rank
+from dialogue import friendships
+friendships(lang,groups)
+from farewells import endings
+endings(lang,groups)
+from library import expand
+expand(lang,root)
+put(a+'lang/en_us',lang)
+put(a+'models/item/order_pad',dict(parent='minecraft:item/generated',textures=dict(layer0='wayfare:item/order_pad')))
+put(d+'recipe/order_pad',dict(type='minecraft:crafting_shapeless',category='misc',
+    ingredients=[dict(item='minecraft:'+k) for k in ['leather','paper','string']],result=dict(id='wayfare:order_pad',count=1)))
+put(d+'advancement/recipes/order_pad',dict(parent='minecraft:recipes/root',criteria=dict(paper=dict(trigger='minecraft:inventory_changed',
+    conditions=dict(items=[dict(items='minecraft:paper')]))),rewards=dict(recipes=['wayfare:order_pad'])))
+for tag in ['meals','excluded']:put(d+'tags/item/'+tag,dict(replace=False,values=[]))
+put(d+'recipe/food_stand',dict(type='minecraft:crafting_shaped',category='building',pattern=['WWW','F F','PPP'],
+    key={k:dict(tag='minecraft:'+tag) for k,tag in [('W','wool'),('P','planks'),('F','wooden_fences')]},result=dict(id='wayfare:food_stand',count=1)))
+put(d+'advancement/recipes/food_stand',dict(parent='minecraft:recipes/root',criteria=dict(wool=dict(trigger='minecraft:inventory_changed',
+    conditions=dict(items=[dict(items='#minecraft:wool')]))),rewards=dict(recipes=['wayfare:food_stand'])))
+put(d+'loot_table/blocks/food_stand',dict(type='minecraft:block',pools=[dict(rolls=1,entries=[dict(type='minecraft:item',name='wayfare:food_stand')],conditions=[dict(condition='minecraft:survives_explosion')])]))
+put('data/minecraft/tags/block/mineable/axe',dict(replace=False,values=['wayfare:food_stand']))
+put(a+'models/item/food_stand',dict(parent='wayfare:block/food_stand_bare'))
+def png(rows,palette,w=16,h=16):
+    assert len(rows)==h and all(len(l)==w for l in rows)
+    raw=b''.join(b'\0'+b''.join(bytes.fromhex('00000000' if j=='.' else palette[j]+'ff') for j in row) for row in rows)
+    def chunk(k,v):return struct.pack('>I',len(v))+k+v+struct.pack('>I',zlib.crc32(k+v))
+    return b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>2I5B',w,h,8,6,0,0,0))+chunk(b'IDAT',zlib.compress(raw,9))+chunk(b'IEND',b'')
+files[a+'textures/gui/ink.png']=png(['W'],{'W':'ffffff'},1,1)
+# Twelve punched teeth. Both faces and the folded view use the same cut edges.
+paper=dict(b='6b4734',s='a67850',t='ba9265',l='d6b98c',o='e6cfa7',k='f1dfba',
+           p='f6e8c8',u='f9eed2',w='fff6df',r='be452e',R='8a3425')
+def fibre(x,y,width=72,height=108):
+    tooth=(0,1,2,2,1,0)[x%6]
+    edge=min(y,height-1-y)-tooth
+    if edge<0:return '.'
+    side=min(x,width-1-x)
+    if edge==0:return 'l' if y<height//2 else 't'
+    if side==0:return 'l' if x==0 else 't'
+    if edge==1:return 'w' if y<height//2 else 'o'
+    if side==1:return 'w' if x==1 else 'k'
+    if height==108 and y in (7,100) and 4<=x<68 and x%4<2 and (y==100 or x<22 or x>=50):return 'l'
+    if height==108 and y==19 and 5<=x<67:return 'l' if x<23 else 'o'
+    grain=(x*7919+y*373+x*y*17)%137
+    if min(side,edge)<6 and grain<18:return 'k'
+    if grain<3:return 'p'
+    if y>height-12:return 'p' if grain>10 else 'k'
+    return 'u'
+files[a+'textures/gui/paper.png']=png([[fibre(x,y) for x in range(72)] for y in range(108)],paper,72,108)
+files[a+'textures/gui/settings.png']=png([[fibre(x,y,126,88) for x in range(126)] for y in range(88)],paper,126,88)
+# Inventory slip. The writing follows the angle of the flat paper.
+ticket=dict(b='6a5b54',s='96877b',t='ac9a8c',k='d3c4ae',o='eddfc6',
+            p='fbf1d9',w='fffbea',n='8b7566',r='b24732',R='d46143')
+files[a+'textures/item/order_pad.png']=png([
+    '.....sss........',
+    '....swwwsss.....',
+    '....swppwwwsss..',
+    '....swRRrppwwpb.',
+    '...swppppprppob.',
+    '...swpppppppokb.',
+    '...swnttppppob..',
+    '..swppppnttpob..',
+    '..swnttppppokb..',
+    '..swppppttpob...',
+    '.swnttpppppob...',
+    '.swpppntntokb...',
+    '.swoooppppob....',
+    '..bbbooopkob....',
+    '.....bbbooob....',
+    '........bbb.....'
+],ticket)
+# A single opaque cube. The north side is also the side visitors walk up to.
+from serving_table import palette,faces
+for face,rows in faces.items():
+    files[a+'textures/block/serving_table_'+face+'.png']=png(rows,palette)
+variants={}
+for setting,model,prefix in [('false','food_stand_bare','bare_'),('true','food_stand','')]:
+    top,side,front,back=['wayfare:block/serving_table_'+prefix+face for face in ('top','side','front','back')]
+    put(a+'models/block/'+model,dict(parent='minecraft:block/cube',textures={
+        'particle':side,'up':top,'down':'minecraft:block/oak_planks',
+        'north':front,'south':back,'east':side,'west':side}))
+    for i,direction in enumerate(['north','east','south','west']):
+        variants[f'facing={direction},set={setting}']=dict(model='wayfare:block/'+model,y=i*90)
+put(a+'blockstates/food_stand',dict(variants=variants))
+
+out = Path(sys.argv[1])
+for name, payload in files.items():
+    target = out / name
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(payload)

@@ -1,0 +1,74 @@
+cat
+Hi. Is it all right if I sit here? I'd like to try %s.|Oh, good, it's you again! Could I have %s?|I know my way here now. Can I get %s today?|I heard your voice and thought I'd come say hello. Any %s left?|I've missed your company. Will you stay while I eat my %s?|There you are! I was hoping we'd get a little time together. Could I have %s?|I knew it was you by your footsteps. I was purring before I even saw you. Any %s today?|Could I have my usual? %s, please.|It's the %s I'm waiting for. Take your time.
+Thank you. I was a little nervous about coming over. I'm glad I did.|I do like eating here with you. Thanks.|Thanks! I know someone who'd love your cooking. I'll tell them about you.|Do you know why I blink at you like that? It's my way of saying you're my favorite.|Really? I've got a friend who's a little shy about coming here alone. I'll ask them.
+Hi. Down here!|Mind if I sit here while you cook?|I'll follow you. Just watch out for my tail.|All right. I'll wait right here.|I can't seem to stop purring.|I don't see it. Could you check again?|That's all right. I'll come by another time.|I'd better get going. See you soon!
+
+wolf
+I smelled your cooking and ran all the way here. Can I have %s?|I found the trail all by myself! Have you got %s?|I know the trail by heart now. Any %s today?|I missed you! Give me a second to stop wagging. %s, please.|I found a good stick for us on the trail. Could I have %s before we play?|I ran the last mile when I caught your scent. Can I get %s?|There you are! I had a dream we ran all the way to the sea. Can we share %s?|Your %s, please. I could find that smell in my sleep.|Still hoping for the %s. I can wait.
+Thanks! I was going to save a bite for later. I couldn't help it.|That was worth running all the way here for. Thank you!|I'm telling a friend about you the minute I get home. They'll love you.|You're my favorite person. I tried to say it quietly but my tail keeps thumping.|I know someone a little shy. I'll walk beside them the whole way.
+Do you hear my tail?|I'll keep watch while you cook.|Yes! A walk with you!|Right here. I'll keep watch.|My tail's going to knock something over!|I can't quite catch the scent. Could you check your pack?|That's all right. I'll try again another day.|I should head home. I'll sniff out the trail again!
+
+fox
+I followed the smell all the way here. May I try %s?|I remembered the way back! Can I get %s?|I took a shortcut through the bracken. Any %s today?|I came looking for you. Can I sit here for %s?|I found a pebble as smooth as glass. I'll show you over some %s, if you've got any.|I found a new hiding place. I'll tell you about it over %s.|I missed you. Can I curl up beside you for a bit? I'd love %s.|Your %s again, please. I never manage to save any for later.|I can wait a bit for my %s.
+Thank you. I wasn't sure it was all right to come this close.|I'm full right down to the tip of my tail.|I know someone who'd like it here. I'll tell them how kind you are.|You're my favorite. I'd let you find every single thing I've hidden. Even the shiny ones.|I know just who to ask. I'll show them the way.
+Psst. Down here!|I'll keep my nose out of your pack.|I'll step where you step.|I'll wrap my tail around my feet.|I think my ears just went pink.|I hide things too. Where did you last see it?|I'll forage on the way back. Take care!|I'd best get back to the woods. Bye!
+
+cow
+I caught a lovely scent on the wind. Do you have any %s?|I followed that lovely smell. %s, please.|The herd knows where to find me by now. Could I have %s?|I found four daisies on my walk and thought of you. May I have %s?|It's been a long day. Could I lean against you a little while I eat my %s?|I missed you. Mind if I rest my chin on your shoulder? I'd like %s.|I took the path through the clover. Can you smell it? I'd love %s.|I'd love your %s again. I like taking my time with it.|I'm in no hurry for my %s.
+That was delicious. Thank you for feeding me.|Now that's a meal worth chewing twice.|I'll tell the others about you when I get back to the meadow.|I know every voice in the meadow. Yours is my favorite. I always lift my head for it.|There's someone who'd like to meet you. We'll take the easy path.
+Is that supper I smell?|I can wait. I'm good at that.|I'll amble along with you.|I'll rest my hooves here.|That's put a spring in my step.|Perhaps it's still in the pot?|I've plenty to graze on. I'll see you another day.|Time to wander home. Be good to yourself.
+
+pig
+I could smell something good down the road. Is there any %s left?|I know this smell! Could I try %s?|I got the mud off just in time. %s, please.|I'm glad I found you! Any %s today?|I found a whole patch of truffles on the way. I'll tell you where over some %s.|I came for a scratch behind the ears. And, while I'm here, %s.|I left the very best puddle to come and see you. Want to sit with me for %s?|Your %s again, please. I've been dreaming about it.|My nose is still waiting for a whiff of that %s.
+Thank you! I was so hungry I nearly forgot to say that.|I could pick your cooking out of a hundred kitchens.|Wait till the others hear about your cooking!|I come here even when I'm full. You're my favorite person to visit.|I'll ask around the orchard. I know just who to bring.
+Is that food I smell?|I'll sniff out a good place to sit.|I'll trot beside you.|I'll plant all four feet here.|You made me snort!|Shall I sniff around for it?|I'll go dig up a snack. You take a break too.|Time to find a nice patch of mud. Bye!
+
+sheep
+I followed the path from the pasture. Could I order %s?|I found my way back without the flock! Any %s?|I hope there's room for me again. I'd like %s.|I took a little detour to see you. May I have %s?|If your hands are cold, you can warm them in my wool. Any %s today?|It was a long walk. Mind if I lean on you? I'd like %s.|You'd know me in a flock of a hundred, wouldn't you? %s, please.|I'd like %s again, just the way you made it.|I'll count the clouds until the %s is done.
+Thank you for letting me eat here. The flock can get a little pushy at mealtimes.|If I nod off, it's because I'm very happy.|I know someone in the next field who could use a welcome like this.|You're my favorite. You always say my name before I have to tell you which one I am.|I'll bring a friend from the hill. There's room if I tuck my wool in.
+Over here!|I'll shake the burrs out while I wait.|I'll stay close behind.|I'll settle in right here.|That did me good.|Could you check again? I'll wait.|Back to the flock for me. Take care!|The flock's moving on. See you soon!
+
+rabbit
+Is it safe to stop a minute? Could I have %s?|I only stopped twice on the way here! May I try %s?|I know a shortcut now. Can I get %s?|I heard your voice from all the way down the path. %s, please.|I don't have to keep one ear up when I'm with you. Is there any %s?|I did a little hop when I saw you. All right, three. Any %s?|I like that I can stretch out here beside you. Could I have %s?|Your %s again, please. My nose is twitching already.|The %s, please. I can wait.
+Thank you. It was nice to feel safe while I ate.|I used to nibble and run. I like staying with you.|I'll tell someone back at the burrow it's safe to eat here.|You're my favorite. You're the only one I'd trust to keep watch while I nap.|I'll ask my friend. We might take a little while. They stop at every flower.
+Can you see my ears?|I'll tuck my paws in and wait.|Little hops or big hops?|I'll fold my ears down and wait.|That nearly made me jump for joy!|Could you check the ticket again?|Maybe next time. Mind the foxes!|I'd better hop home. See you soon!
+
+chicken
+I brought my best table manners. May I peck at %s?|I remember you! Could I have %s?|I made it here without stopping for seeds. %s, please.|I raced a sparrow most of the way here. Could I have %s?|I could use a little rest beside you. May I have %s?|I heard you from a long way off. Shall we share %s?|I heard your laugh over the whole flock. I came running, wings and all. Any %s?|I came back for your %s. I loved it last time.|I can wait for the %s. I'll just be down here.
+I didn't leave you a crumb, did I? Thanks for the meal!|Thanks for the meal. I got every last crumb.|I've a friend back home who'd love your cooking. I'll tell them.|You know that little sound I make when I find something good? I make it when I see you. You're my favorite.|I'll go ask. I'm very good at rounding everyone up.
+Down here!|I can tidy up the crumbs.|I'll hurry. My steps are small.|I'll fluff up right here.|Oh, I could sing!|Could you have another look for mine?|I'll peck around for seeds. Take care.|Time to round up the chicks. See you soon!
+
+villager
+Hello there. May I have %s?|It's good to see you again. Could I get %s?|I've started taking my break here. %s today, please.|I've a bit of time before market. Any %s?|I left the ledger at home. Can I sit and talk over %s?|I told them I was off to see my best friend. Shall we share %s?|I've been looking forward to catching up. Have you got %s?|I'd like my usual %s, please.|Mine was the %s. I've a few minutes yet.
+Worth closing up early for.|I needed a meal with a friend today. Thank you.|I'm putting in a good word for you at the market.|I used to tell people about my favorite meal. Now I tell them about my favorite person.|I know just who needs a day off. I'll bring them along.
+Have you got a minute?|I'll sort my emeralds while I wait.|I'll walk with you.|I'll wait here.|I'm glad we had time to talk.|Could you check once more?|I'll come by another day. Take care.|Back to the stall for me. Take care.
+
+zombie
+Excuse me. Any %s left?|Still remember me? I remember your cooking. Any %s?|I found my way here in the dark. %s, please.|You made me feel welcome. May I have %s?|Can I sit beside you until the stars fade? I'd like %s.|I remembered your name all the way through the day. Can we share %s?|I woke up knowing exactly where home was. I came straight here for %s.|The same %s again. It helps me remember.|I can wait a while for the %s.
+Thank you for looking me in the eye.|For a little while there I felt like myself again.|I know someone who still hides by the gate. I'll tell them you were kind.|I forget so much. I never forget you. You're my favorite.|I'll ask them after dark. They don't come out much.
+Hello? I'm friendly!|I'll keep an eye out for golems.|I can keep up if we go slowly.|I'm good at standing still.|That's a nice thing to remember.|Maybe we both forgot something.|I'll come by another night. Sleep well.|I'd better find shelter before dawn.
+
+skeleton
+May I try %s?|I learned the path by sound. Have you got %s?|I rattled all the way here for %s.|I saved you a tune. Could you save me some %s?|Tell me about your day while I eat my %s?|I remembered the rest of that old ballad. Care for a verse while I wait for %s?|I wrote a tune for you. I've been whistling it the whole way here. Any %s?|Your %s, if you please. I know it by heart.|The %s, please. I'll try to keep the rattling down.
+It went right through me. I enjoyed every second.|Thank you. I needed something to warm these old bones.|A friend of mine will want to hear about this place. I'll tell them tonight.|I've played for kings in my time. You're still my favorite audience.|I'll find someone for the harmony. We can all come together.
+Hear me rattling?|I'll whistle while I wait.|I'll keep time with your steps.|I'll stay here and listen.|I'll be humming all night.|Are you sure mine's ready?|We'll try again another night. Sweet dreams.|I should be getting back before dawn.
+
+creeper
+Could I have a quiet spot and some %s?|I knew you'd let me come back. Any %s?|It's nice to be expected. I'd like %s.|I recognized you right away. May I have %s?|I like that we can sit without talking. Shall we have %s?|I used to worry I'd scare you off. Now I can't wait to say hello. Any %s today?|You're the one person I know I can relax with. Will you join me for %s?|I'd like your %s again. I like knowing what's coming.|I'd still like the %s, please.
+Thanks for leaving a spot for me.|It's so peaceful spending time with you.|I've got a friend who's a bit nervous. I'll tell them you made room for me.|Most people run when they hear me coming. You stay. That's why you're my favorite.|I'll ask my friend. They'll be glad we can come together.
+Psst! It's me.|I like listening to you cook.|I'll follow your footsteps.|I'll wait right here.|I'm smiling. Can you tell?|Is it still cooking?|I'll try another day. Take care.|I'll take the quiet path home.
+
+pet
+Are we having %s?|Could we have %s?|I smell %s!|Will you stay for a little %s?|Is it time for %s?|Shall we share %s?|I'd love %s.|Can we have %s again?|I'll wait by you for %s.
+Thank you!|I like eating with you.|I'll tell my friends.|You're my favorite.|I'll ask a friend.
+Here I am!|I'll keep you company.|I love going places with you.|I'll watch for you from here.|You make me so happy.|It's all right. I'll wait with you.|That's okay. I just wanted to be near you.|I'll go have a little nap.
+
+polar_bear
+Mind if I stop a bit? I'd love %s.|I tried to tread softly this time. Any %s?|I came a long way for %s.|I left the ice early to come see you. Could I have %s?|I'm glad it's you. Will you make %s?|I missed you enough to skip a nap. Any %s today?|I'd know your voice in a blizzard. Have you got %s?|I'll have my usual %s, please.|No hurry. I'm still waiting for %s.
+Thanks for the meal. Most folk don't let me get this close.|What a good meal. I could nap for a week.|I know someone else with a big appetite. I'll tell them.|I feel safe enough to fall asleep beside you. You're my favorite.|I'll ask a friend. They love a good walk.
+Room for a hungry bear?|I can wait. I'm good at keeping warm.|I'll follow your tracks.|I'll rest these paws right here.|You make me feel warm right through.|I'm still hungry. Can you check?|It's all right. Another day.|I'd best be on my way.
+
+traveler
+Would you make %s for a traveler?|I found my way back. Have you got %s?|I've been looking forward to %s.|I came to see how you were. Could I have %s?|It's good to be with you again. I'd like %s.|I'd go a long way for your company. Do you have %s?|There you are. I was hoping for %s and a little time with you.|Will you make my usual %s?|I asked for %s. I can wait.
+That did me good. Thank you.|Good food, good company. Thank you.|A friend of mine should meet you. I'll tell them.|I've met a lot of folk on the road. You're the one I always hope to find again.|I know someone who could use a friend. I'll ask them.
+A moment, please.|It's good to rest a while.|You lead the way.|I'll wait here.|You have my thanks.|Could you check your pack for mine?|Another time, perhaps.|I'd best be going.

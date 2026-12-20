@@ -1,0 +1,65 @@
+neighborly
+ask|I'd love some %s, if you've got time.|Could I trouble you for %s?|I'll have %s, please.
+remind|No hurry, friend. It was %s.|I'm still looking forward to %s.|Just the %s for me, thanks.
+call|Are you taking orders?|Hello there, cook!|Room for one more?
+wait|Take your time. I'll watch the road.|I can wait. Smells lovely here.|I'll keep out of your way.
+no|Another day, then. Take care!|Fair enough. Safe travels!|Don't wear yourself out, cook.
+angry|That's enough!|Leave me be!|Back off!
+thanks|Oh, that's just the ticket. Thank you!|I'm telling everyone on the road about this place.|That was just what I needed. Thanks, friend.
+missing|Need a moment to fetch it?|I'll wait while you fetch it.|Looks like it'll be another minute.
+timeout|Best get going. See you around!|Time to hit the road.|Maybe next time, cook.
+
+shy
+ask|Could I have %s, please?|If it's no trouble, I'd love some %s.|Do you think you could make me %s?
+remind|It was %s, if that's still all right.|Sorry, did you hear me? I'd like %s.|I can wait a little longer for %s.
+call|Excuse me…|Is anyone serving?|Do I wait here?
+wait|I'll be right here.|No rush. Really.|I'll find a quiet spot nearby.
+no|Oh! That's fine. Sorry to bother you.|I understand. Good luck today.|That's all right. I'll try somewhere else.
+angry|Give me some space!|Stop!|Please, go!
+thanks|You made it just for me? Thank you.|I was hoping it'd smell like this.|I meant to save a little for later. It was too good. Thank you.
+missing|Oh, is it still cooking?|Sorry, I don't see it yet.|Did you leave it somewhere?
+timeout|I should go.|Maybe when it's quieter.|I'll come back another time.
+
+grand
+ask|Might I trouble you for %s?|I'd be delighted to try %s.|I'll have %s, if I may.
+remind|I believe I asked for %s.|I'm rather looking forward to that %s.|I'm saving my appetite for %s.
+call|A moment of your time, please!|Good day, my friend.|Who is serving today?
+wait|I'll admire the view while I wait.|Good food takes time. I can wait.|I'll rest here a while, if I may.
+no|I'll have to dine elsewhere, then.|A pity. Perhaps another day.|Very well. Safe travels.
+angry|How dare you!|You'll hear of this!|That's quite enough!
+thanks|Splendid. My compliments to the cook.|I'd gladly serve that at my own table.|I've eaten at court and fared worse. Thank you.
+missing|A little longer, I take it?|Shall I give you another moment?|Perhaps it needs a little longer.
+timeout|I'm afraid I can't stay any longer.|I have an appointment to keep.|Duty calls. Farewell.
+
+rude
+ask|I'll take %s. Make it quick.|Get me %s, will you?|%s. That's all I want.
+remind|I said %s.|Still waiting for %s.|Any sign of my %s?
+call|Is anyone working here?|Oi! Anyone there?|I've got places to be!
+wait|You've got a minute.|Don't get it wrong.|I'll be watching.
+no|Waste of a walk.|Some welcome that was.|Fine. Keep it.
+angry|Turn me away? That's it!|You'll regret that!|I've had it with you!
+thanks|Huh. That's better than I expected.|Fine. I might come back.|You got it right. Thanks, I suppose.
+missing|Well? Where's my food?|Look again. It isn't there.|Where is it, then?
+timeout|I'm done waiting.|Forget it. I'm leaving.|I could've made it myself by now.
+
+curious
+ask|How do you make your %s? I'd like to try it.|Could I try the %s?|I've heard good things about your %s. May I try some?
+remind|It was %s I wanted to try.|I'm still wondering how you make %s.|How's that %s coming along?
+call|What's cooking?|Is that smell coming from here?|Can I see the menu?
+wait|I'll count the passing clouds.|Can I watch from here?|I'll try to guess the ingredients.
+no|Worth asking! See you.|I'll see what's cooking down the road.|Maybe I'll learn to make it myself.
+angry|Hey!|What was that for?|That's too much!
+thanks|Oh! I never would have guessed that last ingredient.|Now I know why people make the trip.|I'll have to try making this at home.
+missing|Did you leave it somewhere safe?|Is it still cooking?|Have you checked your pockets?
+timeout|I wonder what's down that road.|Time to explore.|I'll follow the next good smell.
+
+dry
+ask|I've made up my mind. %s, please.|I missed breakfast. I'll have %s.|I'll take %s, if there's any left.
+remind|Same as before. %s.|Still %s. I'm nothing if not patient.|I'd settle for the %s I asked for.
+call|Is this the line?|I was told there'd be lunch.|Long road. Any supper going?
+wait|A rest would suit me just fine.|I'll make myself useful. Quietly.|I can wait. The road isn't going anywhere.
+no|Back to berries, then.|I'll try the next inn.|I'll break the news to my stomach.
+angry|That did it.|We're done here.|Enough.
+thanks|I had a speech prepared, but my mouth is full.|I've had worse at far fancier inns.|Worth the walk. Even the uphill part.
+missing|I think you've forgotten the food.|If it's invisible, I'm going to need a hand.|I seem to be a meal short.
+timeout|I'll try my luck at the next inn.|I'd best be going. Long walk back.|Well, at least my feet got a rest.

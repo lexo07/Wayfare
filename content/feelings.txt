@@ -1,0 +1,28 @@
+follow
+Lead on! I'll keep you company.|I'll walk just behind you.|Do show me the way.|You'd better know a shortcut.|Are we taking the scenic route?|Right behind you. More or less.
+stay
+I'll wait for you here.|Here feels safe. I'll wait.|This spot will do nicely.|Fine. Right here.|I'll count the clouds.|Good. I was hoping for a rest.
+happy
+I'm glad we had a chance to talk.|I'm glad I stopped here.|You're excellent company.|Maybe I misjudged you.|Can we talk again sometime?|I'm glad I stopped, as it happens.
+huff
+That stung a bit.|I'd rather be quiet now.|Mind your manners, please.|You're pushing it.|Was that supposed to be funny?|Well, that hurt.
+hurt
+That wasn't very kind.|Oh. Was that a joke about me?|I fail to see the humor.|Are you laughing at me?|Was that meant to be a joke?|Even I have limits.
+forgive
+We're all right. Let's start over.|Thanks for saying that. I feel better.|I accept your apology. Let's leave it there.|All right. I'll let it go.|You mean it? All right, then.|Truce. I was getting tired of scowling.
+more
+Make that two, then.|Could I take an extra helping with me?|I expect a second helping.|You'll have to make me two now.|I'd like another helping for the road.|Double it. I've had quite a day.
+swap
+Actually, I'd rather have this.|Could we change my order?|On second thought, I'd prefer this.|Changed my mind. Make this instead.|Now I want to try this.|I've gone off the idea. I'll have this instead.
+agree
+That would suit me nicely!|Oh, that sounds lovely.|An excellent suggestion.|Fine by me.|Yes! I'd love to try that.|You've talked me into it.
+firm
+I'd rather stick to my first pick.|I've been looking forward to this one.|I'd prefer what I asked for, thank you.|I know what I want.|Maybe next time. Today I'd like this.|I'm oddly attached to my first choice.
+tip
+I put a little extra aside for you.|I brought you a little something, too.|Something extra, with my thanks.|Keep the extra. Don't make a fuss.|I found something you might like!|A little extra for you. You've earned it.
+kindbye
+Thanks for telling me. See you soon!|Oh, that's all right. Take care.|Then I bid you farewell.|Fair enough. Thanks for being straight with me.|I'll try again another day!|Fair enough. Thanks for sparing me the wait.
+plainbye
+All right. I'll head out.|Oh. Okay.|Very well, then.|Fine. I'm going.|Maybe the next place.|So much for lunch.
+sourbye
+I came all this way for nothing!|I wish I'd known sooner.|What a disappointment!|Then why did I bother?|You could've said so earlier!|Long walk for an empty plate.

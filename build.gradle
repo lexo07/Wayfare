@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.49-beta'
+}
+
+version = '1.7.2'
+group = 'io.github.lexlavelock'
+base.archivesName = 'wayfare-neoforge-1.21.1'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge.version = '21.1.268'
+
+def modsDir = file(findProperty('modsDir') ?: 'libs')
+def integrationMods = fileTree(modsDir) {
+    include 'rpg_dialogue-*.jar', 'rpg_villagers-*.jar', 'diegesis-*.jar',
+            'handson_delight-*.jar', 'handson_vanilla-*.jar', 'letsdo-vinery-*.jar',
+            'SereneSeasons-*.jar', 'FarmersDelight-*.jar', 'architectury-*.jar',
+            'cloth-config-*.jar', 'punchy-*.jar'
+}
+
+dependencies {
+    compileOnly integrationMods
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+
+tasks.withType(Jar).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+def generated = layout.buildDirectory.dir('generated/resources')
+def generateContent = tasks.register('generateContent', Exec) {
+    inputs.dir('content')
+    inputs.property('version', project.version)
+    outputs.dir(generated)
+    commandLine findProperty('python') ?: 'python', '-B', 'content/generate.py', generated.get().asFile, project.version
+}
+
+sourceSets.main.resources.srcDir(generateContent)
