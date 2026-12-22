@@ -1,5 +1,11 @@
 <h1 align="center"><img src="docs/wayfare.png" width="450" alt="Wayfare"></h1>
 
+<p align="center">
+  <a href="https://github.com/lexo07"><picture><source media="(max-width: 560px)" srcset="docs/buttons/github-compact.png"><img src="docs/buttons/github.png" alt="GitHub · lexo07"></picture></a>
+  <a href="https://discord.gg/CzkPEhrVDC"><picture><source media="(max-width: 560px)" srcset="docs/buttons/discord-compact.png"><img src="docs/buttons/discord.png" alt="Join the Discord server"></picture></a>
+  <a href="https://x.com/Iexo07"><picture><source media="(max-width: 560px)" srcset="docs/buttons/twitter-compact.png"><img src="docs/buttons/twitter.png" alt="Twitter / X · @Iexo07"></picture></a>
+</p>
+
 > A fox started showing up at the garden gate around suppertime. After the third visit, I took to making an extra bowl of stew.
 
 **Wayfare** brings hungry visitors to your door. Take their orders, cook them a meal and get to know the regulars. Even a few of the mobs you’d usually keep outside will stop by for supper.
