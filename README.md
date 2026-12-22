@@ -6,6 +6,13 @@
   <a href="https://x.com/Iexo07"><picture><source media="(max-width: 560px)" srcset="docs/buttons/twitter-compact.png"><img src="docs/buttons/twitter.png" alt="Twitter / X · @Iexo07"></picture></a>
 </p>
 
+<p align="center">
+  <strong>Minecraft Java 1.21.1 &nbsp;·&nbsp; NeoForge &nbsp;·&nbsp; Singleplayer and multiplayer</strong><br>
+  <a href="https://github.com/lexo07/Wayfare/releases/latest"><strong>Download Wayfare</strong></a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
+  <a href="#playing-with-other-mods">Optional mods</a>
+</p>
+
 > A fox started showing up at the garden gate around suppertime. After the third visit, I took to making an extra bowl of stew.
 
 **Wayfare** brings hungry visitors to your door. Take their orders, cook them a meal and get to know the regulars. Even a few of the mobs you’d usually keep outside will stop by for supper.
@@ -40,26 +47,27 @@ You can serve guests wherever you meet them. If you’d like to run a little res
 
 Install Wayfare, [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue) (1.1.4+) and [RPG Villagers](https://www.curseforge.com/minecraft/mc-mods/rpg-villagers) (1.3.3+) on both the client and server.
 
-## Recommended mods
+## Playing with other mods
 
-[Farmer’s Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) adds the stove, cooking pot and crates in the kitchen above, along with dishes like Maple’s beef stew.
+### Recommended optional mods
 
-We also recommend these **Let’s Do** mods for your kitchen.
+- **[Farmer’s Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)** - adds the stove, cooking pot and hearty meals like the beef stew in Maple’s order.
+- **[Let’s Do: Farm & Charm](https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm)** - adds crops, cooking tools and more dishes for guests to order.
+- **[Let’s Do: Bakery](https://www.curseforge.com/minecraft/mc-mods/lets-do-bakery-farm-charm-compat)** - adds bread, cakes and jam.
+- **[Let’s Do: Candlelight](https://www.curseforge.com/minecraft/mc-mods/lets-do-candlelight-farm-charm-compat)** - adds counters, cabinets and dinnerware for your kitchen.
+- **[Let’s Do: HerbalBrews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews)** - adds tea, coffee and copper kettles.
+- **[Let’s Do: Brewery](https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat)** - adds tavern food and brewing equipment.
+- **[Let’s Do: Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery)** - adds vineyards, apple presses and wine racks.
+- **[Let’s Do: Beachparty](https://www.curseforge.com/minecraft/mc-mods/lets-do-beachparty)** - adds tropical drinks and outdoor seating.
 
-- [Farm & Charm](https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm) for crops, kitchen tools and home cooking
-- [Bakery](https://www.curseforge.com/minecraft/mc-mods/lets-do-bakery-farm-charm-compat) for fresh bread, cakes and jams
-- [Candlelight](https://www.curseforge.com/minecraft/mc-mods/lets-do-candlelight-farm-charm-compat) for kitchen cabinets, counters and dinnerware
-- [HerbalBrews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews) for tea, coffee and copper kettles
-- [Brewery](https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat) for tavern food and brewing equipment
-- [Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery) for vineyards, apple presses and wine racks
-- [Beachparty](https://www.curseforge.com/minecraft/mc-mods/lets-do-beachparty) for tropical drinks and outdoor seating
+### Compatibility
 
-## Compatibility
-
-- **[Punchy!](https://www.curseforge.com/minecraft/mc-mods/punchy)** animates the hand holding your ticket as you take it out, read it and put it away.
-- **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)**, **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** and **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** keep your Order Ticket in view while you cook.
-- **[Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)** lets you move the ticket and flip between orders at Hands-On workstations.
-- **[Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)** changes which dishes guests are likely to order throughout the year.
+- **[Punchy!](https://www.curseforge.com/minecraft/mc-mods/punchy)** - animates your hand as you take out, read and put away an Order Ticket.
+- **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - keeps your ticket in view at the crafting table.
+- **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - shows your ticket while you chop ingredients or use the cooking pot.
+- **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - keeps your order visible at supported Let’s Do workstations.
+- **[Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)** - lets you drag the ticket and flip between orders at Hands-On workstations.
+- **[Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)** - changes which meals guests prefer throughout the year.
 
 Run `/wayfare menu` to see which dishes your guests can order.
 
