@@ -110,8 +110,8 @@ Install Wayfare, [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg
 
 - **[Punchy!](https://www.curseforge.com/minecraft/mc-mods/punchy)** - shows you taking out the ticket and putting it away. The paper moves with your hand as you walk or jump.
 - **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - keeps your ticket in view at the crafting table.
-- **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - shows your ticket while you chop ingredients or use the cooking pot.
-- **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - keeps your order visible at supported Let’s Do workstations.
+- **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - keeps your ticket beside the cutting board, cooking pot and skillet.
+- **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - shows your order beside the Farm & Charm mincer and Candlelight cooking pan.
 - **[Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)** - lets you drag the ticket and flip between orders at Hands-On workstations.
 - **[Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)** - changes which meals guests prefer throughout the year.
 

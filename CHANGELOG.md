@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+### Features
+
 - With Punchy installed, the Order Ticket now sways as you sidestep and settles back into your hand when you land.
 
 ## [1.7.3](https://github.com/lexo07/Wayfare/releases/tag/v1.7.3)
