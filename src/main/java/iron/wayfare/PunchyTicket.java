@@ -18,6 +18,7 @@ final class PunchyTicket {
   private static final PunchyTicket LEFT = new PunchyTicket(), RIGHT = new PunchyTicket();
   private final Vector3f wrist = new Vector3f();
   private final Matrix4f pageFromArm = new Matrix4f();
+  private final GripInertia travel = new GripInertia();
   private boolean shown, attached;
   private float drive;
   private int pending = -1;
@@ -58,10 +59,10 @@ final class PunchyTicket {
 
   private static float pose(Object subject, boolean left, float partial, Matrix4f view) {
     if (!(subject instanceof LocalPlayer player)) return 0;
-    return arm(left).move(player, left, view);
+    return arm(left).move(player, left, view, partial);
   }
 
-  private float move(LocalPlayer player, boolean left, Matrix4f view) {
+  private float move(LocalPlayer player, boolean left, Matrix4f view, float partial) {
     var grip = HeldTicket.grip(left);
     if (!shown || TicketScreen.visible(Minecraft.getInstance().screen)) {
       if (attached) grip.reset();
@@ -101,10 +102,16 @@ final class PunchyTicket {
     float weight = (.20f + .80f * drive) * (1 - Mth.clamp(grip.raised, 0, 1));
     float drop = Mth.clamp(-dy * 2, 0, 1);
     if (leaving) weight = Math.max(weight, drop);
-    grip.place(side, 0, (.41f * dx + .08f * drop) * weight,
-        (.91f * dy - .27f * dz) * weight, (.30f * dz - .08f * drop) * weight,
-        (-23 * drop - 22 * dz) * weight, (12 * drop + 16 * dx) * weight,
-        (22 * twist - 15 * drop - 25 * dz) * weight);
+    // Let a loose ticket trail the hand. Keep the page stable for reading.
+    travel.sample(player, player.tickCount + (double) partial);
+    float follow = (1 - drive) * (1 - Mth.clamp(grip.raised, 0, 1));
+    float lean = travel.sideways() * side * follow;
+    float dip = travel.dip() * follow;
+    grip.place(side, 0, (.41f * dx + .08f * drop) * weight + .025f * lean,
+        (.91f * dy - .27f * dz) * weight - .032f * dip,
+        (.30f * dz - .08f * drop) * weight + .006f * dip,
+        (-23 * drop - 22 * dz) * weight - 2.7f * dip, (12 * drop + 16 * dx) * weight + 2 * lean,
+        (22 * twist - 15 * drop - 25 * dz) * weight + 3 * lean);
 
     // Punchy supplies the arm origin in eye space with X/Y inverted. Store
     // the reverse transform so later arm modifiers move the paper too.

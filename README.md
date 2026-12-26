@@ -10,58 +10,92 @@
   <strong>Minecraft Java 1.21.1 &nbsp;·&nbsp; NeoForge &nbsp;·&nbsp; Singleplayer and multiplayer</strong><br>
   <a href="https://github.com/lexo07/Wayfare/releases/latest"><strong>Download Wayfare</strong></a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp;
-  <a href="#playing-with-other-mods">Optional mods</a>
+  <a href="#serving-table">Serving Table</a> &nbsp;·&nbsp;
+  <a href="#getting-to-know-your-guests">Friendship</a> &nbsp;·&nbsp;
+  <a href="#playing-with-other-mods">Other mods</a>
 </p>
 
-> A fox started showing up at the garden gate around suppertime. After the third visit, I took to making an extra bowl of stew.
+Set a table for a hungry fox, a wandering villager or a zombie on the night shift. Find out what they want for supper, decide whether you can make it and take a minute to chat while they wait.
 
-**Wayfare** brings hungry visitors to your door. Take their orders, cook them a meal and get to know the regulars. Even a few of the mobs you’d usually keep outside will stop by for supper.
+**Over 5,000 lines of dialogue** · **Returning guests** · **Group visits** · **Seasonal orders**
+
+## Your first order
 
 <p align="center">
-  <img src="docs/first-order.png" width="800" alt="Maple the fox asks for beef stew on the edge of a village.">
+  <img src="docs/first-order.png" width="800" alt="Maple the fox asks for beef stew at the edge of a village.">
 </p>
 
-Set a **Serving Table** in the Overworld or sleep in a bed to set your spawn. Look for a visitor with a speech bubble. Right-click to find out what they’d like and what they’ll pay. If you agree to cook, you’ll get an **Order Ticket** with the dish, ingredients and number of servings.
+1. **Give guests somewhere to find you.** Set your spawn at a bed in the Overworld, or set a [Serving Table](#serving-table). In Creative, use a set table.
+2. **Look for a speech bubble.** Right-click the visitor to ask what they want and what they can offer. You can ask them to follow you or wait nearby. If you can’t make the meal, tell them.
+3. **Take the order.** Your Order Ticket lists the dish, the number of servings and the ingredients. Guests ask for prepared food with at least two ingredients.
+4. **Serve the meal.** Bring the food back, talk to the guest and choose **Give** with the dish’s name. The guest eats and drops your payment.
 
-You can read the ticket in either hand. Put it in your offhand to keep the recipe in view while you cook. Ingredients you already have show up in green.
-
-<p align="center">
-  <img src="docs/order-ticket.png" width="800" alt="Avery’s order for fried rice held in the offhand. The carrot count is green.">
-</p>
-
-Right-click to bring the ticket closer and free your cursor. Use the arrows at the bottom to flip between orders and the mouse wheel to scroll through longer recipes.
-
-If an ingredient has a little arrow beside it, click it to see how to make it. Click the dish at the top to go back. You can also right-click an ingredient to see substitutes. Click outside the ticket or press Esc to put it down.
-
-Each guest has a row of friendship hearts under their portrait. Serving their meal on time helps fill it. Regulars can ask for their usual and pick up conversations from earlier visits. Wayfare includes over 3,000 lines of dialogue.
-
-Ask a guest about their day. A creeper might tell you about the kitten that made them run across a field. A fox might have found a stash of berries with tiny paw prints leading away from it. Ask a follow-up question and you can hear how it turned out next time.
-
-After the meal you can say goodbye, ask how the food was or stay for one last chat. If you hurt a guest's feelings or kept them waiting, you can apologize.
-
-Guests bring different things to trade. A wolf might have meat or wool, a skeleton might have arrows, and a creeper might have gunpowder. Meals with more preparation steps earn bigger payments.
+A wolf might bring meat or wool. A skeleton might pay in arrows. Dishes with more preparation steps earn better rewards.
 
 ## Serving Table
 
-Place the table while standing on the side where you want guests to line up. Right-click it with an empty hand to put the cloth on. Stay within 48 blocks and leave a clear path to the front. A set table works in Survival and Creative, even without a bed.
+<p align="center">
+  <img src="docs/serving-table.png" width="800" alt="Maple, a calico cat and a creeper waiting by a set Serving Table.">
+</p>
 
-Up to three guests can wait at a time. They can come together or arrive one at a time. After a guest finishes eating and starts to leave, the next one steps up. Right-click again to clear the table and go back to serving travelers on foot.
+Craft a table with three wool blocks across the top, a wooden fence at each end of the middle row and three planks along the bottom.
 
-Use `/wayfare status` to check the timer or see what's holding up a visit. In `config/wayfare-common.toml`, the game picks a time between `minimumSecondsBetweenVisits` and `maximumSecondsBetweenVisits`. A set table uses `setTableIntervalPercent` of that time. For example, a range of 120–240 seconds at 25% gives you a visit every 30–60 seconds when there's room.
+Stand where you want the line to form when you place the table. Leave a clear path on that side. **Right-click with an empty hand** to lay out the cloth. Right-click again to put it away.
+
+Up to three guests can wait in line. As one finishes eating and leaves, the next steps forward. Stay within **48 blocks** of the table to get more visits.
+
+| Where you’re serving | Default time between visits |
+| --- | --- |
+| At home with a bed | 8–16 minutes |
+| Near a table without the cloth, with your spawn set | 4–8 minutes |
+| Near a table with the cloth on | 2–4 minutes |
+
+The game picks a time in that range. If the line is full or there’s no clear way in, a guest may arrive later.
+
+## Order Ticket
 
 <p align="center">
-  <img src="docs/serving-table.png" width="800" alt="Maple, a calico cat and a creeper at the Serving Table while a pot simmers on the stove.">
+  <img src="docs/order-ticket.png" width="800" alt="Avery’s order for fried rice. The green count means you already have the carrots.">
 </p>
+
+Hold the ticket in either hand. Leave it in your offhand to check ingredients while you cook. Green counts show what you already have.
+
+| Control | What it does |
+| --- | --- |
+| Right-click with the ticket | Bring it closer and free the cursor |
+| Arrows at the bottom | Turn to another order |
+| Mouse wheel | Scroll through a long recipe |
+| Click an ingredient marked with an arrow | See how to make it |
+| Right-click an ingredient | Check for substitutes |
+| Click the dish at the top | Go back to the main recipe |
+| Click outside the ticket or press Esc | Put it away |
+
+Lost your ticket? Craft another with one piece each of leather, paper and string.
+
+## Getting to know your guests
+
+The hearts under a guest’s portrait show how well they know you. A **Stranger** can become an **Acquaintance**, a **Regular**, a **Friend**, a **Close Friend** and eventually a **Best Friend**.
+
+Once you agree to cook, the wait counts. Quick service earns more friendship. Keep someone waiting too long and you can lose a heart. A shy visitor will usually wait longer than a rude one. Friends give you more time, and a complicated order gets a little extra.
+
+Regulars can ask for their usual, finish a story they started last time or send a friend your way. When the table is set, a guest who knows you well is more likely to bring company. Stay for a chat after the meal or apologize if you kept someone waiting.
+
+<details>
+<summary>What happens after five hearts?</summary>
+
+A **Favorite** has five shining gold hearts. Serve the same guest at least seven meals in Survival. On at least two visits, take time to talk and serve them while they’re still happy. You’ll also need enough friendship to get past Best Friend.
+
+</details>
 
 ## Requirements
 
-**Minecraft 1.21.1 · NeoForge 21.1.244 or newer**
+**Minecraft 1.21.1 · NeoForge 21.1.244 or later in the 21.1 series**
 
 Install Wayfare, [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue) (1.1.4+) and [RPG Villagers](https://www.curseforge.com/minecraft/mc-mods/rpg-villagers) (1.3.3+) on both the client and server.
 
 ## Playing with other mods
 
-### Recommended optional mods
+### Recommended
 
 - **[Farmer’s Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)** - adds the stove, cooking pot and hearty meals like the beef stew in Maple’s order.
 - **[Let’s Do: Farm & Charm](https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm)** - adds crops, cooking tools and more dishes for guests to order.
@@ -74,21 +108,19 @@ Install Wayfare, [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg
 
 ### Compatibility
 
-- **[Punchy!](https://www.curseforge.com/minecraft/mc-mods/punchy)** - animates your hand as you take out, read and put away an Order Ticket.
+- **[Punchy!](https://www.curseforge.com/minecraft/mc-mods/punchy)** - shows you taking out the ticket and putting it away. The paper moves with your hand as you walk or jump.
 - **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - keeps your ticket in view at the crafting table.
 - **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - shows your ticket while you chop ingredients or use the cooking pot.
 - **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - keeps your order visible at supported Let’s Do workstations.
 - **[Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)** - lets you drag the ticket and flip between orders at Hands-On workstations.
 - **[Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)** - changes which meals guests prefer throughout the year.
 
-Run `/wayfare menu` to see which dishes your guests can order.
-
 ## Settings
 
-Open **Mods → Wayfare → Config** to choose who can visit, how often guests arrive and how long they’ll wait for a meal. To invite land mobs from other mods, add their IDs to `visitorMobs` in `wayfare-common.toml`.
+Open **Mods → Wayfare → Config** to choose who can visit, how often guests arrive and how long they’ll wait. Add IDs for land mobs from other mods to `visitorMobs` in `config/wayfare-common.toml`.
 
-Each visit rolls a wait between `minimumSecondsBetweenVisits` and `maximumSecondsBetweenVisits`. With a table set, `setTableIntervalPercent` changes how much of that wait you use. At the default 25%, an 8–16 minute wait becomes 2–4 minutes. Set it to 100 for the full interval. The shortest wait is one second.
+Set the usual wait with `minimumSecondsBetweenVisits` and `maximumSecondsBetweenVisits`. A nearby table uses `placedTableIntervalPercent` of that time. Putting the cloth on switches to `setTableIntervalPercent`. The two discounts don’t stack.
 
-With commands enabled, run `/wayfare status` to check the timer, see if the line is full or find out why visits are paused.
+If commands are enabled, use `/wayfare status` to check the timer and see what’s holding up a visit. Use `/wayfare menu` to see which dishes are available.
 
 [Changelog](CHANGELOG.md) · [Build guide](DEVELOPMENT.md) · [License](LICENSE)
