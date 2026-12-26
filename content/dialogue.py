@@ -29,8 +29,8 @@ def friendships(lang,groups):
         rows(thanks.split('|'),'firstThanks thanks word dearest invite',prefix)
         rows(ordinary.split('|'),'call wait follow stay happy missing no timeout',prefix)
     for kind,order,thanks in [
-        ('cat',"Did you save me a bite? I'd love some %s.","Hear that purr? That's my way of saying thank you."),
-        ('wolf',"I heard your bag rustle. Is there any %s in there for me?",'You have a bit on your thumb. There! All clean.'),
+        ('cat',"Did you save me a bite of the %s?","Hear that purr? That's my way of saying thank you."),
+        ('wolf',"I heard your bag rustle. Did you bring the %s for me?",'You have a bit on your thumb. There! All clean.'),
         ('pet',"I saved your place beside me. Did you bring %s?",'That was lovely. Can we sit here a little longer?')]:
         rows([order,thanks],'home petThanks',f'wayfare.visit.{kind}.')
     # Returning guests can finish the story they actually had in an older save.
@@ -53,8 +53,8 @@ def friendships(lang,groups):
     for i,(topic,call) in enumerate(zip(stages,calls,strict=True)):
         lang[f'wayfare.topic.{i}']=topic
         lang[f'wayfare.arrive.{i}']=call
-    lang.update({'wayfare.sentby.call':'%s sent me!', 'wayfare.brought.2':'I brought %s! I’ve been telling them about your cooking. I’ll have %s.',
-                 'wayfare.brought.3':'I told %s about you, and we picked up another friend on the way. I’ll have %s, please.'})
+    lang.update({'wayfare.sentby.call':'%s sent me!', 'wayfare.brought.2':'I brought %s! I’ve been telling them about your cooking. I’ll have the %s.',
+                 'wayfare.brought.3':'I told %s about you, and we picked up another friend on the way. I’ll have the %s, please.'})
     roads=groups('road.txt')
     assert len(roads)==6
     for mood,(catchup,welcome,solo,together) in roads.items():

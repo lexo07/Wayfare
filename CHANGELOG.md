@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.7.3](https://github.com/lexo07/Wayfare/releases/tag/v1.7.3)
+
+### Serving Table
+
+- Setting a Serving Table now attracts guests without a bed, including in Creative.
+- Fixed the first visit ignoring your settings. Changing the interval also updates the current countdown. Check it with `/wayfare status`.
+- Up to three visitors now line up in front of the table. The next guest waits until the one ahead finishes eating.
+- Guests take turns calling out their orders so you can read the words above their heads.
+- Fixed visitors getting stuck on paths, snow and lower slabs.
+
+### Conversations and rewards
+
+- Added 96 conversations with follow-up questions. Returning guests remember which advice you gave them.
+- Guests have new lines for ordering, waiting, trading and making up after a rough start.
+- Added 84 optional goodbye exchanges. You can check in with a shy guest, tease a friend or apologize for a long wait.
+- Extra servings, difficult meals and tips now pay out in items that fit the visitor.
+
 ## 1.7.2
 
 - Order Tickets render faster in either hand with Punchy! installed.

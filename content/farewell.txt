@@ -1,0 +1,125 @@
+rude
+Did I get a smile out of you?|Maybe. You're gonna make it go away if you keep pointing at it.
+I'm glad you stopped by.|You are? Oh. Well, I might do it again, then.
+You can come over just to talk.|Good. I was running out of excuses to get hungry.
+You know I missed you, right?|Yeah? I missed you too. I almost said it first this time.
+You're stuck with me now.|Good. I get halfway home and start thinking of stuff I forgot to tell you.
+I shouldn't have said that.|No, you shouldn't have. Thanks for saying so. I didn't think you would.
+I'm glad we made up.|Yeah. I was gonna stomp off. Then I thought I'd miss you, so I stayed.
+Sorry I kept you waiting.|I got a little snippy too. Let's call it even.
+Sorry. You deserved a heads-up.|Yeah, I did. Next time tell me, okay? I thought you just didn't want me around.
+
+grand
+Was the service up to your standards?|Almost. I usually get a little wave when I leave. It's not too late.
+May I have your expert opinion?|On the food? Lovely. On the cook? Well, look at you fishing for compliments.
+Should I bow next time?|Only if you want me to laugh halfway through my very elegant bow back.
+Have I earned a title yet?|Of course. Official Keeper of My Favorite Recipe. I made that up on the way here.
+Am I allowed to brag about this?|I should hope so. I've been bragging about you for ages.
+I owe you an apology.|I was looking forward to our little chat. I'd like to try again another day.
+I'm glad we made up.|So am I. It was getting very hard to keep my chin up that high.
+Sorry about the wait.|You're forgiven. I was just getting to the good part of my daydream.
+Sorry. I should've let you know.|Please do next time. I felt a little silly waiting there with my best smile on.
+
+shy
+Can I wave if I see you again?|Please do. Sometimes I wave and then pretend I was just stretching.
+I'm happy you came over.|You mean that? Oh, good. I almost turned around.
+I look forward to our little talks.|I do too. I think of things to tell you on the way here.
+I missed you.|I missed you too. I was going to say it on my way out so you wouldn't see me blush.
+You're one of my favorite people too.|Really? Can you say it one more time? I wanna remember exactly how it sounded.
+I'm sorry I hurt your feelings.|I didn't know how to tell you. I'm glad you noticed.
+Can we start over?|Okay. Hi. I'm really happy to see you. That's what I meant to say earlier.
+Sorry it took a while.|That's okay. I got to spend a little extra time with you.
+I should've checked on you. I'm sorry.|I wanted to ask if you remembered me. I kinda lost my nerve. Thanks for coming back.
+
+neighborly
+Come say hi if you're passing by.|Careful, I'll take you up on that. I like it here.
+Did you have a good time?|I did! I came for a bite and now I don't wanna leave.
+I saved you the best bit.|I knew it! I was trying to figure out how to ask without sounding greedy.
+Wish you could stay a little longer.|Me too. I always think of the best stories the second I leave.
+You're family to me.|Oh, now you've got me all teary. Come here, you.
+That was unkind of me. I'm sorry.|I was hoping you'd say that. I hate leaving on a bad note.
+Can we put that behind us?|Of course. Next time we can laugh about how awkward that got.
+I'm sorry you had to wait.|Hey, you made time for me. That's what I'll remember.
+Sorry it took so long.|Thanks for saying that. Next time, tell me if you're swamped. I can always come back.
+
+curious
+Got one last question for me?|About a dozen. I'll save them so I've got a reason to come back.
+Did you figure out my secret?|Almost. I think I'll need a few more taste tests. For research.
+What do you wanna know about me?|What do you cook for yourself when you need cheering up? I'd like to know that one.
+Can I ask you something next time?|Please! I've been doing all the asking. I'm curious what you're curious about.
+Wanna know who's my favorite too?|Wait. Is it me? Oh, it's me! I was really hoping it'd be me.
+Did I make you feel bad?|Yeah. I get excited about things, and I hate feeling silly about it.
+We're okay, right?|Yeah. Can I ask you something? How'd you know I needed to hear that?
+Sorry I was a little slow.|That's okay. I spent half the time making up a recipe in my head.
+I should've told you. I'm sorry.|Thanks. I kept trying to figure out if you were busy or if I'd done something wrong.
+
+dry
+Good enough for a second visit?|Oh, absolutely. I'll wear my good face next time.
+Did I make your day a little better?|Quite a bit, actually. I was all set to have a terrible one.
+Same time next time?|I'll try. My schedule's packed with thinking about coming back here.
+It's good having you around.|Careful. Two more compliments and I'll start believing you.
+You're my favorite too.|That's going to ruin my reputation. Tell me again.
+I went too far. I'm sorry.|Yeah. I know I joke a lot. I still feel things.
+Are we all right?|Yeah. I was about to give you the silent treatment. Terrible idea. I'd miss talking to you.
+Sorry I took a little while.|That's okay. I got to catch up on my staring into space.
+I lost track of time. I'm sorry.|I noticed. I had plenty of it to keep track of. Thanks for saying sorry.
+
+cat
+Can I give you a little scratch?|Just under my chin. Oh, if I start drooling, please keep that between us.
+Was that a slow blink?|Yeah. You're supposed to do one back. Take your time, I'll wait.
+
+wolf
+Can I have a paw?|Here. And here's the other one. I never know which one you want.
+Does your tail ever get tired?|Yeah, but then you say my name and off it goes again.
+
+fox
+Did you save a bite for later?|I had a whole hiding spot picked out. Then I ate it.
+Can I see the tip of your tail?|Here. Soft, right? I use it as a pillow when it gets cold.
+
+rabbit
+Can you hear my stomach too?|A little. I thought that was mine. Have you eaten yet?
+Do you always wiggle your nose?|Mostly when I'm happy. Or when I smell food. So right now it's both.
+
+chicken
+Got room for one last crumb?|Always. You have to look very closely. Sometimes the little ones are the best.
+Was it worth the walk?|My legs are this short and I'd do it all over again.
+
+cow
+Do I get a goodbye moo?|Just a little one. Mooo. Oh, that was louder than I meant it to be.
+Can I scratch between your ears?|Please. It's hard to reach that spot with a hoof. Oh, that's lovely.
+
+pig
+Want me to check your snout?|Is there a crumb? If it's a crumb, I'd like it back, please.
+Can you find your way back here?|I've got your cooking memorized. I could find you with my eyes closed.
+
+sheep
+Can I feel how soft your wool is?|Sure. If you find any seeds in there, tell me. I keep bringing half the meadow home.
+Warm enough for the walk home?|Plenty. I wish I could lend you a bit of this fluff.
+
+polar_bear
+How big is a bear hug?|Usually pretty big. I can do a little one if you like.
+Did I make enough for a bear?|Oh, yeah. I can feel a very good nap coming on.
+
+zombie
+Is that your happy growl?|Yeah. Most people don't stick around long enough to hear the difference.
+Are goodbyes hard for you?|The waving part is. I've got a pretty loose shoulder. Here goes.
+
+skeleton
+Do your bones rattle when you're happy?|A little. If you hear the whole lot going, I'm probably laughing.
+Did you enjoy yourself?|I did. This is as wide as my smile goes, but I really mean it.
+
+creeper
+Can I walk you out a little way?|You'd walk next to me? Most people give me a pretty wide path. Yeah, I'd like that.
+How do you say goodbye so quietly?|I give a little nod. People used to panic when I tried saying "see you ssssoon."
+
+villager
+A good trade, then?|Mhm! Sorry, habit. Yes. A very good one.
+What'll you tell the village?|That I found a good cook. And that for once I forgot to haggle.
+
+pet
+Want a little company?|Yeah. You can go back to being busy in a minute. Just stay close for now.
+All full?|Right up to here. I've still got room for a little attention, though.
+
+traveler
+How's the road looking now?|A lot shorter on a full stomach. Thanks for looking out for me.
+Worth making the trip again?|I already caught myself planning the way back. Thanks for making me feel at home.

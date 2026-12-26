@@ -14,6 +14,7 @@ import net.pixeldreamstudios.rpgdialogue.dialogue.*;
 public final class Talk {
   static void register() {
     DialogueCondition.register(Wayfare.id("bond"), Rapport.Bond.CODEC);
+    DialogueCondition.register(Wayfare.id("conversation"), TableTalk.Available.CODEC);
     DialogueValue.register(Wayfare.id("line"), Line.CODEC);
     DialogueAction.register(Wayfare.id("respond"), Answer.CODEC);
   }
@@ -35,9 +36,15 @@ public final class Talk {
 
   static Component call(Mob m, int i) {
     var n = Visits.data(m);
-    if (!discussed(n)) {
-      if (i % 3 == 0) return Component.translatable(Voice.key(n, "hungry", i / 3), dish(m));
-      return Voice.action(n, i % 3 == 1 ? "call" : "wait", i / 3);
+    // A greeting or browsing the menu isn't a promise to cook anything yet.
+    if (!n.getBoolean("accepted") && !n.getBoolean("guided") && n.getInt("feeling") == 0) {
+      if (i % 3 == 0) return i == 0 ? Voice.action(n, "call", 0)
+          : Component.translatable(Voice.key(n, "hungry", i / 3), dish(m));
+      if (i % 3 == 1) return !discussed(n)
+          ? Component.translatable(Voice.tone(n, "ask", i / 3), dish(m))
+          : Component.translatable(Voice.tone(n, "remind", i / 3), dish(m));
+      String prefix = "wayfare.waiting." + n.getString("kind") + ".";
+      return Component.translatable(prefix + Voice.draw(n, "waiting", 3, i / 3));
     }
     String event =
         n.getBoolean("follow")
@@ -45,7 +52,7 @@ public final class Talk {
             : n.contains("stay")
                 ? "stay"
                 : n.getInt("feeling") < 0 ? "huff" : Conversation.gentle(m) ? "happy" : "wait";
-    return Voice.action(n, event, i + 1);
+    return Voice.action(n, event, Math.max(1, i - n.getInt("answeredAt") + 1));
   }
 
   static boolean discussed(net.minecraft.nbt.CompoundTag n) {
@@ -96,12 +103,13 @@ public final class Talk {
         case "story", "topic" -> Rapport.story(m, part.equals("topic"));
         case "label", "prompt", "pick1", "pick2", "answer" -> Rapport.moment(m, part);
         case "invite" ->
-            Voice.personal(n, "invite", 0) ? Rapport.species(n, "invite") : Voice.pick(n, "invite");
+            Voice.personal(n, "invite", 0) ? Rapport.species(n, "invite") : voice(m, "invite");
         case "chat", "choice1", "choice2", "choice3" ->
             Component.translatable(Conversation.tale(m) + part);
-        case "chatLabel" ->
-            Component.literal(
-                n.contains("reply") ? "About what I said earlier…" : "Anything else on your mind?");
+        case "chatLabel" -> n.contains("reply") ? Component.translatable("wayfare.resume")
+            : n.getBoolean("tableTalk") ? Component.translatable(TableTalk.episode(n) + "topic")
+            : Component.literal("How's it going?");
+        case "followup", "ending", "later", "return" -> TableTalk.part(n, part);
         case "reply" -> Conversation.reply(m);
         case "pay" ->
             pet
@@ -110,7 +118,7 @@ public final class Talk {
                     .append(
                         Voice.personal(n, "pay", 0)
                             ? Component.translatable("wayfare.gift." + n.getString("kind"))
-                            : Voice.pick(n, "pay"))
+                            : voice(m, "pay"))
                     .append("\n")
                     .append(Payment.describe(m));
         case "order" -> {
@@ -119,6 +127,8 @@ public final class Talk {
           yield request;
         }
         case "taste" -> AfterMeal.taste(m);
+        case "parting" -> AfterMeal.sendOff(m, false);
+        case "farewell" -> AfterMeal.sendOff(m, true);
         case "goodbye" -> AfterMeal.goodbye(m);
         case "directions" ->
             Component.empty().append(voice(m, "wait")).append("\n").append(dish(m));
@@ -160,13 +170,13 @@ public final class Talk {
       if (!n.getBoolean("guided") && !n.getBoolean("accepted")) {
         n.putBoolean("guided", true);
         n.putLong("until", p.level().getGameTime() + Wayfare.WAIT.get() * 20L);
-        p.getPersistentData().putLong(Visits.BUSY, n.getLong("until"));
       }
     } else if (m instanceof TamableAnimal pet) {
       pet.setOrderedToSit(stay);
       pet.getNavigation().stop();
     }
     n.putLong("speak", Math.max(n.getLong("speak"), m.level().getGameTime() + 125));
+    n.putInt("answeredAt", n.getInt("calls"));
     Chits.issue(p, m);
     Visits.say(m, voice(m, stay ? "stay" : "follow"), false);
   }
@@ -203,6 +213,7 @@ public final class Talk {
       var n = Visits.data(m);
       boolean visitor = Visits.guest(m);
       switch (choice) {
+        case "more" -> TableTalk.next(p, m);
         case "moment" -> Rapport.share(p, m, 0);
         case "pick1", "pick2" -> Rapport.share(p, m, choice.equals("pick1") ? 1 : 2);
         case "invite" -> Rapport.invite(p, m);
@@ -218,12 +229,15 @@ public final class Talk {
         case "accept" -> {
           if (!n.getBoolean("accepted")) {
             n.putBoolean("accepted", true);
+            n.putInt("answeredAt", n.getInt("calls"));
             if (visitor) Patience.start(p, m);
             else n.putLong("until", p.level().getGameTime() + Wayfare.WAIT.get() * 20L);
           }
           Chits.issue(p, m);
           int credit = Patience.credit(n, m.level().getGameTime());
-          Visits.say(m, credit <= 0 ? Rapport.patience(n, credit, 0) : voice(m, "wait"), false);
+          n.putLong("speak", Math.max(n.getLong("speak"), m.level().getGameTime() + 125));
+          Visits.say(m, credit <= 0 ? Rapport.patience(n, credit, 0)
+              : voice(m, n.getInt("feeling") < 0 ? "huff" : "wait"), false);
           p.displayClientMessage(Component.translatable("wayfare.remember", dish(m)), true);
         }
         case "refuse", "sorry" -> Conversation.decline(p, m, choice.equals("sorry"));

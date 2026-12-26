@@ -1,0 +1,425 @@
+cat
+Do you always come up this quietly?|Usually. I tried meowing first, but people just meow back.
+I do that too.|What do you think you're saying?|Hi, probably?|Well, yesterday someone asked me for a fish. Twice.|Any more requests for fish?|Three today. I think I've been saying hi wrong this whole time.
+What should I say instead?|My name would be nice. I picked it myself.|How'd you pick it?|I tried a few out. This one's easy to hear from a really good nap.|Still like the name?|Yeah. Especially when you say it.
+Go bother someone else.|I was just saying hi.
+Where's your favorite place to nap?|On a warm patch of stone. There's one I've had my eye on, but a wolf got there first.
+Have you tried sharing?|He's pretty big. I'd have to sleep on him.|Would he mind?|Only one way to find out. I'll try his tail first.|How was the wolf pillow?|He snores. I'm going back tomorrow.
+Find one that gets the morning sun.|I know a spot like that! I'll have to get up early, though.|Can you manage that?|Sure. I can always go right back to sleep.|Did you get up early?|Just long enough to move to the sunny spot.
+Sounds like his spot now.|You're really taking his side?
+Ever catch anything weird?|I caught a glow squid once. Well, I got a paw on it. Then I fell in.
+Did you get out okay?|Yeah. Still got ink between my toes, though.|Does it glow?|A little. I'm gonna see if I can leave glowing paw prints tonight.|Did the paw prints glow?|Yeah! I followed them in a big circle and scared myself.
+I'm counting that as a catch.|Good. Can I quote you on that?|Who's asking?|My sister. She says fish don't count if I get wetter than they do.|Did your sister buy it?|She wants to know how good YOU are at fishing.
+That's pretty embarrassing.|Yeah, I know. You didn't have to say it.
+Do you like having your ears scratched?|Behind the left one, yeah. My back foot never quite gets it.
+Right here?|Oh. Yep. That's the spot.|Want me to keep going?|Just for a bit. If I fall asleep, wake me up when the food's ready.|How's that ear?|Could use a little more of whatever you did last time.
+I'll let you come to me.|Thanks. Some people just go straight for the belly.|Is that a bad idea?|Depends how attached you are to your sleeves.|Any more close calls?|Someone asked first today. I let them keep both sleeves.
+I don't want fur on me.|Okay. I'll sit over here.
+
+wolf
+What's the best trail you've found?|There's a path that smells like roast chicken for half a mile. I still don't know where it ends.
+I'll bet it's a campfire.|Maybe. The smell keeps moving, though.|Someone carrying lunch?|Oh. I might've been following the same guy to work all week.|Did you find the chicken?|It was a guy taking lunch to the mines. He saved me a piece.
+Try following it the other way.|Back toward the river? I keep losing it there.|Check the far bank.|Good call. I could use a swim anyway.|What was across the river?|A whole camp. I got there just in time for dinner.
+Maybe quit begging for scraps.|I wasn't begging. I was looking.
+Do you ever run just for fun?|Yeah! There's this hill where I can get going so fast my ears fold back.
+Race you sometime?|You're on. Do I get a head start?|You've got twice as many legs!|Fair. I'll give you a head start. A little one.|Been training for our race?|Yep. Practiced slowing down at the bottom this time.
+What's at the bottom?|A pond. I found that out the hard way.|Did you like the swim?|Honestly? Yeah. I think I'll do it again.|Go for another swim?|Twice. The second time I brought a stick.
+Sounds like a waste of time.|I like it. That's enough for me.
+What's that head tilt for?|I'm trying to figure out if that noise is you or my stomach.
+It's definitely you.|Oh good. I thought you were growling at me.|Does that happen a lot?|Only when I wake people up a little too early. I'll wait longer tomorrow.|Did you let everyone sleep?|I waited until someone opened one eye. That counts, right?
+Might be me. I'm hungry too.|Hey, have you eaten today? I can wait a bit.|You'd wait for me?|Yeah. Eating together's way better. Next time I'll ask you first.|Ready for lunch?|Hang on. Did you get something for yourself too?
+Can you stop staring at me?|Sorry. I'll look somewhere else.
+Do you know any tricks?|I can find my way home from anywhere. Even in the rain.
+How do you do it?|Lots of smells. When it rains, I listen for familiar sounds too.|What do you listen for?|Lately? Your voice. I could probably find you with my eyes shut.|Did you hear me coming?|Way before I saw you. I know those footsteps now too.
+Can you find lost things too?|Usually. I'm still missing my favorite stick, though.|Where did you last have it?|I buried it so I wouldn't lose it. I just remembered where.|Did you find your stick?|Yep. And two others I forgot about!
+That's barely a trick.|It's a pretty good one when you're lost.
+
+fox
+Do you really hide food for later?|Yeah. I just found a stash of berries I don't remember hiding.
+How do you know they're yours?|Good question. There's a set of tiny paw prints leading away from them.|Maybe leave a few?|I'll leave half. If they're gone tomorrow, I'll know.|Did the berries disappear?|A little kit came back for them. I'm glad I left some.
+How do you keep track?|I try to hide them under something weird. A bent tree, a funny rock...|What about a flower?|Good idea. I'll plant a poppy over the next one.|Did the flower help?|Yep. Red means berries now. I'm picking a color for eggs.
+So you steal food too?|I haven't touched them.
+What's the biggest jump you've made?|I cleared a whole creek yesterday. Didn't even mean to.
+What were you aiming for?|A grasshopper. Tiny little thing. It jumped right over me.|Did you catch up to it?|Nope. But I know where it'll be tomorrow.|How'd the rematch go?|It landed on my nose. I'm calling that a tie.
+Think you can do it again?|Maybe with a running start. You gonna watch?|I'll cheer you on.|Okay, now I really have to practice.|Been working on that jump?|Yeah. I can get all the way across without getting my tail wet now.
+That doesn't sound very far.|It is when you're my size.
+What do you do all night?|Lately I've been trying to get a good look at an enderman. From behind.
+Why from behind?|I'm not making eye contact with something that tall.|What's it up to?|Keeps moving the same block of grass. I wanna see where it ends up.|Where'd the grass end up?|Back where it started. Took him three nights.
+Want some company?|Yeah. You're good at sneaking, right?|I'll do my best.|Good enough. I'll go check out a spot for us.|Find a good spot to watch from?|Yep. Two bushes, side by side. No thorns this time.
+Have you got nothing better to do?|I was having fun until you asked.
+Do sweet berry bushes hurt your paws?|Nope. I can walk right through. My friend keeps getting stuck, though.
+Maybe pick some berries for them.|I could. They'd want to help somehow.|Ask them to carry the basket.|Oh, that works. I'll finally have both paws free.|How'd berry picking go?|We filled the basket before lunch. I ate my half on the way back.
+What kind of friend?|A sheep. You can probably guess what gets caught.|Would a haircut help?|Yeah, actually. I'll ask if they're due for one.|Did your friend get a haircut?|Yep. Went straight through the bush and out the other side.
+Sounds like their problem.|They're my friend. I'm gonna help.
+
+zombie
+How do you get around at night?|Mostly by moonlight. I tried carrying a torch once. Everybody saw me coming and ran.
+Maybe try a lantern.|Think that'd make a difference?|Hold it low so they can see your face.|I was kinda hoping they wouldn't, but I'll give it a shot.|How'd the lantern work out?|Somebody waved at me. I almost dropped the thing waving back.
+I'd walk with you.|Yeah? Most people cross the road when they see me.|Which way do you usually go?|Along the water. I'll find us a good stretch where the moon hits it.|Find a place for our walk?|Yeah. There's a bend where you can see the whole sky in the water.
+I would've run too.|Yeah. I get that a lot.
+Do you remember your first job?|I worked at a smithy. Mostly swept up, but once in a while they let me use the hammer.
+Do you still make things?|I haven't in years. I've still got a bit of iron tucked away.|What would you make with it?|A buckle. Mine's held together with string right now.|Did you make that buckle?|Yeah. Feels good to be wearing something I made again.
+What'd you make back then?|A set of nails. Every single one bent.|Did you keep any?|I think I've still got the first one. I'll have a look.|Did you find the nail?|Yep. It makes a pretty good fishing hook, actually.
+Guess you weren't much good.|I was learning.
+Do you ever get to see the sunrise?|Sometimes I watch from under a tree. There's a lot less shade than you'd think.
+Try a cave facing east.|I'd have to find one with a decent view.|Any cliffs nearby?|A few. I'll head up there before morning.|How was the sunrise?|Pink all the way across. I stayed till the sun hit my boots.
+Would a helmet help?|For a bit. The last one didn't hold up too well.|What happened to it?|Big crack down the middle. I might be able to patch it.|Did the patch hold?|For a whole sunrise. That's all I wanted.
+Maybe take a hint from the sun.|I'm allowed to miss daylight.
+What do you miss about being alive?|Swimming. I jump in and go straight to the bottom now.
+Ever tried a boat?|No. I used to get seasick just looking at one.|Maybe start on a pond.|Yeah, I could push off with a stick. I'll try that.|How was the boat ride?|Pretty nice, actually. Might try the river next.
+What's it like down there?|Quiet. Lots of clay. I keep seeing something shiny in the weeds.|Go see what it is!|I will. If it's somebody's ring, I'm gonna feel bad for them.|What was shining in the weeds?|A fish scale. Still pretty, though. I kept it.
+Can't say I feel bad for you.|You asked. I answered.
+
+skeleton
+How'd you get so good with a bow?|My brother and I used to see who could hit an apple from farthest away.
+Who usually won?|He did. He was a lot better at judging the wind.|Want to try again?|Yeah. I'll see if he's up for one more round.|Who won this time?|I did! He's already asking for a rematch.
+What happened to the apples?|We'd split them. Best part of the whole thing.|Did you ever hit one dead center?|Once. I've been trying to do it again for years.|Any luck hitting the middle?|Missed by a hair. Got a pretty good snack out of it, though.
+You're still a terrible shot.|I'm gonna pretend I didn't hear that.
+Does all that rattling bother you?|Mostly when I'm trying to be quiet. My left knee's gotten really loud.
+Maybe wrap it in wool?|Between the bones? That might actually work.|Got a color in mind?|Something dark. I still wanna sneak up on my friends.|How's the knee?|Quiet as a mouse. Now it's the other one.
+Could you play a beat with it?|Hang on. If I tap my foot like this...|Hey, that's pretty good.|Right? I think I can get my elbows in on it too.|How's the band coming along?|My knees are doing great. Elbows are a little off.
+It's driving me nuts.|I can't exactly leave my leg at home.
+What do you do when it rains?|I go looking for my horse. He loves a good storm.
+How do you find him?|Listen for the hooves. They sound a bit like me running, only faster.|Does he come when you call?|Never tried. I'll give him a whistle next time.|Did he hear the whistle?|Yeah. He came running so fast he knocked me flat.
+Does he have a name?|I've been calling him Horse. I'm open to ideas.|How about Thunder?|That fits. Let's see if he likes it.|How's Thunder doing?|He turned around when I said it. Pretty sure that's a yes.
+Sounds like a lot of trouble.|He's my horse. Of course I go look for him.
+What do you carry besides arrows?|A little notebook. I draw the places I stop at when I've got a minute.
+What are you drawing next?|I was gonna draw you, if that's okay.|Sure. Get my good side.|Deal. I might need a few tries to get the eyes right.|How'd my picture turn out?|Pretty good. You look a little sleepy, but I got the eyes right.
+Have you tried drawing a map?|No, but I've got enough sketches to put one together.|Where would you start?|Here. I keep having to ask for directions back.|Did you finish your map?|Enough of it to get back here on my own!
+I'd stick to archery.|It's just something I like doing.
+
+creeper
+How do you say hi without a sound?|I've been working on a little hop. People still jump when I get close, though.
+Can I see it?|It's basically one step to the left and a tiny bounce.|Oh, that's cute!|Really? Okay. I'll try it on somebody else.|How's the new hello going?|A kid did the hop right back at me. Made my whole day.
+What if you walk up from the front?|I usually come up behind people. You think that's it?|Yeah, that's probably it.|Okay. Front first. Give them a second to see me.|Any luck saying hi?|Only one person jumped, and I think they were just happy to see me.
+I'd rather you kept your distance.|Got it. I'll back up.
+Are you really scared of cats?|A kitten sneezed behind me and I ran all the way across a field. So, yeah.
+Maybe meet one while it's asleep.|I could do that. How can I tell if it's asleep?|Listen for tiny snores.|Okay. I'll listen from a few blocks away.|Did you meet the kitten?|Yeah. We had a pretty nice time till she woke up.
+I get it. Those claws are sharp.|Right? Everyone thinks it's funny.|I'll keep an eye out for you.|Thanks. I'll see if I can get here without going past any cats.|Find a cat-free route?|I did. It's a bit longer, but I got here without running.
+Scared of a kitten? Seriously?|See, that's why I don't tell people.
+How do you carry stuff?|I can balance a lot on my head. Getting it up there is the hard part.
+What do you want to carry?|A little cake. It's my friend's birthday soon.|Get someone to help you load it.|I know a baker who might. I'll ask.|Did the cake make it?|Mostly. My friend ate the icing off my head.
+Ever tried a backpack?|No arms. I'm not sure how I'd get it on.|Maybe one with a single strap?|Oh! I could just step through it. I'll try that.|Did the strap work?|Yeah. I can carry things up hills now!
+Looks pretty silly.|It gets the job done.
+What's your favorite sound?|Rain on leaves. I stand under the trees and just listen.
+I love that too.|You know that bit right after it stops, when the trees keep dripping?|Yeah, that's the best part.|I'm gonna stay for that next time. I usually head out too early.|Did you stay after the rain?|Yeah. You were right. That last little bit was my favorite.
+Ever heard rain on a copper roof?|No. Is it loud?|A bit. Like a bunch of tiny drums.|Now I wanna hear that. I know a place I can try.|How'd the copper roof sound?|Pretty much like you said. I was tapping along with my feet.
+I didn't ask for your life story.|I barely said anything.
+
+villager
+How's business?|Busy. I sold out of bread before I even got my own breakfast.
+Save a loaf for yourself next time.|I keep meaning to. Someone always asks for one more.|Wrap yours up before you open.|Yeah, I'll put it straight in my bag.|Did you get your breakfast this time?|I did. Sitting down, too. Haven't done that in weeks.
+Sounds like you could use some help.|My cousin offered. We get distracted when we work together, though.|What do you get up to?|Usually we just talk. Maybe I'll take him up on it.|How'd it go with your cousin?|We talked all morning and still got everything done before noon.
+That's poor planning.|Yeah, thanks. I figured that out.
+What are you saving up for?|A trip. I've lived in the same village my whole life. I'd like to see the ocean.
+You should take a friend.|My sister wants to come. She can't swim, though.|She'd probably love the beach.|Oh, she'd spend all day picking up shells. I'll ask her.|Is your sister coming?|Yep. She's already packed a bag just for shells.
+Go by yourself. Take your time.|I like that idea. I could stay as long as I want.|What's your first stop?|There's a river heading east. I'll find out where it goes.|Where'd the river take you?|To a lake. Nice view, wrong water. Trying west next.
+Good luck affording that.|I've already saved more than you think.
+Know any good trades lately?|Someone offered me a dozen pumpkins for a pair of boots. I'm still thinking about it.
+That's a lot of pie.|It is. I don't know the first thing about baking, though.|Ask a farmer for a recipe.|Good idea. I know just who to ask.|Did you try making pie?|Yeah! The first one burned, but I've got eleven more tries.
+Ask for a little less pumpkin.|What, like six pumpkins and a few eggs?|That sounds fair.|I'll see if they've got chickens when I get back.|Did you get the eggs?|Yep. Six eggs, six pumpkins, and no more boots.
+Nobody wants your old boots.|They're new, actually.
+What's new in the village?|The iron golem's been giving the kids flowers. They want to give him something back.
+How about a flower crown?|They'd love making one. How do we get it up there?|Ask him to lean down.|Oh. We were about to build a whole staircase.|Did he like the crown?|He hasn't taken it off. The kids are so proud.
+Plant a garden for him.|He does walk the same route every day. We could plant it along there.|What would you grow?|Poppies, obviously. I'll let the kids pick the rest.|How's the garden coming along?|He stops to look at it every morning now.
+He's a pile of iron. He won't care.|You haven't seen him with those kids.
+
+cow
+What do you do on a day off?|I go down to the river and stand in it. Just up to my knees.
+That sounds pretty nice.|It is. There's room for you too, if you don't mind the fish.|What do the fish do?|They nibble at my ankles. I'm gonna see if they do it again.|Were the fish there?|Yep. Same little one with a spot on his nose.
+Do you ever go in deeper?|Once. I got halfway across before I realized I could swim.|Would you go all the way across?|Maybe. The grass over there looks pretty good.|Did you make it across?|Yep. The grass tastes exactly the same.
+You just stand there? Boring.|That's kind of the point.
+Do you like being brushed?|Love it. There's a spot on my back I can never quite reach.
+Want a scratch there?|Please. A little to the left... yeah, right there.|Better?|So much better. I might come back just for that.|Same spot as last time?|You remembered! A little higher today, please.
+What do you usually do about it?|Rub against a tree. Birch bark gets all over my coat, though.|Try an oak next time.|There's a big one on the way home. I'll give it a go.|How was the oak?|Perfect. Didn't lose a single patch of fur.
+You can deal with it.|I usually do.
+What's good to eat around here?|I like clover. My little brother thinks he can find one with four leaves.
+Any luck so far?|He found one with five. He's upset because it doesn't count.|That's got to be even luckier.|That's what I thought! I'll tell him you said so.|How's your brother?|Carrying that clover everywhere. Won't even let me sniff it.
+Do you help him look?|I keep eating the ones he's about to check.|Maybe eat before you look.|That's the plan today. He's waiting for me to finish here.|Did you find one together?|We did. He let me have it, so I saved it for him.
+Just eat the clover already.|Hey, it matters to him.
+How do you tell your friends apart?|By their voices, mostly. There's one I can hear from the other side of a hill.
+That loud, huh?|Yeah. We used to call back and forth all afternoon.|Why'd you stop?|We got busy. I think I'll give it a go on the way home.|Did your friend call back?|Right away. I didn't know how much I missed that.
+Could you pick out my voice?|Probably. Say something I'd hear from far away.|Dinner's ready!|Oh, I'll definitely remember that.|Did you recognize me?|Soon as I heard you. You didn't even have to say the dinner part.
+You all sound the same to me.|We get that a lot. It's still rude.
+
+pig
+What are you always digging for?|Mostly roots. Every now and then I find something I can't eat, like a little silver coin.
+You found a coin?|Yeah, it's got a face on it. I'm trying to figure out whose.|Ask a wandering trader.|Good idea. They see a lot more people than I do.|Did you find out who's on the coin?|Some old king. The trader showed me a whole bag of them.
+What's the best thing you've dug up?|A mushroom bigger than my head. I left half of it there.|Think it's still there?|Let's find out. I'll check on my way back.|Was the mushroom still there?|Nope. There were about twenty little ones instead.
+Keep your snout out of the dirt.|That's where the good stuff is.
+Do you actually like the mud?|Yeah. Keeps me cool, and the flies leave me alone.
+Got a favorite mud puddle?|I did. It's drying up, though.|Maybe it'll rain soon.|I hope so. I'll go check after the next shower.|How's your puddle doing?|Full again! Big enough to roll over without hitting the edge.
+I might have to try that.|Start with your feet. That's how I got my best friend to try it.|How'd they like it?|Wouldn't get out. I'll see if they wanna go again.|Did you two go back?|Yeah. This time we stayed till dark.
+That's gross.|You asked.
+What's the deal with carrots on sticks?|Look, if someone's offering me a carrot, I'm gonna go for it.
+Do you ever get it?|Almost. I get close and then they lift it up again.|What if you just stop walking?|Think they'd give in? I'll try it.|Did they give you the carrot?|Yep. Took about ten seconds. I should've done that ages ago.
+You ought to ask for two.|One up front and one when we get there?|Exactly. Get paid first.|Okay. I'm gonna try that next time someone needs a ride.|How's the new deal working out?|I got three. Turns out I'm pretty good at this.
+You're pretty easy to fool.|I just like carrots.
+Where would you go on a long trip?|I'd love to see a mushroom island. Imagine how good it smells.
+How would you get there?|I'd need a boat. And somebody who knows which way to go.|Ask around at the docks.|Yeah, somebody there must've seen one.|Find anybody who knows the way?|A sailor drew me a map. I'm still figuring out which end is north.
+What would you pack?|Potatoes. Maybe a few more potatoes.|Gotta leave room for mushrooms.|Oh, right. I'll sort out an extra bag.|All packed for the island?|Just about. I had to restock the potatoes.
+You'll never make it.|Maybe. I'd still like to try.
+
+sheep
+Does it feel good to get sheared?|After a whole summer? Yeah. I feel about half my size.
+Do you run faster afterward?|Feels like it. I've never had anybody time me, though.|Race a friend before and after.|Oh, I know just who to ask. She beats me every time.|How'd the race go?|Still lost, but this time I could see her when she finished.
+What happens to your wool?|Someone's making a blanket out of the last batch.|Do you get to see it?|I hope so. I asked them to show me when it's done.|How'd the blanket turn out?|Really soft. Felt a little weird to be under my own wool.
+You look ridiculous afterward.|It grows back, you know.
+If you could pick any color, what'd it be?|I'm torn between blue and green. I keep changing my mind.
+Go with blue.|Light blue or the deep blue you get from lapis?|The deep one.|I like that. I'll try it on a little bit of wool first.|Did you try the blue?|Yep. Looks like the sky just before dark.
+Mix them together.|Can you do that? I've got a little of each left.|Try it and see.|Okay. If it looks awful, I'm blaming you.|How'd the mix turn out?|It's the exact color of the sea. I love it.
+Doesn't matter. Nobody'll notice.|I would.
+Ever get anything stuck in your wool?|I pulled out a handful of seeds yesterday. No idea how long they'd been in there.
+You should plant them.|I was thinking about it. Where would you put them?|Somewhere sunny by the water.|I know a spot. I'll see what comes up.|Anything growing yet?|Two little green shoots! I'm hoping for wheat.
+Maybe a bird left them there.|There is this one sparrow that rides along sometimes.|Any idea where it lives?|Nope. I'll watch where it goes next time.|Did you find the sparrow's nest?|Yeah. There's a bunch of my wool in it.
+You really need a wash.|I just had one.
+Are you good with heights?|Pretty good going up. Getting down's a different story.
+Ever had to ask for help?|Last week a goat had to show me the way down. I'd like to thank her.|What does she like?|Apples, I think. I'll take her one.|Did the goat like the apple?|She ate it in one bite. Then she showed me a much easier path.
+Why do you go up there?|You can see forever. I wanna watch the stars from up there sometime.|Go when the moon's full.|Good thinking. I'll be able to see where I'm going on the way down.|How were the stars?|Beautiful. I saw one streak right across the sky.
+Then stay off the hills.|But I like it up there.
+
+rabbit
+How do you move that fast?|I've got a shortcut for pretty much everywhere. There's one I'm still working on.
+Where's it go?|Right to my favorite patch of carrots. There's a fence in the way.|Can you get under it?|Probably. I'll check for a gap on my way home.|How's the shortcut?|I fit under the fence going in. Coming back after lunch was a bit harder.
+Do you ever get lost?|Sometimes. I can usually smell my way back, though.|What's home smell like?|Fresh hay. I might tuck some along the path for next time.|Did the hay help?|Yeah, until someone ate it. Okay, that was me.
+I'm surprised nothing's caught you.|That's a pretty awful thing to say.
+Are your ears really that good?|I could hear you before I could see you. I can hear something else too.
+What does it sound like?|A bunch of tiny feet. Could be my brothers trying to sneak up on me.|Gonna let them get you?|Just this once. I'll act really surprised.|Was it your brothers?|Yep. They were so proud of themselves I didn't tell them.
+Do you ever wish it was quieter?|Yeah. It's hard to nap when I can hear every little twig snap.|Have you tried sleeping by water?|No. Maybe the sound of the river would help. I'll try it.|Did you get any sleep?|Best nap I've had in weeks. I slept through dinner.
+Can you hear me losing interest?|Loud and clear.
+Do you have a favorite flower?|Dandelions. I like the yellow ones best, but the fluffy ones are more fun.
+Do you make wishes on them?|Yeah. I keep making the same one, though.|You don't have to tell me.|Thanks. I'll let you know if it comes true.|Any luck with that wish?|Yeah. I wanted to see you again.
+Do the seeds get up your nose?|Every time. Then I sneeze and they go everywhere.|Maybe stand upwind.|Wait, that'd actually work. I'm gonna try it.|Any more sneezing?|Just once. I forgot which way the wind was going.
+Those are just weeds.|They're still my favorite.
+Who do you usually eat with?|My family. There's a lot of us, so if you want seconds you'd better be quick.
+Do you ever get seconds?|Only when I sit next to my little sister. She always saves me a bite.|You should return the favor.|Yeah. I'll save her the sweetest part next time.|Did your sister get her share?|We both saved each other the exact same bite.
+Is it nice eating on your own?|A little. It's so quiet I can actually hear myself chew.|You miss them, don't you?|A bit. I'll bring somebody along for the walk home next time.|How's the family?|Good. Everyone wanted to know what I ate here.
+That's a lot of mouths to feed.|Yeah. I only asked you to feed one.
+
+chicken
+What's the farthest you've flown?|I made it from the top of a tree all the way over a creek. Nobody saw it.
+I believe you.|Thanks. My friends think I just crossed the bridge.|Could you show them?|I could. Getting back up the tree might take a while.|Did they see you fly?|They saw the landing. Close enough.
+How'd you get up there?|A few short hops. I was after a really good apple.|Did you get it?|No, but it's still up there. I'm going back for it.|How was the apple?|Worth every hop. I brought some down for the others too.
+Sounds made up.|That's what everyone says.
+Do you ever sleep in?|I tried once. The whole flock came looking for me.
+Aw, they were worried?|I think so. I'm usually the one who gets everybody up.|Give them a heads-up next time.|I will. I'm taking tomorrow morning off.|How was your morning off?|I woke up early anyway. At least I got to go back to sleep.
+Who wakes you up?|Nobody. My eyes just pop open as soon as it gets bright.|Try sleeping somewhere darker.|There's a nice shady spot I've been meaning to try.|Did the shade help?|Yep. Slept right through the sunrise!
+I bet they needed the break.|Wow. Okay.
+What's the best thing to peck at?|Melon. Especially when it's hot out. I could eat a whole slice by myself.
+Seeds and all?|The seeds are the best part! I keep meaning to save a few to plant.|Save the first one.|Oh, that's smart. I always wait till the last bite.|Did you save any seeds?|Three. I planted them before I could change my mind.
+Ever tried pumpkin?|Once. Couldn't get through the skin.|Wait until someone carves one.|Oh, right! All those seeds have to go somewhere.|Did you get to try pumpkin again?|Yeah. I still like melon better, but those seeds are great.
+Keep your beak out of my food.|I wasn't going to.
+Do you lose a lot of feathers?|A few. A kid asked me for one to write with the other day.
+What are they writing?|A letter to their grandma. They promised to read it to me.|Did you get a mention?|I hope so. I'll ask when I see them.|How'd the letter turn out?|Really sweet. They drew a little picture of me at the bottom.
+You could trade with a fletcher.|Do you think they'd take the little ones?|Bring a few and ask.|Okay. I know one who's usually around in the morning.|How'd the trade go?|I got a whole pocketful of seeds for three feathers.
+I'd rather you didn't shed here.|I'll do my best to hold them in.
+
+polar_bear
+How far can you swim?|Pretty far. I once swam out to what I thought was an island.
+What was it?|A chunk of ice. It was moving away from me the whole time.|Did you catch it?|Eventually. I took a nap on it. I'm curious where it ended up.|Did you see that ice again?|Yeah, it washed up right where I started.
+Do you ever take breaks?|I float on my back when I get tired. You should try it.|I might. Any tips?|Keep your nose up. I'll ask my brother how he does it without getting water in his ears.|Any tips from your brother?|He said to keep my ears out of the water. Very helpful.
+I doubt you'd make it very far.|You'd be surprised.
+How do you catch fish in the ice?|Find a hole, stay really still, and wait. Sometimes I wait a little too long.
+Did you fall asleep?|I woke up with snow on my nose and a fish staring at me.|Did it get away?|Yeah. I'm heading back for another try later.|Any luck fishing?|Caught two before I got sleepy this time.
+What do you do while you wait?|Count the bubbles. When I lose count I know it's time for a break.|Try bringing a friend.|My brother talks a lot, but maybe that's what I need.|How was fishing with your brother?|He scared off every fish in the lake. We had fun, though.
+I'd fall asleep listening to you.|I'll cut it short, then.
+Do you ever get too warm?|All the time. I try to plan my walks around places I can cool off.
+Is that why you came this way?|Yeah. I heard there's a shady stretch of river out here.|Let me know if you find it.|Sure. I'll follow the water for a while after I eat.|Did you find that shady spot?|I did. There's a nice deep bit if you like swimming.
+What about traveling at night?|I used to. Haven't done it since I was a cub.|What's it like on the ice?|The moon lights up everything. I think I'll go out tonight.|How was your night walk?|I stayed out till morning. Forgot how much I loved it.
+Then go back where you came from.|I was planning on it. After lunch.
+What's the best part of winter?|The first good snowfall. I still roll around in it like I did when I was little.
+Bet that leaves a pretty big dent.|It does! My little cousins love climbing in after me.|Make them a slide next time.|Oh, they'd love that. I know the perfect hill.|How was the slide?|I had to go down it six times to get it right. No complaints here.
+Can you tell when snow's coming?|I think so. The air smells different just before it starts.|How often are you right?|I'll keep track for a bit and let you know.|How's the weather forecast going?|One out of three. I think I'll stick to fishing.
+I hate the snow.|Fair enough. I hate the heat.
+
+pet
+What do you like doing after lunch?|Finding a warm spot and falling asleep as fast as I can.
+Want some company?|Yeah. Do you mind if I get a little closer?|Go for it.|Thanks. If you ever need a nap buddy, you know who to ask.|Room for one more nap?|Always. I was hoping you'd ask.
+What's the best spot you've found?|A flat rock that stays warm even after sunset.|Sounds cozy.|It is. I think I'll head there after this.|Was your rock still warm?|Yep. I stayed there till the stars came out.
+Sounds like you do a whole lot of nothing.|It's my favorite part of the day.
+Do you like going on long walks?|I do if I get to pick where we stop. There's a lot to check out along the way.
+Where would you stop first?|Anywhere I can hear water. I love a good splash.|Even if it's cold?|Especially then. I'll find us a good spot.|Find anywhere to splash around?|Yeah! There's a shallow bit where the water runs over smooth stones.
+Find anything good lately?|A feather with a bright blue tip. I've been trying to find the bird it came from.|Try looking up at sunrise.|Okay. I'll get up a little earlier tomorrow.|Any sign of that bird?|Three of them! They all had the same blue feathers.
+I'd leave you behind.|I'd rather go by myself, then.
+What makes you feel at home?|Hearing someone call my name when I walk up. Even if it's been a while.
+I'll remember yours.|Promise? There's a lot of names to keep track of.|Yours is easy.|Okay. I'll listen for it next time.|Good to see you again!|Hey! You remembered me. I was hoping you would.
+I like having someone to come home to.|I could come meet you when I see you. How would you like that?|I'd love that.|Then I'll keep an eye out for you.|Were you looking for me?|Yeah. I spotted you first this time!
+I can't keep track of everybody.|I know. It'd still be nice.
+Do you have a favorite game?|Hide and seek. I'm good at hiding, but I always get excited when someone gets close.
+What's your best hiding spot?|Tall grass. Nobody looks right at their feet.|How do you keep still?|I don't. I'll try counting to ten next time.|Did you make it to ten?|I got to four. That's a new record!
+I'd rather be the one looking.|Come play sometime. I'll give you a hint if you get stuck.|What kind of hint?|I'll make a little noise. I'm working on a good one.|Got that hint ready?|Yep. It sounds a lot like me laughing, though.
+That's for babies.|I still think it's fun.
+
+traveler
+What's the longest trip you've taken?|I spent a whole month following a river. Didn't know where I was going till I got there.
+Where'd it lead?|A little fishing village. I still owe someone there a meal.|Going back soon?|Yeah. I finally figured out what to cook for them.|How was the trip back?|Shorter. Turns out there's a road that takes three days.
+How'd you pass the time?|I started drawing every bridge I crossed.|How many was that?|Good question. I'll count them tonight.|So how many bridges?|Seventeen. Eighteen if you count a fallen tree.
+A month? What a waste.|I had a good time.
+What do you pack for a trip?|Food, a spare map, and a whole lot of string. I go through so much string.
+What's it all for?|Fixing my bag, mostly. The strap's about to go again.|Try a strip of leather.|That's worth a shot. I'll ask around for some.|How's the bag holding up?|Your leather trick worked. Now I can actually use the string to fish.
+Why a spare map?|I keep giving the first one away when someone asks for directions.|What if two people ask?|I should probably learn to give directions. I'll practice.|Any better at giving directions?|I got somebody all the way here without giving up my map!
+Maybe stay home instead.|Where's the fun in that?
+How do you find your way in the dark?|I look for a familiar light. There's one up on a ridge I've always been curious about.
+What's up there?|No clue. I only ever see it from a distance.|Go check it out in daylight.|Yeah. I've got time for a detour tomorrow.|What was up on the ridge?|An old watchtower. Somebody still lights the lantern every night.
+Does it ever move?|A little. I thought I was imagining it.|Could be someone walking up there.|Could be. I'll watch a little longer tonight.|Did the light move?|Yep. Someone's been making rounds up there with a lantern.
+That's a good way to get lost.|Hasn't happened yet.
+Ever think about settling down?|Sometimes. I'd miss meeting people on the road, though.
+You could live near a crossroads.|I could. There'd always be someone new to talk to.|Keep an eye out for a good spot.|I will. Somewhere near water would be nice.|Found a good spot yet?|Maybe. There's a fork in the road by a lake I really like.
+You could always take short trips.|A few days at a time? I've never really tried that.|See how it feels.|Okay. I'll give myself two days and head back.|How was the short trip?|Pretty great. I didn't have to carry nearly as much.
+Nobody's stopping you.|I know. Just thinking out loud.
+
+neighborly
+Who'd you run into on the way here?|An old friend I hadn't seen in ages. We both started talking at the exact same time.
+What'd you catch up on?|Mostly family stuff. I forgot to ask how their new place is coming along.|Will you see them again soon?|Yeah, we're meeting up tomorrow. I'll ask then.|How's your friend's new place?|Almost done. I said I'd help them move in.
+Did you tell them about the food here?|I mentioned it. They asked what you'd recommend.|Tell them to try what you're having.|Good idea. I'll let them know how it is.|Did your friend take your advice?|Yeah. Now we keep arguing over who gets the last bite.
+I'll pass on the gossip.|We were just catching up.
+Who's the best cook you know?|My aunt. Sorry. She's been feeding me since I was little. You've got some catching up to do.
+What's her best dish?|Mushroom stew. There's something sweet in it I can't figure out.|Ask her for the recipe.|I've been meaning to. I'll see if she'll tell me.|What was in the stew?|Just carrots! She cooks them a little longer than I do.
+I'll take second place.|Hang on, I haven't tried everything here yet.|So I've still got a shot?|Sure. I'll give it some serious thought over dinner.|What's the verdict?|You two are tied. Please don't tell her I said that.
+Then go eat at her place.|I can like two people's cooking.
+Got plans for tomorrow?|I'm helping a friend move. They've promised lunch, but I've seen them cook.
+Take some food with you.|Yeah. I don't wanna hurt their feelings, though.|Bring enough for both of you.|I can do that. I'll say it's a housewarming gift.|How was moving day?|Long. We ate everything I brought before we even got started.
+How bad can it be?|Last time they burned soup. I didn't think you could do that.|Maybe they'll surprise you.|I hope so. I'll give them a chance.|How was your friend's cooking?|Really good! Turns out they've been practicing.
+Quite a friend you are.|I'd tell them the same thing.
+What's the best part of your day?|Today? I heard someone singing a song I used to know. I've been trying to remember the last line.
+How does it go?|Something about a miner who finds a diamond and loses it on the way home.|Ask the person who was singing.|I know where they usually stop for lunch. I'll ask when I see them.|Did you get that last line?|Yeah. He gave it to his sweetheart. Turns out he just said he lost it so it'd be a surprise.
+Make up a new ending.|That's what I used to do when I sang it to my little sister. She'd always catch me.|Does she remember any of them?|I'll ask. She might remember the one with the giant chicken.|Did she remember your ending?|Every word. We sang the whole thing twice and laughed ourselves silly.
+Keep it to yourself.|Oh. All right, I thought you'd like it.
+Anyone look after you on the way here?|A stranger split their last apple with me. They gave me the bigger half, too.
+I'd do the same for you.|That's sweet. I felt a little bad taking it. I didn't have anything to give back.|Pass it on when you get the chance.|I will. I'll tuck something away for the next hungry traveler.|Did you get to pass it on?|Yeah, I shared my lunch with a lost miner. We ended up walking home together.
+How'd you know it was the last one?|They tipped their whole bag out looking for another. We had to chase a potato downhill.|Did you catch it?|Just barely. I might tell that story next time someone asks me how we met.|Seen your apple friend again?|We saw each other up the road and both yelled "Potato!" at the same time.
+I'd have kept it.|Even if you saw someone hungry? Oh.
+Got any plans with friends?|I'm going to see a friend who moved away. It's been so long I'm worried it'll be awkward.
+What did you two do together?|We used to skip stones. They could get seven skips. I think my best was two.|Challenge them to a rematch.|Oh, they'd love that. I'd better practice.|Who won the rematch?|They did. But I got four skips and you'd think I'd won a medal the way they cheered.
+Tell them you missed them.|I've written it down about ten times. It's harder to say out loud.|Wanna practice on me?|I missed you. A lot. Oh, that felt good. I think I can do it.|Did you tell your friend?|We both said it at the same time. Then we just stood there hugging for ages.
+Maybe they've moved on.|I hope not. I've really missed them.
+
+shy
+Is this a good time to chat?|Yeah. Sorry if I'm a little quiet. I had something to ask and now I've forgotten it.
+Take your time.|Thanks. Oh, right. Do you mind if I come by just to talk sometimes?|I'd like that.|Okay. I was hoping you'd say that.|Feel like talking for a bit?|Yeah. It's a little easier this time.
+Happens to me all the time.|Do you remember it the second you walk away too?|Every time.|I'll see if I can hold onto it till next time.|Remember what you wanted to ask?|Yeah. I wanted to know your favorite food. Funny thing to get nervous about, huh?
+Well, spit it out.|Never mind. It's fine.
+How do you like meeting new people?|Usually I let my friend do the talking. I'm trying to say hi first more often.
+You're doing fine with me.|Thanks. I was thinking about trying it with someone new today.|A little wave works too.|Oh, I can do that. I'll give it a go.|Did you try the wave?|Yeah. They waved back and came over to say hi.
+What does your friend say?|Usually something about the weather. I'm not great at that.|Ask what they had for lunch.|I like that. I'd actually wanna know the answer.|How'd the lunch question go?|We talked about food for an hour. I got a recipe out of it.
+Try being less awkward.|I am. That was me trying.
+What's something you're good at?|I can tell when someone's having a rough day. I never know what to say, though.
+Just being there helps.|You think so? I've got a friend who's been pretty quiet lately.|Maybe sit with them for a bit.|Yeah. I can do that.|How's your friend doing?|A little better. We sat together for a while. Thanks for the idea.
+What helps you on a rough day?|When someone remembers a little thing I like. Like how I take my tea.|How do you take it?|A bit of honey. Not too much.|A little honey, right?|You remembered how I like my tea! That's really sweet.
+Maybe just stay out of it.|I don't think I can.
+What made you laugh just now?|I remembered something funny I said in a dream. I wish I was that quick when I'm awake.
+Can you remember the joke?|A sheep asked me for a haircut. I said, "Sure, but it'll be a little baa-d."|Okay, that got me.|Really? I've been waiting all morning to tell someone. Maybe I'll tell my friend too.|Did your friend like the sheep joke?|They groaned. Then I heard them telling somebody else the same joke.
+Do you get to go back to that dream?|Sometimes. There's a little market where all the stalls sell cake.|Save me a slice?|I'll see if I can find you in there. What if we've been having the same dream?|Did you find me in the dream?|I think so. Someone saved me a slice and it had my name on it.
+It probably wasn't that funny.|Maybe not. I liked it, though.
+Did you want to tell me something?|Yeah. I like the way you say hi to me. I practiced saying it back and then I forgot the whole thing.
+Wanna try again? Hi!|Hi! Oh, that came out a lot louder than I meant it to.|I like it. Now I can hear you.|I'll try that again next time. You don't mind, do you?|Can I get another big hello?|HI! Sorry. I was looking forward to that all the way here.
+I get nervous too.|You do? You always seem so sure of yourself.|I just smile and hope for the best.|That's a relief. I'm pretty good at smiling. I'll try it with someone else today.|Did the smile work?|Yeah! A stranger smiled right back. It made the walk home really nice.
+You practiced saying hi?|Yeah. I didn't think that was weird until just now.
+What's your favorite sound?|Someone calling my name when they're happy to see me. That's a sound, right?
+It is. Who says it best?|My little brother. He still gets it a bit wrong. I hope he keeps doing that.|Do you have a nickname for him?|He'd love that. I'll ask him what he wants to be called.|What name did your brother pick?|Captain. I have to salute when I say it. He takes it very seriously.
+I like the sound of rain.|Me too. I used to make up little songs to go with it.|Would you sing one for me?|I can't remember how they go. I'll make a new one for you.|How's my song coming along?|I've got the tune! I keep humming it and thinking of you.
+That's kinda sad.|It makes me happy, actually.
+
+grand
+What's the nicest meal you've ever had?|You'd think I'd say the banquet at the castle. Honestly, it was a baked potato.
+Really? What was on it?|Butter, a bit of salt. I'd been out in the rain all day.|Hard to beat a hot meal after that.|Exactly. I'm going to try making it again at home.|How was the potato?|Good. I think being cold and hungry helped the first one quite a bit.
+Wait, you went to a castle?|Once. I spent most of the night trying to figure out which fork to use.|Did you ever find out?|No. I still know someone who works there, though. I'll ask.|Which fork was it?|The small one. Apparently I ate my dinner with the dessert fork.
+You expect me to believe that?|You asked for my favorite. That's mine.
+Do you have to dress up for a feast?|Usually. I've got one coming up and I can't decide what color to wear.
+I'd go with red.|A deep red, maybe? I do like to stand out.|You'll look great.|Thank you. Red it is.|How'd the red go over?|I tried it on and three people asked where I got it. Good call.
+What's everyone else wearing?|Mostly green, I think.|Go with gold. It'll look good together.|I hadn't thought of that. Gold could work.|Did you go with gold?|I did. So did the host. We got along beautifully.
+Nobody cares what you wear.|Well, I do.
+Who taught you your manners?|My grandmother. I still hear her voice whenever I start eating before everyone else.
+What would she say?|Something like, "Is the rest of the table invisible?"|I like her already.|You'd get along. I'll tell her you said that.|What'd your grandma say?|She wants to know when you're free for dinner.
+Were you good at remembering?|Awful. She'd give me this look across the table.|Has it gotten any better?|We'll see. I'm having dinner with her tomorrow.|Did you get the look?|Almost. I had to put the first bite back.
+She missed a few things.|I was trying to tell you about someone I love.
+Practicing a speech?|A toast. A dear friend is getting married and I keep tearing up halfway through.
+Want to try it on me?|To the two of you, who... Oh, there I go. I haven't even reached the nice bit.|It's okay to let them see you cry.|You think so? Good. I was running out of ways to stop.|How did the toast go?|We all cried. I had to borrow a handkerchief from the groom.
+Start with a funny story.|Like the time they both asked me for advice on asking each other out?|You knew before they did?|For months. It was torture keeping that secret. Oh, they'll love this.|Did you tell them about the advice?|Yes! They both turned bright red. Just like the first time they asked me.
+Let somebody else do it.|They asked me. That meant a great deal to me.
+What's the proper way to eat a pie?|Small bites. Napkin ready. And if anyone asks, I didn't eat the last one straight out of the pan.
+Your secret's safe with me.|Good. I got jam all the way up to my nose.|What kind of pie was it?|Sweet berry. I'm going to try baking one myself. For practice, of course.|How was the practice pie?|A little burnt. The middle was perfect. I may have eaten that part first.
+What if I use my hands?|Then I'll have to do the same so you don't feel out of place.|That's pretty sweet of you.|It's good manners, dear. I'll try it at the next picnic.|How was the picnic?|Delightfully messy. Everyone was licking their fingers by the end.
+That's disgusting.|Oh. I thought I could tell you that.
+What's the fanciest thing you own?|A tiny silver spoon. My little cousin gave it to me. It's about this big.
+What do you use it for?|Tea, mostly. I take it out whenever she visits. She asks about it every time.|You should have a tea party.|With the good cups! She'd feel so grown up. I'll ask her.|How'd the tea party go?|She brought her stuffed bear. He had two cups and most of the cake, apparently.
+Did she pick it out herself?|She did. Spent her very first emerald on it. I want to get her something too.|Get one that matches.|Oh, she'd love that. I know just where to look.|Did you find a matching spoon?|Yes! She sleeps with it under her pillow. I nearly cried when I heard.
+It's just a spoon.|It was her first gift to me. It's rather special.
+
+rude
+In a hurry today?|Yeah. I'm supposed to meet someone and they gave me the worst directions I've ever heard.
+What'd they tell you?|Turn left at the tree. That's it. A tree.|Maybe there's a sign on it?|There'd better be. I'll take another look.|Find the right tree?|Yeah. Huge sign. Walked right past it twice.
+Couldn't they just meet you here?|That would've been a lot easier, actually.|Suggest it next time.|I will. They can do the walking for once.|Where are you meeting this time?|Here. If they get lost, I'm never letting them hear the end of it.
+Sounds like a you problem.|Forget I said anything.
+Rough day?|I waited in line forever and the person in front of me bought the last loaf.
+Oh, that sucks.|Yeah. I was two steps from the counter. I could smell it.|Try getting there a bit earlier?|I guess. I'll head out before breakfast tomorrow.|Did you get your bread?|First one through the door. Didn't even have to wait.
+I'd have asked them to split it.|You can just do that?|Worst they can say is no.|Huh. I'll try asking next time.|Any luck getting a loaf?|Yeah. Split one with the same person. They're actually pretty nice.
+Maybe they needed it more.|Maybe. I was just hoping you'd let me be a little sad about it.
+What do you do to relax?|I fish. Nobody talks to me when I'm fishing. Usually.
+Got a favorite spot?|Yeah, and I'm keeping it to myself. The fish haven't been biting lately, though.|Tried fishing at dusk?|No. I'll give it a shot tonight.|Any bites at dusk?|Three in ten minutes. You might be onto something.
+I can take a hint.|Oh, I didn't mean you. Someone kept throwing rocks in the water yesterday.|Think they'll be back?|I hope not. I'm giving it one more try.|Any more rocks?|Nope. Had the whole place to myself. It was nice.
+I'm surprised anyone talks to you.|Yeah, we're done here.
+Who were you smiling at?|That little kid who waved at me on the way here. I waved back and they ran. I think I scared them.
+Maybe they were just shy.|I hope so. I was trying to look friendly. Here, like this.|Try smiling a little less hard.|Oh. My face actually hurts. Good call.|Did you see that kid again?|Yeah. Got a wave and a grin this time. Took me a while to stop smiling.
+Did they come back?|Yeah. Brought two friends to look at me. All three were waving by then.|Sounds like you've got fans.|Great. Now I'll have to remember which way I went so I can wave again.|How's your little fan club?|They taught me their secret wave. I'd show you, but I promised.
+I'd run too.|Yeah. I figured you'd say that.
+Why the big grin?|I almost picked you a flower on my way over. You'd have made a big deal out of it, though.
+You thought of me? That's sweet.|Don't get all mushy. It just reminded me of you.|What color should I find you?|Yellow. If you're going to insist. I like the little ones.|Still like yellow flowers?|Yeah. Can't walk past a patch without thinking about you now.
+Oh, I'd make a huge deal out of it.|I knew it. Go on, then. Let's hear it.|Flowers? For me? I'm gonna cry.|Oh, shut up. Now I kinda want to see you do that. I'll look for another one.|Find any more flowers?|A whole patch. I left them there this time. I kinda want to show you.
+Good. I don't want your weeds.|I thought you'd like it. Forget I said anything.
+You keep looking back. You okay?|There's a stray wolf following me. I gave him one bite of my lunch and now he thinks we're friends.
+Are you friends?|Obviously. I just wish he'd stop looking at me like he's never eaten in his life.|Got a name for him?|I call him Trouble. He actually comes when I say it.|How's Trouble doing?|He brought me a stick. Now we have to play every time I walk by. It's awful. I love him.
+One bite, huh?|Okay, half. He was having a worse day than I was.|Maybe pack two lunches next time?|Yeah, okay. Don't tell him. I want it to be a surprise.|Did you pack two lunches?|Yeah. He waited for me to sit down before he started eating. That got to me a little.
+Just chase him off.|I'm not doing that. He trusts me.
+
+curious
+Learn anything new today?|I found out bees go back to the same flowers. Now I wanna know how they remember which ones.
+Maybe they follow the smell.|Could be. What if there are two patches of the same flower?|Watch which one they go to first.|Oh, I know where to try that. I'll have a look after lunch.|What'd the bees do?|Went straight to the closest patch. I guess I'd do that too.
+How do you know it's the same bee?|One's got a little stripe missing. I've been watching her all morning.|Does she have a name yet?|She does now. I'm calling her Pip.|How's Pip the bee?|Still visiting the same flowers. She brought a friend today.
+They're bees. Who cares?|I do. That's why I asked.
+What are you thinking about?|You know how an allay brings things back? What happens if you give it a map?
+It'd find another map, right?|Yeah, but would it have to be a map of the same place?|Try two blank ones first.|Okay. I've got a friend with an allay. I'll ask.|Did you try the maps?|Yeah. It brought both blank maps straight back. Still need to try the others.
+I'd give it something tasty.|Oh! You could send it looking for cookies.|Better leave some out first.|I'll put a few where it can find them. See how many it brings back.|Did you get your cookies back?|All but one. My friend admitted to eating it.
+Go ask somebody else.|All right. I will.
+What's something you've always wondered?|Why does food taste better when somebody else makes it?
+Maybe you're tired after cooking.|That would explain a lot. What if I make it a day early?|Try it with something that keeps.|I'll bake some bread and save half for tomorrow.|Was the bread better the next day?|A little. I think I just like toast.
+I think it's the surprise.|Even when you know what you're getting?|Everyone makes it a little different.|True. I'll ask two friends to make the same thing and see.|How'd the taste test go?|One put honey in the dough. I never would've thought of that.
+I don't have time for this.|You did ask.
+Figure anything out lately?|I'm trying to find out if an allay can tell when you're sad. One brought me a flower when I was crying.
+Hey, are you doing okay?|Yeah, better now. I was a little homesick. Do you get that too?|Sometimes. Talking helps.|It does. I think I'll call on a friend on my way back.|Did you visit your friend?|Yeah. I told them I missed home and they made me something I used to eat there.
+Did it stay with you?|For a while. It kept bobbing up and down like it wanted me to dance.|Did you join in?|I was a bit embarrassed. I think I will next time, though.|Did you get that dance?|I did! I felt silly for about two seconds. Then I just felt happy.
+It probably wanted something.|Maybe. It still made me feel better.
+What's got you so excited?|I found a baby turtle heading for the water. How do they know where to go?
+Maybe they hear the waves.|Oh! Do you think I should watch from farther away so I don't drown out the sound?|Give it a little space.|Yeah, I'll see if I can spot it swimming later.|Did the little turtle make it?|Straight into the water! I cheered. Quietly, so I wouldn't scare it.
+Did you give it a name?|I was thinking Speedy. It took all morning to move about three steps.|How about Pebble?|Pebble! That's perfect. I'll tell my friend what we picked.|Any news about Pebble?|My friend saw two tiny turtles together. Whoever Pebble is, they've got company.
+You've got too much free time.|I just wanted to see it get there safely.
+What would you ask a falling star for?|Do you only get one wish? I wanna know what my friends wish for so I can help.
+That's a pretty good wish already.|You think so? I could just ask them, I guess.|Start with someone you know well.|I know who to ask. My best friend's been a little quiet lately.|What did your friend wish for?|A day together, just the two of us. That one's easy. We're going tomorrow.
+I'd wish for something for myself.|I always wanted to see the northern lights. Do you know how far north I'd have to go?|Ask someone who's been there.|There's a traveler I could ask! Maybe they've seen them.|Did the traveler see the lights?|Yeah. They said the whole sky went green and pink. I'd love to see it with you.
+Wishes are a waste of time.|I know it's pretend. It's still fun to think about.
+
+dry
+Had any luck today?|Found a diamond. Then I woke up.
+Maybe today's your day.|Could be. I was thinking of heading out to look for real.|Where would you start?|Probably where I found it in the dream. Can't hurt to check.|Any luck finding that diamond?|Found some coal. I'm trying to be excited about it.
+What were you gonna do with it?|Buy breakfast. Dreams get expensive.|Hopefully you got a good deal.|I'll try to haggle if I end up back there tonight.|Any more expensive dreams?|I got breakfast for half a carrot this time. Much better.
+Even your dreams are boring.|I'll try to have a better one for you.
+How was the trip here?|A little slow. Got stuck behind a family of ducks.
+Why didn't you go around?|I tried. They changed lanes too.|Think they were doing it on purpose?|I'll take the same path home and see if they're waiting for me.|Did the ducks get you again?|Yep. Pretty sure one of them recognized me.
+At least you had company.|Very chatty company. Couldn't get a word in.|Try quacking back.|Sure. Nobody I know takes that road anyway.|How's your duck impression?|Good enough that I had to lose them on the way here.
+You walk slower than ducks?|Apparently.
+Big plans for later?|I'm going to fix a squeak that's been keeping me up for three nights.
+Know what's squeaking?|I thought it was a loose board. It keeps moving, though.|You might have a mouse.|Great. I'll leave out a crumb and see who shows up.|Was it a mouse?|Two, actually. They seem pretty happy with the arrangement.
+I'd sleep somewhere else.|I tried that. The squeak came with me.|Check what you're carrying.|You know, I did get a new bag three days ago.|Did you find the squeak?|It was the buckle on the bag. Slept great last night.
+Try complaining a little louder.|Good idea. Maybe that'll drown it out.
+How'd you sleep?|Fine until I heard a monster breathing right behind me. Took me a while to figure out it was me.
+Do you always snore that loudly?|According to my friends, yes. I thought they were being dramatic.|Try sleeping on your side.|Worth a shot. Maybe we'll all get some sleep.|Did sleeping on your side help?|Apparently. Someone checked on me twice to make sure I was still alive.
+Did you scare yourself?|Only a little. May have screamed. I'd like a second opinion on how loud it was.|Anyone else hear it?|I'll ask my friend. We were supposed to be keeping watch together.|How loud was that scream?|They heard it over the waterfall. I'm choosing to be impressed.
+I wouldn't sleep near you either.|That's pretty much what everyone else said.
+What made you stop here?|A very pushy bee. Followed me most of the way. I think it liked my shampoo.
+What does it smell like?|Flowers. In hindsight, I should've seen this coming.|Try something else tomorrow.|I'll give it a go. I hope she doesn't take it personally.|Did you lose your bee?|Yeah. Little embarrassing how much I missed her. I'm going back to flowers.
+You made a friend!|Very one-sided friendship. I did all the talking and she sat on my head.|That's a pretty good listener.|True. I'll tell her about my day if she's there on the way back.|Did she like your story?|She fell asleep on me. Nicest review I've had in a while.
+Even bees think you're a flowerpot.|There goes my last bit of dignity.
+Ever get lost on the way home?|Once. I asked someone for directions and they asked if they could come with me. Also lost.
+How'd you get home?|We followed a dog. Lovely dog. Took us straight to his house.|Did you make a new friend?|Two. We're meeting up for another walk. This time we're bringing a map.|How was the walk with the map?|Great. We ended up at the dog's house again. On purpose this time.
+At least you had company.|Yeah. We made a bet about who'd spot home first. I still owe them a pie.|You gonna bake it yourself?|I like them too much for that. I'll pick one up.|Did you pay off your bet?|Yep. They gave me half. Getting lost might be the best thing I've done all week.
+I wouldn't trust you with a map.|Neither would I. Still hurts to hear it.

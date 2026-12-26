@@ -62,7 +62,7 @@ public final class Wayfare {
   static final ModConfigSpec.IntValue SET_INTERVAL =
       CFG.comment(
               "Percent of the normal interval when your nearby table is set. Replaces the placed"
-                  + " bonus. Minimum wait is 30 seconds.")
+                  + " bonus. Visits are checked once a second, up to three waiting guests.")
           .defineInRange("setTableIntervalPercent", 25, 1, 100);
   static final ModConfigSpec.IntValue WAIT =
       CFG.comment(
@@ -245,7 +245,7 @@ public final class Wayfare {
     Pantry.foods.clear();
     Cookbook.clear();
     Meals.clear();
-    Visits.lastAttempt = Long.MIN_VALUE;
+    VisitSchedule.reset();
   }
 
   @SubscribeEvent
@@ -274,15 +274,22 @@ public final class Wayfare {
 
   @SubscribeEvent
   public void tick(PlayerTickEvent.Post e) {
-    if (e.getEntity() instanceof ServerPlayer p && (p.tickCount + p.getId()) % 40 == 0) {
-      Visits.schedule(p);
-      Chits.check(p, false);
+    if (e.getEntity() instanceof ServerPlayer p && (p.tickCount + p.getId()) % 20 == 0) {
+      VisitSchedule.tick(p);
+      if ((p.tickCount + p.getId()) % 40 == 0) Chits.check(p, false);
     }
   }
 
   @SubscribeEvent
   public void commands(RegisterCommandsEvent e) {
     var command = Commands.literal("wayfare").requires(s -> s.hasPermission(2));
+    command.then(
+        Commands.literal("status")
+            .executes(ctx -> {
+              var player = ctx.getSource().getPlayerOrException();
+              ctx.getSource().sendSuccess(() -> Component.literal(VisitSchedule.status(player)), false);
+              return 1;
+            }));
     command.then(
         Commands.literal("menu")
             .executes(

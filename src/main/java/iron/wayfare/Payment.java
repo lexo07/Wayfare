@@ -31,10 +31,10 @@ final class Payment {
                   + " beetroot:6 melon_slice:8 stone_sword stone_axe wooden_sword iron_sword"
                   + " iron_axe"),
           Map.entry(
-              "skeleton", "arrow:16 bone:7 flint:6 bow string:5 feather:7 coal:5 iron_nugget:12"),
+              "skeleton", "arrow:16 bone:7 flint:6 bow string:5 feather:7 bone_meal:10"),
           Map.entry(
               "creeper",
-              "gunpowder:5 redstone:8 coal:6 charcoal:6 sand:16 copper_ingot:5 glowstone_dust:4"),
+              "gunpowder:5 fire_charge:3 gunpowder:4 sand:16 red_sand:12"),
           Map.entry(
               "villager",
               "emerald:2 book:3 honey_bottle:2 bread:5 pumpkin:4 golden_carrot:2"
@@ -45,23 +45,22 @@ final class Payment {
                   + " chicken:3"),
           Map.entry(
               "fox",
-              "sweet_berries:10 glow_berries:7 rabbit_hide:5 emerald:2 leather:3 egg:5 feather:7"
+              "sweet_berries:10 glow_berries:7 rabbit_hide:5 sweet_berries:9 rabbit:2 egg:5 feather:7"
                   + " chicken:3"),
           Map.entry(
               "polar_bear",
-              "cod:5 salmon:4 packed_ice:8 snowball:12 prismarine_crystals:4 emerald:2"),
+              "cod:5 salmon:4 packed_ice:8 ice:12 snow_block:8 salmon:5"),
           Map.entry("traveler", "iron_ingot:2 copper_ingot:4 coal:5 emerald:2 book:2"),
-          Map.entry("pet", "sweet_berries:8 feather:6 wheat:8 string:5 emerald:2"),
+          Map.entry("pet", "sweet_berries:8 feather:6 wheat:8 string:5 rabbit_hide:4"),
           Map.entry(
-              "cow", "leather:4 milk_bucket wheat:10 hay_block:2 sugar:7 bone_meal:9 pumpkin:4"),
+              "cow", "leather:4 milk_bucket wheat:10 hay_block:2 leather:3"),
           Map.entry(
               "pig",
               "carrot:7 potato:8 beetroot:6 brown_mushroom:5 red_mushroom:5 melon_slice:10"
-                  + " golden_carrot:2 copper_ingot:5"),
+                  + " golden_carrot:2 rooted_dirt:8"),
           Map.entry(
               "sheep",
-              "white_wool:5 gray_wool:4 brown_wool:4 black_wool:4 string:8 shears lapis_lazuli:6"
-                  + " bone_meal:8"),
+              "white_wool:5 gray_wool:4 brown_wool:4 black_wool:4 string:8 shears light_gray_wool:4"),
           Map.entry(
               "rabbit",
               "carrot:7 dandelion:7 sugar_cane:8 wheat_seeds:10 rabbit_hide:5 rabbit_foot"
@@ -69,22 +68,27 @@ final class Payment {
           Map.entry(
               "chicken",
               "egg:6 feather:9 wheat_seeds:12 pumpkin_seeds:6 melon_seeds:6 beetroot_seeds:7"
-                  + " flint:5 wheat:9"));
-  static final Map<String, String> TIPS =
+                  + " feather:8 wheat:9"));
+  // Each extra preparation step, large order and tip comes from the same guest.
+  // The larger gift is chosen once, so asking about payment cannot reroll it.
+  record Bundle(String extra, String specials, String tip) {}
+  static final Map<String, Bundle> BUNDLES =
       Map.ofEntries(
-          Map.entry("polar_bear", "salmon:2"),
-          Map.entry("wolf", "feather:3"),
-          Map.entry("zombie", "iron_ingot"),
-          Map.entry("skeleton", "arrow:6"),
-          Map.entry("creeper", "gunpowder:2"),
-          Map.entry("villager", "emerald"),
-          Map.entry("cat", "string:3"),
-          Map.entry("fox", "glow_berries:3"),
-          Map.entry("cow", "leather"),
-          Map.entry("pig", "carrot:3"),
-          Map.entry("sheep", "white_wool:2"),
-          Map.entry("rabbit", "rabbit_hide:2"),
-          Map.entry("chicken", "egg:2"));
+          Map.entry("wolf", new Bundle("bone", "beef:2 mutton:2 leather:2 rabbit:2", "white_wool:2")),
+          Map.entry("zombie", new Bundle("iron_nugget:2", "iron_ingot #silver copper_ingot:3", "iron_ingot")),
+          Map.entry("skeleton", new Bundle("arrow:2", "spectral_arrow:5 bone_block flint:3", "bone:3")),
+          Map.entry("creeper", new Bundle("gunpowder", "tnt fire_charge:3 firework_rocket:5", "gunpowder:2")),
+          Map.entry("villager", new Bundle("wheat:2", "emerald experience_bottle:2 book:2", "emerald")),
+          Map.entry("cat", new Bundle("string", "phantom_membrane rabbit_foot salmon:3", "cod:2")),
+          Map.entry("fox", new Bundle("sweet_berries:2", "glow_berries:5 rabbit_foot rabbit:2", "feather:3")),
+          Map.entry("cow", new Bundle("wheat:2", "leather:3 hay_block:2", "leather:2")),
+          Map.entry("pig", new Bundle("carrot:2", "golden_carrot:2 brown_mushroom:5 potato:8", "beetroot:4")),
+          Map.entry("sheep", new Bundle("white_wool", "pink_wool:4 black_wool:5 brown_wool:5", "string:4")),
+          Map.entry("rabbit", new Bundle("rabbit_hide", "rabbit_foot golden_carrot:2", "carrot:4")),
+          Map.entry("chicken", new Bundle("feather:2", "egg:6 feather:9 hay_block:2", "egg:3")),
+          Map.entry("polar_bear", new Bundle("salmon", "blue_ice packed_ice:6 cod:5", "salmon:2")),
+          Map.entry("traveler", new Bundle("copper_ingot", "iron_ingot #silver book:2", "coal:3")),
+          Map.entry("pet", new Bundle("string", "rabbit_hide:4 glow_berries:5 feather:7", "sweet_berries:4")));
 
   static Gift parse(String entry) {
     var bits = entry.split(":");
@@ -106,6 +110,12 @@ final class Payment {
     var g = parse(options[m.getRandom().nextInt(options.length)]);
     n.putString("gift", BuiltInRegistries.ITEM.getKey(g.item).toString());
     n.putInt("baseCount", g.count);
+    var specials = bundle(n.getString("kind")).specials.split(" ");
+    n.putString("specialGift", specials[m.getRandom().nextInt(specials.length)]);
+  }
+
+  private static Bundle bundle(String kind) {
+    return BUNDLES.getOrDefault(kind, BUNDLES.get("traveler"));
   }
 
   static List<ItemStack> offer(Mob m) {
@@ -122,16 +132,23 @@ final class Payment {
     int amount =
         limit == 1 ? 1 : Math.max(1, (count * (Math.min(price, 5) + 2) + 2) / 5) * servings;
     add(rewards, item, amount);
-    if (limit == 1 && servings > 1) add(rewards, Items.IRON_INGOT, 1);
-    int bonus = (price - 1) * servings;
-    if (bonus > 0) add(rewards, Items.IRON_NUGGET, bonus * 2);
-    if (price >= 5) add(rewards, Items.EMERALD, (1 + (price - 5) / 3) * servings);
-    if (n.getBoolean("loyal")) add(rewards, Items.EMERALD, 1);
-    if (n.getInt("feeling") > 0) {
-      var g = parse(TIPS.getOrDefault(n.getString("kind"), "emerald"));
-      add(rewards, g.item, g.count);
+    Bundle bundle = bundle(n.getString("kind"));
+    int extra = (price - 1) * servings + (limit == 1 ? 2 * (servings - 1) : 0);
+    if (extra > 0) addGift(rewards, bundle.extra, extra);
+    int special = price >= 5 ? (1 + (price - 5) / 3) * servings : 0;
+    if (n.getBoolean("loyal")) special++;
+    if (special > 0) {
+      // A visitor already present when the world was upgraded has no saved bonus.
+      String key = n.contains("specialGift") ? n.getString("specialGift") : bundle.specials.split(" ")[0];
+      addGift(rewards, key, special);
     }
+    if (n.getInt("feeling") > 0) addGift(rewards, bundle.tip, 1);
     return rewards;
+  }
+
+  private static void addGift(List<ItemStack> rewards, String entry, int multiplier) {
+    var gift = parse(entry);
+    add(rewards, gift.item, gift.count * multiplier);
   }
 
   private static void add(List<ItemStack> rewards, Item item, int count) {

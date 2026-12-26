@@ -7,6 +7,7 @@ import net.minecraft.nbt.*;
 import net.minecraft.resources.*;
 import net.minecraft.server.*;
 import net.minecraft.server.level.*;
+import net.minecraft.world.entity.Mob;
 import net.minecraft.world.level.*;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.chunk.LevelChunk;
@@ -17,6 +18,7 @@ final class Tables extends SavedData {
   static Tables current;
   private final Map<UUID, GlobalPos> cooks = new HashMap<>();
   private final Map<ChunkPos, Set<GlobalPos>> pending = new HashMap<>();
+  private final Map<GlobalPos, Long> speakingUntil = new HashMap<>();
   static final int RANGE = 48;
   // Index only loaded chunks checked by a cook. Weak keys let unloaded chunks disappear.
   private final Map<LevelChunk, List<BlockPos>> placed = new WeakHashMap<>();
@@ -65,6 +67,40 @@ final class Tables extends SavedData {
     return cooks.get(p.getUUID());
   }
 
+  // Customers at one counter share a turn, even when two players are serving them.
+  // Only ambient calls wait. Replies to the player still come straight away.
+  boolean canCall(ServerPlayer p, CompoundTag guest, long now) {
+    if (!guest.contains("stand")) return true;
+    var table = get(p);
+    if (table == null || table.pos().asLong() != guest.getLong("stand")) return true;
+    long next = speakingUntil.getOrDefault(table, 0L);
+    if (next <= now) return true;
+    guest.putLong("speak", next);
+    return false;
+  }
+
+  void spoken(ServerPlayer p, CompoundTag guest, long now, int length) {
+    var table = get(p);
+    if (table == null || table.pos().asLong() != guest.getLong("stand")) return;
+    // RPG Dialogue reveals 0.9 characters a tick, then leaves the words up for 45 ticks.
+    // Allow a little extra for the translated meal name and the gap between speakers.
+    speakingUntil.put(table, now + 60 + (Math.max(46, length) * 10L + 8) / 9);
+  }
+
+  // Shared tables also share a line, including visitors still on their way.
+  List<Mob> line(ServerLevel level, BlockPos table) {
+    var guests = new ArrayList<Mob>();
+    var key = GlobalPos.of(level.dimension(), table);
+    cooks.forEach((id, pos) -> {
+      if (key.equals(pos) && level.getPlayerByUUID(id) instanceof ServerPlayer cook)
+        for (Mob m : Visits.present(cook))
+          if (Visits.queued(cook, m, table)) guests.add(m);
+    });
+    guests.sort(Comparator.comparingLong((Mob m) -> Visits.data(m).getLong("joined"))
+        .thenComparingInt(Mob::getId));
+    return guests;
+  }
+
   void migrate(ServerPlayer p) {
     var old = p.getPersistentData();
     if (!old.contains("wayfare:stand")) return;
@@ -87,6 +123,7 @@ final class Tables extends SavedData {
   }
 
   void broken(GlobalPos table) {
+    speakingUntil.remove(table);
     if (cooks.values().removeIf(table::equals)) setDirty();
     forget(table);
   }
@@ -102,6 +139,7 @@ final class Tables extends SavedData {
   }
 
   private void refresh(MinecraftServer server, GlobalPos table) {
+    if (!cooks.containsValue(table)) speakingUntil.remove(table);
     var level = server.getLevel(table.dimension());
     var pos = table.pos();
     if (level == null || !level.hasChunkAt(pos)) {

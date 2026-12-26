@@ -40,7 +40,7 @@ a='assets/wayfare/'
 d='data/wayfare/'
 lang={'block.wayfare.food_stand':'Serving Table','wayfare.say':'%s','wayfare.give':'Give %s','wayfare.remember':'Order: %s','wayfare.hungry':'Any chance of %s today?',
       'wayfare.petpay':"You get my company. And all my attention, for at least a minute.",
-      'wayfare.shared':'About what we shared…'}
+      'wayfare.shared':'About what we talked about…','wayfare.resume':'What were you saying?'}
 def tr(key):return dict(translate='wayfare.'+key)
 def value(name):return dict(value='wayfare:line',part=name)
 def branch(label,to):return dict(label=label,actions=[dict(type='rpg_dialogue:open_dialogue',dialogue='wayfare:'+to)])
@@ -55,11 +55,17 @@ def groups(name):
         entries[key]=lines
     return entries
 moods=['neighborly','shy','grand','rude','curious','dry']
-for key,lines in groups('voices.txt').items():
-    assert key in moods and len(lines)==9,key
+events=set(('ask remind call greet wait follow stay happy huff forgive agree firm no kindbye '
+            'plainbye sourbye angry missing timeout thanks pay invite slow late word').split())
+voices=groups('voices.txt')
+assert set(voices)==set(moods)
+for key,lines in voices.items():
+    assert len(lines)==len(events) and {s.split('|')[0] for s in lines}==events,key
     for line in lines:
         part,*versions=line.split('|')
-        assert len(versions)==3 and all(v.count('%s')==int(part in ('ask','remind')) for v in versions)
+        assert len(versions)==len(set(versions))==3 and all(
+            v and v==v.strip() and len(v)<=110 and v.count('%s')==int(part in ('ask','remind'))
+            for v in versions), (key,part)
         for i,text in enumerate(versions):lang[f'wayfare.{key}.{part}.{i}']=text
 for kind,lines in groups('stories.txt').items():
     assert len(lines)==6,kind
@@ -85,6 +91,8 @@ from farewells import endings
 endings(lang,groups)
 from library import expand
 expand(lang,root)
+from tabletalk import conversations
+conversations(lang,groups,moods)
 put(a+'lang/en_us',lang)
 put(a+'models/item/order_pad',dict(parent='minecraft:item/generated',textures=dict(layer0='wayfare:item/order_pad')))
 put(d+'recipe/order_pad',dict(type='minecraft:crafting_shapeless',category='misc',

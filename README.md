@@ -21,7 +21,7 @@
   <img src="docs/first-order.png" width="800" alt="Maple the fox asks for beef stew on the edge of a village.">
 </p>
 
-Once you’ve set your spawn at a bed in the Overworld, look for a visitor with a speech bubble. Right-click to find out what they’d like and what they’ll pay. If you agree to cook, you’ll get an **Order Ticket** with the dish, ingredients and number of servings.
+Set a **Serving Table** in the Overworld or sleep in a bed to set your spawn. Look for a visitor with a speech bubble. Right-click to find out what they’d like and what they’ll pay. If you agree to cook, you’ll get an **Order Ticket** with the dish, ingredients and number of servings.
 
 You can read the ticket in either hand. Put it in your offhand to keep the recipe in view while you cook. Ingredients you already have show up in green.
 
@@ -35,7 +35,19 @@ If an ingredient has a little arrow beside it, click it to see how to make it. C
 
 Each guest has a row of friendship hearts under their portrait. Serving their meal on time helps fill it. Regulars can ask for their usual and pick up conversations from earlier visits. Wayfare includes over 3,000 lines of dialogue.
 
-You can serve guests wherever you meet them. If you’d like to run a little restaurant, put a **Serving Table** near your kitchen and right-click it with an empty hand to lay out the cloth. You’ll get more visitors, sometimes in groups of three. They’ll walk right up to the table. Once they’ve eaten, they’ll pay you and head back out.
+Ask a guest about their day. A creeper might tell you about the kitten that made them run across a field. A fox might have found a stash of berries with tiny paw prints leading away from it. Ask a follow-up question and you can hear how it turned out next time.
+
+After the meal you can say goodbye, ask how the food was or stay for one last chat. If you hurt a guest's feelings or kept them waiting, you can apologize.
+
+Guests bring different things to trade. A wolf might have meat or wool, a skeleton might have arrows, and a creeper might have gunpowder. Meals with more preparation steps earn bigger payments.
+
+## Serving Table
+
+Place the table while standing on the side where you want guests to line up. Right-click it with an empty hand to put the cloth on. Stay within 48 blocks and leave a clear path to the front. A set table works in Survival and Creative, even without a bed.
+
+Up to three guests can wait at a time. They can come together or arrive one at a time. After a guest finishes eating and starts to leave, the next one steps up. Right-click again to clear the table and go back to serving travelers on foot.
+
+Use `/wayfare status` to check the timer or see what's holding up a visit. In `config/wayfare-common.toml`, the game picks a time between `minimumSecondsBetweenVisits` and `maximumSecondsBetweenVisits`. A set table uses `setTableIntervalPercent` of that time. For example, a range of 120–240 seconds at 25% gives you a visit every 30–60 seconds when there's room.
 
 <p align="center">
   <img src="docs/serving-table.png" width="800" alt="Maple, a calico cat and a creeper at the Serving Table while a pot simmers on the stove.">
@@ -74,5 +86,9 @@ Run `/wayfare menu` to see which dishes your guests can order.
 ## Settings
 
 Open **Mods → Wayfare → Config** to choose who can visit, how often guests arrive and how long they’ll wait for a meal. To invite land mobs from other mods, add their IDs to `visitorMobs` in `wayfare-common.toml`.
+
+Each visit rolls a wait between `minimumSecondsBetweenVisits` and `maximumSecondsBetweenVisits`. With a table set, `setTableIntervalPercent` changes how much of that wait you use. At the default 25%, an 8–16 minute wait becomes 2–4 minutes. Set it to 100 for the full interval. The shortest wait is one second.
+
+With commands enabled, run `/wayfare status` to check the timer, see if the line is full or find out why visits are paused.
 
 [Changelog](CHANGELOG.md) · [Build guide](DEVELOPMENT.md) · [License](LICENSE)

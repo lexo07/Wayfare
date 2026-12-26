@@ -15,7 +15,6 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.level.*;
 import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.state.properties.BedPart;
-import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.phys.Vec3;
 import net.pixeldreamstudios.rpgdialogue.dialogue.DialogueManager;
 import net.pixeldreamstudios.rpgdialogue.murmur.MurmurManager;
@@ -24,8 +23,7 @@ public final class Visits {
   public static final String FLAG = "wayfare_guest";
   static final String DATA = "wayfare:order",
       NEXT = "wayfare:next",
-      ACTIVE = "wayfare:active",
-      BUSY = "wayfare:until";
+      ACTIVE = "wayfare:active";
   static final List<String> KINDS =
       List.of(
           "zombie",
@@ -67,6 +65,11 @@ public final class Visits {
         && m.level().getGameTime() < data(m).getLong("until");
   }
 
+  static boolean occupiesPlace(Mob m) {
+    var n = data(m);
+    return waiting(m) || (LEAVE.equals(n.getString("state")) && !n.contains("departed"));
+  }
+
   static boolean home(ServerPlayer p) {
     var l = p.serverLevel();
     var b = p.getRespawnPosition();
@@ -99,59 +102,6 @@ public final class Visits {
     return true;
   }
 
-  // Keep the original roll in the save. Placing, setting or moving a table never rerolls it.
-  static long deadline(CompoundTag mem, int percent) {
-    long at = mem.getLong(NEXT), since = mem.getLong("wayfare:since");
-    if (percent == 100 || !mem.contains("wayfare:since") || at <= since) return at;
-    return Math.min(at, since + Math.max(600L, (at - since) * percent / 100));
-  }
-
-  static boolean due(ServerPlayer p, BlockPos stand, long now) {
-    var mem = p.getPersistentData();
-    if (now >= mem.getLong(NEXT)) return true;
-    if (stand != null) return now >= deadline(mem, Wayfare.SET_INTERVAL.get());
-    return now >= deadline(mem, Wayfare.PLACED_INTERVAL.get()) && Tables.current.nearPlaced(p);
-  }
-
-  static long lastAttempt = Long.MIN_VALUE;
-
-  static void schedule(ServerPlayer p) {
-    if (!Wayfare.ENABLE.get()
-        || !p.isAlive()
-        || p.isSpectator()
-        || p.isCreative()
-        || p.isSleeping()
-        || p.level().dimension() != Level.OVERWORLD) return;
-    ServerLevel l = p.serverLevel();
-    long now = l.getGameTime();
-    var n = p.getPersistentData();
-    if (!home(p)) return;
-    if (!n.contains(NEXT)) {
-      n.putLong("wayfare:since", now);
-      n.putLong(NEXT, now + 2400 + p.getRandom().nextInt(3601));
-      return;
-    }
-    if (!l.getGameRules().getBoolean(GameRules.RULE_DOMOBSPAWNING)) return;
-    var stand = Stand.nearby(p);
-    if (!due(p, stand, now)) return;
-    if (stand == null && now < n.getLong(BUSY)) return;
-    // Avoid simultaneous route probes after a lag spike or a group login.
-    if (lastAttempt == now) return;
-    lastAttempt = now;
-    n.putLong("wayfare:since", now);
-    n.putLong(NEXT, now + 1200);
-    if (p.isUnderWater() || p.isFallFlying() || p.isPassenger() || p.isInLava()) return;
-    if (stand == null
-        && !l.canSeeSky(p.blockPosition())
-        && l.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, p.getBlockX(), p.getBlockZ())
-                - p.getY()
-            > 9) return;
-    for (Mob nearby :
-        l.getEntitiesOfClass(Mob.class, p.getBoundingBox().inflate(32), Visits::guest))
-      if (stand == null || !queued(p, nearby, stand)) return;
-    invite(p, "random", "random", true);
-  }
-
   static boolean night(ServerLevel l) {
     long hour = Math.floorMod(l.getDayTime(), 24000L);
     return hour >= 13000 && hour < 23000 && !l.isDay();
@@ -166,8 +116,8 @@ public final class Visits {
   }
 
   static int fail(ServerPlayer p, boolean natural, String message) {
-    if (!natural)
-      p.sendSystemMessage(Component.literal("Wayfare: " + message).withStyle(ChatFormatting.RED));
+    if (natural) VisitSchedule.retry(p, message);
+    else p.sendSystemMessage(Component.literal("Wayfare: " + message).withStyle(ChatFormatting.RED));
     return 0;
   }
 
@@ -187,7 +137,8 @@ public final class Visits {
   static List<Mob> present(ServerPlayer p) {
     var mem = p.getPersistentData();
     var party = mem.getCompound(PARTY);
-    if (mem.hasUUID(ACTIVE)) party.putBoolean(mem.getUUID(ACTIVE).toString(), true);
+    if (mem.hasUUID(ACTIVE) && !party.contains(mem.getUUID(ACTIVE).toString()))
+      party.putBoolean(mem.getUUID(ACTIVE).toString(), true);
     var result = Chits.guests(p);
     for (String key : List.copyOf(party.getAllKeys())) {
       if (p.serverLevel().getEntity(UUID.fromString(key)) instanceof Mob m
@@ -199,6 +150,7 @@ public final class Visits {
     }
     if (party.isEmpty()) mem.remove(PARTY);
     else mem.put(PARTY, party);
+    if (mem.hasUUID(ACTIVE) && !party.contains(mem.getUUID(ACTIVE).toString())) mem.remove(ACTIVE);
     return result;
   }
 
@@ -233,16 +185,15 @@ public final class Visits {
     var names = new HashSet<String>();
     var reserved = new HashSet<Long>();
     Mob replace = null;
-    int places = stand == null ? 1 : 3;
+    int places = stand == null ? 1 : WaitingLine.LIMIT;
     for (Mob current : here) {
       var info = data(current);
       names.add(info.getString("name"));
-      if (LEAVE.equals(info.getString("state"))) continue;
-      if (queued(p, current, stand)) {
+      if (stand != null && occupiesPlace(current)) {
         places--;
-        reserved.add(info.getLong("seat"));
         continue;
       }
+      if (LEAVE.equals(info.getString("state"))) continue;
       if (!natural
           && count == 1
           && recall == null
@@ -330,10 +281,7 @@ public final class Visits {
     mem.put(PARTY, party);
     var firstGuest = arrived.getFirst();
     mem.putUUID(ACTIVE, firstGuest.getUUID());
-    mem.putLong(BUSY, data(firstGuest).getLong("until"));
-    int a = Wayfare.MIN.get(), b = Math.max(a, Wayfare.MAX.get());
-    mem.putLong("wayfare:since", now);
-    mem.putLong(NEXT, now + 20L * (a + rand.nextInt(1 + b - a)));
+    VisitSchedule.start(p);
     return arrived.size();
   }
 
@@ -346,7 +294,7 @@ public final class Visits {
     var l = p.serverLevel();
     Mob m = face.entry().create(l);
     if (m == null) return null;
-    BlockPos target = stand == null ? p.blockPosition() : seat(l, stand, m, reserved);
+    BlockPos target = stand == null ? p.blockPosition() : WaitingLine.seat(l, stand, m, reserved);
     if (target == null) return null;
     var nav = m.getNavigation();
     var route = VisitorTravel.inbound(p, m, leader, target, stand != null);
@@ -362,12 +310,13 @@ public final class Visits {
     n.putBoolean("nightGuest", face.entry().nightOnly());
     n.putLong("start", start.asLong());
     if (stand != null) {
+      n.putLong("joined", l.getGameTime());
       n.putLong("stand", stand.asLong());
       n.putLong("seat", target.asLong());
     }
     if (!l.addFreshEntity(m) || m.isRemoved()) return null;
     Menu.remember(p, Menu.dish(m));
-    nav.moveTo(route, 1.03);
+    nav.moveTo(route, VisitorTravel.pace(m));
     return m;
   }
 
@@ -375,43 +324,10 @@ public final class Visits {
     var n = data(m);
     return stand != null
         && owns(p, m)
-        && waiting(m)
-        && n.getBoolean("accepted")
+        && occupiesPlace(m)
+        && !n.getBoolean("follow") && !n.contains("stay")
         && n.contains("stand")
-        && n.getLong("stand") == stand.asLong()
-        && !DialogueManager.isTalkingTo(p, m);
-  }
-
-  static BlockPos seat(ServerLevel l, BlockPos stand, Mob m) {
-    return seat(l, stand, m, Set.of());
-  }
-
-  private static BlockPos seat(ServerLevel l, BlockPos stand, Mob m, Set<Long> reserved) {
-    Set<Long> claimed = new HashSet<>(reserved);
-    for (Mob other :
-        l.getEntitiesOfClass(
-            Mob.class, new net.minecraft.world.phys.AABB(stand).inflate(20), Visits::guest)) {
-      var info = data(other);
-      if (other != m && waiting(other) && info.contains("seat")) claimed.add(info.getLong("seat"));
-    }
-    Direction front = l.getBlockState(stand).getValue(Stand.FACING);
-    for (int r = 1; r <= 2; r++)
-      for (Direction d :
-          List.of(front, front.getClockWise(), front.getCounterClockWise(), front.getOpposite())) {
-        var pos = stand.relative(d, r);
-        if (!claimed.contains(pos.asLong()) && safe(l, pos, m)) return pos;
-      }
-    return null;
-  }
-
-  static boolean safe(ServerLevel l, BlockPos pos, Mob m) {
-    if (!l.hasChunkAt(pos)
-        || !l.getWorldBorder().isWithinBounds(pos)
-        || !l.getBlockState(pos.below()).isFaceSturdy(l, pos.below(), Direction.UP)) return false;
-    return l.getFluidState(pos).isEmpty()
-        && l.getBlockState(pos).isAir()
-        && l.noCollision(
-            m, m.getDimensions(m.getPose()).makeBoundingBox(Vec3.atBottomCenterOf(pos)));
+        && n.getLong("stand") == stand.asLong();
   }
 
   static CompoundTag order(ServerPlayer p, Mob m, String kind, String mood) {
@@ -432,6 +348,8 @@ public final class Visits {
     n.putString("item", BuiltInRegistries.ITEM.getKey(item).toString());
     n.putLong("until", p.level().getGameTime() + 20L * Wayfare.WAIT.get());
     n.putInt("voiceSeed", p.getRandom().nextInt());
+    n.putBoolean("tableTalk", true);
+    n.putBoolean("newStories", true);
     m.getPersistentData().put(DATA, n);
     if (!(m instanceof TamableAnimal pet && pet.isOwnedBy(p))) Payment.roll(m);
     return n;
@@ -444,6 +362,10 @@ public final class Visits {
   }
 
   static void say(Mob m, Component line, boolean angry) {
+    var n = data(m);
+    if (n.contains("stand") && n.hasUUID("owner") && m.level() instanceof ServerLevel level
+        && level.getPlayerByUUID(n.getUUID("owner")) instanceof ServerPlayer owner)
+      Tables.current.spoken(owner, n, level.getGameTime(), line.getString().length());
     MurmurManager.speak(
         m,
         Component.empty().append(line).withStyle(angry ? ChatFormatting.RED : ChatFormatting.GREEN),
@@ -467,7 +389,6 @@ public final class Visits {
       m.setZza(0);
       creeper.setSwellDir(1);
     }
-    if (guest(m)) p.getPersistentData().putLong(BUSY, now + 300);
   }
 
   static void remove(Mob m, ServerPlayer p) {
@@ -477,7 +398,6 @@ public final class Visits {
       mem.getCompound(PARTY).remove(m.getStringUUID());
       if (mem.hasUUID(ACTIVE) && m.getUUID().equals(mem.getUUID(ACTIVE))) {
         mem.remove(ACTIVE);
-        mem.remove(BUSY);
       }
     }
     DialogueManager.interrupt(m);
@@ -561,6 +481,7 @@ public final class Visits {
       return;
     }
     if (talk || Eating.dining(p, m)) {
+      n.remove("stepUntil");
       nav.stop();
       m.setZza(0);
       m.setXxa(0);
@@ -580,8 +501,9 @@ public final class Visits {
           }
         }
         if (stand != null && !n.contains("stand")) {
-          BlockPos at = seat(l, stand, m);
+          BlockPos at = WaitingLine.seat(l, stand, m, Set.of());
           if (at != null) {
+            n.putLong("joined", now);
             n.putLong("stand", stand.asLong());
             n.putLong("seat", at.asLong());
           }
@@ -590,21 +512,33 @@ public final class Visits {
         Vec3 dest =
             stay
                 ? new Vec3(n.getDouble("sx"), n.getDouble("sy"), n.getDouble("sz"))
-                : fixed ? Vec3.atBottomCenterOf(BlockPos.of(n.getLong("seat"))) : p.position();
+                : fixed ? WaitingLine.feet(l, BlockPos.of(n.getLong("seat")), m) : p.position();
         double d = m.position().distanceToSqr(dest);
-        if (d < (stay ? .16 : fixed ? .8 : follow ? 4.0 : 8.0)) {
+        n.remove("stepUntil");
+        if (d < (stay ? .16 : fixed ? .10 : follow ? 4.0 : 8.0)) {
           nav.stop();
           m.setZza(0);
+        } else if (fixed && WaitingLine.nearStep(m, dest, d)
+            && l.clip(new net.minecraft.world.level.ClipContext(
+                m.position().add(0, .25 + Math.max(0, dest.y - m.getY()), 0),
+                dest.add(0, .25 + Math.max(0, m.getY() - dest.y), 0), net.minecraft.world.level.ClipContext.Block.COLLIDER,
+                net.minecraft.world.level.ClipContext.Fluid.NONE, m)).getType()
+                == net.minecraft.world.phys.HitResult.Type.MISS) {
+          nav.stop();
+          n.putLong("stepUntil", now + 9);
+          WaitingLine.advance(l, m, dest);
         } else if (now >= n.getLong("repath")) {
           var goal = nav.getTargetPos();
           if (nav.isDone() || goal == null || !goal.closerToCenterThan(dest, follow ? 1.8 : 3)) {
             boolean found =
-                nav.moveTo(nav.createPath(BlockPos.containing(dest), fixed ? 0 : 1, 48),
-                    follow ? (d > 64 ? 1.52 : 1.24) : 1.03);
+                nav.moveTo(nav.createPath(fixed && !stay ? BlockPos.of(n.getLong("seat"))
+                    : BlockPos.containing(dest), fixed ? 0 : 1, 48),
+                    VisitorTravel.pace(m));
             n.putLong("repath", now + (found ? (follow ? 10 : 20) : 60));
           }
         }
-        if (now >= n.getLong("speak") && (n.getInt("calls") > 0 || d < 64) && m.distanceToSqr(p) < 28 * 28) {
+        if (now >= n.getLong("speak") && (n.getInt("calls") > 0 || d < 64)
+            && m.distanceToSqr(p) < 28 * 28 && Tables.current.canCall(p, n, now)) {
           int i = n.getInt("calls");
           int credit = Patience.credit(n, now);
           Component line;
@@ -623,7 +557,8 @@ public final class Visits {
             line = Component.literal(Regulars.remark(m));
           else line = Talk.call(m, i);
           say(m, line, false);
-          long next = now + (n.contains("company") ? 205 : 115) + m.getRandom().nextInt(46);
+          int gap = n.contains("stand") ? 345 : n.contains("company") ? 205 : 115;
+          long next = now + gap + m.getRandom().nextInt(65);
           n.putInt("calls", i + 1);
           n.putLong("speak", Patience.nextCall(n, credit, next));
         }
@@ -638,7 +573,7 @@ public final class Visits {
           return;
         }
         m.setAggressive(true);
-        nav.moveTo(p, 1.18);
+        nav.moveTo(p, VisitorTravel.pace(m));
         if (p.distanceToSqr(m) < 3.8 && m.hasLineOfSight(p) && now >= n.getLong("hit")) {
           m.swing(InteractionHand.MAIN_HAND);
           p.hurt(m.damageSources().mobAttack(m), 2.0f);
@@ -650,9 +585,22 @@ public final class Visits {
           n.putLong("shout", now + 95);
         }
       }
+    } else if (WAITING.equals(phase) && now <= n.getLong("stepUntil") && nav.isDone()
+        && (n.contains("seat") || n.contains("stay"))) {
+      // MOVE_TO only supplies one tick of motion. Keep walking across the lip while airborne.
+      var move = m.getMoveControl();
+      WaitingLine.advance(l, m, new Vec3(move.getWantedX(), move.getWantedY(), move.getWantedZ()));
     }
-    if (talk || m.distanceToSqr(p) < 16)
+    if (talk || m.distanceToSqr(p) < 9) {
       m.getLookControl().setLookAt(p, 30, 30);
+    } else if (WAITING.equals(phase) && nav.isDone() && n.contains("stand") && n.contains("seat")
+        && WaitingLine.inPlace(m, BlockPos.of(n.getLong("seat")))) {
+      var counter = BlockPos.of(n.getLong("stand"));
+      m.getLookControl().setLookAt(counter.getX() + .5, m.getEyeY(), counter.getZ() + .5, 16, 12);
+      m.setYRot(net.minecraft.util.Mth.approachDegrees(m.getYRot(), m.getYHeadRot(), 10));
+    } else if (m.distanceToSqr(p) < 16) {
+      m.getLookControl().setLookAt(p, 30, 30);
+    }
     controls(m);
   }
 
@@ -660,7 +608,10 @@ public final class Visits {
     if (m.isInWater()) m.getJumpControl().jump();
     var nav = m.getNavigation();
     m.getSensing().tick();
+    if (!nav.isDone()) nav.setSpeedModifier(VisitorTravel.pace(m));
     nav.tick();
+    // A rabbit's ground controller waits for its own hop timer before it will move.
+    if (m instanceof net.minecraft.world.entity.animal.Rabbit rabbit) rabbit.customServerAiStep();
     m.getMoveControl().tick();
     m.getLookControl().tick();
     m.getJumpControl().tick();

@@ -7,6 +7,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.level.pathfinder.Path;
@@ -18,11 +19,21 @@ final class VisitorTravel {
   private static final int RANGE = 48;
   private static final int LEAVE_TICKS = 60 * 20;
 
+  // Vanilla MoveControl multiplies this value by the mob's movement attribute.
+  // A cat or a fox should stroll to the stand even with a pack-wide speed buff.
+  static double pace(Mob mob) {
+    double speed = mob.getAttributeValue(Attributes.MOVEMENT_SPEED);
+    if (speed <= 0) return 0;
+    double walk = Math.min(.215, .86 * mob.getAttributeBaseValue(Attributes.MOVEMENT_SPEED));
+    return Math.min(.86, walk / speed);
+  }
+
   private static BlockPos ground(ServerLevel level, Mob mob, BlockPos at) {
     if (!level.hasChunkAt(at) || !level.getWorldBorder().isWithinBounds(at)) return null;
     BlockPos pos = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, at);
-    if (Math.abs(pos.getY() - at.getY()) > 9 || !Visits.safe(level, pos, mob)) return null;
-    return pos;
+    if (Math.abs(pos.getY() - at.getY()) > 9) return null;
+    if (WaitingLine.safe(level, pos, mob)) return pos;
+    return WaitingLine.safe(level, pos.below(), mob) ? pos.below() : null;
   }
 
   static Path inbound(ServerPlayer cook, Mob mob, Mob leader, BlockPos target, boolean table) {
@@ -32,20 +43,25 @@ final class VisitorTravel {
     nav.setMaxVisitedNodesMultiplier(1.2f);
     double heading = rng.nextDouble() * 2 * Math.PI;
     int attempts = 0;
-    for (int i = 0; i < 28 && attempts < 3; i++) {
+    for (int i = 0; i < 36 && attempts < 3; i++) {
+      // Reserve one path attempt for a nearer screened approach in hilly terrain.
+      boolean close = i >= 24 || attempts == 2;
       double angle = heading + i * 2.399963;
-      int radius = leader == null ? 25 + rng.nextInt(12) : 2 + rng.nextInt(3);
+      int radius = leader != null ? 2 + rng.nextInt(3)
+          : close ? 14 + rng.nextInt(9) : 25 + rng.nextInt(12);
       var origin = leader == null ? target : leader.blockPosition();
       var test = origin.offset((int) Math.round(Math.cos(angle) * radius), 0,
           (int) Math.round(Math.sin(angle) * radius));
       var pos = ground(level, mob, test);
-      if (pos == null || pos.distSqr(target) < 24 * 24 || pos.distSqr(target) > 37 * 37) continue;
-      Vec3 center = Vec3.atBottomCenterOf(pos);
-      if (level.players().stream().anyMatch(p -> p.distanceToSqr(center) < 22 * 22)) continue;
+      if (pos == null || pos.distSqr(target) < 12 * 12 || pos.distSqr(target) > 39 * 39
+          || !level.isPositionEntityTicking(pos)) continue;
+      Vec3 center = WaitingLine.feet(level, pos, mob);
+      if (level.players().stream().anyMatch(p -> p.distanceToSqr(center) < 12 * 12)) continue;
       if (!level.getEntities(mob, mob.getDimensions(mob.getPose()).makeBoundingBox(center),
           Entity::isAlive).isEmpty()) continue;
       // Favor a screened approach or one outside the cook's forward view.
-      if (leader == null && i < 13 && cook.getLookAngle().dot(center.subtract(cook.position())) > 0
+      if ((i < 13 || cook.distanceToSqr(center) < 22 * 22)
+          && cook.getLookAngle().dot(center.subtract(cook.position())) > 0
           && clear(level, cook, center.add(0, mob.getEyeHeight(), 0))) continue;
       mob.moveTo(center.x, center.y, center.z, (float) Math.toDegrees(
           Math.atan2(center.x - target.getX() - .5, target.getZ() + .5 - center.z)), 0);
@@ -146,6 +162,6 @@ final class VisitorTravel {
   private static boolean travel(Mob m, BlockPos to) {
     var nav = m.getNavigation();
     var path = nav.createPath(to, 1, RANGE);
-    return path != null && path.canReach() && nav.moveTo(path, 1.08);
+    return path != null && path.canReach() && nav.moveTo(path, pace(m));
   }
 }

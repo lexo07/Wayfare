@@ -1,6 +1,6 @@
 neighborly
 I took the long path. A little one in a red scarf waved until I was out of sight.|Someone's mended the footbridge by the ford. Even put a lantern out for late travelers.|I made a friend by the ford. We were both waiting for the same duck to move.|Have you had a chance to eat? I worry when you're busy.|I like knowing there's someone on this road who'll call me by name.|I tried to draw you a map of my favorite places. I put a little star where we met.
-I was hoping you'd have time for a chat. Could I have %s?|Oh, good, you're here. Keep me company over some %s?
+I was hoping you'd have time for a chat. Could I have %s?|Oh, good, you're here. Keep me company over the %s?
 %s said you'd make room for me. Could I try %s?
 %s said we had to come here together. May I have %s?
 
@@ -12,13 +12,13 @@ I was nervous, so %s walked with me. They said to try %s.
 
 curious
 I followed some strange tracks until they stopped at a cliff. I wonder what flew off from there.|A trader told me there's a spring that grants wishes. I wonder what the water tastes like.|I've been learning to tell time by the sun. I'm still early for every meal.|I've been trying to remember who taught me my first recipe. I wish I'd written it down.|Do you ever wonder if we passed each other before we met? I think we did.|I met a traveler who swore he'd eaten at every inn in the valley. By the time we parted he was asking how to find you.
-I've got a story for you. How about some %s while we talk?|I've been waiting to tell you about my walk. Can I have %s first?
+I've got a story for you. How about the %s while we talk?|I've been waiting to tell you about my walk. Can I have %s first?
 %s described your cooking all the way up the hill. Is %s really that good?
 %s couldn't explain how you make %s, so we came to find out!
 
 rude
 Got mud on me. Took the same path again anyway, didn't I?|Someone moved a sign at the fork. I put it back before anyone else got lost.|Fine. Better now I'm here. Don't make a thing of it.|You work too hard. Someone had to say it.|I missed you, all right? I was halfway here before I even thought about food.|I went back to help a stranger up the hill. I think you're rubbing off on me.
-There you are. I missed you. I'll have %s.|All right, I came for the company. I'd still like %s, though.
+There you are. I missed you. I'll have the %s.|All right, I came for the company. I'd still like %s, though.
 %s swore this place was worth the walk. Let's see about that %s.
 Blame %s for the crowd. They wouldn't stop going on about your %s.
 

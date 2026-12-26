@@ -112,6 +112,7 @@ final class Regulars {
     n.putInt("hearts", previous.getInt("hearts"));
     n.putBoolean("cherished", previous.getBoolean("cherished"));
     n.putInt("memory", previous.getInt("memory"));
+    if (previous.contains("lastTalk")) n.put("lastTalk", previous.getCompound("lastTalk").copy());
     if (n.getInt("memory") > 0 && previous.getInt("storyVersion") < 2)
       n.putBoolean("priorStory", true);
     if (n.getInt("memory") > 0 && !previous.contains("storyVersion"))
@@ -205,6 +206,7 @@ final class Regulars {
       if (n.getBoolean("invited")) record.putBoolean("invited", true);
     }
     AfterMeal.remember(n, record);
+    TableTalk.remember(n, record);
     record.putInt("storyVersion", 2);
     if (n.contains("momentChoice")) record.putInt("memory", n.getInt("momentChoice"));
     else record.remove("memory");

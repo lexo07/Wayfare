@@ -1,0 +1,53 @@
+neighborly
+Hey, are you still taking orders? I'd love to try the %s.|Hi! Something smells good. Can I get the %s?
+Hey, it's you! Can I try the %s this time?|I was hoping you'd be here. Are you making the %s today?
+Oh hey, there you are! Can I get the %s?|I've been thinking about your cooking all day. How about %s?
+Hey, how've you been? I could go for the %s.|There you are! Got time for a chat and the %s?
+I'm glad I caught you. How's your day going? I'll have the %s.|Hey! Mind if I hang out for a bit? I'd love to try the %s.
+I missed you! Can we catch up over the %s?|I came to see you, but now I'm hungry too. Still serving the %s?
+Hey, you. I had a rough day. Can we just sit and have the %s?|I came to see you. Wanna split the %s?
+
+shy
+Hi. Am I in the right place to order %s?|Hey, sorry, can I get the %s?
+Oh, hi again. Could I have the %s?|I wasn't sure you'd remember me. Can I get the %s?
+Hey! I actually knew what I wanted before I got here. %s, please.|I'm trying to be brave and order something new. The %s, please.
+I'm glad it's you. Could I get the %s?|Hi! I was hoping we could talk a bit. I'll have the %s.
+I kinda missed this. Just you and me and the %s.|I could use some company. Can I stay for %s?
+I almost went straight home. I'm glad I came to see you. Can I try the %s?|I know I was just here. I missed you. Can I get the %s?
+Remember when I could barely say hi? Now I can talk to you for hours. %s, please.|Can I stay a bit after I finish my %s? I like it here with you.
+
+grand
+I hear the %s is quite good. I'm a little hard to impress, you know.|I'll have the %s, please. Oh, that smells even better up close.
+Remember me? I was hoping you would. The %s, please.|I came back for a second opinion on your cooking. My own. I'll try the %s.
+I'm treating myself today. I hear you're pretty good at making %s.|Oh, there goes my plan to eat light. I'll have the %s, please.
+How lucky for you. I'm here for the %s and a little gossip.|It's my favorite cook! You can blush, I won't tell. The %s, please.
+I told everyone I know the cook here. Make me look good? I'll take the %s.|Save the %s for me, dear. I've been looking forward to seeing you.
+It's so nice to see you. May I stay for the %s and a good long chat?|I get to see my dearest friend and have the %s? Oh, I do like today.
+I had a lovely speech ready. Oh, forget it. I missed you. Can we share the %s?|Come sit with me for the %s? I'll even let you steal the first bite.
+
+rude
+Is there a long wait for the %s? I can already hear my stomach.|I want the %s. Oh, fine. Please.
+Yeah, I'm back. Don't look so pleased. Got time for the %s?|I told myself I wouldn't walk this far for food again. Anyway, %s, please.
+Hey, it's me. I tried making the %s myself. I'm here, so you can guess how that went.|I could eat the %s right now. Sorry, that was supposed to start with hi.
+You busy? I could use the %s and someone to complain to.|I had a lousy day. It's getting better now you're here. Got any %s?
+I was gonna complain about the walk, but it's good to see you. %s?|You better be eating too. I'm serious. Can I get the %s?
+I missed your cooking. And you, I guess. Can I get the %s?|Hey. Rough day. I could use your company. I'll have the %s.
+I came to see you. The %s is my cover story.|I missed you, okay? Quit smiling and come share the %s with me.
+
+curious
+Hey, how do you make the %s? Can I try some?|Is it okay if I watch you make the %s?
+I've been meaning to try something new. Are you making the %s?|Hey, you're back! What's in the %s?
+Do you make everything yourself? I'll try the %s today.|What's your favorite thing to cook? I wanna try your %s.
+Mind if I ask you something while you make the %s?|I've got a question for you. But first, can I order the %s?
+Got time for a story while you make the %s?|Hey! I wanna hear what you've been up to. %s for me, please.
+Think you could teach me to make %s sometime? I'd love to try yours first.|I bet you knew I'd stop by. Did you guess I'd order the %s?
+What if I did the cooking for you one day? For now, I'll take the %s.|I was wondering when I'd see you again. Can we share the %s?
+
+dry
+I followed my nose. Please tell me you make %s.|I was going to skip lunch. That lasted about a minute. %s, please.
+Well, I found my way back. Can I get the %s?|Hey again. I remembered to bring something to trade for %s.
+I had a snack on the way over. Didn't help. I'll take the %s.|It's me. Hungry again. I'll go with the %s today.
+I came by to say hi. The %s would be a nice bonus.|I could've cooked for myself. We both know that's a bad idea. %s, please.
+You know that look I get when I'm hungry? Yeah. %s, please.|That shortcut didn't save me any time. Am I too late for the %s?
+I keep saying I'll learn to cook. But I like having an excuse to see you. %s?|I missed your face. Your %s too, obviously.
+I don't really need an excuse to see you anymore, do I? I'll take the %s anyway.|You're still my favorite person to do nothing with. How about the %s?

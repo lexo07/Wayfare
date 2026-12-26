@@ -30,14 +30,27 @@ final class Voice {
     return draw(n, event + ".tone", 5, step) < 2;
   }
 
+  static String tone(CompoundTag n, String event, int step) {
+    String mood = n.getString("mood");
+    if (!Visits.MOODS.contains(mood)) mood = "neighborly";
+    return "wayfare." + mood + "." + event + "." + draw(n, event + ".mood", 3, step);
+  }
+
   static Component action(CompoundTag n, String event, int step) {
-    if (step == 0 && personal(n, event, step)) {
-      var special = Rapport.voice(n, event);
-      if (special != null && draw(n, event + ".type", 2, step) == 0) return special;
-      int variant = draw(n, event + ".mood", 3, 0);
-      return Component.translatable("wayfare." + n.getString("mood") + "." + event + "." + variant);
+    // Keep direct replies in character. Between reminders leave room for species-specific asides.
+    if (step == 0) {
+      if (draw(n, event + ".type", 5, 0) == 0) {
+        var aside = Rapport.voice(n, event);
+        if (aside != null) return aside;
+      }
+      return Component.translatable(tone(n, event, 0));
     }
-    return Component.translatable(key(n, event, step));
+    if (step % 8 == 3) {
+      var aside = Rapport.voice(n, event);
+      if (aside != null) return aside;
+    }
+    if (step % 4 == 1) return Component.translatable(tone(n, event, step / 4 + 1));
+    return Component.translatable(key(n, event, step - (step + 3) / 4));
   }
 
   static String flavor(CompoundTag n, String phase) {
@@ -46,22 +59,18 @@ final class Voice {
   }
 
   static Component ask(CompoundTag n, String event, Component dish) {
-    if (!personal(n, event + ".wording", 0)) return pick(n, event, dish);
-    return Component.translatable(
-        "wayfare." + n.getString("mood") + "." + event + "." + draw(n, event + ".wording", 3, 0),
-        dish);
+    return Component.translatable(tone(n, event, 0), dish);
   }
 
   static Component request(CompoundTag n, Component dish) {
-    int rank = Regulars.rank(n);
-    String phase = rank == 0 ? "new" : rank < 3 ? "known" : "close";
-    return Component.empty()
-        .append(Component.translatable(flavor(n, phase)))
-        .append(" ")
-        .append(ask(n, "ask", dish));
+    String mood = n.getString("mood");
+    if (!Visits.MOODS.contains(mood)) return pick(n, "ask", dish);
+    String key = "wayfare.request." + mood + "." + Regulars.rank(n) + ".";
+    return Component.translatable(key + draw(n, key, 2, 0), dish);
   }
 
   static String chat(CompoundTag n) {
+    if (n.getBoolean("tableTalk")) return TableTalk.episode(n);
     int index = draw(n, "episode", 29, 0) * 7 % 29;
     return index < 5
         ? "wayfare.chat." + n.getString("kind") + "." + index + "."

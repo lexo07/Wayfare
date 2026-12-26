@@ -45,7 +45,7 @@ final class Rapport {
 
   static Component arrival(Mob m) {
     var n = Visits.data(m);
-    if (!Voice.personal(n, "greet", 0)) return Voice.pick(n, "greet");
+    if (!Voice.personal(n, "greet", 0)) return Talk.voice(m, "greet");
     return Component.translatable("wayfare.arrive." + Regulars.rank(n), n.getString("name"));
   }
 
@@ -71,7 +71,8 @@ final class Rapport {
     if (credit <= 0)
       return Component.empty().append(patience(n, credit, 1)).append("\n").append(dish);
     if (n.getBoolean("accepted") || n.getBoolean("changed") || n.getBoolean("greeted")) {
-      if (!Voice.personal(n, "remind", 0)) return Voice.ask(n, "remind", dish);
+      if (n.getBoolean("apology") || n.getBoolean("heard") || !Voice.personal(n, "remind", 0))
+        return Voice.ask(n, "remind", dish);
       if (!n.getBoolean("accepted") && !n.getBoolean("changed"))
         return Component.translatable("wayfare.again." + n.getString("mood"), dish);
       return species(n, "remind", dish);
@@ -79,7 +80,7 @@ final class Rapport {
     if (n.contains("sentBy")) {
       String from = n.getString("sentBy");
       String group = n.contains("company") ? "together" : "solo";
-      if (Voice.personal(n, "recommend", 0))
+      if (!Voice.personal(n, "recommend", 0))
         return Component.translatable(
             "wayfare.sentby." + group + "." + n.getString("mood"), from, dish);
       return Component.empty()
@@ -98,7 +99,7 @@ final class Rapport {
     }
     if (!Visits.guest(m))
       return Voice.personal(n, "ask", 0) ? species(n, "home", dish) : Voice.pick(n, "ask", dish);
-    if (!Voice.personal(n, "order", 0)) return Voice.request(n, dish);
+    if (Voice.draw(n, "order", 4, 0) != 0) return Voice.request(n, dish);
     if (rank >= 5 && n.getBoolean("usual") && n.getInt("meals") % 2 == 0)
       return species(n, "usual", dish);
     if (rank >= 5 && n.getInt("meals") % 3 == 0)

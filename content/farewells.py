@@ -13,6 +13,15 @@ def endings(lang,groups):
         "Thanks for lunch. If I lean this way, could you get the other ear too?|That was delicious. Just a minute longer on your lap, then I'll go.|Thanks. Next time I'll close my eyes first, and you do the nose part.|Thank you. I'd better get up before I fall asleep on you again.|Thank you. Hear that purr? It means I'd like you to stay.")
     social=groups('partings.txt')
     assert set(social)==set(groups('road.txt'))
+    sendoffs=groups('farewell.txt')
+    assert set(sendoffs)==set(social)|set(kinds)
+    for role,lines in sendoffs.items():
+        names=('first0 first1 friend0 friend1 favorite hurt peace slow late'
+               if role in social else 'visit0 visit1').split()
+        for phase,row in zip(names,lines,strict=True):
+            choice,reply=row.split('|')
+            assert len(choice)<=42 and '%' not in row and row.strip()==row,(role,phase,row)
+            add(f'wayfare.farewell.{role}.{phase}.',['choice','answer'],row)
     for mood,(line,reminder,generic) in social.items():
         add('wayfare.parting.'+mood+'.','quiet peace invite host guest swap chat usual again'.split(),line)
         lang['wayfare.again.'+mood]=reminder

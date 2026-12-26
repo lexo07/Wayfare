@@ -34,7 +34,6 @@ final class Patience {
     long until = p.level().getGameTime() + window + base * steps / 24;
     n.putLong("cookWindow", window);
     n.putLong("until", until);
-    p.getPersistentData().putLong(Visits.BUSY, until);
   }
 
   // Quarter hearts. Keep the agreed timing even if settings or ranks change later.

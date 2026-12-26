@@ -1,6 +1,6 @@
 neighborly
 Thanks. I'd best be heading back.|I'm glad we sorted that out. Thanks for the meal.|Thank you. I'll see who wants to come along next time.|Thanks for making us feel so welcome. I knew you would.|%s was right about your cooking. Thanks for having me!|Thanks for suggesting that. I'd order it again.|Thanks for the meal and the company. I enjoyed our talk.|Just how I remember it. Thanks!|Thanks for making time for me today.
-I'd love some %s, please.
+I'd love to try the %s, please.
 I loved it. How do you get so much flavor into one dish?|Delicious. I'd like to learn to make that at home.|Very good. Just the right amount for me.
 
 shy
@@ -14,14 +14,14 @@ Could I try %s?
 It was lovely. What was that flavor right at the end?|I liked it. Have you ever tried making a spicy version?|Delicious! I wanted to see what was in it, but I finished it too fast.
 
 grand
-Thank you. Good day.|I'm glad we cleared the air. Thank you for the meal.|Wonderful. I'll invite a friend to join us next time.|An excellent meal. Thank you for welcoming my guests.|%s was quite right to send me here. A fine meal indeed!|Excellent choice. I'll trust your judgment next time too.|A fine meal and an even better conversation. Thank you.|As good as the first time. My compliments!|Thank you. A pleasure, as always.
+Thank you for the meal. I think I'll leave the conversation there.|I'm glad we sorted that out. I'd have hated to miss this.|I know just who to ask. I may have bragged about you a little already.|Thank you for taking such good care of us. I knew they'd love you.|%s told me to try your cooking. Now I'll have to admit they were right.|You picked better than I did. Can we keep that between us?|I meant to be on my best behavior. Then you got me talking! Thank you.|You remembered how I like it. Oh, I do love being spoiled.|Thank you. I'll be thinking about that last bite all the way home.
 I'll have the %s, please.
-Excellent. I'd serve it at a wedding.|I'd gladly make the whole trip again for another bite.|I meant to eat slowly and savor it. You made that very difficult.
+I was taught to leave a little on the plate. As you can see, I failed.|If anyone asks, I ate that very slowly and politely. It was lovely.|Good enough that I'd serve it to my grandmother. She's much fussier than I am.
 
 rude
-Thanks. I'm going.|All right. We're even. Thanks for the food.|Thanks. I'll see if anyone else wants to make the trip.|Well, you made me look good in front of my friends. Thanks.|I owe %s an apology. I said it couldn't be that good. Thanks.|Fine, you picked better than I did. Thanks.|Thanks. I didn't mean to talk your ear off.|Still good. Don't change a thing.|Thanks. I know you're busy.
-I'll take the %s.
-You saw how fast I ate it. What do you think?|Good. I'd have said something if it wasn't.|I'd have liked a bit more, if I'm honest. Tasted great, though.
+Thanks. That was good. I'm still a little hurt, though.|Hey. Thanks for sticking around after that. The food helped, too.|I'll ask someone. Just be nice to them, okay? They're shy.|Everyone likes you. I knew they would. Thanks for feeding us.|I owe %s an apology. I said it couldn't be that good.|Fine, you picked better than I did. I'll let you pick again.|Thanks for hearing me out. I don't usually tell people that stuff.|You remembered. I was kinda hoping you would.|I know you're busy. Thanks for making time for me.
+I'll take the %s. Please.
+I almost licked up the last bit. That's how good it was.|Good. Really good. Can you quit looking so pleased with yourself now?|I counted the last three bites. I didn't want it to be over.
 
 dry
 Thanks. I'll leave it there.|I'm glad we sorted that out. Thank you.|Thanks. I know just who to ask. Getting them here on time might take some work.|Thank you for having us. We can be quite a handful.|%s gave very good directions. Even better advice about the food. Thanks.|Good choice. I might let you pick next time, too.|Thanks. I meant to stop for a bite. I seem to have stayed for a chat.|I'd say it was a surprise, but I order it every time. Thanks.|That was worth the walk. Even the uphill part.

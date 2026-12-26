@@ -41,9 +41,10 @@ final class Conversation {
     var n = Visits.data(m);
     int answer = n.getInt("reply");
     var body = Component.empty();
-    if (n.getBoolean("apology")) body.append(Talk.voice(m, "forgive"));
-    else if (n.getBoolean("counterReply"))
+    if (n.getBoolean("counterReply"))
       body.append(Talk.voice(m, n.getBoolean("changed") ? "agree" : "firm"));
+    else if (n.getBoolean("apology")) body.append(Talk.voice(m, "forgive"));
+    else if (n.getBoolean("heard")) body.append(TableTalk.part(n, "ending"));
     else body.append(Component.translatable(tale(m) + "reply" + answer));
     // Let the visitor finish the story. Order changes have a separate, factual line.
     boolean revised = n.getBoolean("revisedAfterChat");
@@ -155,6 +156,7 @@ final class Conversation {
   static void apologize(ServerPlayer p, Mob m) {
     var n = Visits.data(m);
     if (n.getInt("feeling") < 0) {
+      n.remove("counterReply");
       n.putBoolean("apology", true);
       n.putInt("feeling", 1);
       n.putInt("portions", 1);
