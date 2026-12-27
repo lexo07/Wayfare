@@ -96,7 +96,8 @@ final class StationPad implements StationBehavior, NodePainter {
     float aspect = (float) win.getWidth() / Math.max(1, win.getHeight());
     float sy = span * Math.max(1, rig.keepWidth() / aspect), sx = sy * aspect;
     float unit = Math.min(sy * .42f / 216, sx * .175f / 144);
-    float tx = sx - 144 * unit - sy * .136f, ty = sy - height * unit - sy * .135f;
+    float reserve = itemListVisible.getAsBoolean() ? Math.clamp(72f / screen.height, .135f, .36f) : .135f;
+    float tx = sx - 144 * unit - sy * .136f, ty = sy - height * unit - sy * reserve;
     travelX = Math.round(screen.width * tx / sx);
     travelY = Math.round(screen.height * ty / sy);
     float mouseX = (float) (mc().mouseHandler.xpos() * screen.width / win.getScreenWidth());

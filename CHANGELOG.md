@@ -6,6 +6,10 @@
 
 - With Punchy installed, the Order Ticket now sways as you sidestep and settles back into your hand when you land.
 
+### Bug Fixes
+
+- Fixed JEI items covering the Order Ticket at the crafting table and other workstations.
+
 ## [1.7.3](https://github.com/lexo07/Wayfare/releases/tag/v1.7.3)
 
 ### Serving Table

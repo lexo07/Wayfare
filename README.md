@@ -113,6 +113,7 @@ Install Wayfare, [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg
 - **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - keeps your ticket beside the cutting board, cooking pot and skillet.
 - **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - shows your order beside the Farm & Charm mincer and Candlelight cooking pan.
 - **[Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)** - lets you drag the ticket and flip between orders at Hands-On workstations.
+- **[Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei)** - leaves room for the ticket in the item list, even when you move it.
 - **[Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)** - changes which meals guests prefer throughout the year.
 
 ## Settings

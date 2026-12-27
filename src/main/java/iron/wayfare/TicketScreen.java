@@ -69,7 +69,8 @@ public final class TicketScreen {
   static double ux = 1, uy = .38, pullStart, grabX, grabY;
   static PadProjection surface;
   static final List<Component> tips = new ArrayList<>();
-  static int travelX, travelY;
+  static int travelX, travelY, topMargin;
+  static java.util.function.BooleanSupplier itemListVisible = () -> false;
   static int x, y, w, h, offset, pressed = -1, dx, dy;
   static PadModel pad;
   static Sheet former;
@@ -257,7 +258,11 @@ public final class TicketScreen {
     w = Math.round(WIDTH * scale);
     h = Math.round((small() ? 58 : 216) * scale);
     x = 8 + (int) Math.round(ux * Math.max(0, screen.width - w - 20));
-    y = 8 + (int) Math.round(uy * Math.max(0, screen.height - h - 20));
+    // JEI can clear item slots under the page, but its page controls and
+    // search box are fixed at the top and bottom of the screen.
+    topMargin = itemListVisible.getAsBoolean() ? Math.min(30, Math.max(0, (screen.height - h) / 2)) : 8;
+    travelY = Math.max(0, screen.height - h - 2 * topMargin - 4);
+    y = topMargin + (int) Math.round(uy * travelY);
     pad = new PadModel(x, y, scale, true, small());
   }
 
@@ -749,7 +754,7 @@ public final class TicketScreen {
       uy = Math.clamp((e.getMouseY() - grabY) / Math.max(1, travelY), 0, 1);
     } else if (dragging) {
       ux = Math.clamp((e.getMouseX() - dx - 8) / Math.max(1, last.width - w - 20), 0, 1);
-      uy = Math.clamp((e.getMouseY() - dy - 8) / Math.max(1, last.height - h - 20), 0, 1);
+      uy = Math.clamp((e.getMouseY() - dy - topMargin) / Math.max(1, travelY), 0, 1);
       layout(last);
     }
   }
