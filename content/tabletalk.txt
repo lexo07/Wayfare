@@ -114,7 +114,7 @@ Breakfast's important.|You're right. I'd tell anyone else the same thing.
 What are you saving up for?|A trip. I've lived in the same village my whole life. I'd like to see the ocean.
 You should take a friend.|My sister wants to come. She can't swim, though.|She'd probably love the beach.|Oh, she'd spend all day picking up shells. I'll ask her.|Is your sister coming?|Yep. She's already packed a bag just for shells.
 Go by yourself. Take your time.|I like that idea. I could stay as long as I want.|What's your first stop?|There's a river heading east. I'll find out where it goes.|Where'd the river take you?|To a lake. Nice view, wrong water. Trying west next.
-Hope you get to go.|Thanks. I like saying it out loud. Makes it feel closer.
+Hope you get to go.|Thanks. You're the first person I've told!
 Know any good trades lately?|Someone offered me a dozen pumpkins for a pair of boots. I'm still thinking about it.
 That's a lot of pie.|It is. I don't know the first thing about baking, though.|Ask a farmer for a recipe.|Good idea. I know just who to ask.|Did you try making pie?|Yeah! The first one burned, but I've got eleven more tries.
 Ask for a little less pumpkin.|What, like six pumpkins and a few eggs?|That sounds fair.|I'll see if they've got chickens when I get back.|Did you get the eggs?|Yep. Six eggs, six pumpkins, and no more boots.
@@ -176,7 +176,7 @@ Maybe a bird left them there.|There is this one sparrow that rides along sometim
 Are you good with heights?|Pretty good going up. Getting down's a different story.
 Ever had to ask for help?|Last week a goat had to show me the way down. I'd like to thank her.|What does she like?|Apples, I think. I'll take her one.|Did the goat like the apple?|She ate it in one bite. Then she showed me a much easier path.
 Why do you go up there?|You can see forever. I wanna watch the stars from up there sometime.|Go when the moon's full.|Good thinking. I'll be able to see where I'm going on the way down.|How were the stars?|Beautiful. I saw one streak right across the sky.
-I like it down here.|I do too. I just like knowing how it all fits together from up there.
+I like it down here.|So do I. Especially when I look down from the top.
 
 rabbit
 How do you move that fast?|I've got a shortcut for pretty much everywhere. There's one I'm still working on.
@@ -311,8 +311,8 @@ What made you laugh just now?|I remembered something funny I said in a dream. I 
 Can you remember the joke?|A sheep asked me for a haircut. I said, "Sure, but it'll be a little baa-d."|Okay, that got me.|Really? I've been waiting to tell someone. Maybe I'll tell my friend too.|Did your friend like the sheep joke?|They groaned. Then I heard them telling somebody else the same joke.
 Do you get to go back to that dream?|Sometimes. There's a little market where all the stalls sell cake.|Save me a slice?|I'll see if I can find you in there. What if we've been having the same dream?|Did you find me in the dream?|I think so. Someone saved me a slice and it had my name on it.
 Hang on to it for later.|I'll try. Dreams go fuzzy so fast.
-Did you want to tell me something?|Yeah. I like the way you say hi to me. I practiced saying it back and then I forgot the whole thing.
-Wanna try again? Hi!|Hi! Oh, that came out a lot louder than I meant it to.|I like it. Now I can hear you.|I'll try that again next time. You don't mind, do you?|Can I get another big hello?|HI! Sorry. I was looking forward to that all the way here.
+Did you want to tell me something?|Yeah. You always sound so happy to see me. I wanted to say hi first for once, but I got nervous.
+Wanna try again? Hi!|Hi! Oh, that came out a lot louder than I meant it to.|That's more like it!|I'll try that again next time. You don't mind, do you?|Can I get another big hello?|HI! Sorry. I was looking forward to that all the way here.
 I get nervous too.|You do? You always seem so sure of yourself.|I just smile and hope for the best.|That's a relief. I'm pretty good at smiling. I'll try it with someone else today.|Did the smile work?|Yeah! A stranger smiled right back. It made the walk home really nice.
 A little wave works for me.|Like this? Good. I can manage that.
 What's your favorite sound?|Someone calling my name when they're happy to see me. That's a sound, right?

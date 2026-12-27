@@ -26,7 +26,7 @@ polar_bear
 A quick swim sounds good after this.|Am I taking up too much room?|I hope there's fish.
 
 zombie
-I could eat before I get going.|Hey, I'm just here to eat.|I think my stomach's growling louder than I am.
+Any chance I can get something to eat?|Hey, I'm just here to eat.|I think my stomach's growling louder than I am.
 
 skeleton
 That rattling's just me.|I'm looking for a late supper.|Don't worry, I'm just hungry.

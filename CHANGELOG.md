@@ -1,27 +1,30 @@
 # Changelog
 
-## Unreleased
+## [1.8.1](https://github.com/lexo07/Wayfare/releases/tag/v1.8.1)
 
 ### Features
 
-- Expanded guest conversations to 500 stories. Guests remember your replies, follow up on past visits and sometimes ask how you’ve been.
-- Added shared stories for pairs of visitors. Ask each guest what happened to hear their side.
-- Added messages from close friends. Turn past your orders on the Order Ticket to read the last eight.
-- Added friendship hearts and conversations for villagers, children and guards. You can talk and trade with villagers without RPG Villagers.
-- Added 58 errands, including deliveries, supply runs and hunts. Villagers and guards can tell you how things turned out when you visit again.
-- Each errand gets a separate note. There are three paper designs. Drag the note sideways, click it or press Space to turn it over and check your progress, payment and where to return.
-- Press N to read a held note or find an errand. Use `/wayfare errands read <number>` to open a particular request if the paper goes missing.
+- Expanded guest conversations from 96 to 500 stories. What you hear depends on the visitor, your friendship and what’s happening around you.
+- Guests can ask about your day and check in next time. When two friends visit together, you can hear both sides of the same story.
+- Close friends can leave you messages. Flip past your orders on the Order Ticket to read the last eight.
+- Added conversations and friendship hearts for villagers, children and guards. Talk on different days, follow up on a story or help with an errand to earn hearts.
+- You can talk to villagers and trade with them without RPG Villagers. Wayfare still requires RPG Dialogue 1.1.4 or later in the 1.x series.
+- Added 58 errands, including six for village guards. Gather supplies, deliver messages or hunt mobs. Visit again later to hear how it went.
+- Carry up to three errands at once, with no time limit. Each one gets its own handwritten note. A gold **!** marks a new request and a green **?** shows where to turn it in.
+- Drag a note sideways, click it or press **Space** to turn it over. The back shows your progress, payment and where to return.
+- Press **N** to read a held note or find your errands. If you lose a note, use `/wayfare errands read <number>` to read it again.
 - Wayfare can pick up supported unfinished errands after you remove RPG Errands.
-- With Guard Villagers installed, sneak and right-click a guard with an empty main hand to chat or ask for help. Willing guards can escort you without Hero of the Village.
-- Added settings for village errands, markers, guard conversations, escort requests and patrols.
-- With Punchy installed, the Order Ticket sways as you sidestep and settles back into your hand when you land.
+- With Guard Villagers installed, sneak and right-click a guard with an empty main hand. Ask them to escort you, guard a spot or return to their post. Willing guards can follow you without Hero of the Village. Some may refuse.
+- Added a Village settings tab for errands, markers, guard conversations, patrols and escorts.
+- The Order Ticket now looks like handmade paper. Notes and tickets rustle when you pick them up, bend them or turn a page.
+- With Punchy installed, the ticket sways as you sidestep and settles back into your hand when you land.
 
 ### Bug Fixes
 
-- Fixed friendship hearts sometimes missing when you opened a conversation with a visitor.
-- Fixed villagers repeating a follow-up you’d already heard. Guests also remember your answer if you skip a visit before asking about it.
-- Rewrote several conversations and errand notes where it was unclear what a visitor meant or who they were talking about.
-- Fixed JEI items covering the Order Ticket at the crafting table and other workstations.
+- Fixed friendship hearts sometimes missing when you opened a conversation.
+- Fixed villagers repeating a follow-up you’d already heard and guests forgetting your answer if you skipped a visit.
+- Rewrote unclear greetings, conversations and requests. Errand notes now match what the villager asked for.
+- Fixed JEI items and controls covering the Order Ticket at crafting tables and other workstations.
 
 ## [1.7.3](https://github.com/lexo07/Wayfare/releases/tag/v1.7.3)
 

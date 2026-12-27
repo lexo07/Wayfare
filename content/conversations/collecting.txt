@@ -13,7 +13,7 @@ Why blue?|It'd look good next to the little bit of orange. I'm awfully fond of t
 pocket_clink collecting 0 any
 What's the strangest thing you keep?|A broken key. I've been trying to work out what it used to open.
 What does it look like?|Tiny. Little heart cut into the end. Worn smooth where somebody used to hold it.|A jewelry box, maybe?|That's my favorite guess so far. I'd keep my best finds in a box like that.|Find a lock for the key?|I saw a little music box with the same heart. Now I want to know what tune it played.
-Maybe someone lost the other half.|Or it's still in the lock. I hadn't thought of that.|A locksmith might remember.|There's one at the market. I'll catch him before he gets busy.|Did the locksmith recognize it?|He made it for a little diary. He said he could tell me whose. I decided I liked wondering.
+Maybe someone lost the other half.|Or it's still in the lock. I hadn't thought of that.|A locksmith might remember.|There's one at the market. I'll catch him before he gets busy.|Did the locksmith recognize it?|He made it for a diary. He nearly told me whose, too. I figured I'd better let them keep some secrets.
 I'm glad somebody kept it.|Me too. I nearly left it where it was.
 
 smooth_pebble collecting 0 any

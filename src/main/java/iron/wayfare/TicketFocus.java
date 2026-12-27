@@ -19,7 +19,7 @@ final class TicketFocus extends Screen {
   private final Matrix4f clip = new Matrix4f();
   private final Vector4f vertex = new Vector4f();
   private final Vector2f a = new Vector2f(), b = new Vector2f(), c = new Vector2f(), d = new Vector2f();
-  private boolean projected, drawn;
+  private boolean projected, drawn, opened;
 
   TicketFocus(InteractionHand hand) {
     super(Component.translatable("item.wayfare.order_pad"));
@@ -42,6 +42,10 @@ final class TicketFocus extends Screen {
   protected void init() {
     projected = drawn = false;
     tips.clear();
+    if (!opened) {
+      opened = true;
+      PaperSounds.lift();
+    }
   }
 
   @Override

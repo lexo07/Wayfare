@@ -25,5 +25,5 @@ home|Oh, that's okay. Can I still sit near you?|I just wanted to see you for a m
 meal|I do. I meant to say how good it was. I'm saying it now.|Yes. You remembered too?|I thought about asking for it again. I probably will one day.
 rest|That was lovely. The quiet part too.
 note.quiet|I wanted to say thank you without breaking the quiet. So I wrote it here.|I didn't have to think of a single thing to say. I liked that.|Can we do that again sometime? Just us, sitting for a bit.
-note.visit|I like how you wait for me to finish what I was saying.|I always think of one more thing to tell you on the way out.|I nearly went without telling you that was delicious. It was.
+note.visit|Sometimes it takes me a while to get the words out. Thanks for waiting.|I always think of one more thing to tell you on the way out.|I nearly went without telling you that was delicious. It was.
 note.favorite|I used to have a whole speech ready in case you'd forgotten me. I don't need it anymore.|I like the sound of my name best when you say it.|I never used to be the one who said hello first. I'm going to try to beat you to it next time.

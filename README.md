@@ -28,7 +28,7 @@ A fox stops by for supper. A few days later, she comes back with a friend who’
 
 **To play**, install Wayfare and [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue) 1.1.4 or newer in the 1.x series on both the client and server. Use Minecraft 1.21.1 and NeoForge 21.1.244 or later in the 21.1 series.
 
-This page covers the [current source](CHANGELOG.md#unreleased). Check the [release notes](https://github.com/lexo07/Wayfare/releases) for what’s in each download.
+See [what changed in Wayfare 1.8.1](https://github.com/lexo07/Wayfare/releases/tag/v1.8.1).
 
 ## Serving Table
 
@@ -167,4 +167,4 @@ Open **Mods → Wayfare → Config** or edit `config/wayfare-common.toml` to cho
 
 </details>
 
-[Changelog](CHANGELOG.md) · [Build guide](DEVELOPMENT.md) · [License](LICENSE)
+[Changelog](CHANGELOG.md) · [Build guide](DEVELOPMENT.md) · [Sound credits](src/main/resources/META-INF/wayfare-credits.md) · [License](LICENSE)

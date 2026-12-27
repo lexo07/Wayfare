@@ -66,9 +66,9 @@ I'm glad you made it.|I am too. I was getting hungry.
 
 keep_drawing shy 2 any
 What have you been working on?|A picture of the last place I had a really good day. I've been leaving the middle blank.
-What's meant to go there?|A friend of mine. I want to get their face right and that part takes me ages.|What do you want to get right?|The way they look just before they laugh. It's my favorite part of their face.|Did you finish the picture?|Almost. I got the eyes right, finally. You can tell they're about to laugh, even without the smile.
-What made the day so good?|We kept trying to see who could make the other laugh first. I don't remember who won.|Then you're both in the middle?|Oh. I could draw us from behind. You'd see both of us leaning over.|How'd the drawing come out?|I drew us just the way I told you. It looks like the sort of day I'd like to have again.
-You can take your time.|I think I will. I like getting to spend a little longer on that day.
+What's meant to go there?|A friend of mine. I want to get their face right and that part takes me ages.|What do you want to get right?|They scrunch up their nose right before they laugh. I want to get that bit just right.|Did you finish the picture?|Almost. I got the eyes right, finally. You can tell they're about to laugh, even without the smile.
+What made the day so good?|We kept trying to see who could make the other laugh first. I don't remember who won.|Then you're both in the middle?|Oh. I could draw us from behind. You'd see both of us leaning over.|How'd the drawing come out?|I drew the two of us from behind. I kept laughing while I was working on it.
+You can take your time.|Thanks. Every time I sit down to draw it, I remember something else we did.
 
 slow_friends shy 3 any
 How do you know we're friends?|I stopped thinking I had to bring you good news every time I came by.
@@ -85,6 +85,6 @@ I'll let you take a breath.|Thanks. I'm okay. It helped to say it.
 back_soon shy 6 any
 Anything you want to ask me?|You know when I say I'll see you soon? I used to wait for you to say it back before I left.
 What if I forgot?|I tried to think if I'd said anything silly. You were probably just thinking about supper.|I do want to see you again.|I know now. I like hearing it all the same.|See you soon?|Yes. We haven't even said goodbye and I'm looking forward to it.
-What changed?|I came back once when I was sure I'd been awful company. You still had time for me.|I have time for you today, too.|I know. Can I have some of it? I've been saving up a story about a mouse.|What happened with the mouse?|It made a bed in an old mitten. I went to check on it today. There's a very small family in there now.
+What changed?|I came back once when I was sure I'd been awful company. You still had time for me.|I have time for you today, too.|Good. I've been dying to tell you about the mouse I found.|What happened with the mouse?|It made a bed in an old mitten. I went to check on it today. There's a very small family in there now.
 See you soon.|See? I still wait a little bit.
-note1|See you soon. I like getting to write it where you can keep it.
+note1|See you soon. Just in case I get nervous and forget to say it before I go.

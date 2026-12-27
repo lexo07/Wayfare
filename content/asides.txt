@@ -1,23 +1,23 @@
 neighborly
-It's nice to stand still for a bit.|I hope you saved some for yourself.|I wonder who's cooking back home.|I should tell my friends where this is.|I could stay for a good long chat.|That walk did me good.
+Feels good to take a break.|I hope you saved some for yourself.|I wonder who's cooking back home.|I should tell my friends where this is.|I hope we get a chance to catch up.|I'm glad I went for a walk.
 I needed a minute like this.|You always make time for me.|I had a feeling I'd catch you today.|We should do this more often.|It's good to have company.|I'm glad I came back.
 
 shy
-I think I'll stay here a minute.|Might close my eyes a little.|I hope I said that right.|I'm glad I came over.|It's nice just listening.|I can breathe a little easier now.
-I like this bit.|I can always tell when it's you.|I got to say what I wanted to.|Feels good to be here again.|I could do with a little nap.|Oh, I missed this.
+I think I'll stay here a minute.|I might close my eyes for a minute.|I hope I said that right.|I'm glad I came over.|It's nice just listening.|I can breathe a little easier now.
+I'm glad we get to sit together.|I can always tell when it's you.|I finally got to tell you!|Feels good to be here again.|I could use a nap.|Oh, I missed this.
 
 grand
-An excellent place for a rest.|I shall try to leave room for dessert.|An excellent day to be hungry.|I do love being a guest.|I should visit more often.|I may have overdone the walk.
+An excellent place for a rest.|I shall try to leave room for dessert.|I've been looking forward to this meal.|I do love being a guest.|I should visit more often.|Perhaps I should've taken the short way.
 I have missed this.|My friends will be terribly jealous.|I do like our little visits.|I'm in very good company.|Worth making the trip for, as always.|What a luxury to have time for a chat.
 
 rude
-I picked a good spot, didn't I?|Could be worse. Could be uphill.|I should've had a snack first.|Smells good. I'll give you that.|It's nice to get off the road.|I could get used to this.
-You know, I might stay for a bit.|Fine, I'm glad I came.|I was looking forward to today.|My mood's picking up. Finally.|Best place to be hungry, I reckon.|Don't rush on my account.
+I picked a good spot, didn't I?|At least I can stop walking now.|I should've had a snack first.|Smells good. I'll give you that.|It's nice to get off the road.|I could get used to this.
+You know, I might stay for a bit.|Fine, I'm glad I came.|I was looking forward to today.|My mood's picking up. Finally.|You know, I picked the right place to stop.|Don't rush on my account.
 
 curious
 Do you think bees get hungry on the way home?|How far did I walk, anyway?|There's so much to look at.|I wonder how much I could eat.|I think I hear something.|I've got another question already.
-I want to remember this bit.|I should've brought a friend.|I wonder what you'll make next time.|I ought to write my questions down.|I think I know the way by heart now.|I always notice something new here.
+I wonder how you learned to cook.|I should've brought a friend.|I wonder what you'll make next time.|I should write these questions down.|I think I know the way by heart now.|I always notice something new here.
 
 dry
-I'm working up quite an appetite.|I think I can fit a nap in here.|Ah. The waiting part.|This is going well. I'm still awake.|I'll be quiet. Starting now.|An impressive day for doing very little.
-I thought I might enjoy this.|I've got time. I checked.|I've picked a fine spot to be hungry.|I could make a habit of this. Oh, I have.|My favorite part of the trip.|I'm enjoying myself. Keep it quiet.
+I'm working up quite an appetite.|I think I can fit a nap in here.|Ah. The waiting part.|This is going well. I'm still awake.|I'll be quiet. Starting now.|I've done very little today. It's going well.
+I thought I might enjoy this.|I've got time. I checked.|I may have to come here hungry more often.|I could make a habit of this. Oh, I have.|My favorite part of the trip.|I'm enjoying myself. Keep it quiet.

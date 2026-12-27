@@ -15,7 +15,7 @@ distrust|Folks here are still wary of you. Give them some time.|After what happe
 quiet
 hello|Oh. Hi. Sorry, I was listening for footsteps.|Go on. I can hear you.|You can stand a bit closer if you like.|Need something? I've got time.|It's nice to have somebody to talk to out here.
 escort|Yes. If I go quiet I'm just listening. Keep going.|I'll walk a little behind you. I can see more from there.|Of course. I'll be right here.
-patrol|I can do that. I know a good place to stand.|I'll stay near here. Come find me when you're ready.|Yes. I like having a little stretch of ground to look after.
+patrol|I can do that. I know a good place to stand.|I'll stay near here. Come find me when you're ready.|Sure. I'll keep an eye on this spot.
 leave|All right. I liked the company.|See you. You don't have to wait for me.|Thanks for coming to tell me. Take care.
 duty|I'd rather stay. Someone has to hear them if they call.|Sorry. I told them I'd be here.|I don't think I should. I hope you understand.
 walking|Still here. You don't have to keep looking back.|I hope you don't mind how quiet I get out here.

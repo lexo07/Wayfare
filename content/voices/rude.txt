@@ -24,6 +24,6 @@ request|How about %s for me? I'm wasting away over here.|I could go for %s. Soon
 home|Fine. I'm staying, though.|Hmph. Next time, then.|I'll live. You can still fuss over me a bit.
 meal|Yeah. I've had worse. A lot worse, actually.|I almost asked for more. Didn't want you getting a big head.|I remember. I'd have it again.
 rest|Good food. Good company. Don't tell anyone I said so.
-note.quiet|Turns out you're nice to be quiet with. Who knew?|All that time and I didn't complain once. You owe me a round of applause.|I liked today. That would've sounded sappy out loud.
+note.quiet|Turns out you're nice to be quiet with. Who knew?|All that time and I didn't complain once. You owe me a round of applause.|That was nice. If you ask me in person, I'll deny it.
 note.visit|That was good. I mean really good. If anybody asks, I said it was fine.|When's the last time somebody cooked for you, anyway?|Don't forget to eat something. Yes, you.
 note.favorite|I've started taking the long way home so I can come past here. On purpose.|You get the last bite. That's a big deal coming from me.|You know you're my favorite, right? Good. Let's never have this conversation again.

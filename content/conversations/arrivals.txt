@@ -1,7 +1,7 @@
 evening_smell all 0 dusk
 What's your favorite part of the evening?|When you pass somebody's place and catch a bit of what they're making for supper.
 Do you try to guess what it is?|Every time. Once I walked past the same place four times trying to figure it out.|Did you get it right?|Someone finally came out and told me. A whole pot of onions. I'd have sworn it was pie.|Guessed anybody's supper lately?|Onions again. I got it right this time. The pie was next door.
-I like hearing people come home.|Oh, me too. Especially if somebody's been out a long time.|How can you tell?|You hear a lot of feet all running to the same door.|What did you hear last night?|A little voice yelling "He's back!" I think half the village heard that one.
+For me, it's when everyone comes home.|Oh, me too. You can tell when someone's been away for a while.|How can you tell?|You hear a lot of feet all running to the same door.|What did you hear last night?|A little voice yelling "He's back!" I think half the village heard that one.
 Mine's getting to bed.|You're a little ahead of me there.
 
 one_star all 0 dusk
@@ -20,7 +20,7 @@ opening|=|I said "after you." Then I heard "after you." We were still saying it 
 same_view all 1 group
 What did you talk about on the way?|We were looking at the clouds. Somehow we never see the same thing.
 What did you see?|A very handsome horse. Apparently it was a potato.|Maybe a potato with legs?|That's what we settled on. It looked like it was having a grand time up there.|Any other animals in the sky?|A whole row of sheep. We agreed on those. Almost felt like we were doing it wrong.
-I like having someone to look with.|Yes. When I'm on my own I always see the most wonderful things and nobody ever believes me.|Try me.|Once I saw a whole castle up there. Right down to the little flags on top.|Seen any more castles?|No. I did see a little boat up there. I knew who'd believe me, too.
+It's more fun with a friend.|Right? I saw the most amazing cloud the other day, and nobody believes me.|Try me.|Once I saw a whole castle up there. Right down to the little flags on top.|Seen any more castles?|No. I did see a little boat up there. I knew who'd believe me, too.
 I haven't looked up in a while.|Sometimes I forget to, too.
 
 slow_day all 2 late

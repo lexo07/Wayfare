@@ -42,7 +42,7 @@ I could use a nap myself.|Want some quiet? I'll let you rest.
 autumn_best all 2 autumn
 Got a favorite color?|Today? The color of a leaf just before it falls. Ask me tomorrow and I might have a different answer.
 Save me one.|A red one or a yellow one?|One that's halfway between.|A difficult customer. I'll see what I can find.|What color did you settle on?|Found one with a red edge and a yellow middle. I put it between two pages to keep it flat.
-I change my mind a lot too.|About colors, or about bigger things?|Bigger things, lately.|I like being asked again. Sometimes I'm surprised by my own answer.|What's today's favorite color?|Blue. There was a patch of sky between the branches and I couldn't stop looking at it.
+I change my mind a lot too.|About colors, or about bigger things?|Bigger things, lately.|My brother changed his mind about moving three times. I'm glad he did. He stayed.|What's today's favorite color?|Blue. I saw a jay this morning that was almost the exact same blue as the sky.
 I'll ask another day.|I might have a whole list by then.
 
 quiet_heat all 0 warm
@@ -61,7 +61,7 @@ note1|The mayor has moved back to the bucket. He likes the neighbors here.
 dusty_feet all 1 dry
 How's the dry season going?|It's so dusty out there. You can see every little track from the night before.
 Any interesting ones?|A long wobbly line with two sets of prints beside it.|Any idea what made it?|I think somebody was teaching a little one to pull a cart.|Any luck with those tracks?|Two kids and a stick. One drew the line, the other one tried to walk on it.
-I like looking back at mine.|Do you ever wonder who'll find them?|Maybe someone who's lost.|Then I hope my tracks lead them here. I'd be happy to see this place if I was lost.|Anyone following your tracks?|Just me. I followed them back the other way and found a lovely patch of shade.
+I always check for my own footprints.|Do you ever wonder who'll find them?|Maybe someone who's lost.|Then I hope my tracks lead them here. I'd be happy to see this place if I was lost.|Anyone following your tracks?|Just me. I followed them back the other way and found a lovely patch of shade.
 I need to get this dust off.|If you figure out how, let me know.
 
 last_light all 0 dusk

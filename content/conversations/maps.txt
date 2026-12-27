@@ -36,7 +36,7 @@ I'd need more paper.|I've had to stick a bit on the side once or twice.
 
 safe_night mapping 3 any
 What's on the back of your map?|Places you can stop if it gets dark before you make it home. I used to be caught out a lot.
-What makes a good stop?|A dry spot with a view of the sky. I like knowing when the sun's on its way.|Is there one you like best?|A little ledge with a big overhang. If it's raining, there's a waterfall right in front of you.|Stayed on the ledge lately?|Yes. Someone had left a little pile of dry wood. I put some back before I left.
+What makes a good stop?|Somewhere dry where I can see the sun come up. I like to get going early.|Is there one you like best?|A little ledge with a big overhang. If it's raining, there's a waterfall right in front of you.|Stayed on the ledge lately?|Yes. Someone had left a little pile of dry wood. I put some back before I left.
 Do you share that side of the map?|If somebody asks. People don't much like admitting they got caught out.|I get caught out all the time.|So do I. Even with the map. Sometimes I leave it that way up so people can ask.|Anybody ask about your map?|Three people, all in one evening. One of them knew a spot I'd never heard of.
 I hope you get a good rest tonight.|Thank you. I've got a nice spot in mind.
 
@@ -44,5 +44,5 @@ road_erased mapping 5 any
 Do you ever throw old maps away?|There's one with a road that isn't there anymore. I can't bring myself to rub it out.
 Where did the road go?|To a friend's house. They moved. The house went first, then the grass grew in.|I'd keep it on there.|I think I will. There's a bend where I used to start running. I know just where it was.|Still got your old road?|It's on the back of the new map now. I put a little mark at the bend, too.
 Could you draw where it ought to go now?|It'd have to go off the edge and halfway across the next sheet.|I've got time. Tell me the way.|There's a bit by the river you'll like. You have to cross it on a fallen tree.|How far did the new road go?|Three sheets. It's a much longer walk now. Worth it when I got there.
-I'm glad you showed me.|I like seeing it the way it was.
+I'm glad you showed me.|Thanks for asking about it. It's been a while since I got to talk about that road.
 note1|I put a little mark where I start running on the way here, too.

@@ -3,7 +3,7 @@ I was hoping someone would share a meal with me. You're the first person who's s
 When I wave, some people hurry away. You stayed.
 I was buried in my best clothes. It seems only right to dine in them.
 Three iron golems and a ditch between me and a bite to eat. This had better be good.
-I caught the scent of something cooking. I wanted to know if it tasted the way I remembered.
+That smell reminds me of something my mom used to make. I wonder if it tastes the same.
 I thought about cooking at dawn. Then I remembered what happens at dawn.
 
 skeleton
@@ -15,7 +15,7 @@ I've walked past so many cooking fires. I finally decided to stop and find out w
 I was hoping for a quiet meal. I'll try to keep the rattling down.
 
 creeper
-I came to share a meal. I'll mind my manners.
+I was hoping I could eat with you. I promise I won't sneak up on anybody.
 People run when I clear my throat. I'll try to keep it down.
 I've come to sample the fare. I hear it's well worth the journey.
 I had to go halfway round a village to avoid one cat. I'm starving.
@@ -31,39 +31,39 @@ I trade recipes with every cook I meet. What's your trick?
 I'd like to eat one meal without somebody trying to sell me wheat.
 
 wolf
-The wind brought me the smell of something good. I followed it all the way here.
+I smelled something delicious and followed my nose all the way here.
 I can keep my distance if you'd like. I've got a bit of mud on my paws.
 My pack sent its most discerning nose. You're looking at it.
 I've been told to sit all morning. I'd like to eat now.
 Can you smell when the food is ready, or do you have to watch it?
-I followed my nose. The rest of me had little say in the matter.
+I was going to go hunting. This smells a lot better.
 
 cat
 You looked like you could use a little company. And I could use a bite.
 I've walked past here a few times. Today I finally worked up the nerve to say hello.
 I've dined with wizards, you know. They always let me taste the cream.
-I followed a lovely smell all this way. Please tell me there's some left.
+I followed that smell all the way here. There'd better be some left.
 How do you make food smell so good from so far away?
 I'm here on official business. You looked like you needed a cat.
 
 fox
-I brought some berries for the walk. None survived the walk.
+I packed some berries for the walk. I ate them before I even got here.
 I thought I'd say hello before you caught me sneaking a look.
 I keep a private pantry beneath a spruce. Its location is a family secret.
-I dug up three caches today. All empty. Don't ask whose caches.
+I spent all day digging up my hiding spots. Somebody got to every last one before me.
 Do you wrap anything to go? I like to hide a little for later.
-I've come to pay for something. Quite a change of pace.
+For once, I'm going to pay for my dinner.
 
 cow
 I know a meadow where the clover grows up to my knees. You'd like it there.
-It's hard to get a moment's peace in a herd. I thought I'd come for a quiet bite.
+It's pretty loud with the whole herd around. Mind if I eat here?
 I can tell which meadow a pat of butter came from. Try me.
 I've chewed the same mouthful twice. I need a change.
 How does milk turn into so many different things?
 The grass was greener over here. I checked.
 
 pig
-I found a lovely root on the way. I'll save it for dessert.
+I found a sweet root on the way here. I'm saving it for dessert.
 I washed my snout in the river first. Is there still mud on it?
 My nose has found truffles in fields others had given up on.
 I can smell lunch from three fields away and still can't get served.
@@ -71,8 +71,8 @@ Have you ever tried roasting things buried in hot coals?
 I like a place where nobody expects me to use a fork.
 
 sheep
-I brought a little wool to sit on. There's plenty to go around.
-I lost track of the others. It took a while to pluck up the courage to ask.
+Everyone else is still grazing. I thought I'd come see what you're cooking.
+I got separated from the flock. Could I stay here and eat with you?
 I dressed for dinner. Pure wool, naturally.
 I only came this far because the others ate my share.
 If I eat a red berry, do you think my next coat will come in pink?
@@ -88,7 +88,7 @@ I took a wrong turn underground. Good thing I found you.
 
 chicken
 I saved the best seeds for the chicks. My turn for a treat.
-I don't usually stray far from the coop. The path looked friendly.
+I don't usually go this far from the coop. Then I smelled your cooking.
 I announced the dawn myself. A little recognition would be nice.
 I spent half the day chasing a beetle. I'd like a meal that stays still.
 Is it true you can turn a handful of wheat into a whole loaf of bread?
@@ -104,7 +104,7 @@ I've guarded this spot all morning. It hasn't moved.
 
 polar_bear
 It's a long way from the ice. I was hoping for a bite and a little company.
-I know I take up a lot of room. Is this close enough?
+I know I take up a lot of room. Am I in your way?
 I have traveled a considerable distance. Kindly overlook the state of my paws.
 I'm hungry enough to eat two meals and you're still asking questions.
 Have you ever heard the ice sing? On a quiet night you can hear it for miles.
@@ -112,7 +112,7 @@ I'd heard the fishing was good around here. Apparently the fish hadn't.
 
 traveler
 I always stop when I meet a cook on the road. That's how I met some of my oldest friends.
-I kept putting off coming over. Then I saw you and decided to try.
+I've walked past a few times. I finally worked up the nerve to come say hi.
 I was told I'd find a most capable cook. I propose to find out.
 I'm hungry. I assumed that much was clear.
 I wanted to know what sort of person would feed a stranger.

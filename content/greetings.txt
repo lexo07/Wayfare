@@ -2,12 +2,12 @@ neighborly
 Hi! I'm glad you stopped.|Nice to see a friendly face.|I've been looking for a cook.|I've got a little time if you do.
 Good to see you again!|I was hoping our paths would cross.|Hello again. You're looking well.|I'm glad I caught you.
 I've missed our little talks.|There you are, my friend.|My day's looking better already.|I was hoping I'd find you here.
-You made me feel right at home.|Good food tastes better with someone to talk to.|That was a treat, and so was the company.|I'll be smiling the whole way back.
+You made me feel right at home.|Good food tastes better with someone to talk to.|The food was great. I'm glad we got to talk, too.|I'll be smiling the whole way back.
 shy
 Oh, hi. I hope this is all right.|I nearly walked past without saying hello.|Excuse me. I won't keep you long.|Hello. I hope I caught you at a good time.
-You remember me? Oh, good.|Saying hello gets a little easier each time.|I was quite hoping I'd see you.|I nearly turned back. I'm glad I didn't.
-I saw you from a little way off and smiled.|I was hoping we'd get a little time together.|It's nice that we don't have to talk the whole time.|I missed you. There, I said it.
-I'm glad I found the courage to ask. Thank you.|I felt right at home for a minute there.|You made it so easy to ask. Thank you.|I stayed long enough to forget I was nervous. Thanks.
+You remember me? Oh, good.|Hi! I didn't even have to practice that time.|Oh, good. I was hoping it'd be you.|I nearly turned back. I'm glad I didn't.
+I spotted you a while ago. I wasn't sure if I should wave.|I was hoping we'd get a little time together.|It's nice that we don't have to talk the whole time.|I missed you. There, I said it.
+I'm glad I found the courage to ask. Thank you.|I felt right at home for a minute there.|Thanks for being so patient with me.|I stayed long enough to forget I was nervous. Thanks.
 grand
 A pleasure to meet you.|A good day to you.|I've brought a fine appetite with me.|I hope you'll indulge a hungry traveler.
 How delightful to see you again.|I trust I haven't come too early for a meal.|I seem to have developed a taste for your cooking.|I came to pay my compliments in person.
@@ -46,8 +46,8 @@ I nearly saved a bit for later. Nearly.|I'd hide some for tomorrow if there were
 cow
 I'll mind my hooves.|I hope you don't mind a little chewing.|I followed the nicest smell.|I have time for a good long meal.
 I came at my own pace. I got here eventually.|I recognized you and hurried a little.|Hello again. I've been looking forward to this.|I could hear you from quite a way off.
-I like having you close by.|I'm happy to stand here listening to you.|I was hoping for a good long chat.|I do like being near you.
-I liked it so much I took my time with every bite.|If you hear a long, low moo on the way home, that'll be me.|I'm going to enjoy the taste a little longer.|I could stand here quite contentedly all day now.
+Could you stay here with me while I eat?|I'm happy to stand here listening to you.|I was hoping for a good long chat.|I do like being near you.
+Sorry I took so long. That was too good to rush.|If you hear a long, low moo on the way home, that'll be me.|I'm going to enjoy the taste a little longer.|I could stand here quite contentedly all day now.
 polar_bear
 Hi. I'll make myself small.|I promise I'm gentler than I look.|I can be patient. I'm very good at waiting.|I could smell something good all the way over there.
 I hurried a bit. You may have heard me coming.|I remembered your scent.|I came back with a bigger appetite.|There's a familiar face.
@@ -66,7 +66,7 @@ I'm warm all the way through now.|I'd share my softest wool for another meal lik
 rabbit
 Down here!|I'll sit very still so you can see me.|I got here in just a few hops.|You probably saw my ears first.
 I recognized your steps.|I took a shortcut through the bracken.|I was listening for you.|I came right over when I saw you.
-My nose always twitches when I'm glad to see you.|You make it easy to be brave.|You can scratch behind my ears if you like.|I did a little hop when I saw you. I couldn't help it.
+My nose always twitches when I'm glad to see you.|Hey! I came right up to you this time.|You can scratch behind my ears if you like.|I did a little hop when I saw you. I couldn't help it.
 I may need a minute before I hop away.|That was a very good reason to come out.|I think my ears relaxed halfway through.|I could nibble that for hours.
 chicken
 Pardon me, coming through!|Hello! Down here!|I hurried as fast as these little legs go.|I have a very big appetite for my size.
@@ -85,9 +85,9 @@ You know my footsteps, don't you?|I've missed the sound of your voice.|The night
 I felt that one in my bones.|If you hear a little tune on the way back, that's me.|That was a meal fit for a king. Thank you.|That made a cold night a little warmer.
 creeper
 I thought I'd announce myself for once.|Hello. I hope I didn't startle you.|I'm trying to make a little noise so you hear me coming.|Just here for something to eat.
-I remembered to say hello from a little farther away.|Hello again. Did you see me coming?|I like that you recognize me now.|It's good to be welcome.
+I remembered to say hello from a little farther away.|Hello again. Did you see me coming?|You remembered me! Hi!|It's good to be welcome.
 I don't worry about startling you anymore.|I missed how you smile when you see me.|I came to spend a little time with you.|I'm trying to smile back. Can you tell?
-You make it easy to relax.|I like how quiet we can be together.|I almost forgot to thank you. That was delicious.|A quiet meal with good company. Perfect.
+Thanks for letting me stick around.|You didn't even jump when I got close. Thanks for that.|I almost forgot to thank you. That was delicious.|A quiet meal with good company. Perfect.
 villager
 I'm looking for a fair trade.|I've brought some goods to trade.|I thought we'd talk over a meal.|I've been meaning to stop by.
 I'm glad our paths crossed again.|I liked our last trade.|I've got time for more than a quick hello.|I hoped I'd find you today.

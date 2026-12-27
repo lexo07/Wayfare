@@ -7,8 +7,8 @@ Sounds like you kept busy.|I liked having somewhere to be.
 scarf zombie+shy 0 any
 Do you mind if I ask about the cold?|I don't feel it much. I still get out my scarf in winter, though.
 Is it a favorite?|My sister made it. It's so long I used to have to wrap us both in it.|Did she make it that way on purpose?|I always wondered. Maybe I'll ask her.|What'd she say about the scarf?|She said I used to walk too fast. It was the only way she could keep up.
-What color is it?|It used to be red. I've been meaning to dye it again.|Poppies might work.|I've got a few pressed in a book. Maybe I could use those.|Did you dye your scarf?|Just the ends. I liked seeing the old color next to the new one.
-I'll let you get warm.|Thank you. The thought still feels nice.
+What color is it?|It used to be red. I've been meaning to dye it again.|Poppies might work.|I've got a few pressed in a book. Maybe I could use those.|Did you dye your scarf?|Just the ends. I ran out of poppies halfway through, but I think I'll leave it like that.
+I'll let you get warm.|Thanks. You'll have to remind me to take this thing off in spring.
 
 midnight_guest zombie+grand 0 any
 Do you still get invited to parties?|Yes, though one invitation did say “until sundown.” I sent a very polite note.

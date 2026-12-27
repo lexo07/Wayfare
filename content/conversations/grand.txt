@@ -26,7 +26,7 @@ letter_head grand 0 any
 What's the proper way to start a letter?|That depends. Do you want the reader to be delighted or slightly worried?
 Delighted.|“I have news that couldn't wait till morning.” Works very nicely for birthdays and new babies.|What about a new kitten?|Especially a new kitten. You'll want a second page for the name.|Any news that couldn't wait?|Two kittens. I've had to send a second letter. Neither has agreed to a name.
 Slightly worried.|“You may recall a certain goose.” Most people will have one in mind.|Which goose did you have in mind?|A large white one who attends every picnic without an invitation.|Any word from the goose?|I received a new invitation to lunch. It asks me very nicely to leave the goose at home.
-I'd just start with their name.|I do like seeing my name in someone else's handwriting.
+I'd just start with their name.|A fine choice. Please check the spelling first. My uncle still gets mine wrong.
 
 small_feast grand 0 any
 Can one potato be a feast?|With good butter, a pinch of salt and the right company, absolutely.
@@ -80,7 +80,7 @@ no_titles grand 4 any
 Who gets to call you by a nickname?|My family. A few old friends. One extremely persistent child who finds my name difficult.
 What do they call you?|Peach. I happened to be eating one when we met. I suppose I got off lightly.|May I call you Peach?|In private, please. And only if I may look suitably shocked the first time.|Hello, Peach.|Well! Such familiarity. I'm delighted you remembered.
 Did you ever correct them?|At first. Then they got old enough to say my name properly and I missed it terribly.|Did you tell them?|I did. I'm pleased to say I'm back to being Peach on all important occasions.|How's your little friend?|I was introduced as Peach to a whole room of children. It's quite official now.
-I'll stick with your name.|I like the way you say it, actually.
+I'll stick with your name.|How kind. That puts you in a very small club.
 note1|For your eyes only. With love, Peach.
 
 perfect_host grand 6 any

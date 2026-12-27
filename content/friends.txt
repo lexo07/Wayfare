@@ -4,9 +4,9 @@ Everything okay with %s?|I said we should go back to our tree. %s thought I mean
 Been back to the tree with %s?|Yes. %s brought lunch. I barely got a bite in between stories.|I took lunch. %s had so much to tell me we were still there at sunset.|Did it rain?|Not a drop. We sat under the tree anyway.
 
 1
-What's %s like to travel with?|%s thinks the shortest way anywhere is straight up the nearest hill.|%s likes going the long way round. I like to see where we're headed from the top.|Who picks the route?|Whoever gets to the fork first. We've been getting faster.
+What's %s like to travel with?|%s thinks the shortest way anywhere is straight up the nearest hill.|%s would rather walk a mile than climb one little hill. You can see the whole valley from up there!|Who picks the route?|Whoever gets to the fork first. We've been getting faster.
 Still racing %s?|Not today. I got to the fork and waited ages. Turns out %s was waiting at a different fork.|We both took off. I didn't notice I'd lost %s until I was halfway up a hill.|Did you find each other?|After a bit of shouting. Then there was a bit more shouting.
-How are things with %s?|I asked %s about the view. I could see my favorite winding path from all the way up there.|%s took me the long way home. Did you know there are wild strawberries along that path?|So which way's better?|Up the hill on the way out. Strawberries on the way back.
+How are things with %s?|%s finally got me up that hill. Turns out you can see all the way to the next village.|%s took me the long way home. Did you know there are wild strawberries along that path?|So which way's better?|Up the hill on the way out. Strawberries on the way back.
 
 2
 What made you and %s friends?|I had a very bad day once. %s walked all the way home with me without asking what was wrong.|I ran into %s once and I could just tell. We took a long walk. Didn't talk much.|Do you still do that?|Every so often. Sometimes we even have a good day first.

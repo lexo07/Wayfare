@@ -14,6 +14,7 @@ final class NoteTurn {
   float phase, grip, lift;
 
   boolean active() { return held || duration != 0; }
+  boolean holding() { return held; }
 
   void press(double x, double y, long now) {
     advance(now);

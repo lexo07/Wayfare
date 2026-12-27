@@ -17,16 +17,16 @@ Give the friend one back.|I did. They turned up with another seed as a thank you
 I bet the bees love you.|They come by early and stay all morning.
 
 garden_sound gardening 0 any
-Do you like weeding?|I like that little sound when the whole root comes out. I could do that all day.
+Do you like weeding?|You know that little pop when you get the whole root out? I could do that all day.
 What if the top breaks off?|Then I have to dig. Once I spent half an hour on one weed and found a silver button.|Was it yours?|No. Had an anchor on it. I'd love to know what a sailor was doing in my garden.|Find out about that button?|The man who lived there before me used to sail. His daughter remembered sewing it back on three times.
 I'd give you all my weeds.|And I'd take them. Some make very good soup.|Which ones would you save?|The little yellow dandelions. I leave a few for the bees, too.|How'd the soup turn out?|A little bitter. A little butter helped. Try saying that three times.
-I like leaving a few flowers.|So do I. I stop before it starts looking lonely.
+I like leaving a few flowers.|Me too. My bees would be furious if I pulled them all up.
 
 sunflower_turn gardening 0 any
 What do you plant by the path?|Sunflowers. I wanted people coming home to have something cheerful to look at. They all face the other way.
 Plant some on the other side.|Oh. They'd be looking right at each other. You'd walk between two rows of faces.|Would that be too much?|Depends how tall they get. I might put in a few short ones.|How's the path looking?|A small child told me the flowers were watching him. I think we overdid it.
 At least they see you off.|They do. I hadn't thought of that.|What do you see coming back?|A row of little birds hanging upside down to get at the seeds. That's pretty good too.|Who's on the sunflowers today?|I saw a sparrow stick its head out sideways to look at me. I got my welcome home.
-I'm fond of the green side.|I like those little pointy bits around the edge.
+At least the bees are happy.|Oh, they're all over them. Half the time I can hear the buzzing before I see the flowers.
 
 seed_swap gardening 1 any
 Ever trade seeds?|I swapped a handful of carrots for a packet marked “Surprise.” There's a very large seed in it.
@@ -38,7 +38,7 @@ tiny_plot gardening 3 any
 What's the smallest garden you've seen?|A single flower in an old boot. My neighbor carried it with her when she moved.
 Did it survive the trip?|Yes. She carried it on her lap the whole way. The toes wore through years ago so it drains nicely.|Does she have room for more now?|A bit. She's asked me to save her some seeds. And my old shoes.|How's your neighbor settling in?|She's got three boots and a slipper all in bloom. Says it's starting to feel like home.
 What was growing in it?|A poppy. The first one her little boy got to grow on his own.|I'd have kept it too.|He used to go out with a spoonful of water every morning. She still uses the spoon.|How's the little gardener?|He's growing out of his shoes faster than she can plant them. He's very pleased about that.
-I like that she took it along.|Me too. I'd have missed seeing it.
+That's worth making room for.|She carried it on her lap for the whole trip. Wouldn't let anyone pack it away.
 
 winter_beds gardening 5 any
 What do you do when nothing grows?|First year I had a garden I dug the whole thing up in winter. Thought I'd killed it.

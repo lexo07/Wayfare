@@ -254,6 +254,7 @@ public final class TicketScreen {
     }
     if (last != screen) {
       last = screen;
+      PaperSounds.lift();
       surface = null;
       tips.clear();
       dragging = pulling = false;
@@ -711,10 +712,7 @@ public final class TicketScreen {
       direction = amount;
       turned = net.minecraft.Util.getMillis();
     }
-    mc().getSoundManager()
-        .play(
-            net.minecraft.client.resources.sounds.SimpleSoundInstance.forUI(
-                net.minecraft.sounds.SoundEvents.BOOK_PAGE_TURN, 1f, .55f));
+    PaperSounds.turn();
   }
 
   @SubscribeEvent(priority = EventPriority.HIGHEST)
@@ -760,10 +758,12 @@ public final class TicketScreen {
       if (u >= 115 && v < 22) {
         folded = !folded;
         former = null;
+        PaperSounds.flex();
         return;
       }
       if (small() || v < 40) {
         dragging = true;
+        PaperSounds.flex();
         dx = (int) mx - x;
         dy = (int) my - y;
         grabX = mx - ux * travelX;

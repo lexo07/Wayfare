@@ -7,19 +7,19 @@ opening|=|If that's all right. I thought about %s the whole way over.|Yes, pleas
 note2|I do like it when you call it my usual.
 
 past_time all 2 away
-What did I miss?|Well, I saw a very little thing that made me laugh. And I thought, I'll tell you next time. Then it was ages.
+What did I miss?|Oh, I saw something the other day that would've made you laugh. I've been waiting to tell you.
 What was it?|A bird sat on a scarecrow's head, singing away.|I'd like to have seen that.|I thought you might. I went back twice to see if he'd do it again.|Any more songs from the scarecrow?|There are two birds now. One sings a little and the other one yells over him.
-I do that too.|Do you ever forget the whole story by the time you see the person?|Sometimes I just remember who'd laugh.|Oh, I like that. I've got loads of stories that are just you laughing, then.|Any more stories for me?|A whole armful. For the life of me I can't remember how one of them goes.
+I do that too.|Do you ever forget the whole story by the time you see the person?|Sometimes I just remember who'd laugh.|Then you should know I've forgotten a dozen stories you would've loved.|Any more stories for me?|Yes! Hang on. This one starts with a goat. Or maybe that was a different story.
 I'll catch you up later.|All right. It's good seeing you again.
-opening|=|I saw something funny ages ago. I've been keeping it for you. I hope it's still funny.|I have a very small piece of news, saved for a very long time. I thought it might amuse you.|I saved a story for you and now it's old news. Took us long enough to see each other again.|Do you remember anything you wanted to tell me ages ago? I just remembered something funny.|I saved you a very small story. If I'd known how long it would be I'd have saved you a bigger one.
+opening|=|I saw something funny a while back. I kept hoping I'd run into you so I could tell you.|I've been meaning to tell you something for ages. You'll get a good laugh out of it.|I've been waiting forever to tell you this. Where've you been?|Ever see something funny and know exactly who to tell? I've been looking for you for days.|I've been saving a story for you. Hope it's still funny after all this time.
 note2|Saw something you'd have liked today. I'll tell you as soon as I remember what it was.
 
 familiar_silence all 1 quiet quiet1
-Like last time?|I liked being quiet with you. I didn't spend the whole time trying to think of something to say.
-Let's do that again.|Good. I'll be right here.|I like knowing that.|Me too.|Same quiet spot today?|Yes, please. I'll be just as quiet, give or take a yawn.
+Like last time?|You know, last time we sat together I didn't worry once about what to say next.
+Let's do that again.|Good. I'll be right here.|Thanks for staying.|Of course. I needed a break too.|Same quiet spot today?|Yes, please. I'll be just as quiet, give or take a yawn.
 I feel like talking today.|Oh, good. I've got a little confession.|Go on.|I spent the first minute last time thinking of a really good joke. It's gone now.|Remember the joke yet?|I remember that I was going to do a voice. Possibly for the best.
 I could use a little space today.|All right. I'll give you some.
-opening|=|I liked being quiet together. It was nice knowing I didn't have to say the right thing.|Last time was lovely. It's rare to find someone I can be quiet with so comfortably.|Was nice last time. Neither of us trying to fill every second with chatter.|How come I find it so easy to be quiet with you? I liked that last time.|I enjoyed our conversation last time. Particularly the long bits where neither of us said anything.
+opening|=|It was nice just sitting with you last time. Mind if I join you again?|You know what I enjoyed about our last visit? We could sit together without having to say a word.|You know, most people start talking the second it gets quiet. I'm glad you didn't.|Why is it that I can sit with you for ages and never once get bored? Even when we're both quiet?|I enjoyed our conversation last time. Particularly the long bits where neither of us said anything.
 
 crowded_table all 0 group
 Getting along with everyone?|We had the same idea on the way here. Give the other one first choice of where to stop.
@@ -34,11 +34,11 @@ I used to do that too.|Ever guess right?|Once. I could smell it cooking.|Oh, I d
 I'd better keep the line moving.|I'll be right here.
 
 small_pause all 1 before
-Got a minute before I start?|Sure. I like the bit where we both know what's for dinner and neither of us has to do anything yet.
-Me too.|Do you ever finish something and wish you could go back to this bit?|I like having it to look forward to.|That's it. That's what I was trying to say.|Got anything to look forward to?|Well, I woke up today thinking I might see you.
-I like the end better.|When you can put everything down?|When someone takes the first bite.|Oh. I'll try not to have my mouth too full to tell you what I think.|How was that first bite?|I was going to say something clever. Then I went back for another one.
+Got a minute before I start?|Sure. Half the fun of a good meal is looking forward to it.
+Me too.|Ever save your favorite bite for the end?|Yeah. It gives me a reason to slow down.|Me too. I used to eat so fast I could barely remember what I'd had.|Got anything to look forward to?|Well, I woke up today thinking I might see you.
+I like the end better.|Once you've put everything away?|When someone takes the first bite.|Oh. I'll try not to have my mouth too full to tell you what I think.|How was that first bite?|I was going to say something clever. Then I went back for another one.
 I'm ready now.|All right. Thanks for the company.
-opening|=|Of course. I like this part, before things get busy. We get a moment to talk.|Certainly. I rather enjoy these few minutes before supper, when there's nothing to do but look forward to it.|One minute. I do like the bit where I get to look forward to dinner, though.|Sure. What's your favorite part of dinner? Mine might be right now, before anyone starts.|I've got a minute. This is the only part of dinner where neither of us has to do anything.
+opening|=|Of course. I love the wait before supper. You get to sit and think about how good it's going to be.|Certainly. I rather enjoy these few minutes before supper, when there's nothing to do but look forward to it.|Fine, one minute. I can wait that long. It'll taste even better when it's ready.|Sure! What's your favorite part of dinner? Mine's the wait, when all I can think about is that first bite.|I've got a minute. This is the only part of dinner where neither of us has to do anything.
 
 wet_paws wolf 0 home
 What are you thinking about?|Every time you go out I think I should go with you. Then I find a warm spot and have to think it over.
@@ -55,6 +55,6 @@ note1|I opened both eyes before you even got here today.
 
 little_hello pet 0 home
 Want some company?|Yes. I was trying to think of a good reason to come over. You saved me the trouble.
-You can always say hi.|Just hi? I can do that.|Try it now.|Hi. Oh, I like the way you look at me when I say that.|Hi again.|Hi! I practiced while you were busy.
+You can always say hi.|Just hi? I can do that.|Try it now.|Hi. Oh, you're smiling! I think I can do that again.|Hi again.|Hi! I practiced while you were busy.
 What reason were you going to use?|I thought I might tell you I was hungry.|Was that true?|Well, it is now. I got hungry thinking about it.|What brings you over today?|Just you. Well, and maybe a little something to eat.
 I've got to go in a second.|Then I'm glad I got to see you for a second.

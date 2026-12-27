@@ -9,7 +9,7 @@ tale_zombie_1 zombie 3 any
 What's that you've been carrying?|I found my old lunch pail. There's another name scratched below mine.
 Whose name is it?|My son's. He used to pack us both a lunch and come find me in the fields.|What did he pack?|Thick slices of bread with butter right to the edges. I'd have to wipe my fingers on the grass.|What happened to the lunch pail?|I cleaned it up. Found another name on the bottom. The dog. That explains all the extra bread.
 Did he pack enough for two?|For three, sometimes. We never brought any home.|Who got the extra share?|We used to have a big argument about that. Then the dog would turn up.|Still packing for three?|I took the pail out to the fields again. Met a very nice dog who thought I should.
-Sounds like he took good care of you.|He did. I like getting to tell someone about him.
+Sounds like he took good care of you.|He did. I haven't talked about him in a long time. Thanks for asking.
 
 tale_zombie_2 zombie 0 any
 What happened to your sleeve?|The village tailor offered to mend my coat. I've only got a couple of coppers to pay her.
@@ -206,7 +206,7 @@ Sounds like he loves those stones.|I washed one for him once. He's kept it under
 tale_fox_4 fox 3 any
 Are you still wary of people?|I used to run the moment I heard boots on gravel. These days I sometimes stay to say hello.
 What's changed?|I got to know a few people. It's easier when you recognize the footsteps.|Can you tell who's coming?|Sometimes. There's a woodcutter with one boot that squeaks. I'm quite fond of that squeak.|Heard those boots lately?|He got a new pair. He whistles when he comes near my den now, so I know it's him.
-How do I sound?|You slow down when you see me. That's how I know I can come closer.|Would it help if I sat down?|If you have time. I like seeing your face without having to tip my head so far back.|Do I still need to slow down?|I know your steps now. I usually start coming over before you see me.
+How do I sound?|You slow down when you see me. That's how I know I can come closer.|Would it help if I sat down?|Please! You're so tall my neck gets sore looking up at you.|Do I still need to slow down?|I know your steps now. I usually start coming over before you see me.
 I'm glad you stopped today.|Me too. I've been wanting to talk to you.
 
 tale_cow_0 cow 0 any
@@ -265,7 +265,7 @@ I was scared of the dark too.|Mind if I tell her? She thinks she's the only one.
 
 tale_pig_4 pig 0 any
 Been exploring?|There's an apple tree growing inside a ruined tower. How do you suppose it got there?
-Someone tossed an apple core.|I like thinking of someone having their lunch there all those years ago.|What would you take up there?|Bread and cheese. And an apple. I'd like to leave one for the next person.|Have lunch in that tower yet?|Right at the top. I planted the seeds by the old steps. I'd like to leave another tree for somebody to find.
+Someone tossed an apple core.|Maybe a guard on his lunch break! I bet he had a great view from up there.|What would you take up there?|Bread and cheese. And an apple. I'd like to leave one for the next person.|Have lunch in that tower yet?|Right at the top. I planted the seeds by the old steps. I'd like to leave another tree for somebody to find.
 Maybe it used to be a garden.|There are roses growing by the old steps. I wonder what else is under the ivy.|Go have a look.|I'll have to get my snout dirty. One of my favorite things to do.|What was under the ivy?|A little stone path, just wide enough for two. There were flowers growing in the cracks.
 I wonder if the apples are good.|There's a very simple way to find out. I'll report back.
 
@@ -366,8 +366,8 @@ What's so nice about it?|It's warm, and you can hear the stream. I fall asleep j
 I'd rather sleep alone.|Sure. I'll show you the spot and you can have a turn.
 
 tale_pet_1 pet 0 any
-What do you listen for?|I like guessing who's coming by the sound of their steps. Want to know how I recognized you?
-Go on, tell me.|You stopped when you saw me. Most people just walk on by.|Is that all it takes?|Well, you stayed. I like the bit where you stay.|Know my steps yet?|I'm getting better at them. I still like it when they stop by me best.
+What do you listen for?|Footsteps. I've gotten pretty good at guessing who's coming. Want to know how I knew it was you?
+Go on, tell me.|You stopped. Most people walk right past me.|What if I hadn't stopped?|I'd have had to run after you. You were going pretty fast!|Know my steps yet?|Yep. Two quick steps and a little scuff. I heard you coming from way back there.
 Did I give myself away?|You said hello before I even turned around. That helped.|So you guessed?|A very good guess. I was right, wasn't I?|Care to guess who it is?|I knew it was you. I was hoping, anyway.
 Can we talk later?|Sure. I'll listen for you.
 
@@ -385,7 +385,7 @@ I'm glad we went together.|That was the best part for me too.
 
 tale_pet_4 pet 2 any quiet1 quiet2
 Are you getting enough rest?|I usually wake up at every little sound. Would you mind if I rested near you for a bit?
-Of course. I'll keep watch.|Thank you. I'll be right here if you need me.|What's the last thing you hear?|Usually your voice. I like when it gets softer as I fall asleep.|Rested up a little?|I didn't even hear you go. That hasn't happened in a long time.
+Of course. I'll keep watch.|Thank you. I'll be right here if you need me.|What helps you fall asleep?|Honestly? Your voice. If you keep talking I might be out in a minute.|Rested up a little?|I didn't even hear you go. That hasn't happened in a long time.
 Has it been a long day?|A long night, too. Something kept moving around in the bushes.|Find out what it was?|A hedgehog. A very small one. I'm sure it sounded bigger in the dark.|How's your prickly neighbor?|Still rustling about. Now that I know it's him, it's quite a nice sound to fall asleep to.
 I need a little room right now.|Okay. I'll see you in a bit.
 

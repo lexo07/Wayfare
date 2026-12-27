@@ -25,7 +25,7 @@ I'm going to let that be a mystery.|That's fair. Mr. Tuesday can keep a secret t
 storm_swallow birding 0 any
 Can birds tell when it'll rain?|Swallows fly close to the ground sometimes. My uncle used to see that and go fetch the washing.
 Was he usually right?|Often enough. He kept one little sock on the line just to see.|Why a sock?|Didn't take long to dry if he'd got it right.|Any luck telling the weather?|Swallows flew low, washing came in, little sock got soaked. He would've liked that.
-Aren't they just catching flies?|Probably. So what do the flies know?|Maybe we should ask a spider.|I like the thought of a whole row of them packing up their webs before a storm.|Hear anything from the spiders?|They've put up a lovely new web between two fence posts. I'm taking that as a good sign.
+Aren't they just catching flies?|Probably. So what do the flies know?|Maybe we should ask a spider.|If we catch one rolling up its web, I'm bringing the washing in.|Hear anything from the spiders?|They've put up a lovely new web between two fence posts. I'm taking that as a good sign.
 I'll stick to looking at clouds.|Very practical. Where's the fun in that?
 
 quiet_owl birding 1 any

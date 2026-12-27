@@ -1,35 +1,35 @@
 neighborly
-I took the long path. A little one in a red scarf waved until I was out of sight.|Someone's mended the footbridge by the ford. Even put a lantern out for late travelers.|I made a friend by the ford. We were both waiting for the same duck to move.|Have you had a chance to eat? I worry when you're busy.|I like knowing there's someone on this road who'll call me by name.|I tried to draw you a map of my favorite places. I put a little star where we met.
-I was hoping you'd have time for a chat. Could I have %s?|Oh, good, you're here. Keep me company over the %s?
+A kid in a red scarf waved at me all the way down the hill. I waved back until I couldn't see them anymore.|Someone fixed the bridge! They even hung a lantern so you can see the steps at night.|I made a friend at the river. We were both waiting for the same duck to get off the bridge.|Have you had a chance to eat? I worry when you're busy.|It's nice to come back to a place where someone knows my name.|I tried to draw you a map of my favorite places. I put a little star where we met.
+I was hoping you'd have time for a chat. Could I have %s?|Oh, good, you're here. Got time to talk while I eat my %s?
 %s said you'd make room for me. Could I try %s?
 %s said we had to come here together. May I have %s?
 
 shy
-Quiet. I practiced saying hello on the walk back. It's easier now.|A little bird followed me most of the way. It kept hopping ahead and waiting for me.|I said hello to someone on the road today. Usually I wait for them to say it first.|I had so much to tell you on the way here. Would you mind if we took our time?|I used to wait outside until it got quiet. Now I just look for you.|I sang on the way here. Out loud, even when I passed the travelers at the ford.
-Is it all right if I stay close? I'd like %s.|I missed you. Could I have %s and a bit of your company?
+It was quiet. I practiced saying hi a few times. That helped.|A little bird followed me most of the way. It kept hopping ahead and waiting for me.|I said hello to someone on the road today. Usually I wait for them to say it first.|I had so much to tell you on the way here. Now I can't remember where to start.|I used to wait for everyone to leave before I came over. I don't feel like I have to anymore.|I sang on the way here. I even kept going when I passed a group of travelers.
+Is it all right if I stay close? I'd like %s.|I missed you. Could I have the %s? I'd love to catch up.
 %s said I could take my time here. Could I have %s?
 I was nervous, so %s walked with me. They said to try %s.
 
 curious
-I followed some strange tracks until they stopped at a cliff. I wonder what flew off from there.|A trader told me there's a spring that grants wishes. I wonder what the water tastes like.|I've been learning to tell time by the sun. I'm still early for every meal.|I've been trying to remember who taught me my first recipe. I wish I'd written it down.|Do you ever wonder if we passed each other before we met? I think we did.|I met a traveler who swore he'd eaten at every inn in the valley. By the time we parted he was asking how to find you.
+I followed some strange tracks until they stopped at a cliff. I wonder what flew off from there.|A trader told me there's a spring that grants wishes. I wonder what the water tastes like.|I've been learning to tell time by the sun. I'm still early for every meal.|I tried to make the first meal I ever cooked today. I wish I'd written the recipe down.|Do you ever wonder if we passed each other before we met? I think we did.|I met a guy who's eaten at every inn in the valley. I told him about you, and he asked for directions.
 I've got a story for you. How about the %s while we talk?|I've been waiting to tell you about my walk. Can I have %s first?
 %s described your cooking all the way up the hill. Is %s really that good?
 %s couldn't explain how you make %s, so we came to find out!
 
 rude
-Got mud on me. Took the same path again anyway, didn't I?|Someone moved a sign at the fork. I put it back before anyone else got lost.|Fine. Better now I'm here. Don't make a thing of it.|You work too hard. Someone had to say it.|I missed you, all right? I was halfway here before I even thought about food.|I went back to help a stranger up the hill. I think you're rubbing off on me.
+I took that muddy path again. You'd think I'd have learned by now.|Someone moved a sign at the fork. I put it back before anyone else got lost.|Better now that I'm here. Don't make a big deal out of it.|You work too hard. Someone had to say it.|I missed you, all right? I was halfway here before I even thought about food.|I went back to help a stranger up the hill. I think you're rubbing off on me.
 There you are. I missed you. I'll have the %s.|All right, I came for the company. I'd still like %s, though.
 %s swore this place was worth the walk. Let's see about that %s.
 Blame %s for the crowd. They wouldn't stop going on about your %s.
 
 grand
-A little damp. I tried to cross the ford without getting wet and missed the very last stone.|The lord's courier lost a race to a goose. I was there. It was a splendid chase.|Splendid. I have been rehearsing a toast in your honor.|I had a little speech prepared for you. One smile and I've forgotten the lot.|Do you remember how formally I introduced myself? I was terribly nervous.|I thought of a title worthy of you. Then I decided I much prefer calling you my friend.
+A little damp. I made it across the river without a splash, then slipped on the very last stone.|The lord's courier lost a race to a goose. I was there. It was a splendid chase.|Splendid. I have been rehearsing a toast in your honor.|I'd prepared a whole speech for you. Now that you're here, I can't remember a word of it.|Do you remember how formally I introduced myself? I was terribly nervous.|I was going to give you a grand title. I think I'd rather just call you my friend.
 A pleasure as always, old friend. Might I have %s?|I'd be delighted if you'd join me. Shall we have %s?
 %s speaks so highly of you that I had to taste %s myself.
 %s insisted on a grand introduction. Here we are! I shall have %s.
 
 dry
-A goose chased me most of the way back. I made very good time.|They put a new gate across the path. Still waiting for the fence to go with it.|A little tired. I set out early to beat the rush and forgot to eat.|A little tired. It's easy to be quiet with you, though.|I keep finding excuses to come here. Today I decided I didn't need one.|I told a traveler about the best cook on this road. I left out the part where I come here for the company.
+A goose chased me most of the way back. I made very good time.|They put a new gate across the path. Still waiting for the fence to go with it.|A little tired. I set out early to beat the rush and forgot to eat.|I'm tired. Mind if we sit here for a minute?|I keep finding excuses to come here. Today I decided I didn't need one.|I told a traveler about the best cook on this road. I left out the part where I come here for the company.
 I appear to have missed you. Also, I'd like %s.|I've missed you. And I've missed the cooking. Any chance of %s?
 I asked %s for directions and heard all about your cooking. I'll try %s.
 %s promised we'd eat well. I'm holding them to it. %s, please.

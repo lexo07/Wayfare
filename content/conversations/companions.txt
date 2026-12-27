@@ -1,11 +1,11 @@
 caring_pet pet+neighborly 0 any
-What's a good way to greet a friend?|I like to notice them just before they notice me. Then I get to see the first little smile.
-How can you tell it's for you?|They look around first. Then they see me and the looking stops.|Are you looking for that now?|I already got it. I'll save the next one for when I see you again.|Did you catch it this time?|Yes! I tried to wait for you to smile first. I couldn't.
-What if they're having a rough day?|Then I stay a little longer. Sometimes we just look at the same thing for a while.|I like that.|Good. You can pick what we look at next time.|Want to watch the world go by?|Yes. I was hoping you'd pick that.
-Hello, friend.|There it is!
+What's a good way to greet a friend?|Me? I hide till they get close, then pop out and say hi. I love it when they crack up.
+What if you startle them?|Oh, I've learned who I can do that with. My best friend does it right back.|Who surprised who last time?|We both hid behind the same tree. Took us ages to notice.|Any more surprises?|I was so busy checking behind trees that I walked right past my friend. They were up in the branches!
+What if they're having a rough day?|Then I just walk with them. We usually find somewhere to sit and watch the world go by.|I like that.|We could do that sometime.|Want to watch the world go by?|Sure. Scoot over a bit?
+Hello, friend.|Hey! You beat me to it!
 
 small_pet pet+shy 0 any
-Would you rather I came to you?|Sometimes. I like getting to see you coming. Gives me a second to be brave.
+Would you rather I came to you?|Sometimes. If I see you coming, I have time to work up the nerve to say hi.
 What would help?|Say something before you come close. Anything's fine.|How about “It's only me”?|I like that. I know who “me” is.|It's only me.|I knew. I still like hearing it.
 Are you nervous now?|A little. Less since you asked.|We can go slowly.|Thank you. Maybe I'll come find you first next time.|Feeling a bit braver today?|I think so. I thought of something to say to you all by myself. Hi.
 I'll give you a minute.|Thanks. You can stay if you want.
@@ -19,14 +19,14 @@ I won't distract you from your duties.|Much appreciated. I was about to get comf
 proud_pet pet+rude 0 any
 Do you want some attention?|Maybe. I don't like having to ask.
 You could give me a sign.|Something subtle, like getting right in your way?|A little more subtle than that.|Fine. I'll look at you really hard and see how long it takes.|Is that the look?|Yes. About time you noticed. Come here a minute.
-I like it when you ask.|You do? I thought it was annoying.|I like knowing you want me around.|Well, I do. Now you know.|Still want me around?|Yeah. I was hoping we could skip the asking part this time.
+I like it when you ask.|You do? I thought it was annoying.|Of course. Come sit with me.|All right. Just for a bit.|Still want me around?|Yeah. I was hoping we could skip the asking part this time.
 I need a minute first.|Fine. I've got other things to do. Right here.
 
 steps_pet pet+curious 0 any
-How do you know when it's me?|You have a sound. I've been trying to figure out which part of you makes it.
+How do you know when it's me?|I can tell it's you before I even look up. I'm still trying to figure out how.
 Maybe my footsteps?|That's part of it. What if you stood very still?|Like this?|Oh! You breathe a little louder when you're trying to be quiet.|Know my sound yet?|Yep. I knew it was you before I looked. I looked anyway.
 Do you think I've learned your sound?|I don't know. I'll have to sneak up on you someday.|I might surprise you.|What if we both sneak up on each other?|Any luck sneaking up on me?|I got close, then I remembered something I wanted to tell you. I got excited.
-I'm happy you know me.|I like knowing it's you.
+I'm happy you know me.|Of course I do. You're my friend!
 
 patient_pet pet+dry 0 any
 Anything exciting happen lately?|I'm expecting something any minute. I've been expecting it since breakfast.

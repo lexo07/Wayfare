@@ -32,7 +32,7 @@ slow_tail wolf+dry 1 any
 Do you ever try to hide a surprise?|Often. The front half of me is excellent at it.
 And the back half?|Tells everybody about it before I get through the door.|Try sitting down.|I've tried. Then I start scooting across the floor.|Manage to keep a secret yet?|Yes. Had to deliver the news with my back to a hedge.
 What was the last surprise?|I found my brother's favorite toy. I'd been looking for weeks.|How'd he react?|He took one look at my tail and started wagging before I could tell him.|Still got that toy?|Two pieces now. We each have half.
-I like that I can tell.|Good. Saves me explaining myself.
+Your tail gives it away every time.|Good. Saves me explaining myself.
 
 last_guard wolf+neighborly 5 any quiet1
 Who keeps watch when you're asleep?|I usually wake up to check. The other day I woke up and my little brother was watching for me.

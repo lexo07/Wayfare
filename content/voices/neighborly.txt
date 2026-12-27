@@ -2,7 +2,7 @@ hello|Pretty good. I've already met two people today who'll wave back next time.
 close|I was just thinking about you. Funny how often that happens on the way here.|Better now. We get a minute to ourselves, don't we?|Good! I've been saving up things to tell you. You go first.
 pet|I like it when you come over just to talk.|Can I sit by you while we catch up?|You know what would make my day? A bit more of this.
 listen|Sure you can. What's going on?|Of course. I've got time.|I'm listening. How'd today go?
-worn|Oh, come sit by me a minute. I can be hungry a little longer.|One of those days, huh? I'm glad I caught you before it was over.|Here, I'll keep you company for a bit. You can tell me as much or as little as you like.
+worn|Oh, come sit with me for a bit. I can eat later.|One of those days, huh? I'm glad I caught you before it was over.|Here, I'll keep you company for a bit. You can tell me as much or as little as you like.
 good|Oh, that's wonderful! Do you keep remembering it and smiling all over again?|Look at you! I like getting to be here for the good bit.|I'm so glad you told me. Now there's two of us happy about it.
 miss|I'd like to hear about them sometime. Even if it's just what they liked for breakfast.|I still turn to tell my old neighbor things. Then I remember. I miss him most on the good days.|You can talk about them here. I won't mind if I've heard the story before.
 worry|The first time I cooked for friends, I burned the lot. We had apples. They stayed till morning.|If it goes wrong, you can tell me that, too.|I once took a friend along just to have somebody to walk home with afterward. It helped.
@@ -15,7 +15,7 @@ check.small|Did you ever get to enjoy that slow day you were telling me about?|G
 quiet|Sure. I'll be right here.|Sounds nice. We can just listen for a while.|Of course. I'm happy to stay.
 near|Still here. Take your time.|It's nice having a minute like this.|We can keep it quiet.
 welcome|Oh, good. How are you doing?|I'd love that. You first.|I've been saving up a story for you.
-again|Would you like some quiet company again, or are we catching up today?|I liked that little quiet spell we had. Happy to do it again.|We can talk or we can just sit. Either one's fine by me.
+again|Would you like some quiet company again, or are we catching up today?|Want to just sit together again? I've got time.|We can talk or we can just sit. Either one's fine by me.
 away|Hey, there you are! I'm so glad we caught each other today.|It's been a while. Good to see you again!|Oh, I've missed this. How've you been?
 return|I missed you, too. A couple of times I caught myself thinking, wait till I tell you about this.|Me too. Can we pick up where we left off?|I'm glad you said that. I was about to say the very same thing.
 hurt|That stung a little. I kept thinking maybe I'd caught you on a bad day.|I was hurt, yeah. I'm glad you asked me about it.|I like talking to you. I'd like to keep doing it. Just go a little easier on me, okay?
@@ -24,6 +24,6 @@ request|Could we have %s together?|Any %s for me? I can wait while you get yours
 home|That's okay. I just wanted to be where you are.|All right. I'll keep you company anyway.|We'll eat another time. I'm glad you came over.
 meal|I remember wondering if it would be rude to ask for more before I'd finished.|I do! I tried to describe it to a friend and made us both hungry.|Yeah. I had to slow down at the end to make it last.
 rest|Thanks for letting me stay. That was nice.
-note.quiet|You know what I heard while we were quiet? My stomach. Thanks for feeding us both.|I'd be happy to sit with you again. Even if you don't feel like cooking.|I liked that we could be quiet together. I don't get to do that much.
+note.quiet|You know what I heard while we were quiet? My stomach. Thanks for feeding us both.|I'd be happy to sit with you again. Even if you don't feel like cooking.|I needed a little peace and quiet today. Thanks for staying with me.
 note.visit|Told a friend about your cooking. Forgot to tell them you're funny, too.|I was still smiling on my way out. Thought you ought to know.|One day I'd like to be the one asking you what you'd like to eat.
 note.favorite|Somewhere along the way I started calling this going to see my friend.|I keep the stories I think you'll like for the walk here. It's my favorite part of the trip.|I came for a meal the first time. Remember that? Feels like I've known you forever.

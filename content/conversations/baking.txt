@@ -24,9 +24,9 @@ I always look too soon.|You and me both. Hard to leave it alone when it smells s
 
 shapes baking 0 any
 Ever bake bread in funny shapes?|I made a little hedgehog once. Snipped the dough all over for spikes. Came out looking like a pinecone.
-How'd it taste?|Fine. I had trouble deciding which end to bite first.|I'd start with the spikes.|I did. By the time I was done it looked more like a hedgehog than when I started.|Made any more hedgehogs?|A whole family. I put a raisin on the end of each nose. That helped.
+How'd it taste?|Fine. I had trouble deciding which end to bite first.|I'd start with the spikes.|That's what I did! They were nice and crunchy.|Made any more hedgehogs?|A whole family. I put a raisin on the end of each nose. That helped.
 Make a loaf shaped like a tree.|Oh, and hang all the little pinecones off it?|Who gets the biggest one?|The first person who can tell me what they're meant to be.|Did anyone guess?|A kid shouted “Hedgehogs!” the second I brought the tree out. I gave him two.
-I like the sound of pinecones.|Much easier to eat than the real thing.
+I'd try a pinecone.|Good! I've got a whole tray of them.
 
 cakes_for_one baking 1 any
 Do you bake just for yourself?|I did yesterday. Made a little cake for one. Stood there for ages trying to decide if it needed icing.

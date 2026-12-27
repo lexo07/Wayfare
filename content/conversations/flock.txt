@@ -43,7 +43,7 @@ Give him my best.|Oh, he'll like that.
 wind_wing chicken+shy 0 any
 Is it hard to learn to fly?|It's the landing. I can do the flying if I don't think about how it'll end.
 Where do you practice?|A little bank with grass at the bottom. There's a duck who comes to watch.|Does she give you tips?|She says to aim for water. I think I'll get a second opinion.|How's the landing going?|I asked a sparrow. Feet out first. You'd think I'd have thought of that.
-Want me to look away while you try?|Would you? I think I fly a bit farther when nobody's watching.|I'll be here when you're ready.|Thanks. I like knowing someone's there for the end of it.|Can I watch this time?|Just the landing. I'm getting proud of that part.
+Want me to look away while you try?|Would you? I think I fly a bit farther when nobody's watching.|I'll be here when you're ready.|Thanks. If you hear a thud, come check on me, okay?|Can I watch this time?|Just the landing. I'm getting proud of that part.
 I like having my feet on the ground.|Oh, so do I. Especially after a flight.
 
 prize_rosette chicken+grand 0 any

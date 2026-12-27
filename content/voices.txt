@@ -6,7 +6,7 @@ greet|Yeah, it's me. You can smile.|I was nearby. Well, sort of.|It's me. Relax,
 wait|Fine, I'll wait. Smells too good to leave.|I'll be good. For a bit.|I'm staying where I can see the food.
 follow|Slow down. I'm coming with you.|You're sure you know the way, right?|Fine. If we get lost, you're explaining it.
 stay|Right here? You're lucky I'm tired.|Fine. Come back for me, okay?|I'll stay. I kinda like this spot.
-happy|Oh, that nearly got a laugh out of me.|You're annoyingly easy to talk to.|I like it here. Bit inconvenient, really.
+happy|Oh, that nearly got a laugh out of me.|You're annoyingly easy to talk to.|Great. Now I'm gonna miss this place.
 huff|That actually hurt, you know.|I'd rather just talk about my order.|I thought we were getting along.
 forgive|Okay. I'm sorry I got so worked up. Can we try again?|Yeah, we're good. I didn't want to leave mad at you.|I was halfway through a really good comeback. Okay, truce.
 agree|Oh, fine. That does sound good.|You're making it hard to be stubborn. Yeah, I'll try it.|Okay, but if I love it, you're making it again.
@@ -72,7 +72,7 @@ sourbye|I finally got up the nerve to ask, too.|Oh. I wish I'd known before I wa
 angry|I said stop!|Please, just leave me alone!|I can stand up for myself!
 missing|I can't see it. Did I miss something?|Oh, was I supposed to take it already?|I think something's missing. Could you check?
 timeout|Maybe you didn't see me. I'll try again.|I should go. I hope I wasn't in the way.|Time to go. I'll say hi a bit louder next time.
-thanks|I know I got quiet. I was trying to make the last bite last. Thank you.|Oh, that was so good. Can I come back sometime?|I was nervous about coming over. I'm really glad I did.
+thanks|Sorry I went quiet. I was enjoying that. Thank you!|Oh, that was so good. Can I come back sometime?|I was nervous about coming over. I'm really glad I did.
 pay|I hope this is enough. I picked it out for you.|Um, I brought you a little something. Do you like it?|I've been keeping this safe. Here, it's yours.
 invite|Really? My friend wanted to come, but I wasn't sure it'd be okay.|Oh, they'd love that. I'm gonna go tell them!|I was hoping you'd ask. We can come together.
 slow|I almost asked how much longer. Then you came over. Thank you.|I had time to get a little nervous. I'm glad I stayed.|I was wondering if you heard me. It's really good, thank you.
@@ -154,8 +154,8 @@ angry|Okay, that did it!|Now I'm upset. Well done!|We're past the funny part!
 missing|I think I'm about one meal short.|Are we pretending? I can pretend to eat.|Any chance the food's still with you?
 timeout|I came. I waited. I'm still hungry.|Time to go. My feet fell asleep.|I'm off. See you when we're both free.
 thanks|I might need a nap. That's a compliment, by the way.|Thanks. For a whole minute there, I forgot to complain about anything.|I meant to leave a bite for later. Turns out it's later.
-pay|I brought more than an appetite this time.|I managed to hang onto this the whole way here.|Here. I had a little trouble picking a thank-you gift.
+pay|I brought more than an appetite this time.|I managed to hang onto this the whole way here.|Here. I hope it's something you can use.
 invite|I know just the person. About time you met someone nice.|Sure. I have friends. I can prove it.|I'll bring someone. Then you'll see I'm the quiet one.
 slow|I had time to get hungry twice. Good thing you fed me well.|Well, the good news is I was very hungry by the time it came.|I was starting to wonder if I had the right day. Worth the wait.
 late|I ran out of excuses to stay a while ago. Wish you'd said something.|That took a long time. I've got a little less patience than I let on.|Thanks. I'm glad I waited. I'm just not sure I'd do it again.
-word|Thanks. My friends might get tired of hearing about you. I'll send them here instead.|That was good. Now I'll have to admit to my friends that I ate the whole thing.|I'm telling my friends about this place. I liked it enough to share.
+word|Thanks. My friends might get tired of hearing about you. I'll send them here instead.|That was good. Now I'll have to admit to my friends that I ate the whole thing.|All right, I'll tell my friends where I've been sneaking off to.

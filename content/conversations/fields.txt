@@ -5,9 +5,9 @@ What if you get an extra nose?|We did last week. A little pig. Wanted to come al
 I won't keep you from them.|They'll wait. They always do.
 
 hill_song cow+shy 1 any
-Do you like the sound of your voice?|Only when I'm alone. It's much bigger than I feel.
-What's it like when you sing?|Low enough that the grass tickles under my chin.|Do you have a favorite tune?|A lullaby my mum used to sing. I might try it with the calves.|Did the calves like your song?|They were asleep by the second verse. I stayed and sang the rest anyway.
-I like knowing who's coming from far off.|Would you know it was me?|I think I would.|I'll give you a little hello from the hill next time.|Would you say hello for me?|Mmmmoo. Was that too loud? I was trying to make it come out small.
+Do you like the sound of your voice?|When I'm alone, yeah. I always sound so loud around other people.
+What's it like when you sing?|When I sing the low notes I can feel my whole chest rumble.|Do you have a favorite tune?|A lullaby my mum used to sing. I might try it with the calves.|Did the calves like your song?|They were asleep by the second verse. I stayed and sang the rest anyway.
+I bet I could hear you a mile away.|Would you know it was me, though?|I think I would.|I'll give you a little hello from the hill next time.|Would you say hello for me?|Mmmmoo! Oops. I was trying to do a quiet one.
 You sound just fine to me.|Oh. Thanks for saying that.
 
 meadow_dinner cow+grand 0 any

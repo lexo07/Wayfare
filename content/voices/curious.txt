@@ -15,7 +15,7 @@ check.small|Did you end up liking that slow day you had?|I wonder if you can tel
 quiet|Sure. Think we'll hear anything interesting?|Okay. I'll keep my questions for later.|I'd like that. Let's listen.
 near|I'm still listening.|It's nice. I can hear so much.|We can stay like this a bit.
 welcome|Oh! I've got a question.|Good timing. I just thought of something.|Yes, please. What's on your mind?
-again|Another quiet visit, or is this a day for questions?|I liked sitting quietly with you. Did you?|Are we talking today? It's okay if we're just listening.
+again|Another quiet visit, or is this a day for questions?|Think I can go that long without asking a question again?|Are we talking today? It's okay if we're just listening.
 away|Hey! What's happened since I saw you last?|Oh, hi! It's been ages. Where do we start?|There you are! I've got so many questions.
 return|I missed you, too. How come it feels like forever and also like I just saw you?|I kept seeing things and wondering what you'd make of them.|Me too! I made up so many stories about what you might be doing. Your turn.
 hurt|I wondered if I'd asked one question too many. Did I?|That did hurt. Can we try talking again?|A bit better, now you've asked. Can you just tell me next time if you want to stop?

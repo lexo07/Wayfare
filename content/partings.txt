@@ -1,17 +1,17 @@
 neighborly
-Thanks. I'd best be heading back.|I'm glad we sorted that out. Thanks for the meal.|Thank you. I'll see who wants to come along next time.|Thanks for making us feel so welcome. I knew you would.|%s was right about your cooking. Thanks for having me!|Thanks for suggesting that. I'd order it again.|Thanks for the meal and the company. I enjoyed our talk.|Just how I remember it. Thanks!|Thanks for making time for me today.
+Thanks. I'd better head back.|I'm glad we sorted that out. Thanks for the meal.|Thank you. I'll see who wants to come along next time.|Thanks for having us! I knew my friends would love it here.|%s was right about your cooking. Thanks for having me!|Thanks for suggesting that. I'd order it again.|It was good to catch up. Thanks for the meal!|Just how I remember it. Thanks!|Thanks for making time for me today.
 I'd love to try the %s, please.
 I loved it. How do you get so much flavor into one dish?|Delicious. I'd like to learn to make that at home.|Very good. Just the right amount for me.
 
 shy
 Thank you. I should go.|Thanks for saying that. I'm glad I stayed.|Thanks. I'll bring someone with me next time, if that's still all right.|Thank you for making room for everyone. I was hoping they'd like it here as much as I do.|I'm glad %s sent me here. Thank you for making me feel welcome.|I'm glad I tried it. Thanks for helping me choose.|Thanks for listening. It's getting easier to talk to you.|You remembered how I like it. Thank you.|Thank you. I always feel better after a visit here.
 Could I have the %s, please?
-I liked it so much I almost asked for seconds.|It was lovely. I tried to make that last bite last a little longer.|Really good. Can I ask for the same thing next time?
+I liked it so much I almost asked for seconds.|It was so good I almost saved the last bite for later.|Really good. Can I ask for the same thing next time?
 
 curious
-Thanks. I'll save my questions for another time.|Thanks for clearing that up. I took it the wrong way.|Thanks! I know someone who'd love to see how you make this.|Thanks for having us! Everyone wanted to know how I found you.|%s told me about this place. Now I know why. That was delicious!|Thanks for the suggestion. I'd never have picked that on my own.|Thank you. I always come away from here with something to think about.|Still trying to guess your secret. I think I'll need another visit.|Thanks! I hope you don't mind if I come back with more questions.
+Thanks. I'll save my questions for another time.|Thanks for clearing that up. I took it the wrong way.|Thanks! I know someone who'd love to see how you make this.|Thanks for having us! Everyone wanted to know how I found you.|%s told me about this place. Now I know why. That was delicious!|Thanks for the suggestion. I'd never have picked that on my own.|I never would've thought of that. Thanks for talking it over with me.|Still trying to guess your secret. I think I'll need another visit.|Thanks! I hope you don't mind if I come back with more questions.
 Could I try %s?
-It was lovely. What was that flavor right at the end?|I liked it. Have you ever tried making a spicy version?|Delicious! I wanted to see what was in it, but I finished it too fast.
+That was good! What did you season it with?|I liked it. Have you ever tried making a spicy version?|Delicious! I wanted to see what was in it, but I finished it too fast.
 
 grand
 Thank you for the meal. I think I'll leave the conversation there.|I'm glad we sorted that out. I'd have hated to miss this.|I know just who to ask. I may have bragged about you a little already.|Lovely as ever. I'll have to bring company more often.|%s told me to try your cooking. Now I'll have to admit they were right.|You picked better than I did. Can we keep that between us?|I meant to be on my best behavior. Then you got me talking! Thank you.|You remembered how I like it. Oh, I do love being spoiled.|Thank you. I'll be thinking about that last bite all the way home.
@@ -19,11 +19,11 @@ I'll have the %s, please.
 I was taught to leave a little on the plate. As you can see, I failed.|If anyone asks, I ate that very slowly and politely. It was lovely.|Good enough that I'd serve it to my grandmother. She's much fussier than I am.
 
 rude
-Thanks. That was good. I'm still a little hurt, though.|Hey. Thanks for sticking around after that. The food helped, too.|I'll ask someone. Don't tell them I've been talking you up.|Well, now they all know where I go for a good meal. Thanks.|I owe %s an apology. I said it couldn't be that good.|Fine, you picked better than I did. I'll let you pick again.|Thanks for hearing me out. I don't usually tell people that stuff.|You remembered. I was kinda hoping you would.|I like eating here. Keep that to yourself.
+Thanks for the food. I'm still upset about what you said.|Hey. Thanks for listening. The food helped too.|I'll ask someone. Don't tell them I've been talking you up.|Well, now they all know where I go for a good meal. Thanks.|I owe %s an apology. I said it couldn't be that good.|Fine, you picked better than I did. I'll let you pick again.|Thanks for hearing me out. I don't usually tell people that stuff.|You remembered. I was kinda hoping you would.|I like eating here. Keep that to yourself.
 I'll take the %s. Please.
-I almost licked up the last bit. That's how good it was.|Good. Really good. Can you quit looking so pleased with yourself now?|I counted the last three bites. I didn't want it to be over.
+I almost licked up the last bit. That's how good it was.|Good. Really good. Can you quit looking so pleased with yourself now?|I was hoping there was another bite left. I checked twice.
 
 dry
-Thanks. I'll leave it there.|I'm glad we sorted that out. Thank you.|Thanks. I know just who to ask. Getting them here on time might take some work.|Thank you for having us. We can be quite a handful.|%s gave very good directions. Even better advice about the food. Thanks.|Good choice. I might let you pick next time, too.|Thanks. I meant to stop for a bite. I seem to have stayed for a chat.|I keep thinking I should try something new. Then I taste this again.|That was worth the walk. I may need a minute before I start back.
+Thanks for the meal. I'd better go.|I'm glad we sorted that out. Thank you.|Thanks. I know just who to ask. Getting them here on time might take some work.|Thank you for having us. We can be quite a handful.|%s gave very good directions. Even better advice about the food. Thanks.|Good choice. I might let you pick next time, too.|Thanks. I only meant to stop for a bite. How long have we been talking?|I keep thinking I should try something new. Then I taste this again.|That was worth the walk. I may need a minute before I start back.
 The %s sounds good to me.
 I was going to leave a little for later. So much for that plan.|I could find fault with it if you gave me another helping to inspect.|Very good. I can finally hear myself think over my stomach.

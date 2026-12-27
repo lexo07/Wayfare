@@ -10,12 +10,10 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.FormattedCharSequence;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -36,6 +34,7 @@ public final class LooseNotes extends Screen {
   private CompoundTag job;
   private NoteSurface sheet;
   private int lastCount = -1;
+  private boolean opened, flexed, turned;
 
   private LooseNotes(CompoundTag note) {
     super(Component.translatable("item.wayfare." + ErrandNote.paper(note)));
@@ -92,6 +91,10 @@ public final class LooseNotes extends Screen {
   @Override protected void init() {
     releasePrint();
     lastCount = -1;
+    if (!opened) {
+      opened = true;
+      PaperSounds.lift();
+    }
   }
 
   private void releasePrint() {
@@ -104,33 +107,41 @@ public final class LooseNotes extends Screen {
     super.removed();
   }
 
-  private void rustle() {
-    minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.BOOK_PAGE_TURN, 1.08f, .65f));
-  }
-
   @Override public boolean mouseClicked(double x, double y, int button) {
     if (button == 1) onClose();
-    else if (button == 0 && Math.abs(x-width/2) < W/2-2 && Math.abs(y-height/2) < H/2-3)
+    else if (button == 0 && Math.abs(x-width/2) < W/2-2 && Math.abs(y-height/2) < H/2-3) {
       turn.press(x-width/2, y-height/2, Util.getMillis());
+      flexed = turned = false;
+    }
     return true;
   }
 
   @Override public boolean mouseDragged(double x, double y, int button, double dx, double dy) {
     if (button != 0) return false;
     turn.drag(x-width/2, y-height/2);
+    if (turn.holding()) {
+      float angle = Math.abs(turn.phase);
+      if (!turned && angle >= .5f) {
+        flexed = turned = true;
+        PaperSounds.turn();
+      } else if (!flexed && (angle > .09f || Math.abs(turn.lift) > 1)) {
+        flexed = true;
+        PaperSounds.flex();
+      }
+    }
     return true;
   }
 
   @Override public boolean mouseReleased(double x, double y, int button) {
     if (button != 0) return false;
-    if (turn.release(x-width/2, y-height/2, Util.getMillis())) rustle();
+    if (turn.release(x-width/2, y-height/2, Util.getMillis()) && !turned) PaperSounds.turn();
     return true;
   }
 
   @Override public boolean keyPressed(int key, int scan, int mods) {
     if (READ.matches(key, scan) || minecraft.options.keyInventory.matches(key, scan)) onClose();
     else if (key == GLFW.GLFW_KEY_SPACE || key == GLFW.GLFW_KEY_ENTER) {
-      if (turn.tap(Util.getMillis())) rustle();
+      if (turn.tap(Util.getMillis())) PaperSounds.turn();
     } else return super.keyPressed(key, scan, mods);
     return true;
   }

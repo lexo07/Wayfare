@@ -149,7 +149,7 @@ opening|=|I'm trying to learn to swim. I got across a very small puddle yesterda
 lost_page all 0 any
 Do you ever read the end first?|I had to once. I found the last page of a book tucked into another book.
 How did it end?|Someone said "Here we are, then." That was all. I've been wondering where they got to.|I think they made it home.|So do I. I think the front door stuck a bit, like it always did.|Still thinking about that last page?|The librarian found the book. They got home all right. The first thing they did was look for the key.
-What was the other book about?|Growing enormous turnips. For a while I thought it was part of the instructions.|I like that ending for a turnip.|Me too. It makes me want to plant one, just so I can be there to say it.|Any luck with the turnips?|Pulled up a very small one and said "Here we are, then." Felt pretty good.
+What was the other book about?|Growing giant turnips. The last line on the loose page was "Here we are, then."|First thing you say to a new turnip?|Well, now I have to grow one and try it.|Any luck with the turnips?|Pulled up a very small one and said "Here we are, then." Felt pretty good.
 I hate knowing the ending.|Then I won't tell you. I really liked it, though.
 opening|=|Just once. Someone left the last page of a book inside another one. I couldn't help reading it.|I try to resist. But I once came upon the final page of a novel tucked inside an entirely different book.|Someone put the last page of a story in the book I was reading. What was I supposed to do, shut my eyes?|Have you ever found a page from another book in the one you're reading? I found the last page once.|Only when the last page is the only one I have. Found one in the wrong book once.
 note2|Here we are, then.

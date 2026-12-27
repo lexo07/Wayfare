@@ -42,7 +42,7 @@ I like going when it's quiet.|Me too. I just like a different bit of quiet.
 
 old_lantern neighborly 0 any
 What made the trip easier today?|Somebody's put a lantern up where the road splits. There's a little arrow underneath it now.
-Did it point this way?|Yes. It used to be a guess. I've made some very good friends going the wrong way.|Who's down the other road?|A family with a little orchard. First thing they asked was if I'd like an apple.|Still taking the wrong road?|Sometimes. I like to call in and see how the apples are doing.
+Did it point this way?|Yes. It used to be a guess. I've made some very good friends going the wrong way.|Who's down the other road?|A family with a little orchard. First thing they asked was if I'd like an apple.|Still taking the wrong road?|Sometimes. Last week I helped them pick apples and got to take a whole basket home.
 I wonder who put it there.|I think it's the fellow who keeps getting asked for directions. He lives right at the fork.|You should thank him.|I will. I might ask him for directions one last time while I'm there.|Was it him who put the sign up?|His wife. She said he'd have people in for tea every time they asked. They ran out of cups.
 I'd probably still get lost.|Come find me. I'm quite good at getting unlost.
 

@@ -78,7 +78,7 @@ I like that picture.|Me too. I can still see it when I close my eyes.
 
 big_question curious 4 any
 Do I get a turn to ask questions?|Oh! Have I been doing it again? Yes. I'll be quiet and listen. What did you want to know?
-What's something you'd like to teach me?|How to find your way back in the dark. First you have to turn around while it's still light.|Why turn around?|So you see what the path looks like on the way home. It's all backwards when you're going out.|I remembered to look back.|You did? I still forget sometimes. I like seeing where I've been almost as much as where I'm going.
+What's something you'd like to teach me?|How to find your way home. Next time you're out for a walk, turn around at every fork.|Why turn around?|A path looks different coming back. That big oak you passed might be hiding a whole other trail.|I remembered to look back.|Did it help? I started doing it after I took the wrong turn and ended up two villages over.
 What do you like about being here?|You let me finish a question even if you've worked out the answer. Sometimes I work it out halfway through.|That happens to me too.|Then next time I'll wait a little longer before I say anything. We could take turns.|Whose turn is it?|Yours. I've been keeping a very good question for you, but it can wait.
 I forgot. Your turn.|Do you ever remember the thing you forgot just as you get into bed?
 

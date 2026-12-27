@@ -101,6 +101,19 @@ from company import compile_company
 compile_company(root,groups,moods,lang)
 from favors import compile_favors
 files['wayfare-favors.txt']=compile_favors(groups,lang)
+paper_sounds = {
+    'lift': 'Paper rustles',
+    'flex': 'Paper crinkles',
+    'turn': 'Page turns',
+}
+put(a+'sounds', {
+    'paper.'+name: {
+        'subtitle': 'subtitles.wayfare.paper.'+name,
+        'sounds': [f'wayfare:paper/{name}1', f'wayfare:paper/{name}2'],
+    } for name in paper_sounds
+})
+for name, caption in paper_sounds.items():
+    lang['subtitles.wayfare.paper.'+name] = caption
 put(a+'lang/en_us',lang)
 put(a+'models/item/order_pad',dict(parent='minecraft:item/generated',textures=dict(layer0='wayfare:item/order_pad')))
 put(d+'recipe/order_pad',dict(type='minecraft:crafting_shapeless',category='misc',
@@ -121,10 +134,9 @@ def png(rows,palette,w=16,h=16):
     def chunk(k,v):return struct.pack('>I',len(v))+k+v+struct.pack('>I',zlib.crc32(k+v))
     return b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>2I5B',w,h,8,6,0,0,0))+chunk(b'IDAT',zlib.compress(raw,9))+chunk(b'IEND',b'')
 files[a+'textures/gui/ink.png']=png(['W'],{'W':'ffffff'},1,1)
-# Twelve punched teeth. Both faces and the folded view use the same cut edges.
-paper=dict(b='6b4734',s='a67850',t='ba9265',l='d6b98c',o='e6cfa7',k='f1dfba',
-           p='f6e8c8',u='f9eed2',w='fff6df',r='be452e',R='8a3425')
-def fibre(x,y,width=72,height=108):
+# A warm cream slip. The printed rules stay visible even on the most handled corners.
+paper=dict(t='ba9265',l='d6b98c',o='e6cfa7',k='f1dfba',p='f6e8c8',u='f9eed2',w='fff6df')
+def settings_paper(x,y,width=126,height=88):
     tooth=(0,1,2,2,1,0)[x%6]
     edge=min(y,height-1-y)-tooth
     if edge<0:return '.'
@@ -133,15 +145,63 @@ def fibre(x,y,width=72,height=108):
     if side==0:return 'l' if x==0 else 't'
     if edge==1:return 'w' if y<height//2 else 'o'
     if side==1:return 'w' if x==1 else 'k'
-    if height==108 and y in (7,100) and 4<=x<68 and x%4<2 and (y==100 or x<22 or x>=50):return 'l'
-    if height==108 and y==19 and 5<=x<67:return 'l' if x<23 else 'o'
     grain=(x*7919+y*373+x*y*17)%137
     if min(side,edge)<6 and grain<18:return 'k'
     if grain<3:return 'p'
     if y>height-12:return 'p' if grain>10 else 'k'
     return 'u'
-files[a+'textures/gui/paper.png']=png([[fibre(x,y) for x in range(72)] for y in range(108)],paper,72,108)
-files[a+'textures/gui/settings.png']=png([[fibre(x,y,126,88) for x in range(126)] for y in range(88)],paper,126,88)
+
+# Pulp in small, connected patches. All shades are matte. The cut and print
+# coordinates are shared by every view, including the folded workstation slip.
+from scraps import runs
+stock = dict(p='f8edcf', u='f4e6c5', k='efddb7', o='ebd7af', s='e5cca2',
+             r='e0c698', t='d6b888', i='d6b98c', j='e6cfa7')
+left = runs((5,4),(9,2),(14,3),(18,4),(21,2),(36,1),(43,2),(47,1),(60,0),
+            (65,1),(67,2),(70,1),(86,0),(89,2),(93,1),(97,2),(104,3),(108,6))
+right = runs((5,3),(7,1),(21,0),(26,1),(29,3),(35,2),(39,1),(49,0),(54,1),
+             (58,0),(70,1),(74,3),(82,2),(85,4),(87,2),(98,1),(103,3),(108,6))
+upper = runs((5,6),(9,4),(17,2),(21,3),(36,1),(42,2),(49,3),(52,2),
+             (55,4),(60,2),(66,1),(70,2),(72,4))
+lower = runs((4,5),(7,4),(15,2),(20,1),(24,3),(30,2),(41,2),(45,1),(49,3),
+             (54,2),(58,3),(64,4),(68,5),(72,6))
+
+def slip(x,y):
+    edge = min(y,107-y) - (0,1,2,2,1,0)[x%6]
+    if edge < 0: return '.'
+    if y in (7,100) and 4<=x<68 and x%4<2 and (y==100 or x<22 or x>=50): return 'i'
+    if y==19 and 5<=x<67: return 'i' if x<23 else 'j'
+    # A soft deckle, with no continuous highlight or cast shadow.
+    pulp = min(x-left[y],71-x-right[y],y-upper[x],107-y-lower[x])
+    if edge == 0 or x in (0,71):
+        if pulp < -3: return 't'
+        return 'r' if pulp < -1 else 's'
+    if pulp <= -3: return 's'
+    if pulp < 0: return 'o'
+    if pulp == 0: return 'k'
+    if pulp == 1: return 'u'
+    return 'p'
+
+slip_rows=[[slip(x,y) for x in range(72)] for y in range(108)]
+# Little streaks of unbleached fibre. Keep contrast low behind the ink.
+for x,y,patch in [
+    (3,5, 'kkku/ukk'), (16,3, 'ouu/ku'), (37,5,'kuu'), (52,4,'kkk/uu'),
+    (8,14,'uuu/uu'), (4,24,'kku/uu'), (57,9,'uu'), (61,12,'ukku/uu'),
+    (65,30,'uuk/ku'), (16,29,'uuu'), (36,37,'uu'), (7,42,'kuu'),
+    (2,52,'uku/uu'), (52,48,'uu'), (61,56,'ukuu'), (18,61,'uuu'),
+    (64,67,'uuu/ukk'), (6,69,'uuu'), (3,74,'kk/kuu'), (35,73,'uu'),
+    (55,79,'uuu'), (66,90,'ku/uuu'), (9,91,'kuu/uu'), (3,95,'ooku/kk'),
+    (24,99,'ukku'), (49,103,'kkk/oo'), (58,96,'uuu/ukk'), (10,103,'oook/kk'),
+    (26,4,'uuu'), (14,11,'ku/uuu'), (27,17,'uuu'), (47,14,'uuku'),
+    (48,25,'uu'), (19,32,'ku'), (31,29,'uuu/uu'), (12,35,'uuu'),
+    (55,38,'uuk/uu'), (67,44,'kk'), (28,46,'uuu'), (8,54,'kuu'),
+    (46,52,'uuku'), (20,60,'u'), (38,66,'uuu/uu'), (12,76,'uk'),
+    (49,83,'uu'), (23,85,'uuu'), (5,88,'ukku'), (59,88,'uuk'),
+    (31,90,'ukuu'), (43,97,'uu'), (23,105,'kkk'), (66,101,'ko/okk')
+]:
+    for dy,line in enumerate(patch.split('/')):
+        slip_rows[y+dy][x:x+len(line)] = line
+files[a+'textures/gui/paper.png']=png(slip_rows,stock,72,108)
+files[a+'textures/gui/settings.png']=png([[settings_paper(x,y) for x in range(126)] for y in range(88)],paper,126,88)
 # Inventory slip. The writing follows the angle of the flat paper.
 ticket=dict(b='6a5b54',s='96877b',t='ac9a8c',k='d3c4ae',o='eddfc6',
             p='fbf1d9',w='fffbea',n='8b7566',r='b24732',R='d46143')

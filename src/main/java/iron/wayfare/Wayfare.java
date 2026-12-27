@@ -10,6 +10,7 @@ import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.server.level.*;
 import net.minecraft.world.*;
 import net.minecraft.world.entity.*;
@@ -43,6 +44,14 @@ public final class Wayfare {
 
   static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ID);
   static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
+  static final DeferredRegister<SoundEvent> SOUNDS =
+      DeferredRegister.create(net.minecraft.core.registries.Registries.SOUND_EVENT, ID);
+  static final DeferredHolder<SoundEvent, SoundEvent> PAPER_LIFT =
+      SOUNDS.register("paper.lift", SoundEvent::createVariableRangeEvent);
+  static final DeferredHolder<SoundEvent, SoundEvent> PAPER_FLEX =
+      SOUNDS.register("paper.flex", SoundEvent::createVariableRangeEvent);
+  static final DeferredHolder<SoundEvent, SoundEvent> PAPER_TURN =
+      SOUNDS.register("paper.turn", SoundEvent::createVariableRangeEvent);
   static final DeferredBlock<Stand> STAND =
       BLOCKS.register(
           "food_stand", () -> new Stand(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
@@ -121,6 +130,7 @@ public final class Wayfare {
   public Wayfare(IEventBus bus, ModContainer container) {
     BLOCKS.register(bus);
     ITEMS.register(bus);
+    SOUNDS.register(bus);
     LegacyErrands.register(bus);
     container.registerConfig(ModConfig.Type.COMMON, SPEC);
     bus.addListener(this::setup);
