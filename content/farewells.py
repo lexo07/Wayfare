@@ -10,7 +10,7 @@ def endings(lang,groups):
         add('wayfare.visit.'+kind+'.',['shared'+str(i) for i in range(1,6)],personal)
         add('wayfare.visit.'+kind+'.',['return'+str(i) for i in range(3)],regular)
     add('wayfare.visit.cat.',['other'+str(i) for i in range(1,6)],
-        "Thanks for lunch. If I lean this way, could you get the other ear too?|That was delicious. Just a minute longer on your lap, then I'll go.|Thanks. Next time I'll close my eyes first, and you do the nose part.|Thank you. I'd better get up before I fall asleep on you again.|Thank you. Hear that purr? It means I'd like you to stay.")
+        "Thanks. If I lean this way, could you get the other ear too?|That was delicious. Just a minute longer on your lap, then I'll go.|Thanks. Next time I'll close my eyes first, and you do the nose part.|Thank you. I'd better get up before I fall asleep on you again.|Thank you. Hear that purr? It means I'd like you to stay.")
     social=groups('partings.txt')
     assert set(social)==set(groups('road.txt'))
     sendoffs=groups('farewell.txt')

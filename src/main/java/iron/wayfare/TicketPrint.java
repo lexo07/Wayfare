@@ -89,7 +89,7 @@ final class TicketPrint extends AbstractTexture {
   private boolean samePage(Sheet s) {
     return sheet != null && sheet.page() == s.page() && sheet.order() == s.order()
         && sheet.parent() == s.parent() && sheet.number() == s.number()
-        && sheet.offset() == s.offset() && count == orders.size();
+        && sheet.offset() == s.offset() && count == pageCount();
   }
 
   private boolean matches(Sheet s) {
@@ -152,7 +152,7 @@ final class TicketPrint extends AbstractTexture {
       g.pose().translate(W, 0, 0);
       paint(new GuiInk(g, this), view, H, -1, -1, List.of());
       g.flush();
-      count = orders.size();
+      count = pageCount();
       sheet = view;
     } finally {
       mc().getMainRenderTarget().bindWrite(true);

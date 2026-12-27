@@ -1,0 +1,50 @@
+evening_smell all 0 dusk
+What's your favorite part of the evening?|When you pass somebody's place and catch a bit of what they're making for supper.
+Do you try to guess what it is?|Every time. Once I walked past the same place four times trying to figure it out.|Did you get it right?|Someone finally came out and told me. A whole pot of onions. I'd have sworn it was pie.|Guessed anybody's supper lately?|Onions again. I got it right this time. The pie was next door.
+I like hearing people come home.|Oh, me too. Especially if somebody's been out a long time.|How can you tell?|You hear a lot of feet all running to the same door.|What did you hear last night?|A little voice yelling "He's back!" I think half the village heard that one.
+Mine's getting to bed.|You're a little ahead of me there.
+
+one_star all 0 dusk
+Do you make a wish on the first star?|I do if I see it. Once I spent a good ten minutes wishing on a lantern.
+Did your wish come true?|I wished for a bit of company. Someone came along to ask what I was staring at.|That counts.|I thought so. We stayed out till the real stars came along.|Tried that lantern again?|I went back and my new friend was waiting for me. I think we made the same wish.
+What gave it away?|Somebody picked it up and walked off with it.|Did you follow them?|A little way. I'd gone to quite a bit of trouble choosing a wish.|Any wandering stars lately?|Just one. It had wings. I'm getting better at spotting them.
+I keep my wishes to myself.|Good idea. I may have said too much.
+
+front_place all 0 group
+How'd you decide who'd go first?|We both kept saying "after you" until we were practically standing on each other.
+I do that at doorways.|Have you ever moved aside at exactly the same time as the other person?|Then we both move back.|Yes! I always feel like we ought to bow at the end.|Learned any new dance steps?|A little one to the left, then a very firm stop. Seems to do the trick.
+Next time, you should race.|I don't think we've ever gone anywhere in a hurry together.|Where would you run to?|I'd race for first pick of a warm loaf. Whoever comes in second gets the other half.|Who won the race?|We both got to the bakery before it opened. Longest wait for breakfast I've ever had.
+I'll get to everyone.|We know. Take your time.
+opening|=|I said "after you." Then I heard "after you." We were still saying it when we got here.|We made a splendid show of manners and very little progress. We both insisted the other go first.|We got stuck saying "after you" to each other. Next time I'm going first. I don't care.|How do you decide? We kept saying "after you" at exactly the same time.|We tried being polite. At one point we were both walking backwards.
+
+same_view all 1 group
+What did you talk about on the way?|We were looking at the clouds. Somehow we never see the same thing.
+What did you see?|A very handsome horse. Apparently it was a potato.|Maybe a potato with legs?|That's what we settled on. It looked like it was having a grand time up there.|Any other animals in the sky?|A whole row of sheep. We agreed on those. Almost felt like we were doing it wrong.
+I like having someone to look with.|Yes. When I'm on my own I always see the most wonderful things and nobody ever believes me.|Try me.|Once I saw a whole castle up there. Right down to the little flags on top.|Seen any more castles?|No. I did see a little boat up there. I knew who'd believe me, too.
+I haven't looked up in a while.|Sometimes I forget to, too.
+
+slow_day all 2 late
+Sorry it's taking so long.|I did wonder if you'd forgotten me. It's nice you came to say something.
+I haven't forgotten.|Good. I can never decide whether I ought to ask or not.|You can always ask.|Thanks. I probably would've spent the whole time practicing how to say it.|Did you have a long wait on the way?|I got stuck behind some sheep. I did ask them to move. They didn't take it well.
+I'm running a little behind.|I know the feeling. I usually make it worse by trying to do three things at once.|How does that go?|Mostly I get to do three things twice.|Still trying to do it all at once?|I tried to eat breakfast and have a lie-in. Didn't mind doing either of those twice.
+I'll get back to it.|I'll watch for you.
+opening|=|Oh, thanks for telling me. I was getting a little worried I'd come at a bad time.|I was beginning to wonder. Thank you for coming over to let me know.|Well, I was starting to wonder if you remembered I was here.|Did something go wrong? I've been wondering if I ought to come and ask.|I did notice. I've had time to think of several very good reasons for it.
+
+missed_company all 4 away
+It's been a while. What's new?|Oh, I had so much I wanted to tell you. Now that you're here, I'm just happy to see you.
+We can catch up a little at a time.|Good. I was a bit nervous about coming back after so long.|What were you worried about?|That we'd run out of things to say. But talking to you still feels like it always did.|I'm glad you came back.|Me too. This time I remembered what I wanted to tell you. I learned to swim!
+Sometimes I worry people forget me.|I thought about you every time I heard someone laugh like you.|Do I have a funny laugh?|You have the sort that makes me want to find out what's so funny.|Heard my laugh anywhere lately?|Yes. I turned around so fast I startled somebody. They laughed too. Didn't sound a bit like you the second time.
+I only have a moment today.|I'm glad I got to see you, even for a moment.
+note2|I knew that laugh before I knew your name.
+
+made_room all 0 introduced
+What did %s tell you about me?|That you always have a minute to say hello, even to someone new. I liked the sound of that.
+I like a little company myself.|I was hoping you might. I practiced a joke on the way over.|Go on, then.|I can't. I laughed at it so much on the way here that all I can remember is how it ends.|Remember that joke yet?|Yes, but now I can't get through the beginning without laughing. Come a little closer. I'll try again.
+I could listen for a while.|That's kind. I don't think I've had a chance to finish a story in weeks.|What keeps happening?|I say "that reminds me" and somebody else remembers something first.|Did you get to finish your story?|Yes. Someone said "hang on, I want to hear the rest." I could've hugged them.
+I might be a little busy today.|That's fine. I'm glad I came anyway.
+
+halfway_home all 2 night
+How do you find your way in the dark?|I count the turns. Left at the old tree, right at the big rock. Trouble is there are a lot of old trees.
+And a lot of big rocks.|Exactly. I used to stop at every one to see if it looked familiar.|How did you know?|I started putting a little pebble on top. It's taken a while to work out which ones were mine.|Found all your landmarks?|I found a row of pebbles all the way down the path. Someone's been helping.
+I get lost even in daylight.|The nice thing about daylight is you can see how far wrong you've gone.|Is that really better?|Well, sometimes there's a really good view from the wrong hill.|Found any good views?|Got a lovely look at my own front door from the wrong side of the river.
+I'd better hurry before it gets late.|I'll let you get on with it, then.

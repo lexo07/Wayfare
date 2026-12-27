@@ -1,0 +1,71 @@
+caring_pet pet+neighborly 0 any
+What's a good way to greet a friend?|I like to notice them just before they notice me. Then I get to see the first little smile.
+How can you tell it's for you?|They look around first. Then they see me and the looking stops.|Are you looking for that now?|I already got it. I'll save the next one for when I see you again.|Did you catch it this time?|Yes! I tried to wait for you to smile first. I couldn't.
+What if they're having a rough day?|Then I stay a little longer. Sometimes we just look at the same thing for a while.|I like that.|Good. You can pick what we look at next time.|Want to watch the world go by?|Yes. I was hoping you'd pick that.
+Hello, friend.|There it is!
+
+small_pet pet+shy 0 any
+Would you rather I came to you?|Sometimes. I like getting to see you coming. Gives me a second to be brave.
+What would help?|Say something before you come close. Anything's fine.|How about “It's only me”?|I like that. I know who “me” is.|It's only me.|I knew. I still like hearing it.
+Are you nervous now?|A little. Less since you asked.|We can go slowly.|Thank you. Maybe I'll come find you first next time.|Feeling a bit braver today?|I think so. I thought of something to say to you all by myself. Hi.
+I'll give you a minute.|Thanks. You can stay if you want.
+
+appointed_pet pet+grand 0 any
+If you had a title, what would it be?|Keeper of the Good Spot. It requires excellent judgment and several naps a day.
+How do you pick a spot?|A little warmth, a little shade and somebody I like nearby.|Do I qualify?|Provisionally. We'll see how you do at keeping still.|How did I do?|Very well indeed. Would you consider a permanent appointment?
+Can I try being Keeper?|There is an opening for an assistant. Are you available after lunch?|I could fit in a nap.|Excellent. I'll expect a full report on the comfort of your chosen spot.|How's my new job looking?|Promising. You seem to have the right attitude toward naps.
+I won't distract you from your duties.|Much appreciated. I was about to get comfortable.
+
+proud_pet pet+rude 0 any
+Do you want some attention?|Maybe. I don't like having to ask.
+You could give me a sign.|Something subtle, like getting right in your way?|A little more subtle than that.|Fine. I'll look at you really hard and see how long it takes.|Is that the look?|Yes. About time you noticed. Come here a minute.
+I like it when you ask.|You do? I thought it was annoying.|I like knowing you want me around.|Well, I do. Now you know.|Still want me around?|Yeah. I was hoping we could skip the asking part this time.
+I need a minute first.|Fine. I've got other things to do. Right here.
+
+steps_pet pet+curious 0 any
+How do you know when it's me?|You have a sound. I've been trying to figure out which part of you makes it.
+Maybe my footsteps?|That's part of it. What if you stood very still?|Like this?|Oh! You breathe a little louder when you're trying to be quiet.|Know my sound yet?|Yep. I knew it was you before I looked. I looked anyway.
+Do you think I've learned your sound?|I don't know. I'll have to sneak up on you someday.|I might surprise you.|What if we both sneak up on each other?|Any luck sneaking up on me?|I got close, then I remembered something I wanted to tell you. I got excited.
+I'm happy you know me.|I like knowing it's you.
+
+patient_pet pet+dry 0 any
+Anything exciting happen lately?|I'm expecting something any minute. I've been expecting it since breakfast.
+What counts as exciting?|A new smell. Two people going in different directions. A snack.|And here I am.|Yes. Things are looking up. I'll keep you informed.|Any exciting news?|Two people went in the same direction. I revised my expectations.
+What if nothing happens?|I'll take a nap and start expecting things again afterward.|Can I try that?|Certainly. The first few naps are the easiest.|Still waiting for excitement?|No. I've taken up napping full time.
+Don't let me interrupt.|You were the thing I was waiting for, actually.
+
+travel_mugs traveler+neighborly 0 any
+What's worth carrying the extra weight?|Two cups. People say no to a drink if they think they're taking yours.
+When did you start doing that?|An old traveler offered me tea on a cold night. I said no twice before he showed me the second cup.|Have you seen him since?|Not yet. I keep an eye out at the crossroads.|Did you meet that traveler again?|I did. He'd broken one of his cups. You should've seen his face when I pulled out mine.
+Who was the last person you shared with?|A courier. She'd been hurrying so long she'd forgotten how to sit still.|Did you get to talk?|Just a little. We promised to stop again next time we met.|Any news from the courier?|She brought the tea this time. We used every bit of it.
+I'll remember that.|One of mine's got a little chip. That's the one I keep.
+
+traveler_song traveler+shy 0 any
+How do you pass the time on the road?|I make up names for places that don't have any. I don't usually tell anyone.
+Can I hear just one?|There's a bend called Nearly There. You can see the first lights from it.|That's a good name.|Thanks. I might draw it on my map. Just in the corner.|Did you put Nearly There on your map?|I did. Someone asked for directions and I said it out loud for the first time.
+How do you pick a name?|Usually it's what I'd say to a friend if we were walking together.|I'd like to hear them someday.|I'll pick a nice short walk. There's a lot of names.|Picked a walk yet?|Yes. It starts at Mind the Puddle and ends at Look at That View.
+You can keep them to yourself.|Thank you. It's nice having a few places that are just mine.
+
+passport traveler+grand 0 any
+Have you ever traveled with royalty?|Once. At least, that's what the fellow told me. He was carrying his own luggage.
+Did he have a crown?|A daisy chain. He said the real one gave him a headache.|And you believed him?|I've worn a heavy hat. I'm inclined to give him the benefit of the doubt.|Seen the king again?|Yes. He's gone back to being a shepherd. Fewer headaches, he says.
+Where were you going?|To a feast in the hills. He offered to get me a seat beside him.|Was it a good seat?|An excellent view. I plan to ask for the same one next year.|Did you find out where you sat?|The children's table. I was the only one tall enough to reach the cake.
+I wouldn't know what to say to a king.|Neither did I. We talked about the weather.
+
+travel_exit traveler+rude 0 any
+What makes you turn back on a trip?|Somebody telling me I'm going the wrong way. Eventually.
+How far before you believe them?|About a mile past the second person who tells me.|What if you see them on the way back?|I tell them I forgot something. It's worked so far.|Forget anything lately?|My pride. First person said turn left, so I turned left. Got there before dark.
+Too proud to ask?|I hate having to admit I didn't listen.|I know the feeling.|Yeah? I'll try admitting it to somebody else if you try it too.|How'd the honesty go?|Nobody even mentioned it. Spent all that time worrying for nothing.
+Glad you found your way here.|Me too. Don't ask how far I walked.
+
+distance traveler+curious 0 any
+How do you measure a long trip?|In meals. It's two breakfasts from the river to the hills if you don't stop for too long.
+What about a short trip?|Snacks. I'd say a good hill is worth at least two apples.|What about downhill?|I'll have to check. Maybe one if you roll it ahead of you.|How many apples downhill?|Three. Had to chase the first two.
+How far's home?|I never counted. I should start next time I head back.|Let me know what you get.|I will. I'll count this as the first meal.|How many meals to get home?|Seven. Eight if you count a very late slice of pie. I think we should.
+You're making me hungry.|Good. Then we can start measuring.
+
+travel_socks traveler+dry 0 any
+Any advice for a first trip?|Pack something you can bear to lose. Then try not to lose it.
+Speaking from experience?|I left a map at an inn. Went back for it and left my bag.|Did you get both in the end?|I'm heading back for the bag. Wish me luck.|Got everything?|Yes. The innkeeper stood outside and read me a list before I left.
+What do you always bring?|A spare list of things to bring. I tend to lose the first one.|Where do you keep it?|Somewhere very safe. Give me a moment.|Ever find that spare list?|Yes. On the back of the first one. A flaw in the plan.
+I'll stay close to home.|A fine start. Easy to get back.

@@ -4,10 +4,23 @@
 
 ### Features
 
-- With Punchy installed, the Order Ticket now sways as you sidestep and settles back into your hand when you land.
+- Expanded guest conversations to 500 stories. Guests remember your replies, follow up on past visits and sometimes ask how you’ve been.
+- Added shared stories for pairs of visitors. Ask each guest what happened to hear their side.
+- Added messages from close friends. Turn past your orders on the Order Ticket to read the last eight.
+- Added friendship hearts and conversations for villagers, children and guards. You can talk and trade with villagers without RPG Villagers.
+- Added 58 errands, including deliveries, supply runs and hunts. Villagers and guards can tell you how things turned out when you visit again.
+- Each errand gets a separate note. There are three paper designs. Drag the note sideways, click it or press Space to turn it over and check your progress, payment and where to return.
+- Press N to read a held note or find an errand. Use `/wayfare errands read <number>` to open a particular request if the paper goes missing.
+- Wayfare can pick up supported unfinished errands after you remove RPG Errands.
+- With Guard Villagers installed, sneak and right-click a guard with an empty main hand to chat or ask for help. Willing guards can escort you without Hero of the Village.
+- Added settings for village errands, markers, guard conversations, escort requests and patrols.
+- With Punchy installed, the Order Ticket sways as you sidestep and settles back into your hand when you land.
 
 ### Bug Fixes
 
+- Fixed friendship hearts sometimes missing when you opened a conversation with a visitor.
+- Fixed villagers repeating a follow-up you’d already heard. Guests also remember your answer if you skip a visit before asking about it.
+- Rewrote several conversations and errand notes where it was unclear what a visitor meant or who they were talking about.
 - Fixed JEI items covering the Order Ticket at the crafting table and other workstations.
 
 ## [1.7.3](https://github.com/lexo07/Wayfare/releases/tag/v1.7.3)

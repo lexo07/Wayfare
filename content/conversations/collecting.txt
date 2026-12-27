@@ -1,0 +1,49 @@
+hole_stone collecting 0 any
+What's the luckiest thing you've found?|A stone with a hole all the way through. People say if you look through it you can see fairies.
+Did you see one?|I saw a pair of green eyes looking right back at me.|Whose eyes?|The tiniest frog. Didn't seem polite to ask if he was a fairy, too.|Find your fairy yet?|The frog turned up again. I've decided if he wants me to know, he'll tell me himself.
+What if they're looking through too?|Oh. Think how big my eye must look. I hope I didn't frighten anybody.|Try saying hello first.|Yes. I'll knock on the stone a couple of times too.|Anybody home in the stone?|I knocked twice and got three little knocks back. I'm going to have to find a smaller present.
+I'll take the luck.|You can have some. There's enough to go around.
+
+blue_bits collecting 0 any
+What's missing from your collection?|Something blue. I have a little bit of every color except blue. What would you look for?
+A chip of lapis.|I asked a miner once. He offered me a piece bigger than the rest of my collection.|Could he break it up?|He probably could. I'll ask for the little bits he sweeps up at the end of the day.|Get your blue yet?|He saved me a pinch of blue dust. It's everywhere. Even the yellow's looking a little green.
+A cornflower.|They go a bit gray if I keep them too long. But I know where a whole patch grows.|Then you've got a whole patch of blue.|Oh. I like that. I could visit it every time I go past.|How's your blue collection?|There was a blue butterfly on a blue flower. I got to keep it for about ten whole seconds.
+Why blue?|It'd look good next to the little bit of orange. I'm awfully fond of that one.
+
+pocket_clink collecting 0 any
+What's the strangest thing you keep?|A broken key. I've been trying to work out what it used to open.
+What does it look like?|Tiny. Little heart cut into the end. Worn smooth where somebody used to hold it.|A jewelry box, maybe?|That's my favorite guess so far. I'd keep my best finds in a box like that.|Find a lock for the key?|I saw a little music box with the same heart. Now I want to know what tune it played.
+Maybe someone lost the other half.|Or it's still in the lock. I hadn't thought of that.|A locksmith might remember.|There's one at the market. I'll catch him before he gets busy.|Did the locksmith recognize it?|He made it for a little diary. He said he could tell me whose. I decided I liked wondering.
+I'm glad somebody kept it.|Me too. I nearly left it where it was.
+
+smooth_pebble collecting 0 any
+Do you keep everything you find?|I have a rule about pebbles. If I find a better one I have to put one back.
+What's a better pebble?|Smooth. Flat on one side. Little white line all the way around if I'm lucky.|What if you find two like that?|Then I walk home very slowly and try to talk myself out of one of them.|Any tough decisions lately?|Two perfectly round ones. I kept the one with the better white line. I'm still thinking about the other one.
+Where do the old ones go?|I leave them somewhere a kid will find them. Little wall by the river, usually.|Ever see one get picked up?|Once. The kid put it back and brought a friend to see it first.|Anything new on the little wall?|Someone's been leaving pebbles for me. I can only take one. It's getting quite difficult.
+I'd have a whole pile.|I do. That's where the rule came from.
+
+empty_case collecting 0 any
+How do you keep your finds safe?|I have a little box where I put the really special ones. At the moment there's nothing in it.
+Saving it for something?|A piece of glass the river's worn smooth. The kind you can see sunlight through.|What color are you hoping for?|That pale green you get in shallow water. I think it's worth waiting for.|Find your river glass?|A little piece. Just the right green. I keep opening the box to see if it looks as good as I remember.
+Where did the other things go?|I gave them away. I like finding things for people even more than I like keeping them.|Who gets the box?|Oh, now that's a thought. There's a kid who's just started collecting acorns.|What happened to the box?|It went to the kid. I got an acorn in return. Quite a fine one.
+Could the box count as a find?|It could. I found it at the very bottom of a pile of socks.
+
+bottle_post collecting 1 any
+Ever find a message in a bottle?|Once. It said, “If you get this, how far did it go?” No name, no date, nothing.
+What did you do?|Took it to the nearest village and asked around. Everyone had an opinion.|Did anyone recognize it?|A little boy across the river. He'd dropped it that morning. About twelve blocks, in the end.|Did he try for a longer trip?|Yes. He took the bottle up the hill first. It got home before he did.
+What would you put in a bottle?|A joke. A good short one. Maybe the answer could go in another bottle.|What if they find the answer first?|That's even better. Imagine fishing out a note that just says “Because it was a duck.”|Did you send the joke?|Just the answer. I still need to think of the question.
+I'd keep the bottle.|I did. Nice heavy green glass. Still had the cork.
+
+borrowed_story collecting 3 any
+Which of your finds is worth the most?|Little clay bead with a thumbprint on it. Somebody said they could smooth it out for me.
+Do you know whose thumb it was?|My sister's. She was learning to make beads. She said the next one would be better.|Did you keep the next one too?|I did. Got a lovely string of them. I can pick that first one out in the dark.|Is she still making beads?|Yes. I asked for one with a thumbprint. She knew exactly which one I meant.
+I'd keep the mark.|I did. It's my favorite part. Proof somebody sat down and made a thing just for me.|Do they know you still have it?|I should tell her. She thinks I only keep the pretty ones.|Did you show her the bead?|She laughed. She still has a little stone I gave her when we were kids. I thought she'd forgotten.
+Sounds like a good find.|Best one I ever got.
+note1|The new bead came today. Her thumb's a little bigger now.
+
+only_one collecting 5 any
+What reminds you of me?|A little bit of yellow glass. I know that sounds odd. Can I explain?
+Go on.|It's just the color of light coming out of a window when you're almost home.|That's what you think of?|Yeah. That little bit of the walk where you stop worrying about whether anybody's in.|Still got that glass?|I hold it up to the sun sometimes. I knew you'd want to know what color I meant.
+I thought it'd be something edible.|It nearly was. I found a pebble that looked exactly like a little loaf.|And?|I got hungry looking at it. Came to see you instead. Much better idea.|Found anything else that looks tasty?|Something that looked like a biscuit. I was delighted to discover it really was a biscuit.
+I'm happy with yellow.|Good. It looks just right in the light.
+note1|Light through a window. That really is the closest I can get.

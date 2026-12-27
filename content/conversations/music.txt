@@ -1,0 +1,48 @@
+forgotten_words music 0 any
+What's that tune?|I wish I knew. I remember the bit before the singing starts, and one word at the end.
+Which word?|Turnip. I know. I don't see how it could have been anything else.|Was it a song about supper?|Could be. I remember everybody joining in with great feeling right at the end.|Find the rest of the turnip song?|It was a song about a garden. The last word's “turnip” because we were supposed to shout out a vegetable.
+Make up the middle.|I'd need something to rhyme with turnip. Unless the whole thing's about something else.|I vote for a very hungry dragon.|Oh, I can do that. He ate the whole kingdom and left one thing on his plate.|How's the dragon song coming along?|It takes three verses to get through everything he ate. You can have the last word, if you like.
+I'll let you get on with humming.|Thanks. I might do the beginning again. I like that bit.
+
+mine_song music 0 any
+Where's the best place to sing?|Right at the mouth of a cave. If you pick a good one, you get to sing with yourself.
+Are you good together?|I'm a bit quick and the other one's always late. We're working on it.|Start with a short note.|Then leave a gap for the answer? That's clever. I'll try it.|Getting along with your echo?|We can take turns now. I give it the difficult bits.
+Ever hear anything else down there?|Once I heard a very low voice knock out a little tune on the stone.|A miner?|I hope so. I'd rather think of somebody working late than anything else down there.|Who was making that music?|A miner. He came up to ask what I'd been singing. Apparently I sound very good from a long way off.
+I just yell hello.|It's nice when someone says it back.
+
+beat music 0 any
+What makes a good beat?|Something steady. A cart going over planks is good. Rain on a roof is better.
+What about cooking?|Chopping, yes. A spoon going round a pot sounds nice too. Can you keep it up while you talk?|I lose track when I talk.|Then I'll have to wait for a quiet minute. I don't mind.|Find a good kitchen beat?|Someone kneading bread. Two soft thumps and a nice long scrape. You can dance to it.
+What about minecarts?|Those little wheels on the rails? I know that one. Gets very quick on the way down.|Can you keep up?|All the way to the bottom. I usually need a bit of a sit after that.|Still racing carts?|I followed an empty one today. Turns out I prefer a slow song.
+Rain makes me sleepy.|It's a very good beat for that.
+
+off_key music 0 any
+Do you like singing in a group?|I like being somewhere in the middle. Loud singer on either side. Gives me a bit of room to try things.
+Like what?|The high part. I've got about half the notes. I go very quiet on the others.|How do you know when to come back in?|I watch the person next to me take a big breath. Works most of the time.|How's the high part?|I got through the whole thing. I was so pleased I forgot to stop at the end.
+Can anyone hear you in there?|The person on my left can. They told me to sing a bit louder last time.|Will you?|A little bit. First time anybody's asked to hear more of me.|Did you sing a little louder?|Yes. The one on my right turned and smiled. I'm going to stay in that spot.
+I'm more of a listener.|Good. We've got an awful lot of singers.
+
+hall_acoustics music 0 any
+Where was your first concert?|There was a fellow playing the flute in a doorway. I stopped to listen and blocked the whole lane.
+Did people mind?|One did. Then he stopped to listen too. By the end there were about twenty of us.|What happened when he finished?|Everybody clapped except me. I was still waiting for the last note to come back down.|Seen that flute player again?|He's moved to the square. Plenty of room now. I still stand by the doorway to listen.
+What do you think he saw?|A row of faces, all staring at him. I wonder if that's why he shut his eyes.|Maybe that's how he listens.|I'm going to try it next time. Somewhere out of the way, though.|Did you try listening with eyes shut?|Yes. Someone put a coin down in front of me. They thought I was part of the act.
+You picked a good place to stop.|Exactly. The rest of the village eventually agreed.
+
+two_steps music 1 any
+What do you dance to?|Anything fast enough that you can't tell which step I missed.
+I bet I could tell.|Want a hint? It's the turn. I always come out looking in the wrong direction.|What if I turn the other way?|We'd be facing each other again. You might be the partner I've been looking for.|Tried the other turn yet?|Yes. It worked so well two more pairs started doing it. We looked like we knew what we were doing.
+I get the steps wrong too.|Oh, good. When I get lost I do a little bounce till I find the beat.|I just follow whoever's closest.|If we ever end up next to each other it'll be a very bouncy dance.|Been dancing lately?|I met someone who does the same little bounce. We got through a whole song without taking a step.
+I'd rather watch.|If you see me coming your way, duck.
+
+night_song music 3 any
+Is there a song that helps you sleep?|My dad made one up for me. He used to sing everything that had happened that day, in order.
+What was the first line?|He'd start with what I had for breakfast. On a good day I was asleep by lunch.|What about the bad days?|I made it all the way to bedtime once. He started right back in on breakfast.|Do you still sing it?|I tried last night. I got as far as coming here and sang that bit twice.
+Even the ordinary bits?|Especially those. He'd make up a whole verse about waiting for the kettle.|I'd like to hear that one.|It changes every time. If you want a good long song, put more water in.|How long was the song last night?|Short. I started with the day's best bit this time. I was asleep by the end of it.
+I'd have liked that.|He'd have liked having somebody awake for the last verse.
+note1|Yesterday you got a whole verse. Thought you'd want to know.
+
+listening music 6 any
+How do you know a song by heart?|When someone stops singing halfway through and you keep hearing it. There's one I only hear around you.
+Do I sing?|I don't know. I get a couple of notes in my head on the way here. By the time I see you I've got the whole thing.|Is it a happy one?|Very. I sometimes take the long way back so I can finish it.|Know any more of our song?|I think it ends with you saying goodbye. That's about when I start it over again.
+Can I hear a bit?|Mm. It's hard to start with someone listening. Could you turn around for a second?|How about I go first?|Oh, there it is. I like your version. Do the little bit at the end again.|Want to sing our bit?|You start. I'm going to come in just where you did that little turn last time.
+You can keep that one.|I'll hum it on the way home.

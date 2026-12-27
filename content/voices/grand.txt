@@ -1,0 +1,29 @@
+hello|Quite well, thank you. How very nice to be asked.|I nearly took a wrong turn this morning. I shall be calling it a scenic detour.|All the better for a good welcome.
+close|I had a fine speech prepared. Oh, never mind it. Hello, dear.|It's been a bit of a day. May I stay a little longer than usual?|Much better now you're here. I do hope you have some news for me.
+pet|I was just thinking it was high time you paid me a visit.|Would you care to join me? I'd like that very much.|Splendid, now that I have your attention.
+listen|Of course. You have my full attention.|Please do. I've done quite enough of the talking.|Come a little closer, dear. What's on your mind?
+worn|Oh, my dear. Is there anything we can put off till tomorrow? My order, for instance.|I once slipped out of my own party for a bit of peace. Worth every whisper the next day.|Well, then. I'll keep you company, and I shan't expect you to entertain me.
+good|Oh, how splendid! Are we celebrating? I think we ought to.|Do let me fuss over you for a moment. I'm delighted for you.|That's lovely news. I hope you're as pleased as I am.
+miss|My aunt used to call everyone darling when she forgot their name. I'd give a lot to hear it again.|I still make a certain cake on a certain birthday. It helps a little.|Would you like to tell me about them? I should be honored.
+worry|My first toast was two words long. The other thirty escaped me. We had a lovely evening anyway.|You may have the benefit of my most closely guarded secret. I practice everything.|Should you need someone in your corner, I can be quite formidable.
+small|A day to yourself? I hope you spent at least part of it being thoroughly spoiled.|My favorite afternoons have very little on the program.|I once took an entire day to choose a flower for a friend. A daisy, as it turned out.
+check.worn|Are things a little easier today, dear?|What a relief. Let's keep today simple.|Then we shall dispense with the formalities. Sit with me awhile.
+check.good|Are we still celebrating that lovely bit of news?|Wonderful. I insist on at least one more smile in its honor.|Then I'm especially glad I came by today.
+check.miss|I remember you were missing someone. May I ask about them?|I'd love to hear a story about them. One of your favorites, perhaps?|Of course. Your company is quite enough.
+check.worry|Do tell me, did you try the thing you were worried about?|How brave of you. I'm terribly pleased.|Then I'll save my applause for another day.
+check.small|Did you enjoy having a little time to yourself?|I'm glad. A proper rest can be hard to come by.|I know that feeling. Shall we take the day one small decision at a time?
+quiet|Certainly. Let me keep you company.|It would be my pleasure.|A quiet visit sounds just right.
+near|I'm quite comfortable here.|Lovely and peaceful.|Take your time, dear.
+welcome|Wonderful. I have news.|Then by all means, let's talk.|I'd like that very much.
+again|Shall we enjoy a little quiet again today?|I rather liked our last visit. May we do that again sometime?|Would you like a little conversation today, or just my company?
+away|My goodness, it's been ages! How lovely to see you.|There you are! Well, this calls for a proper catch-up.|What a pleasure to see a familiar face after all this time.
+return|I missed you terribly. There, I've abandoned all pretense of playing it cool.|I missed you, too. I've been saving up stories at an alarming rate.|As did I. It's a great comfort to be able to say so.
+hurt|I was embarrassed. I wouldn't have told just anyone that story.|A little bruised about the pride, perhaps. Thank you for asking.|I was hurt, to be honest. Shall we start again?
+sorry|I behaved rather badly. Please accept my apology.|I let my pride get the better of me. I'm sorry.|Yes. And I owe you a far better goodbye this time.
+request|May I trouble you for %s?|I have my heart set on %s today.|Might we have %s? Just the two of us?
+home|In that case, I'll simply stay for the company.|Another time, then. Do come sit with me when you can.|So be it. I'm still rather pleased you came to see me.
+meal|Indeed I do. I distinctly remember abandoning my manners for the last bite.|Quite unforgettable. I described it at great length to a friend.|Of course. I very nearly asked for your recipe.
+rest|Thank you, dear. The quiet suited me perfectly.
+note.quiet|An invitation to sit quietly together is a rare courtesy. Thank you.|I do believe we've perfected the quiet visit.|I promised you peace and quiet, so here's my thank you in writing.
+note.visit|My compliments to the cook. I've always wanted to write that.|Excellent food. Even better conversation. I hope you'll have me back.|Please consider this a standing invitation to tell me all your news.
+note.favorite|I've had my share of fancy dinners. I'd trade any of them for supper with you.|If anyone asks, I've come to see my dearest friend. It's quite true.|I'm so glad we've reached the point where I can forget my manners around you.

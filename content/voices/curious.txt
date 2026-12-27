@@ -1,0 +1,29 @@
+hello|Good! Have you ever noticed how many people hum when they're hungry?|I got a little sidetracked. Do you think a bee knows when it's lost?|Pretty good. Can I ask you something in a minute?
+close|I thought of a question on the way here. Then another one. How much time have you got?|Happy to see you. What's the most interesting thing that's happened to you lately?|I've been looking forward to hearing what you've been up to.
+pet|I was wondering what you were doing. Can I come see?|I've been trying to work out where you go when I can't see you.|Oh, good! What are we doing?
+listen|Yes! What's on your mind?|Of course. Shall I listen first and ask questions later?|Sure. What's been happening?
+worn|Would it help to tell someone, or would you like me to talk about something silly for a bit?|Oh. Want to see how long we can go without thinking about anything important?|Sometimes I'm too tired to answer even easy questions. I'll save mine for later.
+good|Oh! Were you expecting it, or was it a surprise?|What was the very first thing you did? I jump a little when I'm happy.|I like being the person you tell. Can I be that person next time too?
+miss|Do you remember their laugh? Sometimes I hear a stranger laugh and I turn right around.|What were they like when they were hungry? Is that a funny thing to ask?|If you'd like to tell me about them, I'd love to hear it.
+worry|Which bit scares you the most? For me it's the second before I start.|Is there a tiny version of it you could try first? That's how I learned to swim. Very small pond.|If you try it, will you tell me what it was like? Even if it goes all wrong?
+small|Did you notice anything you usually walk right past? That's my favorite part of a slow day.|I once spent all day finding out where a line of ants went. A pear. Worth it.|Do you like days like that? I'm still deciding.
+check.worn|How's today going? Any easier than the one you told me about?|Oh, good. Was there something that helped?|Want to sit here and guess what the clouds look like for a bit?
+check.good|Do you still get that happy feeling when you think about what went right?|Isn't it funny how one nice thing can keep happening in your head?|Oh. Would it help to have some company?
+check.miss|Can I ask about the person you miss, or would you rather I just stay a bit?|What do you wish I could've seen you two do together?|Sure. I'll stay. I'll save my questions.
+check.worry|Did you try the thing you were worried about?|What was it like? Was the first part the hardest bit?|Oh. Well, I'll still want to hear about it whenever you do.
+check.small|Did you end up liking that slow day you had?|I wonder if you can tell when you need one before you're all worn out.|Do you want a distraction? I know some truly odd things about frogs.
+quiet|Sure. Think we'll hear anything interesting?|Okay. I'll keep my questions for later.|I'd like that. Let's listen.
+near|I'm still listening.|It's nice. I can hear so much.|We can stay like this a bit.
+welcome|Oh! I've got a question.|Good timing. I just thought of something.|Yes, please. What's on your mind?
+again|Another quiet visit, or is this a day for questions?|I liked sitting quietly with you. Did you?|Are we talking today? It's okay if we're just listening.
+away|Hey! What's happened since I saw you last?|Oh, hi! It's been ages. Where do we start?|There you are! I've got so many questions.
+return|I missed you, too. How come it feels like forever and also like I just saw you?|I kept seeing things and wondering what you'd make of them.|Me too! I made up so many stories about what you might be doing. Your turn.
+hurt|I wondered if I'd asked one question too many. Did I?|That did hurt. Can we try talking again?|A bit better, now you've asked. Can you just tell me next time if you want to stop?
+sorry|Yes. I should've asked what happened before I got upset. I'm sorry.|I got carried away. Can we start over?|I was rude to you and I've been wishing I could take it back.
+request|Can I try %s? Can I watch you make it?|What does %s taste like? Could I have some?|How about %s today? I've been thinking about it.
+home|All right. What else can we do together?|Can I still stay and watch what you're doing?|Okay. Can I help you look for something later?
+meal|Yeah! How did you know exactly how much to put in?|I do! I was trying to guess what went in it right up to the last bite.|I remember thinking, could I make that? I still want to try.
+rest|You're right. There's a lot to listen to when we're quiet.
+note.quiet|I thought of six things to ask you. They can wait.|How can we be so quiet and still have such a good time?|I liked being quiet with you. I might even try it on my own.
+note.visit|I wonder how many people have gone home thinking about that meal. Add one.|Do you get to taste everything you make? I hope you got a taste of this one.|I have a question for next time. Writing this so I remember to ask it.
+note.favorite|Remember when I wanted to know everything about you at once? I'm glad we've got time.|When something funny happens, I think of telling you before I've even finished laughing.|I used to wonder who I'd tell when I found something wonderful. I know who now.

@@ -1,0 +1,105 @@
+borrow_rain all 0 rain
+Do you like the rain?|I like the bit just before it rains. Everybody looks up at the same time.
+I like the sound.|Have you ever listened to it fall on leaves?|It sounds different under every tree.|Right? Birch makes a lovely little patter.|Find any good trees lately?|I stood under a spruce for ages. Got soaked the second I stepped out.
+I like it better from indoors.|I like being the first one out when it stops.|For the puddles?|For that smell when the rain hits dry dirt. Puddles are a close second.|Did you find any puddles?|Walked around the first two. Got a running start for the third.
+I need to get dry first.|Fair enough. I'll let you.
+opening|=|I like watching everyone look up just before the rain starts. I wonder how we all know.|Have you noticed how we all look up together when we feel the first drop of rain?|Funny how everybody looks up at the first drop, like we don't know what's coming.|How come we all look up at the same time just before it rains?|I like the first drop. Everybody looks up. Nobody thinks to get out of the way.
+
+two_thunder all 1 storm quiet1
+Thunder bothering you?|I used to count between the flash and the rumble. Just caught myself doing it again.
+I'll count with you.|One… two…|Three… four…|Oh, good. This is much nicer with two of us.|Been counting again?|Only when I see a flash. I leave you a little space after two.
+Why did you start?|Someone counted with me when I was small. I don't remember who.|You remember how they helped.|I remember waiting for them to say three. Then I knew they were still there.|Did you remember who it was?|My brother. I asked him. He said he was just as scared as I was.
+I'm going to keep busy.|I'll count a bit more quietly.
+note1|One, two… I still wait for you to say three.
+opening|=|I know it's just thunder. I still have to count between the flash and the sound.|A little habit from childhood. I count from the flash until the thunder rolls in.|Yes, I'm counting between the flash and the bang. It helps, all right?|Did you count how long it took the thunder to get here? I always do.|I count between the flash and the thunder. Used to think I could put it off by counting slowly.
+
+snow_signature all 0 snow
+What are you looking at?|The snow. I want to leave one really good print before it all gets walked on.
+Make it a pair.|Just two, side by side?|Then it'll look like you flew away.|Oh, that's good. Now I have to work out how to get back without a third one.|Did you pull it off?|I backed up in my own tracks. You can tell if you look closely. Please don't.
+Leave a message.|What could I write that somebody might see from up high?|How about a big hello?|That's going to take a lot of little steps. I like it.|Did anyone see your hello?|Someone wrote a much smaller "hi" right underneath.
+I'll be careful where I step.|Thanks. There's plenty of room for both of us.
+
+winter_late all 3 winter
+What's winter like for you?|I miss people more in winter. It gets dark so early, I keep thinking it's too late to visit.
+I'm glad you came.|I turned back once on the way here.|What made you change your mind?|I thought, if it was you coming to see me, I'd be happy to open the door.|Nearly turn back today?|I almost did. Then I remembered what you said.
+That happens to me too.|Should we pick a time? Then neither of us would have to guess.|I think I'd just like you to drop by.|I can do that. And you can tell me if you're busy. I'll come another time.|You remembered to drop by.|Here I am. Didn't spend a whole hour wondering whether I should, either.
+Let's talk another time.|Of course. It's good to see you, even for a minute.
+opening|=|I nearly didn't come. In winter it feels so late, even when it's barely suppertime.|I do miss people in winter. Once the light goes, a visit feels like an intrusion.|Hate these short days. I miss my friends, then I worry I'm turning up too late.|Does it feel later to you in winter? I keep thinking I've missed my chance to come and see you.|Winter's a nuisance. I miss my friends, then I talk myself out of visiting after dark.
+note1|It was getting dark. I came anyway. I'm glad I did.
+
+thaw all 0 spring
+Seen any signs of spring?|I found a new leaf today. There were little teeth along the edge, so small I had to get right up close.
+What was growing?|I have no idea. That's the trouble with finding it so early.|Are you going to keep an eye on it?|Of course. I'm hoping for berries, but I'll take flowers.|How's your little leaf?|It's taller than the grass now. I can see it from the path.
+I forget to look for things like that.|I only saw it because I'd stopped to rest.|You picked a good spot.|I nearly sat on it. I'm glad I looked first.|Been back to your spot?|There are dozens of them now. I've had to find somewhere else to sit.
+I should get back to work.|All right. I'll tell you if it flowers.
+
+summer_slow all 1 summer
+How are you handling summer?|I keep meaning to get up early, before it gets hot. Then the morning comes and I remember how much I like sleep.
+How early were you thinking?|Early enough to hear the first bird.|That bird can wait.|It could certainly stand to wait until I've had breakfast.|Did you catch the first bird?|It caught me. Right outside my window.
+Why not go out late instead?|I do like that last little bit of sun.|When the shadows are really long?|Yes! I look about twelve feet tall then.|Did you go out in the evening?|I did. My shadow got to the end of the road a good ten minutes before me.
+I could use a nap myself.|Want some quiet? I'll let you rest.
+
+autumn_best all 2 autumn
+Got a favorite color?|Today? The color of a leaf just before it falls. Ask me tomorrow and I might have a different answer.
+Save me one.|A red one or a yellow one?|One that's halfway between.|A difficult customer. I'll see what I can find.|What color did you settle on?|Found one with a red edge and a yellow middle. I put it between two pages to keep it flat.
+I change my mind a lot too.|About colors, or about bigger things?|Bigger things, lately.|I like being asked again. Sometimes I'm surprised by my own answer.|What's today's favorite color?|Blue. There was a patch of sky between the branches and I couldn't stop looking at it.
+I'll ask another day.|I might have a whole list by then.
+
+quiet_heat all 0 warm
+Taking a break from the heat?|I'm trying to stay in the shade all the way home. There's one stretch where I'm going to have to run.
+Walk as slowly as you like.|Then I'll be out in the sun longer.|Or the shadow will reach you.|Oh! I could wait right here a bit. That's a fine plan.|Did the shade reach you?|Eventually. I spent a lovely few minutes doing absolutely nothing.
+How far can you get?|Nearly all the way if I zigzag a bit.|That sounds like a game.|It is now. Want to know my score next time?|How did you score?|Three steps in the sun. Two if you don't count the hop.
+I'll let you cool down.|Thanks. Take your time.
+
+rain_bucket all 1 wet
+How's the wet season treating you?|I put a bucket out to catch the rain. Yesterday I found a tiny frog sitting in it like he owned the place.
+Does he have a name?|I've been calling him the mayor.|Of the bucket?|So far. He's got his eye on a bigger pond.|Any news from the mayor?|He moved to the pond. Didn't even give a speech.
+You must be getting plenty of rain.|Plenty. I'm running out of places to put the water.|You could put out another bucket.|I suppose the frog might like a choice of rooms.|Did you put out a second bucket?|Yes. He's got one for sleeping and one for yelling at night.
+I'll leave you to it.|I'll give him your regards.
+note1|The mayor has moved back to the bucket. He likes the neighbors here.
+
+dusty_feet all 1 dry
+How's the dry season going?|It's so dusty out there. You can see every little track from the night before.
+Any interesting ones?|A long wobbly line with two sets of prints beside it.|Any idea what made it?|I think somebody was teaching a little one to pull a cart.|Any luck with those tracks?|Two kids and a stick. One drew the line, the other one tried to walk on it.
+I like looking back at mine.|Do you ever wonder who'll find them?|Maybe someone who's lost.|Then I hope my tracks lead them here. I'd be happy to see this place if I was lost.|Anyone following your tracks?|Just me. I followed them back the other way and found a lovely patch of shade.
+I need to get this dust off.|If you figure out how, let me know.
+
+last_light all 0 dusk
+Heading home before dark?|I keep giving myself one more minute to watch the sky change. I've had about six of those now.
+What's it doing now?|There's a little gold left. Right at the edge.|I'll stay for one minute.|All right. You keep time. I'm terrible at it.|Stay for another minute?|I was hoping you'd ask. We can use my idea of a minute this time.
+You're welcome to wait here.|It's nice having somewhere to stop at the end of the day.|I like having you here.|Oh. Well, there's another minute gone. I hardly noticed.|Did you get home all right?|I did. Kept thinking about what you said on the way.
+I have to hurry.|Of course. I'll catch you another time.
+
+before_breakfast all 0 morning
+Been up long?|Long enough to change my mind twice about breakfast. How about you?
+I just got up.|Ah. Too early for questions?|Maybe one easy one.|Want me to stick around until you're a bit more awake?|Got another easy question?|Yes. Would you like some company?
+I haven't been to bed yet.|Oh. Then is this breakfast or supper?|Whichever comes with bread.|A fine rule. I might borrow it.|Still using my rule about bread?|Often. Turns out you can have a second supper if you time it right.
+Ask me after breakfast.|I'll save the question.
+opening|=|A little while. I've changed my mind twice about breakfast. Are you usually up this early?|I've had time to consider two breakfasts already. What about you?|Long enough to get hungry twice. How long have you been up?|Since I started thinking about breakfast. Has it been morning long for you?|About two breakfasts. How about you?
+
+late_goodbyes all 2 night
+Can't sleep either?|I'm tired right up until I lie down. Then I remember every conversation I've had all day.
+Anything you wish you'd said?|I wanted to tell a friend how happy I was to see them. All I said was hello.|You could tell them tomorrow.|I could. And I'm happy to see you. There. That's one less for tonight.|Get to tell your friend?|I did. They said they'd known by the way I said hello.
+I do that too.|Do you ever win an argument three hours after it ends?|I always know what to say by then.|Exactly. If anyone starts something with me tomorrow, I'm asking for a head start.|Win any arguments lately?|Had the perfect comeback all ready. Nobody wanted to argue.
+I like the quiet at night.|Me too. Let's have some.
+note1|I was glad to see you today. Just in case I forgot to say it.
+
+night_noise all 0 night
+Hear anything out there?|A funny little whistle that stopped whenever I stopped. Took me ages to figure it out.
+Was it you?|It was me. Breathing through my nose.|What gave it away?|I tried whistling back and we both ran out of breath.|Any more mysterious noises?|Only a growl. That one stopped after breakfast.
+Did you whistle back?|Twice. It got louder. Then I held my breath and everything went quiet.|You were whistling through your nose?|Right in tune with myself. Best duet I've ever done.|How's the duet coming along?|Practicing a new song. The other half of the act keeps sneezing.
+I'm trying to listen for something.|I'll keep it down.
+opening|=|I heard a little whistle on the way here. It stopped every time I stopped. I finally figured out why.|I was accompanied by a rather lovely whistle. Whenever I stopped, so did the music. I know why now.|Somebody kept whistling every time I moved. I was about to tell them off when I figured it out.|Want to guess what made that whistle I heard? It stopped whenever I stopped.|A whistle followed me all the way here. It stopped when I stopped. I solved the mystery eventually.
+
+standstill all 2 day
+Busy day?|I had a whole list of things to do. Then I watched a beetle climb a blade of grass for half an hour.
+Did it make it?|Right to the tip. The grass bent and put it right back down.|Please tell me it tried again.|It did something much better. It opened its wings and flew away.|Ever finish that list?|Most of it. Added "see a beetle fly" so I could cross that one off, too.
+I do things like that too.|Do you feel bad about the time afterward?|Sometimes. Depends on the day.|Me too. I'd have been a little sad to miss it, though.|Find anything else worth stopping for?|A puddle full of tadpoles. I gave myself a few minutes and stayed for a few more.
+I should get on with my own list.|Good luck with it.
+
+midday_meal all 2 hungry
+Do you need anything else?|Have you had a chance to eat? I can wait while you get something for yourself.
+I might grab a bite.|Good. I'll keep you company.|Want to eat together sometime?|That would be nice. I always end up with quite a lot to tell you halfway through a meal.|Remember our lunch plans?|I do. I even saved the good half of a story for you.
+I keep forgetting.|I do that when I get caught up in something.|How do you remember?|Usually somebody I like asks if I've eaten. My turn to ask today.|Have you eaten today?|It's my turn to get asked already? I had a little something on the way over.
+I'll be fine, thanks.|All right. You know when you're hungry.
+opening|=|Have you eaten? I'm happy to wait if you need a minute.|Have you had a chance to eat? I'd hate for you to miss a meal on my account.|Did you eat yet? I can wait a minute. Don't make a big thing of it.|When do you get a turn to eat? I can wait if you're hungry.|Have you eaten? I've been hungry before. I'll survive a few more minutes.

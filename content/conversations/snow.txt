@@ -1,0 +1,71 @@
+carrot_top rabbit+neighborly 0 any
+Who gets the best bit of the carrot?|My brother likes the point. I like the wide end. We've had a good thing going for years.
+Who gets the middle?|We eat toward each other. First nose to touch the other one loses.|What does the loser have to do?|Find the next carrot. I'd better get looking.|Find a good carrot?|One with two points! We had to invent a new rule.
+What about the leafy bit?|Mum's favorite. We used to leave it for her and think we were so clever.|Have you tried it?|I haven't. Maybe she'll let me have a nibble.|How were the leaves?|Delicious. I owe Mum quite a few carrots.
+You two sound close.|We were born about a minute apart. He still calls me the baby.
+
+thump_twice rabbit+shy 0 any
+What makes you thump your foot?|Sometimes it's a warning. Sometimes I'm just happy and it has to come out somewhere.
+How do I tell the difference?|Look at my ears. If they're up, I'm probably happy.|What about right now?|Oh. I didn't know I was doing it. I was glad you came over.|Was that a happy thump?|Two of them. I saw you a little way off.
+Can you send a message that way?|A small one. My sister knows two taps means I'm home.|Does she answer?|Always. Even if she's half asleep.|Heard from your sister?|She got home late last night. I stayed up so I could tap back.
+I'll try not to startle you.|Thanks. You can come a little closer if you like.
+
+garden_party rabbit+grand 0 any
+What would you serve at a garden party?|The garden, ideally. One must be careful about the wording of the invitation.
+Has that been a problem?|I was once shown a beautiful row of lettuce and told to help myself.|What did they mean?|To a seat. I intend to replace the lettuce.|Did you make peace with the gardener?|Yes. We've planted a whole row just for guests.
+Who gets invited first?|My grandmother. She taught me how to spot the sweetest shoots.|How can you tell?|Well, I usually ask her. I'll see if she'll tell me.|Any luck with the sweet shoots?|She admitted she tastes them all first. I suspected as much.
+Sounds like quite a party.|It will be. I've already picked out the parsley.
+
+rabbit_speed rabbit+rude 0 any snub
+Do you get challenged to races much?|All the time. I go out for a quiet stroll and somebody decides we're racing.
+What if you let them win?|Then I have to listen to them tell everyone they beat a rabbit.|Go the other way.|Ha. I'll try that next time.|Still getting challenged?|I turned round halfway. Took him a minute to notice. Lovely walk after that.
+Who was the last one?|A little kid. Kept looking over his shoulder to see where I was.|Did you beat him?|I tripped at the end. Very convincingly, I thought.|Race that kid again?|He tripped this time. Very convincingly.
+Scared you'll lose?|I'm tired of having to prove I can win.
+
+echo_rabbit rabbit+curious 0 any
+Can you hear through the ground?|A little. I heard someone digging underneath me yesterday. I want to know who it was.
+Could be another rabbit.|That's what I thought. Then I heard a sneeze loud enough to shake the dirt.|A bad cold, maybe?|I'll leave some mint by the entrance. My mum used to do that.|Who was sneezing down there?|A badger. He left me a blackberry where I'd put the mint.
+Try tapping back.|How many taps means hello?|Try three.|Three it is. If they answer I'll let you know.|Did anyone answer?|Three taps back! Then a very muddy miner poked his head out.
+I'd leave them to it.|Maybe I'll just listen a little longer.
+
+hares rabbit+dry 0 any
+What's the hardest part of being small?|Tall grass. I jump up to see where I'm going. Then I forget by the time I land.
+How many jumps does it take?|Three to cross the field. Twelve if I spot something interesting.|What'd you spot last time?|A very short sheep. I'm going back to check.|Was it a sheep?|A chicken. Very fluffy. Very offended.
+Ever hitch a ride?|Once, on a cow. Very high up. Lovely view.|Would you do it again?|If she's willing. I'll ask on the way back.|Did you get another ride?|Yes. She stops a lot for snacks. So do I. We're a good fit.
+I'll watch my step.|Thank you. I appreciate a careful giant.
+
+cub_tracks polar_bear+neighborly 0 any
+How do the cubs keep up with you?|They step in my tracks. I have to remember to take little steps or they fall right in.
+Do they ever lead?|Sometimes. I pretend I don't know the way and ask the smallest one.|Does she get it right?|Twice so far. We're having another go soon.|How's your little guide?|Took us straight to the best fishing spot. Won't tell me who showed her.
+Did you do that when you were little?|Yeah. I thought my dad took tiny steps because he'd never learned to run.|Did you ever see him run?|Only once. I went through some thin ice. He got there before I knew I was wet.|Seen your dad lately?|I told him about the little steps. He laughed and said he still takes them when I'm around.
+They must be glad you're there.|I'm pretty glad they're there, too.
+
+polar_space polar_bear+shy 0 any
+Would you like a little more room?|I'm okay. I was worried you might. Sometimes I forget how much of me there is.
+I like having you here.|Even if I block the view?|You're a pretty good view.|Oh. I was going to move. I think I'll stay a minute.|Got room today?|Yes. I remembered what you said about the view.
+What do you do with all that fur?|Mostly keep little ones warm. My cousin fell asleep under my chin yesterday.|Did you get a nap too?|A short one. It's hard not to smile when someone that small snores.|Any more naps with your cousin?|He brought a friend. One under each ear now.
+We're fine right here.|Good. I like being this close.
+
+ice_hall polar_bear+grand 0 any
+Where would you hold a banquet?|On the ice, under the northern lights. I'd put the guests of honor right in the middle.
+Wouldn't the food get cold?|We'd have to eat rather quickly. I believe I'm up to the task.|What about dessert?|Snow with sweet berries. I'll have to try it first, of course.|How was dessert?|Delightful. I have pink whiskers to prove it.
+Who's on the guest list?|A great many cousins. One little seal who invited himself.|Are you two friends?|We've shared a fine stretch of shore for years. I ought to ask him officially.|Did the seal accept?|He's bringing his entire family. I need a much larger stretch of ice.
+That sounds beautiful.|The sky alone would be worth the trip.
+
+polar_dip polar_bear+rude 0 any
+What do you do when you're in a mood?|Swim. Hard for anybody to tell me to cheer up when I'm halfway across a lake.
+Does it help?|Usually. Yesterday a duck followed me the whole way.|What did it want?|Company, I guess. Didn't say much. I liked that.|See your swimming buddy again?|Yeah. I waited for her this time. She's got little legs.
+Would you mind if I came too?|Can you keep up?|Probably not.|Then I suppose I'll slow down. Once.|Still up for a swim?|Found a shallow bit. You can walk if you get tired. Don't make a fuss about it.
+I'll give you some space.|Good. Thanks.
+
+snow_star polar_bear+curious 0 any
+Ever looked closely at a snowflake?|I keep trying. The second one lands on my nose I go cross-eyed.
+Catch one on a dark rock.|Oh! Then I could see all the little points.|How many do you think there are?|Five, like a star. I'll count next time.|How many points?|Six! I checked so many I forgot what I was supposed to be doing.
+Ask a friend to count for you.|Will they have to stand nose to nose with me?|Just about.|I know a cub who'll love this. I'll ask her.|How'd your snowflake study go?|She looked very carefully at my nose and told me I had a bit of fish on it.
+I just like watching them fall.|Me too. I forget to count on the way down.
+
+thin_patience polar_bear+dry 0 any
+Are you a patient fisher?|Once watched a single hole for an entire afternoon.
+Catch anything?|A cold. It was a very good hole, though.|What made it good?|Comfortable spot. Thinking of taking a friend next time.|Better luck together?|We caught up. Hadn't talked in years. I'd almost forgotten the fish.
+What did you think about?|Whether the fish were looking up wondering how long I'd stay.|Maybe they took bets.|I'll leave early next time. Keep them guessing.|Who won the bet?|Hard to say. Two salmon looked especially pleased.
+That sounds peaceful.|It was. Lovely quiet company, fish.

@@ -1,0 +1,43 @@
+second_window cat+neighborly 0 any
+Do you ever visit other cats?|There's an old tom I wave to every morning. Well, we blink at each other from opposite windows.
+Have you ever gone over?|Once. Got all the way across and there was nobody there.|Where'd he go?|Across to see me, I think. There were white hairs on my side.|Did you catch up with the old tom?|Met halfway this time. Both pretended we'd just happened to stop there.
+How do you say hello in cat?|Close your eyes very slowly. Like you're about to fall asleep.|Like this?|Almost. You're peeking. I like that you tried, though.|Did I get the blink right this time?|Perfect. You're getting a very long one back.
+I'll let you finish your rounds.|You're on them now, you know.
+
+kitten_name cat+shy 0 any
+What did they call you as a kitten?|Button. I was just big enough to fit in a coat pocket.
+Do you miss being that small?|Sometimes. I could go almost anywhere if I kept very still.|Did you ever give yourself away?|Once. I started purring in the middle of a wedding.|Been to any more weddings?|No, but the couple still ask after me. They thought I was their good luck.
+Is Button still okay?|Just between us, maybe. It's been ages since anyone said it.|Hello, Button.|Oh. I got a little warm behind the ears just then.|Hi, Button.|Hi. I was hoping you'd remember.
+I'll stick with your name.|I like that one too.
+note2|Nobody's called me Button in years. I didn't realize I missed it.
+
+cat_rules cat+grand 0 any
+Where's the best spot at a feast?|At the center of the table, of course. Sadly that's where everyone wants to put the flowers.
+Can you share?|With roses? Certainly. With lilies? I don't care for the smell.|What's your favorite?|A single daisy in a very small jar. Leaves room for my tail.|How was your last feast?|They gave me a cushion beside the daisies. I've never felt so welcome.
+And if they ask you to move?|I pretend I haven't heard. Then I get up of my own accord.|How long do you wait?|Until somebody opens the fish course.|Still getting the best seat?|Yes. I've discovered you get served first if you sit by the cook instead.
+I wouldn't let you near my plate.|My dear, I have my own.
+
+watch_step cat+rude 0 any
+Why do cats walk just ahead of me?|You get lost. We're helping.
+I nearly tripped over a cat once.|Yeah? Try being the cat. Those boots come out of nowhere.|Could we pick a side?|All right. You take the left. I'll take wherever the warm spots are.|Remember our walking rule?|Left for you. Oh, don't look so surprised. I listen.
+What if I stop?|Then I have to come all the way back and check on you.|You'd come back?|Of course I would. You're slow, not disposable.|Did I keep you waiting?|A little. I had time to miss you. Annoying.
+I'm trusting you with directions, then.|Good. First stop, food.
+
+mirror_paw cat+curious 0 any
+What do you think mirrors are?|Windows, maybe. There's a cat about my age on the other side. We have a lot in common.
+Try raising a paw.|We did. At the same time. What are the odds?|Try two paws.|I'll need to lean against something. I know just the thing.|How'd the two paws go?|We touched toes. The glass was cold, but it was nice.
+I think that cat might be you.|Then why do I look so surprised all the time?|Maybe you just are.|Oh. Hang on, I'm going to check.|Well, was it you?|Yes! I've got a little white spot under my chin. Did you know?
+I should leave you two to it.|I'll say hi for you.
+
+watchful cat+dry 1 any
+What are you looking at?|A perfectly ordinary spot. It's been perfectly ordinary for a suspiciously long time.
+I'll keep watch, too.|Appreciated. I haven't blinked in some time.|Anything yet?|There. A speck of dust. Nearly had us.|Any more trouble from that speck?|It had friends. I'm considering retirement.
+I bet you're about to fall asleep.|A terrible accusation. Give me ten minutes to prepare my defense.|With your eyes shut?|Helps me think.|How's the defense coming?|I've slept on it. You may have had a point.
+I feel safer already.|As you should.
+
+last_lap cat+shy 5 any quiet1
+Ever wonder if I mind you following me?|A little. Sometimes I walk the other way for a bit so it looks like I had plans.
+I look for you when you do that.|You do? Even when you've got things to do?|Especially then.|Oh. Next time I'll stay where you can see me.|There you are.|Here I am. No other plans today.
+What would you do on a day off?|Take a nap in the sun. Wake up. See if you're still there.|Room for me in the sun?|Sure. I like it when you sit close enough for me to rest my chin on you.|Did you get your nap in?|I did. Wouldn't mind another one if you'll stay with me.
+I like having you around.|I like being around.
+note1|Sometimes I come all this way just to hear you say “There you are.”

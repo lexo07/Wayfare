@@ -1,0 +1,48 @@
+beans gardening 0 any
+What's growing fastest?|Beans. I put a stick in yesterday and they've climbed right past it. Where are they going?
+Give them a taller stick.|I could tie two together. What's taller than two sticks?|Three sticks.|If this keeps up, I'll have to ask somebody on the hill to pick them for me.|How tall did the beans get?|Three sticks. Right to the top. I had a fourth one ready and everything.
+Maybe they want to see the view.|It's a nice view. Might be a bit windy up there.|Give them a friend to hang on to.|I could plant a second row. Then they'd hold each other up.|How's the second row?|They met in the middle. I've got a little green tunnel I can walk right under.
+You'll have beans for weeks.|Would you like some? I think I'm about to have a lot of friends.
+
+bad_sign gardening 0 any
+Any surprises in the garden?|A whole row of carrots where I planted onions. I'm almost sure I planted onions.
+Where did you put the carrots?|By the fence. The little sign says so.|And what's growing there?|Onions. Oh. I put the signs back after I weeded. You can see where this is going.|How are the signs holding up?|I got the carrots and onions right. There's a very large pumpkin where the parsley ought to be.
+Are they good carrots?|Best I've ever grown. Must be something in that patch.|You could keep planting them there.|I'll have to remember which mistake I made.|Still growing carrots by mistake?|I tried doing it on purpose. So far they're tiny. Maybe I'm watching them too closely.
+I always forget what I've planted.|The nice thing is, it tells you eventually.
+
+one_seed gardening 0 any
+What can you grow from one seed?|An awful lot of pumpkin. A friend gave me a single seed and now I'm giving away whole pumpkins.
+What do you make with them?|Soup. Pie. A little house for a family of mice, apparently.|Did you let them keep it?|They'd already put in windows. Seemed a shame to disturb them.|How's the pumpkin house?|They ate their way through one wall and moved next door. I've got quite the little village now.
+Give the friend one back.|I did. They turned up with another seed as a thank you.|Did you plant that one too?|Yes, but in a much bigger patch. I think I've learned my lesson.|How's the new patch?|It's a melon. All that space and it's a melon. I'm actually quite relieved.
+I bet the bees love you.|They come by early and stay all morning.
+
+garden_sound gardening 0 any
+Do you like weeding?|I like that little sound when the whole root comes out. I could do that all day.
+What if the top breaks off?|Then I have to dig. Once I spent half an hour on one weed and found a silver button.|Was it yours?|No. Had an anchor on it. I'd love to know what a sailor was doing in my garden.|Find out about that button?|The man who lived there before me used to sail. His daughter remembered sewing it back on three times.
+I'd give you all my weeds.|And I'd take them. Some make very good soup.|Which ones would you save?|The little yellow dandelions. I leave a few for the bees, too.|How'd the soup turn out?|A little bitter. A little butter helped. Try saying that three times.
+I like leaving a few flowers.|So do I. I stop before it starts looking lonely.
+
+sunflower_turn gardening 0 any
+What do you plant by the path?|Sunflowers. I wanted people coming home to have something cheerful to look at. They all face the other way.
+Plant some on the other side.|Oh. They'd be looking right at each other. You'd walk between two rows of faces.|Would that be too much?|Depends how tall they get. I might put in a few short ones.|How's the path looking?|A small child told me the flowers were watching him. I think we overdid it.
+At least they see you off.|They do. I hadn't thought of that.|What do you see coming back?|A row of little birds hanging upside down to get at the seeds. That's pretty good too.|Who's on the sunflowers today?|I saw a sparrow stick its head out sideways to look at me. I got my welcome home.
+I'm fond of the green side.|I like those little pointy bits around the edge.
+
+seed_swap gardening 1 any
+Ever trade seeds?|I swapped a handful of carrots for a packet marked “Surprise.” There's a very large seed in it.
+Any idea what it is?|Brown, a little bumpy. One of the kids had a nibble before I could stop him.|Did he have a guess?|Yes. He said it tasted a bit like dirt. Very useful.|What was the surprise?|A peach stone. Someone had eaten the rest of the surprise.
+Where will you plant it?|Somewhere I can watch it. We've had trouble with squirrels.|What about a pot?|I have a little one with a crack down the side. I could see the roots coming in.|Has anything sprouted?|One pale little root. I went straight out and got a bigger pot. I might be getting ahead of myself.
+I hope it's something nice.|I'll find out. I love this part.
+
+tiny_plot gardening 3 any
+What's the smallest garden you've seen?|A single flower in an old boot. My neighbor carried it with her when she moved.
+Did it survive the trip?|Yes. She carried it on her lap the whole way. The toes wore through years ago so it drains nicely.|Does she have room for more now?|A bit. She's asked me to save her some seeds. And my old shoes.|How's your neighbor settling in?|She's got three boots and a slipper all in bloom. Says it's starting to feel like home.
+What was growing in it?|A poppy. The first one her little boy got to grow on his own.|I'd have kept it too.|He used to go out with a spoonful of water every morning. She still uses the spoon.|How's the little gardener?|He's growing out of his shoes faster than she can plant them. He's very pleased about that.
+I like that she took it along.|Me too. I'd have missed seeing it.
+
+winter_beds gardening 5 any
+What do you do when nothing grows?|First year I had a garden I dug the whole thing up in winter. Thought I'd killed it.
+What happened in spring?|The corner I'd missed came up all green. I sat there looking at it for ages.|What was in the corner?|Chives. I could smell them before I saw them. I'd never been so happy to see anything green.|Still got the chives?|Same corner. Same patch. I leave it alone every winter and it comes back bigger.
+I did that with something I loved.|Oh. Did you go back and try again?|I'm thinking about it.|If you do, let me know how it goes. Took me a while to get back out there myself.|Been out in the garden?|A little. I thought of you. Whatever you decided, I'm glad you told me.
+That must've been hard.|It was. I'd picked out every seed. I still remember the order I planted them in.
+note2|I'll keep a spot for you in the garden. You don't have to know what to put there yet.

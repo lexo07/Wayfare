@@ -1,0 +1,71 @@
+poppy_track creeper+neighborly 0 any
+What's your favorite way to say hello?|I put a poppy where someone will see it. Then I wait for them to notice me.
+Who got the last one?|An iron golem. He gave it to a kid.|Did he see you?|I don't know. I'm thinking of leaving two next time.|Did you leave both flowers?|Yes. He gave one away and kept the other. I could see it from all the way across the field.
+What if they don't notice?|Then somebody still got a flower. I can try again.|I'd notice.|I bet you would. Do you like yellow ones too?|Did you find any yellow flowers?|A whole hillside. I just sat there for a while. It was nice.
+Hello, then.|Hi! That was easy.
+
+safe_steps creeper+shy 0 any
+Do you like meeting people?|Yes. It's the first few seconds I worry about. I wish I had a little sign that said I'd come for lunch.
+What would you put on it?|A picture of a bowl. A spoon. Maybe a little smile.|I'd draw the smile on the bowl.|Oh, I'd stop to say hi to that. I'll try it.|How'd the sign go?|A little boy held up a real bowl and smiled. Same smile I drew.
+You could start with a wave.|I'd have to wave my whole self.|That's even better.|Really? I might try a little one.|Any luck with the wave?|I almost tipped over. Somebody laughed, but then they did it back.
+I know you're here for lunch.|Good. You won't mind if I still say hi, will you?
+
+firework creeper+grand 1 any
+What's your idea of a grand entrance?|A slow walk down a long path lined with lanterns. A little music. No fireworks.
+Not a single one?|I went to a wedding once. Someone set one off and the entire party looked at me.|Oh, no. What'd you do?|I bowed. It seemed the only dignified thing to do.|Any more grand entrances?|A wedding, actually. This time the groom bowed back.
+Who gets to walk beside you?|My little cousin, if I can persuade her. She tends to hurry.|Give her the job of setting the pace.|Now there's an idea. She does love a title.|How's your little cousin?|Official Keeper of the Pace. Took us ten minutes to get across a garden.
+I'd come see that.|Then I shall have to practice.
+
+hissing creeper+rude 0 any snub
+What's everyone always getting wrong?|That noise I make when I laugh. Half the time I'm laughing at a joke and the teller's halfway up a tree.
+What was the last joke?|“Why did the chicken cross the road?”|I don't know. Why?|Never found out. That's the trouble.|Did you find out about the chicken?|I asked. It wanted to get to the other side. All that running for that.
+You laugh before the punch line?|I can usually tell it's going to be good.|Try holding it in till the end.|All right. If it's a bad joke I'm coming back to tell you.|Heard a whole joke yet?|Yes. The chicken wanted to get to the other side. I liked it better before I knew.
+I wouldn't stick around either.|Yeah. Hard to find anybody who will.
+
+quiet_puzzle creeper+curious 0 any
+What would you make if you could?|Shoes. Four very quiet ones. Or maybe one loud one so people know I'm coming.
+What would the loud one sound like?|A little squeak, maybe. Like a mouse who wants your attention.|Just one foot, though?|Right. Every fourth step. I'll have to see if that's often enough.|Try the squeaky walk?|I made the noise myself. Three cats came over. New plan.
+I'd go for different colors.|Oh! Then I could finally tell my left feet from my right ones.|What color for the left?|Blue. Like the little flowers by the water.|How'd the colors work?|I tried a bit of dye. It rained. You can follow my left feet all the way here.
+I'd have to see those.|So would I. It's a long way down.
+
+still_game creeper+dry 0 any
+What's your best hiding place?|In plain sight. People mistake me for a hedge.
+For how long?|Until somebody tries to trim the hedge.|Then what?|We both take a few steps back. Generally quite a few.|Been mistaken for a hedge lately?|A topiary, actually. I've gone up in the world.
+Must get boring.|A little bird kept me company yesterday. Landed right on top.|Did it stay?|Yes. I think it's looking for somewhere to build a nest.|Did you get that nest?|One twig. We caught the misunderstanding early.
+Nice hedge.|Thank you. Lovely weather we're having.
+
+bread_end villager+neighborly 0 any
+Do you know everybody in your village?|By their order, mostly. There's a little girl who always asks for the end of the loaf.
+Why the end?|It's just the right size for her granddad's cup of soup.|Does she get a piece too?|I cut an extra end off the other side. She thinks it's a secret.|How's your best customer?|Brought her granddad this time. He asked for a loaf with three ends, one for me.
+What if you've run out?|I cut a thick slice and toast one side. Comes pretty close.|Does she notice?|Oh, she knows. She taught me the trick.|Still making the extra ends?|It's caught on. We're toasting half the loaves now.
+You remember the important bits.|I like it when somebody does that for me.
+
+stall_ribbon villager+shy 0 any
+What would you put in a market stall?|Tiny things. Buttons and ribbon. I'd like people to be able to take their time choosing.
+What color would you put out front?|Green, I think. It reminds me of my mum's sewing box.|Is that how you learned?|Yes. We used to sit and sort buttons when neither of us felt like talking.|Did you try the green ribbon?|I did. Mum came straight over. She knew why I'd picked it.
+Who would you want to come by first?|Someone who didn't mind if I counted their change twice.|I'll take a button, please.|Oh. Which one? Sorry, I forgot we were pretending.|Any luck with the stall?|I sold two buttons. Gave the right change the first time, too.
+I hope you try it.|I think I might.
+
+town_seat villager+grand 0 any
+Do you ever get a day off?|Once a week. I put on my good coat and visit the market as a customer.
+Does anyone recognize you?|All of them. I haven't paid for a pear in years.|Why pears?|I helped the fruit seller start his stall. He insists I'm still owed interest.|Still getting paid in pears?|He paid me in jam this week. A very shrewd investment.
+What's the best stall?|The one selling hot potatoes. Only one item. No haggling. It's heaven.|Do they ever sell out?|Frequently. I intend to be first in line next time.|Did you get your potato?|Yes. The seller had saved me the biggest one.
+Enjoy your next day off.|I fully intend to.
+
+trade_offer villager+rude 0 any
+What's the worst offer you've had?|Three beetroot seeds for my coat. In winter.
+Nice coat, then?|It's got six pockets. Seven if you count the one I can't get into.|What's in that one?|If I knew, I wouldn't have to keep trying to get into it.|Get into that pocket yet?|Found a whole emerald. Going to have the pocket sewn up again before I spend it.
+What'd you offer back?|The chance to walk away before I thought of something rude.|Did they take it?|No. They went up to four seeds. Had to admire that.|Seen your favorite haggler lately?|Five seeds. At this rate I might be interested by next winter.
+I'll give you six.|Don't you start.
+
+missing_name villager+curious 1 any
+Who names all the roads in a village?|I was wondering that! We have a Mill Lane. Nobody remembers a mill.
+Ask the oldest person you know.|My gran? She'll want to know why I never ask about anything else.|Ask about her first.|Oh, I'd like to know where she grew up, actually.|What did your gran say?|Grew up on Mill Lane. Her dad was a miller. Then she told me about every single neighbor.
+Maybe it was somebody's name.|I do know a family called Miller. I could ask them.|Do they live on Mill Lane?|No. Baker's Row. I need to write this down.|Did you solve the mystery?|The Millers used to live there. Then they swapped houses with a baker. I've got a whole map now.
+Good luck figuring it out.|Thanks. I might need a map.
+
+line_break villager+dry 0 any
+Do you ever get tired of trading?|Once a day I take a little walk to get away from it.
+Where do you go?|The library. Quiet. Nobody expects you to say a word.|Sounds lovely.|It is. I'm thinking of staying long enough to read something next time.|Find a good book?|An excellent one on how to get a better price for wheat. I may have a problem.
+How long before somebody finds you?|Yesterday? Twelve steps. A man ran after me with a pumpkin.|What did he want?|His change. Fair enough, really.|Get your walk in today?|Yes. Counted everybody's change twice first.
+I'll let you have a break.|Thank you. Don't suppose you need any wheat?

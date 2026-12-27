@@ -8,6 +8,18 @@ import net.minecraft.util.RandomSource;
 final class Names {
   private Names() {}
 
+  static net.minecraft.network.chat.Component neighbor(net.minecraft.world.entity.Entity entity) {
+    if (!(entity instanceof net.minecraft.world.entity.Mob mob) || Visits.guest(mob)) return null;
+    boolean resident = mob instanceof net.minecraft.world.entity.npc.Villager;
+    if (resident && net.neoforged.fml.ModList.get().isLoaded("rpg_villagers")) return null;
+    if (!resident && !GuardTalk.handles(mob)) return null;
+    var rng = new java.util.Random(mob.getUUID().getLeastSignificantBits() ^ mob.getUUID().getMostSignificantBits());
+    var pool = names.get(Visits.MOODS.get(rng.nextInt(Visits.MOODS.size())));
+    var first = resident ? pool.townsfolk() : pool.old();
+    String who = first[rng.nextInt(first.length)];
+    return net.minecraft.network.chat.Component.literal(who + " · ").append(mob.getName());
+  }
+
   record Pool(String[] companion, String[] townsfolk, String[] old) {
     Pool(String pet, String local, String stranger) {
       this(pet.split(" "), local.split(" "), stranger.split(" "));

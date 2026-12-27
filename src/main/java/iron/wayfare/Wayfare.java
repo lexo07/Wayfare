@@ -48,6 +48,8 @@ public final class Wayfare {
           "food_stand", () -> new Stand(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
   static final DeferredItem<BlockItem> ITEM = ITEMS.registerSimpleBlockItem(STAND);
   static final DeferredItem<Chits> CHIT = ITEMS.register("order_pad", () -> new Chits());
+  static final List<DeferredItem<ErrandNote>> NOTES = ErrandNote.PAPERS.stream()
+      .map(id -> ITEMS.register(id, ErrandNote::new)).toList();
   static final ModConfigSpec.Builder CFG = new ModConfigSpec.Builder();
   static final ModConfigSpec.BooleanValue ENABLE = CFG.define("randomVisitors", true);
   static final ModConfigSpec.IntValue MIN =
@@ -86,6 +88,23 @@ public final class Wayfare {
       CFG.comment("Chance to invite a familiar face first when one is available.")
           .defineInRange("percentReturningGuests", 50, 0, 100);
   static final ModConfigSpec.BooleanValue SEASONAL = CFG.define("seasonalAndWeatherOrders", true);
+  static final ModConfigSpec.BooleanValue FAVORS =
+      CFG.comment("Let adult villagers and guards offer new errands. Existing errands can still be finished.",
+          "Wayfare leaves new offers to RPG Errands when that mod is installed.")
+          .define("villageErrands", true);
+  static final ModConfigSpec.BooleanValue ERRAND_MARKS =
+      CFG.comment("Show a small marker over nearby speakers with an errand, delivery or hand-in.")
+          .define("errandMarkers", true);
+  static final ModConfigSpec.BooleanValue GUARD_TALK =
+      CFG.comment("Sneak and use an empty main hand to speak to Guard Villagers.")
+          .define("talkToGuards", true);
+  static final ModConfigSpec.BooleanValue GUARD_REQUESTS =
+      CFG.comment("Let willing guards escort a player or patrol a spot. Existing orders can always be ended.")
+          .define("askGuardsForHelp", true);
+  static final ModConfigSpec.BooleanValue ESCORT =
+      CFG.comment("A guard who accepts a Wayfare escort can follow without Hero of the Village.",
+              "Does not change equipment permissions, group orders or the normal guard menu.")
+          .define("escortWithoutHero", true);
   static final ModConfigSpec.ConfigValue<List<? extends String>> ROSTER =
       CFG.comment(
               "Visitor entity IDs. Remove a row to disable that mob. An empty list disables"
@@ -102,6 +121,7 @@ public final class Wayfare {
   public Wayfare(IEventBus bus, ModContainer container) {
     BLOCKS.register(bus);
     ITEMS.register(bus);
+    LegacyErrands.register(bus);
     container.registerConfig(ModConfig.Type.COMMON, SPEC);
     bus.addListener(this::setup);
     bus.addListener(this::network);
@@ -118,11 +138,10 @@ public final class Wayfare {
     if (e.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) e.accept(CHIT.get());
   }
 
-  // Only the cook receives the guest's friendship level. Other observers still need the guest
-  // marker.
+  // A resident or pet can have a caption without becoming a meal visitor on the client.
   static final String FRIENDSHIP = "wayfare:friendship";
 
-  record Mark(int entity, byte hearts) implements CustomPacketPayload {
+  record Mark(int entity, byte hearts, boolean guest) implements CustomPacketPayload {
     static final Type<Mark> TYPE = new Type<>(id("visitor"));
 
     public Type<Mark> type() {
@@ -132,8 +151,10 @@ public final class Wayfare {
 
   static void mark(ServerPlayer p, Mob m) {
     var data = Visits.data(m);
-    int hearts = Visits.owns(p, m) && data.contains("name") ? Regulars.rank(data) : -1;
-    PacketDistributor.sendToPlayer(p, new Mark(m.getId(), (byte) hearts));
+    boolean guest = Visits.guest(m);
+    int hearts = Visits.owns(p, m) && data.contains("name") ? Regulars.rank(data)
+        : guest ? -1 : VillageFriends.rank(p, m);
+    PacketDistributor.sendToPlayer(p, new Mark(m.getId(), (byte) hearts, guest));
   }
 
   private void network(RegisterPayloadHandlersEvent e) {
@@ -143,14 +164,20 @@ public final class Wayfare {
             StreamCodec.composite(
                 ByteBufCodecs.COMPOUND_TAG, Chits.Update::data, Chits.Update::new),
             (msg, ctx) -> TicketScreen.receive(msg.data()));
-    e.registrar("3")
+    e.registrar("4")
+        .playToClient(
+            ErrandNote.Update.TYPE,
+            StreamCodec.composite(
+                ByteBufCodecs.COMPOUND_TAG, ErrandNote.Update::data, ErrandNote.Update::new),
+            (msg, ctx) -> LooseNotes.receive(msg.data()))
         .playToClient(
             Mark.TYPE,
             StreamCodec.composite(
-                ByteBufCodecs.VAR_INT, Mark::entity, ByteBufCodecs.BYTE, Mark::hearts, Mark::new),
+                ByteBufCodecs.VAR_INT, Mark::entity, ByteBufCodecs.BYTE, Mark::hearts,
+                ByteBufCodecs.BOOL, Mark::guest, Mark::new),
             (msg, ctx) -> {
               if (ctx.player().level().getEntity(msg.entity()) instanceof Mob m) {
-                m.addTag(Visits.FLAG);
+                if (msg.guest()) m.addTag(Visits.FLAG);
                 m.getPersistentData().putByte(FRIENDSHIP, msg.hearts());
               }
             });
@@ -168,6 +195,8 @@ public final class Wayfare {
     if (!(e.getTarget() instanceof Mob m)) return;
     var player = e.getEntity();
     boolean visitor = Visits.guest(m);
+    boolean guard = !visitor && player.isShiftKeyDown() && player.getMainHandItem().isEmpty()
+        && GuardTalk.handles(m);
     boolean pet =
         !visitor
             && PETS.get()
@@ -175,7 +204,7 @@ public final class Wayfare {
             && animal.isOwnedBy(player)
             && player.isShiftKeyDown()
             && player.getMainHandItem().isEmpty();
-    if (!visitor && !pet) return;
+    if (!visitor && !pet && !guard) return;
     e.setCanceled(true);
     e.setCancellationResult(InteractionResult.sidedSuccess(player.level().isClientSide));
     if (e.getHand() != InteractionHand.MAIN_HAND
@@ -185,13 +214,21 @@ public final class Wayfare {
         || !m.isAlive()
         || !p.hasLineOfSight(m)) return;
     if (Eating.busy(p)) return;
+    if (guard) {
+      if (!DialogueManager.isTalkingTo(p, m)) GuardTalk.open(p, m);
+      return;
+    }
     if (pet) Visits.pet(p, m);
     if (!Visits.owns(p, m)) {
       p.displayClientMessage(Component.literal("This guest is waiting for another cook."), true);
       return;
     }
-    if (Visits.waiting(m) && Menu.ensure(p, m) && !DialogueManager.isTalkingTo(p, m))
+    if (Visits.waiting(m) && Menu.ensure(p, m) && !DialogueManager.isTalkingTo(p, m)) {
+      // The initial tracking packet can arrive before the client has added the visitor.
+      if (visitor) mark(p, m);
+      TableTalk.prepare(p, m);
       DialogueManager.open(p, id("order"), m);
+    }
   }
 
   @SubscribeEvent
@@ -203,6 +240,11 @@ public final class Wayfare {
   @SubscribeEvent
   public void loot(LivingDropsEvent e) {
     if (Visits.guest(e.getEntity())) e.setCanceled(true);
+  }
+
+  @SubscribeEvent(priority = EventPriority.LOWEST)
+  public void hunt(LivingDeathEvent e) {
+    Errands.kill(e);
   }
 
   @SubscribeEvent
@@ -252,7 +294,10 @@ public final class Wayfare {
   public void sync(OnDatapackSyncEvent e) {
     if (e.getPlayer() == null) {
       Menu.refresh(e.getPlayerList().getServer());
-      for (ServerPlayer p : e.getPlayerList().getPlayers()) Chits.check(p, true);
+      for (ServerPlayer p : e.getPlayerList().getPlayers()) {
+        Chits.check(p, true);
+        Errands.sync(p);
+      }
     }
   }
 
@@ -261,6 +306,7 @@ public final class Wayfare {
     if (e.getEntity() instanceof ServerPlayer p) {
       PacketDistributor.sendToPlayer(p, new Chits.Update(new net.minecraft.nbt.CompoundTag()));
       Chits.check(p, true);
+      Errands.sync(p);
     }
   }
 
@@ -268,6 +314,9 @@ public final class Wayfare {
   public void login(PlayerEvent.PlayerLoggedInEvent e) {
     if (e.getEntity() instanceof ServerPlayer p) {
       Tables.current.migrate(p);
+      Errands.restoreNotes(p);
+      LegacyErrands.migrate(p);
+      Errands.sync(p);
       Chits.check(p, true);
     }
   }
@@ -282,23 +331,34 @@ public final class Wayfare {
 
   @SubscribeEvent
   public void commands(RegisterCommandsEvent e) {
-    var command = Commands.literal("wayfare").requires(s -> s.hasPermission(2));
+    var command = Commands.literal("wayfare");
+    command.then(Commands.literal("errands")
+        .executes(c -> Errands.show(c.getSource().getPlayerOrException(), ""))
+        .then(Commands.literal("list").executes(c -> Errands.list(c.getSource().getPlayerOrException())))
+        .then(Commands.literal("read")
+            .then(Commands.argument("number", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1))
+                .executes(c -> Errands.read(c.getSource().getPlayerOrException(),
+                    com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "number")))))
+        .then(Commands.literal("cancel")
+            .then(Commands.argument("number", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1))
+                .executes(c -> Errands.cancel(c.getSource().getPlayerOrException(),
+                    com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "number"))))));
     command.then(
-        Commands.literal("status")
+        Commands.literal("status").requires(s -> s.hasPermission(2))
             .executes(ctx -> {
               var player = ctx.getSource().getPlayerOrException();
               ctx.getSource().sendSuccess(() -> Component.literal(VisitSchedule.status(player)), false);
               return 1;
             }));
     command.then(
-        Commands.literal("menu")
+        Commands.literal("menu").requires(s -> s.hasPermission(2))
             .executes(
                 ctx -> {
                   ctx.getSource().sendSuccess(() -> Component.literal(Menu.summary()), false);
                   return 1;
                 }));
     command.then(
-        Commands.literal("group")
+        Commands.literal("group").requires(s -> s.hasPermission(2))
             .executes(ctx -> Visits.group(ctx.getSource().getPlayerOrException(), 2))
             .then(
                 Commands.argument(
@@ -310,7 +370,7 @@ public final class Wayfare {
                                 com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(
                                     ctx, "size")))));
     command.then(
-        Commands.literal("regular")
+        Commands.literal("regular").requires(s -> s.hasPermission(2))
             .then(
                 Commands.argument("name", StringArgumentType.greedyString())
                     .suggests(
@@ -324,7 +384,7 @@ public final class Wayfare {
                                 ctx.getSource().getPlayerOrException(),
                                 StringArgumentType.getString(ctx, "name")))));
     command.then(
-        Commands.literal("visit")
+        Commands.literal("visit").requires(s -> s.hasPermission(2))
             .executes(
                 ctx -> Visits.invite(ctx.getSource().getPlayerOrException(), "random", "random"))
             .then(

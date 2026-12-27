@@ -2,17 +2,17 @@ rude
 ask|Please tell me I can still get the %s.|I've had a rotten day. Can I get the %s?|I walked all this way for the %s. Please?
 remind|Still the %s. I can almost taste it.|The %s. Yeah, I know I just asked.|I keep thinking about that %s.
 call|Hey. Is this where I ask nicely?|Any chance I can eat before I get grumpy?|Okay, what's cooking? It smells good.
-greet|Yeah, it's me. You can smile.|I was nearby. Well, sort of.|Hey, I saved you a complaint.
-wait|Fine, I'll wait. Smells too good to leave.|I'll be good. For a bit.|Okay. Don't let me see you sneak a bite.
-follow|Slow down. I'm coming with you.|You're sure you know the way, right?|Fine. But if we get lost, I'm telling everyone.
+greet|Yeah, it's me. You can smile.|I was nearby. Well, sort of.|It's me. Relax, I'm in a good mood.
+wait|Fine, I'll wait. Smells too good to leave.|I'll be good. For a bit.|I'm staying where I can see the food.
+follow|Slow down. I'm coming with you.|You're sure you know the way, right?|Fine. If we get lost, you're explaining it.
 stay|Right here? You're lucky I'm tired.|Fine. Come back for me, okay?|I'll stay. I kinda like this spot.
-happy|Great. Now you've got me smiling.|You're pretty easy to talk to. It's annoying.|I forgot what I was mad about.
+happy|Oh, that nearly got a laugh out of me.|You're annoyingly easy to talk to.|I like it here. Bit inconvenient, really.
 huff|That actually hurt, you know.|I'd rather just talk about my order.|I thought we were getting along.
 forgive|Okay. I'm sorry I got so worked up. Can we try again?|Yeah, we're good. I didn't want to leave mad at you.|I was halfway through a really good comeback. Okay, truce.
 agree|Oh, fine. That does sound good.|You're making it hard to be stubborn. Yeah, I'll try it.|Okay, but if I love it, you're making it again.
 firm|No. I had my heart set on this one.|I spent the whole walk deciding. I'm sticking with it.|Tempting. Still want my first pick, though.
 no|Fine. I was looking forward to it, though.|Oh. Right. I guess I'll get going.|Well, there goes the best part of my day.
-kindbye|Oh. You could've just said so. Thanks for telling me.|It's fine. Hey, don't look so worried.|Okay. I'll give you another shot sometime.
+kindbye|I suppose you did tell me straight. Thanks.|It's fine. I'll find something.|Okay. I'll give you another shot sometime.
 plainbye|Aw, really? All right, I'm off.|Huh. Guess I picked a bad day.|Fine. Maybe next time.
 sourbye|Ugh. I was so close to a good day.|I could've eaten on the way here!|I knew I should've packed a snack.
 angry|That's it! You made me feel stupid!|I was counting on you!|I really wanted to like you!
@@ -22,23 +22,23 @@ thanks|I had a whole list of complaints. Can't remember a single one. Thanks.|Ok
 pay|I saved the good stuff for you. Don't make it weird.|I almost kept this. Here, before I change my mind.|I went out of my way for this. Hope you like it.
 invite|Fine. I know someone who'd like you. Almost as much as I do.|Yeah. Just don't tell them I said nice things about you.|I can ask. They've been dying to meet you, actually.
 slow|Took you a while. I kept telling myself it'd be worth it. It was.|I got a little grumpy waiting. Sorry. That helped a lot.|Okay, that did cheer me up. Still took ages.
-late|I thought you forgot about me. I hate how much that bothered me.|Thanks. I waited way longer than I wanted to.|I would've understood if you'd said you were busy. I just stood there.
-word|Thanks. I know someone who'd love this. Don't tell them I said you're nice.|That was good. I'm telling my friends. Save a spot for me though, okay?|I was gonna keep this place to myself. Now I gotta tell my best friend. Thanks.
+late|I thought you'd forgotten. I almost left without saying bye.|Thanks. I waited way longer than I wanted to.|I would've understood if you'd said you were busy. I just stood there.
+word|Thanks. I know someone who'd love this. Don't tell them I said you're nice.|That was good. I'm telling my friends. Save a spot for me, though.|I was gonna keep this place to myself. Now I gotta tell my best friend. Thanks.
 
 grand
-ask|I hear you're very good at this. I'll try the %s.|I should probably start with the %s. Please.|The %s, if you would. I've heard good things.
+ask|I hear you're very good at this. I'll try the %s.|Might I have the %s, please?|The %s, if you would. I've heard good things.
 remind|The %s, please. I've been saving room.|I believe we settled on the %s. Good choice, wasn't it?|I'm still daydreaming about that %s.
-call|I do hope I'm not too late.|Do I have to look hungry to get served?|Hello! Yes, I'm here for the food.
+call|I do hope I'm not too late.|Is there room for one more?|Hello! Yes, I'm here for the food.
 greet|Your favorite guest is back. I hope.|Oh, good! I was hoping it'd be you.|I've come to spoil myself again.
 wait|I'll wait. It'd be rude to hover, wouldn't it?|Of course. I'll try to look patient.|I'll wait here. Oh, that smells lovely.
 follow|After you. I like an escort.|Show me the way. I'm terrible with directions.|Lead on. I'll try to keep up.
 stay|This spot? I'll make it look good.|Very well. Don't leave me here too long.|I'll stay here. You know where to find me.
 happy|Oh, I do like you.|It's so nice to have someone to gossip with.|Look at me, grinning like a fool.
 huff|I was hoping for a little kindness.|That was rather personal.|I know how to take a joke. That one hurt.
-forgive|Apology accepted. I hate it when things get awkward.|Thank you. I'd much rather be friends.|All right, we'll start over. You get a second first impression.
+forgive|Apology accepted. I hate it when things get awkward.|Thank you. I'd much rather be friends.|All right, we'll start over. We can have another go at a first impression.
 agree|Oh! You have good taste. Let's try it.|Yes, please. How did you know I'd like that?|Well, if you insist. I was hoping you would.
 firm|No, thank you. I've been looking forward to my first choice.|I'd rather keep my order. I'm a bit fussy about food.|I do like that one. Another time, perhaps?
-no|Oh. I suppose I should've asked first.|A pity. I was hoping we could chat a little.|Well, I can take a hint. Good day.
+no|Oh. I was rather counting on supper here.|A pity. I was hoping we could chat a little.|Well, I can take a hint. Good day.
 kindbye|No need to apologize. Save me a taste next time?|Oh, don't fret. I'll manage.|Thank you for telling me. I hate guessing.
 plainbye|Another day, perhaps.|Oh, I see. I'll leave you to it.|Very well. I'll try again soon.
 sourbye|Oh, lovely. Now I have to cook.|I turned down another invitation for this!|Well, that was a long walk for a very short visit.
@@ -47,22 +47,22 @@ missing|Oh! I thought you were about to hand it over.|There's usually food at th
 timeout|I'd better go. Do remember me next time.|I'll have to leave before my stomach gets any louder.|I was hoping to stay. Maybe another day.
 thanks|I was going to ask for the recipe, but then I'd have to cook. Thank you!|That was lovely. I ate every bite. Rather quickly, I'm afraid.|My compliments to the cook. Yes, you. Come here and take a bow!
 pay|I picked this myself. I do hope you like it.|For you. I'm rather proud of this find.|I know a good cook when I meet one. How's this?
-invite|Oh, I'd love to. I know just who to bring!|May I tell them it was your idea? They'll feel so special.|I'll ask my best friend. You've heard quite a bit about each other.
+invite|Oh, I'd love to. I know just who to bring!|May I tell them it was your idea? They'll feel so special.|I'll ask my best friend. I think you'll get along.
 slow|I had time to rehearse a little speech. Then I tasted that. Thank you.|A bit of a wait, but I did enjoy every bite.|I'd nearly given up hoping. What a lovely surprise.
 late|Thank you. I began to wonder if I'd done something to upset you.|I know you're busy. A little warning would've been nice.|I hate to eat in a hurry. I hope we get more time together next visit.
 word|That was lovely. I'll tell my friends, but I get to boast I found you first.|Oh, you're going to be popular. Wait till my friends hear how well you treated me!|Thank you, dear. I've got a friend who's even fussier than I am. She'd love it here.
 
 shy
 ask|Hi. Um, could I try the %s?|I was wondering if you make %s here.|I'd love the %s. Is it okay to ask?
-remind|It was the %s. Sorry, I know I said it kinda quietly.|I still want the %s, if that's okay.|I'll wait for the %s. It's nice here.
+remind|It was the %s. I might've said it a bit quietly.|I still want the %s, if that's okay.|I'll wait for the %s. It's nice here.
 call|Hi. Am I in the right place?|Oh, hi! Did you see me wave?|Is there room for me?
-greet|Oh, you remember me!|Hi again. I came back like I said I would.|I was hoping I'd see you today.
+greet|Oh, you remember me!|Hi again. I knew the way this time.|I was hoping I'd see you today.
 wait|Okay. Thanks for squeezing me in.|I'll wait here. I like listening to you cook.|Thank you. I'll try to stay out of the way.
 follow|Can I walk next to you?|Wait for me? I don't wanna lose you.|Oh, good. I didn't wanna go alone.
 stay|Okay. You'll come back, right?|I can see you from here. That's good.|Here? Yeah, I like it here.
 happy|That was easier than I thought it'd be.|I'm glad you asked me about that.|I could talk to you a little longer.
 huff|I wish I hadn't said anything.|I thought I could tell you.|Can we talk about something else?
-forgive|Thanks. I was trying really hard not to cry.|It's okay. Can we still talk? I was enjoying it.|Oh, good. I thought you meant it. We're okay.
+forgive|Thanks. Can we sit a little while?|Okay. I still need a minute, though.|I was worried I'd said something wrong. Thanks for telling me.
 agree|I wanted to ask about that! Yes, please.|Oh, okay. I'll try it if you think I'll like it.|That sounds lovely. Thanks for asking first.
 firm|Can I have what I asked for? I was looking forward to it.|I'd rather keep my first order, if that's okay.|Oh, um. Maybe another time? I like my first pick.
 no|Sorry. I thought it was okay to ask.|Oh. I'll try again another time.|That's okay. I'm glad I said hi.
@@ -76,8 +76,8 @@ thanks|I know I got quiet. I was trying to make the last bite last. Thank you.|O
 pay|I hope this is enough. I picked it out for you.|Um, I brought you a little something. Do you like it?|I've been keeping this safe. Here, it's yours.
 invite|Really? My friend wanted to come, but I wasn't sure it'd be okay.|Oh, they'd love that. I'm gonna go tell them!|I was hoping you'd ask. We can come together.
 slow|I almost asked how much longer. Then you came over. Thank you.|I had time to get a little nervous. I'm glad I stayed.|I was wondering if you heard me. It's really good, thank you.
-late|I should've asked sooner. I thought maybe you changed your mind.|I waited so long I started to think you didn't want me here.|I know you're busy. I just wish I'd known it'd take this long.
-word|Thanks for being so kind. I know someone else who gets nervous asking for things. I'll tell them.|I wanna tell my friend how nice you were to me. Thank you.|I felt so welcome here. I think I know someone who could use that too.
+late|I should've asked sooner. I thought maybe you changed your mind.|I wasn't sure whether to stay. I'm glad you came back.|I know you're busy. I just wish I'd known it'd take this long.
+word|Thanks for being so kind. I know someone else who gets nervous asking for things. I'll tell them.|I'd like my friend to meet you too. You made it easy for me.|I felt so welcome here. I think I know someone who could use that too.
 
 neighborly
 ask|Hey! Can I get the %s when you've got a minute?|Hi there! Is the %s on the menu today?|Any chance I can try your %s?
@@ -98,11 +98,11 @@ plainbye|All right. I'll try again soon.|Ah, okay. Take care.|Well, I'd better g
 sourbye|Aw, I wish I'd known before I came all this way.|Oh, come on. I skipped a snack for this!|And here I was getting all excited.
 angry|Hey! That was mean!|I was trying to be nice!|That's enough!
 missing|Hang on, I think we're missing something.|Oh, I thought you had it with you.|Take another look. I do this all the time.
-timeout|Oops, I lost track of time. I'd better go.|I'll catch you another day. Look after yourself!|I gotta run. Don't work too hard!
-thanks|That hit the spot. Now, when was the last time you ate?|Thanks for feeding me. I needed that more than I thought.|Oh, that was good. I wish you could've had a bite, too.
+timeout|Oops, I lost track of time. I'd better go.|I'll catch you another day. Look after yourself!|I have to go. Save a little for yourself!
+thanks|That hit the spot. Have you had a chance to eat?|Thanks for feeding me. I needed that more than I thought.|Oh, that was good. I wish you could've had a bite, too.
 pay|Here, I brought this along for you.|I saw this and thought a cook could use it. What do you think?|Have a look. I hope there's something you like.
 invite|I've got someone in mind already. You'll love them!|Oh, I'd love that! I've been telling everyone about you.|I know someone who could use a good meal and a friend.
-slow|I was getting hungry enough to start nibbling on my way home. Thanks!|Thanks for fitting me in. I know how busy it gets.|I nearly went looking for a snack. Glad I saved room!
+slow|I almost went home for a bite. I'm glad I stayed.|Thanks for fitting me in. I know how busy it gets.|I nearly went looking for a snack. Glad I saved room!
 late|I was starting to think you forgot about me. I'm glad you came back.|That was a long wait. Next time, just let me know if you need help.|Thanks. I hope everything's okay. I was getting worried.
 word|That hit the spot! I know just who to send your way next.|Oh, my friends are gonna love you. Thanks for taking such good care of me.|Wait till I tell everyone who made my day. Thanks for the meal!
 
@@ -113,35 +113,35 @@ call|Ooh, what's that smell?|Are you the cook? Can I watch?|Hey! What are we hav
 greet|Hi again! I've got so much to tell you.|Oh good, I found you! Guess what?|Hey! Did you miss me? Even a little?
 wait|I'll see if I can guess what's in it.|How do you know when it's ready?|I like this part. I get to watch!
 follow|Where are we going? Wait, let me guess!|Can you tell me about it while we walk?|I'm coming! Do you take this route a lot?
-stay|Okay. Can I still ask you stuff?|Right here? I can see so much from here!|I'll stay here. Do you think any bees will come by?
-happy|I wanna know what happens next.|I like the way you think.|I hope we get to talk again soon.
+stay|Okay. Can I still ask you stuff?|I can watch from here. Is that all right?|I'll stay here. Do you think any bees will come by?
+happy|I'm glad I asked you.|I like the way you think.|I hope we get to talk again soon.
 huff|I thought you wanted to know.|I wasn't trying to bother you.|Did I say something wrong?
 forgive|So you weren't making fun of me? Oh, good.|Okay. I thought I asked too many questions again.|Thanks. Can I keep telling you things? I like talking to you.
 agree|Oh! What's that one like? Actually, let's find out.|Yes! Now I'm curious about that one.|I was trying to choose between those two. Let's switch!
-firm|Maybe next time. I still wanna try what I picked.|I'm curious, but I really wanna taste my first choice.|Can we stick to the original? I'll ask about that one next time.
+firm|Maybe next time. I still wanna try what I picked.|I'm curious, but I really wanna taste my first choice.|Could I have my first choice? I'll ask about that one another day.
 no|Oh. Is there a better time to come back?|Okay. I'll follow my nose somewhere else.|Another time, then. I'll save my questions!
 kindbye|Oh, that's okay. If you ever make it, can I try it?|Thanks for telling me. I'll see what else I can find!|That's okay. I had fun talking to you!
 plainbye|Oh, okay. Good to know.|Hm. I'll try someplace else.|All right. I'll keep looking.
 sourbye|Aw, now I'll be wondering what it tastes like all day.|But I just got here!|I got my hopes up for nothing.
 angry|Hey! What was that for?!|Hey, I have feelings too!|I was only asking!
 missing|Is it hiding somewhere? I don't see it.|Wait. Did you mean to bring something else?|What happened to the food?
-timeout|I wonder if I'll catch you next time.|I better go. There's so much I wanna see.|I lost track of time again. Bye!
-thanks|Wait, what was that flavor at the end? Oh, that was good.|I was gonna guess every ingredient. Got distracted after one bite. Thanks!|Can you teach me how to do that someday? That was so good!
+timeout|I wonder if I'll catch you next time.|I should go. There's a lot I want to see.|I lost track of time again. Bye!
+thanks|Wait, what was that flavor at the end? Oh, that was good.|I was trying to guess every ingredient. Lost count after that first bite!|Can you teach me how to do that someday? That was so good!
 pay|Do you like surprises? Look what I brought you!|Wanna see what I found on my way here?|What would you do with this? It's yours if you want it.
 invite|Can I bring someone who asks even more questions than I do?|Oh, yes! I've got a friend who really wants to meet you.|Really? Can I tell them right away?
-slow|I kept trying to guess when it'd be ready. I was way off. Thanks!|That took a bit! Which part takes the longest?|I had time to think of so many questions. I'll save them for next time.
+slow|I kept trying to guess when it'd be ready. I was way off. Thanks!|That took a bit! Which part takes the longest?|I thought of a few more questions while I waited. I'll save them for next time.
 late|Was something wrong? I kept wondering if I should go look for you.|Did I miss you calling me? That felt like forever.|Next time, can you tell me if it's gonna take that long?
-word|Thanks! I wonder if my friend can guess what's in it. I'll send them here.|Oh, my best friend has to try this too. Can I tell them where to find you?|Thanks for letting me ask so much. I'm gonna tell everyone how nice you were.
+word|Thanks! I wonder if my friend can guess what's in it. I'll send them here.|Oh, my best friend has to try this too. Can I tell them where to find you?|I know who'd like to try this. I'll tell them how to find you.
 
 dry
 ask|I thought I could skip a meal. Apparently not. %s, please.|I tried cooking. Long story. Got any %s?|My stomach sent me over for the %s.
 remind|Still the %s. I've been thinking about it pretty hard.|The %s. Ask my stomach, it'll back me up.|I'll stick with the %s. I've already told everyone.
 call|I heard there might be food. Big fan.|Hello. I'm the one making that noise.|This looks like a good place to get hungry.
-greet|Me again. Try to look surprised.|I thought I'd brighten your day a little.|Hello, stranger. It's been at least five minutes.
+greet|Me again. Try to look surprised.|I thought I'd brighten your day a little.|I left long enough to get hungry again.
 wait|I'll wait. Gives me time to work up an appetite.|Okay. I'll try to think about anything else.|I'll just stand here smelling the air.
 follow|Sure. You look like you know where you're going.|I'm right behind you. That's the plan, anyway.|Finally, a walk with food at the end.
 stay|Here it is. My big chance to stand still.|I can do that. Had years of practice.|Fine by me. My feet are delighted.
-happy|Good thing I stopped. I almost had a boring day.|Look at that. A smile. You did that.|I wouldn't mind doing this again.
+happy|Good thing I stopped. I almost had a boring day.|Well, now I'm smiling. I hope you're happy.|I wouldn't mind doing this again.
 huff|I liked you better a minute ago.|That one didn't feel like a joke.|I'm fresh out of funny things to say.
 forgive|Truce. I'm terrible at holding a grudge anyway.|Yeah, we're fine. You can come out of hiding.|Okay. Glad you said that. I was running out of ways to look offended.
 agree|You've twisted my arm. That took all of two seconds.|Sure. I'll pretend it was my idea.|Fine, you win. That sounds good.
@@ -154,8 +154,8 @@ angry|Okay, that did it!|Now I'm upset. Well done!|We're past the funny part!
 missing|I think I'm about one meal short.|Are we pretending? I can pretend to eat.|Any chance the food's still with you?
 timeout|I came. I waited. I'm still hungry.|Time to go. My feet fell asleep.|I'm off. See you when we're both free.
 thanks|I might need a nap. That's a compliment, by the way.|Thanks. For a whole minute there, I forgot to complain about anything.|I meant to leave a bite for later. Turns out it's later.
-pay|I brought something besides an appetite for you.|I managed to hang onto this the whole way here.|Here. I had a little trouble picking a thank-you gift.
+pay|I brought more than an appetite this time.|I managed to hang onto this the whole way here.|Here. I had a little trouble picking a thank-you gift.
 invite|I know just the person. About time you met someone nice.|Sure. I have friends. I can prove it.|I'll bring someone. Then you'll see I'm the quiet one.
-slow|I got a little older waiting. A little happier eating. Thanks.|Well, the good news is I was very hungry by the time it came.|I'd almost named my stomach. We had a long talk while we waited.
+slow|I had time to get hungry twice. Good thing you fed me well.|Well, the good news is I was very hungry by the time it came.|I was starting to wonder if I had the right day. Worth the wait.
 late|I ran out of excuses to stay a while ago. Wish you'd said something.|That took a long time. I've got a little less patience than I let on.|Thanks. I'm glad I waited. I'm just not sure I'd do it again.
 word|Thanks. My friends might get tired of hearing about you. I'll send them here instead.|That was good. Now I'll have to admit to my friends that I ate the whole thing.|I'm telling my friends about this place. I liked it enough to share.

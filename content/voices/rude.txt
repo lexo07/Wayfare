@@ -1,0 +1,29 @@
+hello|Hungry. Slightly less annoyed now I've got here.|All right. Why, did somebody say something?|Fine. Got a minute, have you?
+close|Missed you. There, it's out. How are you?|You're a sight for sore eyes. Don't get smug.|Lousy morning. Decent company now, though.
+pet|I could've used a bit of attention earlier, you know.|There you are. Come here a second.|Good. Better if you'd sit down for a minute.
+listen|Go on, then. Who's been giving you trouble?|Out with it. I've got time.|All right. What happened?
+worn|Then quit running around for a minute. I can wait.|Yeah? Well, whoever wants something next can take a number. Even me.|Rough one, huh? I'll keep my complaints to myself today.
+good|Ha! About time something went your way.|Good. Tell me the best part again. I like hearing you brag.|Oh, look at you. Go on, be pleased with yourself. I would be.
+miss|I hate that part where something funny happens and you turn to tell them.|Yeah. I still make enough breakfast for two sometimes.|Want me to stay? I know I can't do much about it. I can do that.
+worry|You might. I'll still be here afterward, won't I?|Well, who's good at something the first time? Besides me, obviously.|Want to hear about the time I messed up? You're going to have to narrow it down.
+small|Good. I do a fine job of minding my own business some days.|So? Nobody's paying you by the minute, are they?|If you're telling me you took a day off, I should hope you enjoyed it.
+check.worn|Better day today, or am I keeping people out of your hair again?|Good. I'll save my worst complaint for another day.|Right. No rush on mine, then.
+check.good|You still feeling good about the other day?|Good. Milk it for all it's worth.|Oh, rotten luck. Want to grumble about it for a bit?
+check.miss|Still missing them? I wasn't sure if I should ask.|All right. Tell me something they'd be furious at you for telling me.|Fine. I'm staying put.
+check.worry|Did you try that thing you were worried about?|You did? Good for you. I'd have put it off for a week.|Then I won't ask you a second time.
+check.small|Did that day off do you any good?|Figured. You work too hard.|Yeah. I hate that feeling. Want me to stick around a bit?
+quiet|Fine by me. I'll do my complaining later.|Good. I was running out of small talk.|Sure. I'll be over here, minding my business for once.
+near|Haven't gone anywhere.|Still enjoying the peace and quiet.|I can wait a bit.
+welcome|Finally. I had a thought.|Good. I was about to start talking to myself.|All right. You go first.
+again|Another quiet one today? I can do that.|I didn't mind sitting here with you. For the record.|We talking today or keeping it down?
+away|Well, look who it is. Good to see you.|There you are. We keep missing each other.|Haven't seen you in ages. Come on, catch me up.
+return|Yeah, well. I missed you too.|Missed you enough I almost started doing my own cooking. Almost.|Glad one of us said it. I was going to be here all day.
+hurt|You were out of line. I know a bit about that myself.|Still annoyed, honestly. Less so now you've asked.|I'll get over it. Don't say it again, though.
+sorry|I lost my temper. You didn't deserve it. I'm sorry.|I was hungry and I was a jerk about it. Sorry.|Yeah. Listen, I owe you an apology for how I acted. That was on me.
+request|How about %s for me? I'm wasting away over here.|I could go for %s. Sooner the better.|Save me some %s, will you?
+home|Fine. I'm staying, though.|Hmph. Next time, then.|I'll live. You can still fuss over me a bit.
+meal|Yeah. I've had worse. A lot worse, actually.|I almost asked for more. Didn't want you getting a big head.|I remember. I'd have it again.
+rest|Good food. Good company. Don't tell anyone I said so.
+note.quiet|Turns out you're nice to be quiet with. Who knew?|All that time and I didn't complain once. You owe me a round of applause.|I liked today. That would've sounded sappy out loud.
+note.visit|That was good. I mean really good. If anybody asks, I said it was fine.|When's the last time somebody cooked for you, anyway?|Don't forget to eat something. Yes, you.
+note.favorite|I've started taking the long way home so I can come past here. On purpose.|You get the last bite. That's a big deal coming from me.|You know you're my favorite, right? Good. Let's never have this conversation again.

@@ -1,0 +1,29 @@
+hello|I'm all right. It's easier to talk once somebody says hello.|A little nervous. I like it here, though.|Good, I think. I was hoping you'd ask me something.
+close|I had so much to tell you. Let me think where to start.|Pretty good. I had to stop myself from running the last little bit.|A bit tired. I'm glad it's you.
+pet|I like it when it's just us for a minute.|I was hoping you'd come sit with me.|Oh, hi. I've been right here. Were you looking for me?
+listen|I'd like that. Take your time.|Yes. You can start anywhere.|Mm-hm. I'm listening.
+worn|Do you want me to stay a little? I know how to be quiet.|I wish I knew what to say. Is it okay if I just sit with you?|Some days I get home and I can't even decide what to have for dinner. Was it like that?
+good|Oh! I'm so glad. I'd been hoping something nice would happen for you.|I'm smiling. Can you tell? I'm really happy for you.|You thought to tell me? That makes me happy, too.
+miss|I miss somebody too. Sometimes I make up what they'd say if they were here.|I don't know what to say when I miss someone. I just like hearing their name.|We can sit a little closer, if you want.
+worry|Sometimes I practice the scary part when I'm alone. Nobody has to know how many tries it took.|I'd still want to hear how it went. Even if it went a little wrong.|I get scared before things I'm good at, too. I thought I was the only one.
+small|I spent a whole morning nearly saying hello to someone. I did it in the end.|I like days when nothing much happens. I get to notice little things.|Do you wish you had? I can stay if you want to talk about it.
+check.worn|Is today any easier? We can sit a bit if you like.|I'm glad. A little counts.|Oh. I'll stay close, then.
+check.good|Can I ask about that good day you had? Are you still happy about it?|That's nice. I was hoping you would be.|Oh. Do you want to talk or just have me here?
+check.miss|I was thinking about the person you miss. Do you feel like talking about them?|I'd love to know what made them laugh.|Okay. I'll stay.
+check.worry|That thing you were nervous about… did you get a chance to try it?|You did? I was nervous for you, too.|That's okay. I won't keep asking.
+check.small|How have you felt since that day you didn't do very much?|I'm glad you got some.|I get that way too. Can we do one little thing together?
+quiet|Oh, good. Can I sit close?|I'd like that. Thank you for asking.|Of course. I was trying to think how to ask you the same thing.
+near|Is this close enough?|I like listening to you cook.|I'm happy here.
+welcome|Oh! I thought of something to tell you.|Okay. I'd like to hear about your day.|Can I tell you a little something?
+again|Do you feel like talking today, or shall we do what we did last time?|I liked sitting quietly with you. Could we do that again sometime?|I don't mind if we have another quiet day.
+away|Oh! Hi. It's really good to see you again.|It's been a while. I was hoping we'd run into each other.|I almost waved at someone the other day. I thought it was you.
+return|I missed you, too. I didn't know if I should say that first.|I kept thinking I'd tell you I missed you, and then I got all shy about it.|Me too. It feels a little like the first time I said hello.
+hurt|I thought I'd said something wrong. It took a while to want to talk again.|It hurt. I do still want to be friends, though.|I was a bit upset. Can we go slowly today?
+sorry|I'm sorry I left like that. I didn't know what to say.|Yes. I got flustered and I think I was rude to you. Sorry.|I've wanted to say sorry since I left. I'm sorry.
+request|Could I have a little %s?|Is there some %s for me too?|I was thinking about %s. If it's not too much trouble.
+home|Oh, that's okay. Can I still sit near you?|I just wanted to see you for a minute anyway.|Maybe later, then. I can wait.
+meal|I do. I meant to say how good it was. I'm saying it now.|Yes. You remembered too?|I thought about asking for it again. I probably will one day.
+rest|That was lovely. The quiet part too.
+note.quiet|I wanted to say thank you without breaking the quiet. So I wrote it here.|I didn't have to think of a single thing to say. I liked that.|Can we do that again sometime? Just us, sitting for a bit.
+note.visit|I like how you wait for me to finish what I was saying.|I always think of one more thing to tell you on the way out.|I nearly went without telling you that was delicious. It was.
+note.favorite|I used to have a whole speech ready in case you'd forgotten me. I don't need it anymore.|I like the sound of my name best when you say it.|I never used to be the one who said hello first. I'm going to try to beat you to it next time.

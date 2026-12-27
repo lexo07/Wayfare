@@ -1,0 +1,49 @@
+kingfisher birding 0 any
+What caught your eye?|Saw a little streak of blue over the river. I knew if I blinked, I'd miss it. So of course I blinked.
+Did you see it again?|Eventually. Sat so long on the bank a frog got comfortable next to me.|Did you get a good look?|Orange belly. Very serious face. A fish sticking out on either side of its beak.|Seen the blue one again?|Found its favorite branch. If you sit there long enough you can watch it comb every feather back into place.
+How'd you know it was a bird?|I didn't. Told a fisherman I'd seen a flying fish and he showed me where to look.|What else did he show you?|How to spot a ripple going the wrong way. That's where the fish are.|What's new down by the river?|A ripple going the wrong way, a flash of blue, then a very smug little bird. I knew where to look this time.
+I'll let you know if I see blue.|Thanks. Look just above the water.
+
+wren_guard birding 0 any
+Any tiny birds around?|The smallest wren I've ever seen has claimed an entire oak tree. There's a crow waiting for permission to land.
+Who's winning?|The wren. Nobody's told him he's the size of the crow's dinner.|What does the crow do?|He lands one branch down, gets yelled at and goes right back up.|Has that crow found a seat?|The wren went for a drink. The crow got ten lovely, quiet minutes.
+Why that tree?|There's a nest in a little split in the trunk. I could just see a beak.|Just one?|At first. Then another popped up. If you ask me he's got his work cut out for him.|How many beaks in the nest?|Five. You can hear them from the road. No one's tried landing there lately.
+I'll give him some space.|Probably wise. He's got quite a voice on him.
+
+march_home birding 0 any
+Ever seen a bird lose its way?|I watched some geese go the wrong way. One broke off, circled round and headed back.
+Did the rest follow?|One at a time. I've never seen a group of birds look so embarrassed.|How did you know it was the wrong way?|They went right past me twice, and they were getting louder.|Are those geese still going in circles?|A few came back. I think this might just be a nice place to live.
+Maybe it forgot something.|A friend, I think. There was one little voice calling from behind the reeds.|Did they meet up?|Two of them came out together and flew the rest of the way side by side.|Any news of the geese?|The last two caught up. I know because I counted. Then I had to start over. They keep switching places.
+I've done that myself.|Me too. I'm just glad nobody's watching me that closely.
+
+names_for_birds birding 0 any
+What's your favorite bird called?|There's a blackbird I call Mr. Tuesday. Go on, guess why.
+You only see him on Tuesdays?|Very sensible. No. I was trying to learn the days of the week when I met him.|Where's the rest of the week?|Monday was a hen. By Wednesday I'd lost interest.|How's Mr. Tuesday?|Turns out someone at the mill calls him Captain. I wonder how many names he's got.
+It sounds like he's saying it?|It does a bit if you listen hard. Two notes. Second one goes up.|Can you sing it back?|Tuesday? Tuesday? See, now you've got the look he gives me.|Did you get an answer?|Yes, the miller yelled “Thursday!” Very helpful.
+I'm going to let that be a mystery.|That's fair. Mr. Tuesday can keep a secret too.
+
+storm_swallow birding 0 any
+Can birds tell when it'll rain?|Swallows fly close to the ground sometimes. My uncle used to see that and go fetch the washing.
+Was he usually right?|Often enough. He kept one little sock on the line just to see.|Why a sock?|Didn't take long to dry if he'd got it right.|Any luck telling the weather?|Swallows flew low, washing came in, little sock got soaked. He would've liked that.
+Aren't they just catching flies?|Probably. So what do the flies know?|Maybe we should ask a spider.|I like the thought of a whole row of them packing up their webs before a storm.|Hear anything from the spiders?|They've put up a lovely new web between two fence posts. I'm taking that as a good sign.
+I'll stick to looking at clouds.|Very practical. Where's the fun in that?
+
+quiet_owl birding 1 any
+Ever stayed up to see an owl?|I spent most of last night looking for one. I could hear it right above me.
+Where was it?|On the post behind me. I was very nearly leaning on it.|Was it watching you?|The whole time, I think. Turned its head to follow me when I walked away.|Did you see your owl again?|Same post. I nodded first this time. It shut its eyes and went right back to sleep.
+Can you make the noise?|Hoo. Wait, it's lower. Hooo. I did that on the way home and got an answer.|From an owl?|From a barn. I'll let you know when I've ruled out the farmer.|Who was answering you?|The farmer. He thought I was an owl. We went looking together and found two up in the rafters.
+I'd sleep right through that.|I usually do. It's nice to know someone's out there while I'm asleep.
+
+sight_book birding 3 any
+How do you remember all those birds?|I tell somebody what I saw. Then I remember telling them. Funny how that works.
+Tell me one now.|A swallow caught a white feather this morning. It looked like it had a little mustache.|I'll remember that one.|Good. If I forget, you can tell it back to me.|Remember the little mustache?|Yes! I knew you'd make that face again. That's how I remember the swallow.
+Who's your favorite person to tell?|My brother. He's never seen a bird he thought couldn't use a better name.|What's his best one?|Long Yellow Knees. I'll let you guess what a heron looks like.|Any new names from your brother?|He calls a woodpecker the carpenter. He made me promise to tell you that one.
+I wish I had your memory.|Ask me what I had for lunch yesterday. You'll feel better.
+note1|I saw a swallow with a very ordinary beak. It still made me think of you.
+
+first_spring birding 5 any
+Who took you birdwatching first?|My gran. I thought we were playing a game where I had to sit still longer than she could.
+Who won?|Gran. Every time. She'd squeeze up close to me when a bird finally came.|Do you still go to that spot?|Yeah. When something lands close by I still find myself leaning over a little.|Been back to your spot?|I took somebody new. A robin came right up to us and we both leaned in. It felt good.
+What was the first bird you saw?|A sparrow. Gran was so excited I thought it must be terribly rare.|Did you ever tell her that?|Much later. She said it was the first one I'd pointed out all on my own.|Seen anything rare?|A little brown sparrow. First one I've seen since I told you about Gran.
+I'd like to sit a bit too.|Come a little closer. It's easier to whisper this way.
+note2|You wouldn't believe how many sparrows I notice now.

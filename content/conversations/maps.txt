@@ -1,0 +1,48 @@
+map_key mapping 0 any
+What goes on your maps?|Roads, rivers, the usual. I'm trying to work out what to draw for a really good place to have lunch.
+A little bowl.|Steam coming out of it? I'd want to know whether I could get something hot.|A line for each helping.|I like that. You could tell where I spent all my money by counting the lines.|How's the lunch map?|I've had to make the bowls smaller. I know a lot of good places to eat.
+An X, like buried treasure.|I tried that. I caught someone digging under my favorite apple tree.|Did they find anything?|Two worms and a very small potato. I shared my lunch with them.|Anybody else digging for lunch?|Just me. I've added a little shovel where the potatoes are.
+I'd never get past the first stop.|I have that problem too. Takes me ages to finish a map.
+
+folded_road mapping 0 any
+Know any shortcuts?|I've got one that takes about ten minutes longer than the usual way. Looks good on paper, though.
+What's in the way?|A hill. You don't see it when you're drawing it from up there.|Is it worth the climb?|Yes. Especially when you look down and see where you're supposed to be.|Still taking your shortcut?|Only on the way down. I can almost keep up with the people on the road now.
+What's the hurry?|The first time I tried it? I was late for my own birthday supper.|Did they wait for you?|They sent somebody to fetch me. He knows a real shortcut.|Learn that birthday shortcut?|Yes. It goes through my aunt's garden. She makes you stop and eat something, so it takes just as long.
+I'll stick to the road.|Very sensible. I'll meet you there ten minutes later.
+
+river_name mapping 0 any
+Ever get to name a place?|There's a little stream nobody seems to have a name for. I'm taking suggestions.
+How does it sound?|Like somebody pouring a drink very slowly.|Call it the Trickling Cup.|Oh, that's good. Sounds like a place you'd go for a drink, too.|What did you call the stream?|The Trickling Cup. Someone asked me what time it opens.
+Ask someone who lives there.|I asked a fisherman. He calls it the Little One.|And the bigger one?|Also the Little One, if he's standing by the sea.|Did you get a better name?|Found a little sign under the bridge. The sign just says “Little Bridge.” I think that's settled.
+Leave it blank for now.|Think I will. There's a lot of room on either side.
+
+maze mapping 0 any
+Do you ever get lost?|I got lost in a hedge maze. I made a map as I went, then I had to go back and find the map.
+How'd you drop it?|I put it down so I could peek through the hedge. Walked right past it on the way back.|How many times?|There was a man on a ladder trimming the hedge. He said six.|Did you ever get that map back?|Yes. That man held it up on his ladder and told me when to turn.
+How do you get out without a map?|I followed a little kid who looked like she knew where she was going.|Did she?|Right to the middle. She wanted to see the fountain again.|Ever find your way out of that maze?|Eventually. The little girl came back for me after she'd made a wish.
+I'd go straight through the hedge.|I did think of that. Very prickly.
+
+cave_marks mapping 0 any
+How do you map a cave?|One level at a time. I tried to fit the whole thing on one page and drew a river through somebody's cellar.
+Were they worried?|Very. They went to move the potatoes upstairs before I could explain.|How far down was the river?|A good thirty blocks. You could dig the deepest potato hole in the world and stay dry.|How's the cellar?|Dry. I went over and helped put everything back. Came away with a sack of potatoes.
+How do you keep the pages in order?|Little numbers by the stairs. If you go up three flights, you turn three pages.|What if I fall down a hole?|You'll want the last page. I've drawn a very large arrow pointing back up.|How many pages now?|Nine. The last one's nearly all arrows. Be careful where you step.
+I hardly ever go underground.|I'll keep the first page just for you.
+
+home_mark mapping 1 any
+How do you mark home on a map?|Little red square. I've got an old map with three of them on it.
+How do you know which is yours?|They all are. I moved twice before I got to the edge of the paper.|Would you ever move back?|I'd go back for a day. I want to see how tall the trees have got.|Go see those trees?|The little birch I planted is taller than the house now. Somebody's put a swing on it.
+Mind if I guess which one's first?|Here's a hint. There's a road to every other place on the map.|The one with just the path?|That's it. The path was just wide enough for me and my sister, if we squeezed.|Still got the old map?|Yes, and the path's still there too. My sister says it's just as narrow as we remember.
+I'd need more paper.|I've had to stick a bit on the side once or twice.
+
+safe_night mapping 3 any
+What's on the back of your map?|Places you can stop if it gets dark before you make it home. I used to be caught out a lot.
+What makes a good stop?|A dry spot with a view of the sky. I like knowing when the sun's on its way.|Is there one you like best?|A little ledge with a big overhang. If it's raining, there's a waterfall right in front of you.|Stayed on the ledge lately?|Yes. Someone had left a little pile of dry wood. I put some back before I left.
+Do you share that side of the map?|If somebody asks. People don't much like admitting they got caught out.|I get caught out all the time.|So do I. Even with the map. Sometimes I leave it that way up so people can ask.|Anybody ask about your map?|Three people, all in one evening. One of them knew a spot I'd never heard of.
+I hope you get a good rest tonight.|Thank you. I've got a nice spot in mind.
+
+road_erased mapping 5 any
+Do you ever throw old maps away?|There's one with a road that isn't there anymore. I can't bring myself to rub it out.
+Where did the road go?|To a friend's house. They moved. The house went first, then the grass grew in.|I'd keep it on there.|I think I will. There's a bend where I used to start running. I know just where it was.|Still got your old road?|It's on the back of the new map now. I put a little mark at the bend, too.
+Could you draw where it ought to go now?|It'd have to go off the edge and halfway across the next sheet.|I've got time. Tell me the way.|There's a bit by the river you'll like. You have to cross it on a fallen tree.|How far did the new road go?|Three sheets. It's a much longer walk now. Worth it when I got there.
+I'm glad you showed me.|I like seeing it the way it was.
+note1|I put a little mark where I start running on the way here, too.

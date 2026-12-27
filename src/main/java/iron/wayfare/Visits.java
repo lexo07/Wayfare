@@ -266,6 +266,7 @@ public final class Visits {
         String other = data(arrived.get(i == 0 ? 1 : 0)).getString("name");
         info.putString("company", other);
         info.putBoolean("leader", i == 0);
+        info.putInt("partyDay", (int) (now / 24000L));
         info.putInt("partySize", arrived.size());
         info.putLong("speak", now + 40L * i);
       }
@@ -350,15 +351,45 @@ public final class Visits {
     n.putInt("voiceSeed", p.getRandom().nextInt());
     n.putBoolean("tableTalk", true);
     n.putBoolean("newStories", true);
+    n.putBoolean("storyBook", true);
     m.getPersistentData().put(DATA, n);
     if (!(m instanceof TamableAnimal pet && pet.isOwnedBy(p))) Payment.roll(m);
     return n;
   }
 
   static void pet(ServerPlayer p, Mob m) {
-    if (owns(p, m) && waiting(m)) return;
+    if (owns(p, m) && waiting(m)) {
+      Wayfare.mark(p, m);
+      return;
+    }
     String kind = m instanceof Cat ? "cat" : m instanceof Wolf ? "wolf" : "pet";
-    order(p, m, kind, "random");
+    var past = m.getPersistentData().getCompound("wayfare:companion");
+    if (!past.hasUUID("owner") || !past.getUUID("owner").equals(p.getUUID())) past = new CompoundTag();
+    String mood = past.getString("mood");
+    var n = order(p, m, kind, MOODS.contains(mood) ? mood : "random");
+    if (n == null) return;
+    n.putBoolean("home", true);
+    n.putString("name", m.getName().getString());
+    if (past.contains("voiceSeed")) n.putInt("voiceSeed", past.getInt("voiceSeed"));
+    n.putInt("meals", past.getInt("meals"));
+    VillageFriends.pet(n);
+    n.putInt("turn", past.getInt("visits"));
+    n.putInt("memory", past.getInt("memory"));
+    n.putBoolean("usual", n.getString("item").equals(past.getString("lastMeal")));
+    TableTalk.load(n, past, p.level().getGameTime());
+    past.putUUID("owner", p.getUUID());
+    past.putInt("voiceSeed", n.getInt("voiceSeed"));
+    past.putString("mood", n.getString("mood"));
+    m.getPersistentData().put("wayfare:companion", past);
+    Wayfare.mark(p, m);
+  }
+
+  private static boolean canSpeak(CompoundTag n, long now) {
+    int credit = Patience.credit(n, now);
+    if (n.getBoolean("quiet")) return credit < 0;
+    if (credit <= 0) return true;
+    // Leave room to cook. An actual deadline can still prompt a warning.
+    return n.getInt("asides") < (n.getInt("feeling") < 0 ? 1 : 4);
   }
 
   static void say(Mob m, Component line, boolean angry) {
@@ -376,6 +407,23 @@ public final class Visits {
     Chits.finish(p, m);
     var n = data(m);
     long now = m.level().getGameTime();
+    if (p != null && owns(p, m) && WAITING.equals(n.getString("state"))) {
+      if (!guest(m)) {
+        var pet = m.getPersistentData().getCompound("wayfare:companion");
+        if (n.getBoolean("serving")) {
+          n.putInt("meals", n.getInt("meals") + 1);
+          pet.putInt("meals", n.getInt("meals"));
+          pet.putString("lastMeal", n.getString("item"));
+          VillageFriends.pet(n);
+          Wayfare.mark(p, m);
+        }
+        TableTalk.remember(n, pet, now);
+      } else if (!p.isCreative() && !n.getBoolean("serving") && Talk.discussed(n)) {
+        var book = Regulars.book(p);
+        if (book.contains(n.getString("name")))
+          TableTalk.remember(n, book.getCompound(n.getString("name")), now);
+      }
+    }
     n.putString("state", angry ? ANGER : LEAVE);
     n.remove("repath");
     n.remove("departed");
@@ -537,7 +585,8 @@ public final class Visits {
             n.putLong("repath", now + (found ? (follow ? 10 : 20) : 60));
           }
         }
-        if (now >= n.getLong("speak") && (n.getInt("calls") > 0 || d < 64)
+        if (now >= n.getLong("speak") && canSpeak(n, now)
+            && (n.getInt("calls") > 0 || d < 64)
             && m.distanceToSqr(p) < 28 * 28 && Tables.current.canCall(p, n, now)) {
           int i = n.getInt("calls");
           int credit = Patience.credit(n, now);
@@ -557,7 +606,7 @@ public final class Visits {
             line = Component.literal(Regulars.remark(m));
           else line = Talk.call(m, i);
           say(m, line, false);
-          int gap = n.contains("stand") ? 345 : n.contains("company") ? 205 : 115;
+          int gap = Talk.discussed(n) ? 490 : n.contains("stand") ? 345 : n.contains("company") ? 205 : 115;
           long next = now + gap + m.getRandom().nextInt(65);
           n.putInt("calls", i + 1);
           n.putLong("speak", Patience.nextCall(n, credit, next));

@@ -47,12 +47,14 @@ public final class TicketScreen {
     }
   }
 
-  record Order(String guest, int serial, long sequence, Page main, int hearts) {}
+  record Order(String guest, int serial, long sequence, Page main, int hearts, String note) {}
 
   record Sheet(
       Order order, Page page, int number, int offset, Page parent, Map<Line, Integer> variants) {}
 
   static final Map<String, Order> orders = new LinkedHashMap<>();
+  static final List<Order> notes = new ArrayList<>();
+  static int letter = -1;
   record Bookmark(Page page, int offset) {}
 
   static final Deque<Bookmark> previous = new ArrayDeque<>();
@@ -91,6 +93,18 @@ public final class TicketScreen {
   }
 
   static void receive(CompoundTag data) {
+    if (data.contains(Keepsakes.KEY)) {
+      notes.clear();
+      former = null;
+      for (Tag raw : data.getList(Keepsakes.KEY, Tag.TAG_COMPOUND)) {
+        var t = (CompoundTag) raw;
+        var meal = new Page(Cookbook.item(t.getString("item")).getDefaultInstance(), 1, "", List.of());
+        notes.add(new Order(t.getString("guest"), t.getInt("number"), -1, meal,
+            t.getInt("hearts"), t.getString("text")));
+      }
+      letter = Math.min(letter, notes.size() - 1);
+      return;
+    }
     String who = data.getString("id");
     if (who.isEmpty()) {
       orders.clear();
@@ -106,7 +120,7 @@ public final class TicketScreen {
               data.getInt("number"),
               data.getLong("sequence"),
               Page.parse(data.getCompound("page")),
-              data.contains("hearts") ? data.getInt("hearts") : -1));
+              data.contains("hearts") ? data.getInt("hearts") : -1, ""));
       if (id == null || who.equals(id) || (fresh && last == null)) select(who);
     } else {
       orders.remove(who);
@@ -122,6 +136,7 @@ public final class TicketScreen {
   }
 
   static void select(String who) {
+    letter = -1;
     id = who;
     page = id == null ? null : orders.get(id).main;
     previous.clear();
@@ -150,6 +165,7 @@ public final class TicketScreen {
   @SubscribeEvent
   public static void logout(ClientPlayerNetworkEvent.LoggingOut e) {
     orders.clear();
+    notes.clear();
     select(null);
     surface = null;
     tips.clear();
@@ -400,7 +416,19 @@ public final class TicketScreen {
     for (int i = 0; i < 5; i++) rect(g, a + s * i, 187 + i, 1, 9 - 2 * i, color);
   }
 
+  static boolean inHand() {
+    return mc().screen == null || mc().screen instanceof TicketFocus;
+  }
+
+  static int pageCount() {
+    return orders.size() + (inHand() ? notes.size() : 0);
+  }
+
   static Sheet current() {
+    if (inHand() && !notes.isEmpty() && (letter >= 0 || orders.isEmpty())) {
+      int i = Math.max(0, letter);
+      return new Sheet(notes.get(i), null, orders.size() + i + 1, 0, null, Map.of());
+    }
     int number = 0;
     if (page != null) {
       long seq = orders.get(id).sequence;
@@ -439,7 +467,9 @@ public final class TicketScreen {
     if (small()) g.icon(o.main.stack, end + 7, base - 2, 16);
     g.print(guest, left + nameOffset, base + 3, INK);
     var title = g.hint(30, my >= 21 && my < 40, hover);
-    if (g.held() && !guest.equals(o.guest) && title != null) title.add(Component.literal(o.guest));
+    if (g.held() && !guest.equals(o.guest) && title != null) {
+      title.add(Component.literal(o.guest));
+    }
     if (!g.held()) {
       int accent = mx >= 115 && my < 22 ? RUST : BROWN;
       rect(g, 121, 15, 8, 2, accent);
@@ -465,6 +495,11 @@ public final class TicketScreen {
     if (small() || stop < 64) return;
     var sheet = view.page;
     var font = mc().font;
+    if (!view.order.note.isEmpty()) {
+      note(g, view.order, stop);
+      footer(g, view, stop, mx, my);
+      return;
+    }
     g.start(51);
     int icon = view.parent == null ? 14 : 20;
     if (view.parent != null) arrow(g, 17, 48, false, RUST);
@@ -532,14 +567,45 @@ public final class TicketScreen {
       if (details != null) ingredientTips(details, line, stack, name, amount, expand, width);
       g.end();
     }
+    footer(g, view, stop, mx, my);
+  }
+
+  static void note(Ink g, Order order, float stop) {
+    var font = mc().font;
+    g.start(50);
+    g.icon(order.main.stack, 14, 41, 16);
+    label(g, Component.translatable("wayfare.noteFrom").getString(), 34, 46, 96, RUST);
+    g.end();
+    String text = Component.translatable(order.note).getString();
+    int y = 66;
+    while (!text.isEmpty() && y < 157 && stop > y + 9) {
+      String segment = font.plainSubstrByWidth(text, 116);
+      if (segment.isEmpty()) break;
+      int space = segment.lastIndexOf(' ');
+      if (segment.length() < text.length() && text.charAt(segment.length()) != ' ' && space > 0)
+        segment = segment.substring(0, space);
+      g.start(y + 4);
+      g.print(segment, 14, y, INK);
+      g.end();
+      y += 12;
+      text = text.substring(segment.length()).stripLeading();
+    }
+    if (stop < 179) return;
+    g.start(170);
+    String sign = fit("– " + order.guest, 111);
+    g.print(sign, 129 - font.width(sign), 166, BROWN);
+    g.end();
+  }
+
+  static void footer(Ink g, Sheet view, float stop, int mx, int my) {
     if (stop < 197) return;
     g.start(192);
     rect(g, 14, FOOT, 116, 1, 0xffceb587);
-    centered(g, view.number + " / " + orders.size(), 188, INK);
+    centered(g, view.number + " / " + pageCount(), 188, INK);
     int hot = arrowAt(mx, my);
     for (int i = 0; i < 2; i++) {
       boolean right = i == 1;
-      int color = orders.size() == 1 ? 0xffc4a67b : hot == (right ? 1 : -1) ? RUST : INK;
+      int color = pageCount() == 1 ? 0xffc4a67b : hot == (right ? 1 : -1) ? RUST : INK;
       pageArrow(g, right ? 103 : 41, right, color);
     }
     g.end();
@@ -632,17 +698,14 @@ public final class TicketScreen {
   }
 
   static void cycle(int amount) {
-    if (orders.size() < 2 || pulling) return;
+    if (pageCount() < 2 || pulling) return;
     var keys = ids();
-    var old =
-        new Sheet(
-            orders.get(id),
-            page,
-            keys.indexOf(id) + 1,
-            offset,
-            parentPage(),
-            new IdentityHashMap<>(variants));
-    select(keys.get(Math.floorMod(keys.indexOf(id) + amount, keys.size())));
+    var sheet = current();
+    var old = new Sheet(sheet.order, sheet.page, sheet.number, sheet.offset, sheet.parent,
+        new IdentityHashMap<>(sheet.variants));
+    int index = Math.floorMod(sheet.number - 1 + amount, pageCount());
+    if (index < keys.size()) select(keys.get(index));
+    else letter = index - keys.size();
     if (!small()) {
       former = old;
       direction = amount;
@@ -664,7 +727,12 @@ public final class TicketScreen {
   }
 
   static void browseWheel(float v, double amount) {
-    if (page == null || amount == 0) return;
+    if (amount == 0) return;
+    if (inHand() && (letter >= 0 || page == null)) {
+      cycle(amount < 0 ? 1 : -1);
+      return;
+    }
+    if (page == null) return;
     int delta = amount < 0 ? 1 : -1;
     if (!small() && v >= 64 && v < FOOT && page.rows.size() > SHOWN) scroll(delta);
     else cycle(delta);
@@ -718,7 +786,7 @@ public final class TicketScreen {
   }
 
   static boolean recipeClick(float v, int button) {
-    if (page == null || former != null || v >= FOOT) return false;
+    if (page == null || former != null || v >= FOOT || (inHand() && letter >= 0)) return false;
     if (v < START) {
       if (button == 0 && v >= 40 && v < 64 && !previous.isEmpty()) {
         var back = previous.pop();

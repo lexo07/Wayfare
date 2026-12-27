@@ -15,7 +15,7 @@ import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.Level;
 import net.neoforged.neoforge.network.PacketDistributor;
 
-/** One reusable pad. Pages are authorized by the actual guests, never by an item copy. */
+/** Order tickets hold a compact recipe index. Personal notes stay with the cook. */
 public final class Chits extends Item {
   Chits() {
     super(new Item.Properties().stacksTo(1));
@@ -107,7 +107,7 @@ public final class Chits extends Item {
     }
   }
 
-  private static void bind(ServerPlayer p, boolean issue) {
+  static void bind(ServerPlayer p, boolean issue) {
     var inv = p.getInventory();
     var mem = p.getPersistentData();
     boolean found = false;
@@ -159,7 +159,7 @@ public final class Chits extends Item {
     tag.putLong("sequence", n.getLong("sequence"));
     tag.putInt("number", n.getInt(NUMBER));
     tag.putString("guest", m.getName().getString());
-    if (n.contains("name")) tag.putInt("hearts", Regulars.rank(n));
+    if (Visits.owns(p, m) && n.contains("name")) tag.putInt("hearts", Regulars.rank(n));
     tag.putString("item", n.getString("item"));
     tag.putInt("count", Talk.servings(m));
     var open = active(p);
@@ -186,6 +186,7 @@ public final class Chits extends Item {
   }
 
   static void check(ServerPlayer p, boolean resend) {
+    if (resend) Keepsakes.sync(p);
     if (p.getPersistentData().getBoolean(PENDING)) bind(p, true);
     if (!p.getPersistentData().contains(OPEN)) return;
     var open = active(p);

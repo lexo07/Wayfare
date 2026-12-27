@@ -1,0 +1,91 @@
+guest_of_honor grand 0 any
+Do you like being the guest of honor?|I like the first ten seconds. Then I remember I'm expected to stand up and say something.
+What do you say?|I thank the cook. It gives me a moment to think while everyone applauds.|And if they're still clapping?|Then it's been an excellent speech. I sit down.|Made any speeches lately?|Seven words. An excellent supper. My thanks to everyone. By my count, a personal best.
+I'd rather stay seated.|So would I. Once, I did. Half the table thought I was proposing a secret toast.|Did they join you?|All of them. Very quietly. It was rather lovely.|Any more secret toasts?|We've made a tradition of it. The guest of honor gets to finish dinner in peace.
+I'll skip the introductions.|How thoughtful of you. We can get straight to the food.
+
+proper_tea grand 0 any
+How strong do you like your tea?|Strong enough to notice the milk going in. My aunt says the spoon should be able to stand up in it.
+Have you managed that?|Once. The sugar had set at the bottom. We had to borrow a chisel.|Was your aunt pleased?|Immensely. She asked me to save her a piece.|Any new tea experiments?|Less sugar, smaller spoon. My aunt insists that's cheating.
+What about honey?|A small amount. Unless it comes straight from the comb, in which case I have rather poor judgment.|How poor?|I once went through three cups of tea for the pleasure of licking the spoon.|Tea or honey today?|I've decided to have the honey first. It saves everybody a great deal of trouble.
+I prefer plain water.|An excellent choice. Particularly if you've tried my aunt's tea.
+
+important_visitor grand 0 any
+Have you ever met royalty?|A little girl declared herself queen of a sandcastle and asked me to guard the moat.
+Did you accept?|Certainly. I was given a shell and very clear orders regarding crabs.|Keep them out?|Oh, no. Guide them in. Her Majesty was expecting company.|How goes the kingdom?|The tide took it. She's moved a little way up the beach. I've kept my post.
+What was she like?|Firm, but fair. Everyone was entitled to one turn with the good shovel.|Even you?|I built the west wing. Mostly windows. It was a remarkable shovel.|Any more royal commissions?|A summer residence. Two paces from the old one. I insisted on the good shovel.
+A great responsibility.|Indeed. The crabs were particularly demanding.
+
+gloves grand 0 any
+What makes a good first impression?|A splendid entrance. Arrive just as somebody looks up, pause, and say something they'll remember.
+What did you say last time?|“Is this the right house?” In my defense, I'd never been there before.|Was it?|No. They invited me to stay for a slice of cake anyway.|How did your next entrance go?|Right house this time. I was a little disappointed about the cake.
+What if I trip on the way in?|Bow. Most people will assume that was your intention.|You've done this, haven't you?|My dear, I have taken some truly magnificent bows.|Taken any bows lately?|One. Very deep. There was a loose paving stone. I received a little applause.
+I like a simple hello.|Quite right. A good hello will carry you a long way.
+
+letter_head grand 0 any
+What's the proper way to start a letter?|That depends. Do you want the reader to be delighted or slightly worried?
+Delighted.|“I have news that couldn't wait till morning.” Works very nicely for birthdays and new babies.|What about a new kitten?|Especially a new kitten. You'll want a second page for the name.|Any news that couldn't wait?|Two kittens. I've had to send a second letter. Neither has agreed to a name.
+Slightly worried.|“You may recall a certain goose.” Most people will have one in mind.|Which goose did you have in mind?|A large white one who attends every picnic without an invitation.|Any word from the goose?|I received a new invitation to lunch. It asks me very nicely to leave the goose at home.
+I'd just start with their name.|I do like seeing my name in someone else's handwriting.
+
+small_feast grand 0 any
+Can one potato be a feast?|With good butter, a pinch of salt and the right company, absolutely.
+What if there's no butter?|Then we'd better have exceptionally good company.|Would I do?|I was rather counting on you.|Any potatoes worth celebrating?|I found a very fine one. Saved the story for you. I'm afraid I ate the potato.
+How would you serve it?|On the best plate available. Those are generally the ones people are afraid to use.|What if I break it?|Then it went out carrying a very fine potato. There are worse endings for a plate.|Used your best plate lately?|Every morning since we spoke. Toast looks very distinguished on it.
+I'll have mine by the fire.|Quite. No sense letting it go cold.
+
+guest_list grand 0 any
+Who gets invited to your parties?|I start with six dear friends. By the time I've finished being polite, it's usually thirty.
+How do you seat everyone?|I put the talkers at opposite ends. Gives the middle a chance to eat.|Where do you sit?|At one end, naturally. Why do you ask?|How did the seating work out?|Everyone changed places. I had an excellent time sitting quietly in the middle.
+Why stop at thirty?|I only own thirty cups. At some point even I have to be practical.|Tell them to bring a cup.|Oh, heavens. There goes my last excuse.|How many came this time?|Thirty-two guests, forty cups. You have a great deal to answer for.
+I prefer smaller parties.|So do I. You're at one now.
+
+polish grand 0 any
+Any tricks for looking put together?|If you have only a minute, remove the leaf. There's nearly always a leaf somewhere.
+How do you know?|I once greeted an entire wedding party with a small branch caught behind me.|And nobody told you?|They assumed it was on purpose. Three guests had copied me before supper.|Any new fashions?|A little sprig of oak, just to one side. I can hardly object. Apparently I started it.
+What about mud?|Stand next to somebody muddier. I have a dear friend who is very obliging in that regard.|Do they know?|Of course. I return the favor when there's spinach in their teeth.|Any muddy adventures?|We both slipped on the riverbank. I have to admit I was laughing too hard to care who saw us.
+You look fine to me.|Thank you. Do tell me if you spot a leaf.
+
+heirloom grand 0 any
+Do you have any family treasures?|An ugly little jug that goes to whoever hosts the next family supper. We all try to leave early.
+How ugly?|It has two spouts, no handle and a face on the bottom that looks like my uncle.|What does your uncle think?|He thinks it's a very good likeness of his brother.|Who's got the jug now?|My uncle. He's turned it round to face the wall. Apparently the likeness was a little too good.
+Why keep it?|Because my grandmother made it. She won a prize for it once.|What was the prize for?|Persistence. You should have seen the first six.|Is the jug still going round?|Yes. We've started signing the bottom. It's rather precious to us now.
+I hope you escape this time.|Thank you. I've been practicing a very graceful exit.
+
+bad_poet grand 0 any
+What's the last poem you heard?|A young poet compared my eyes to two enormous bowls of soup. I'm still deciding how to take it.
+What kind of soup?|I asked that very question. The poor thing went completely blank.|Maybe they were hungry.|That's what I thought. I bought us both a little lunch.|Any more poetry?|My eyes are now compared to two clear pools. A remarkable improvement after lunch.
+I think that's a compliment.|Do you? I am rather fond of soup myself.|Warm. Comforting.|Oh. Well, in that case I might have to apologize for the look I gave them.|How's your poet?|Working on a verse about my smile. I've asked for something sweet this time.
+I'd ask for the next line.|There wasn't one. I think my expression may have put a stop to the reading.
+
+good_china grand 1 any
+Have you ever dropped a whole meal?|A magnificent pudding. Slid off the dish and traveled almost the entire length of the table.
+Where did it stop?|In front of a very quiet young man who calmly asked if he might have a spoon.|Did you give him one?|Of course. The rest of us moved our plates closer and helped him.|Have you made that pudding again?|Yes. Our young friend sat at the far end with his spoon at the ready.
+What did you say?|“Dessert.” There seemed little point in explaining what had happened.|I'd have laughed.|We all did. I had to go and wash my face before I could cut a slice.|Any excitement at supper lately?|Nothing quite so dramatic. A little jelly wobbled and the whole table held its breath.
+A pity about the pudding.|It survived remarkably well. My pride took a little longer.
+
+palace_cook grand 2 any
+Who taught you to entertain?|A woman who kept a very small inn. She could make you feel she'd been expecting you all year.
+What was her secret?|She'd remember the tiniest things. How dark you liked your toast. Which side you liked to sit on.|What did she remember about you?|I take my jam in a separate dish. I'm aware it's a little fussy. She never said so.|Been back to that inn?|Yes. A new fellow brought my breakfast. The jam had its own little dish. She'd told him.
+How small was the inn?|Two rooms. Three if you were on very good terms with the horse.|Where did you stay?|I shall say only that I learned a great deal about horses.|How's your old roommate?|Doing beautifully. He remembered me. Or possibly the apple I had brought along.
+She sounds lovely.|She was the first person I ever wanted to impress.
+
+first_toast grand 3 any
+Do you get nervous before a toast?|Always. I find one friendly face and pretend I'm speaking to them alone.
+Who do you usually look for?|My little brother. He always gives me a great solemn nod. Even when I'm talking absolute nonsense.|I'd give you a nod.|Oh, that's a very good one. You have the expression just right.|Need a nod today?|Yes, please. I have to say something rather important later. There. Much better.
+What if you don't see one?|I look for somebody who seems even more nervous than I am. Then I try to be their friendly face.|Does it help?|It helped me once, when somebody did it for me.|Made any speeches lately?|A short one. There was a young man in the front row. By the end we were both smiling.
+I like listening to you.|Thank you. I shall try to remember that when my voice goes a bit thin.
+
+no_titles grand 4 any
+Who gets to call you by a nickname?|My family. A few old friends. One extremely persistent child who finds my name difficult.
+What do they call you?|Peach. I happened to be eating one when we met. I suppose I got off lightly.|May I call you Peach?|In private, please. And only if I may look suitably shocked the first time.|Hello, Peach.|Well! Such familiarity. I'm delighted you remembered.
+Did you ever correct them?|At first. Then they got old enough to say my name properly and I missed it terribly.|Did you tell them?|I did. I'm pleased to say I'm back to being Peach on all important occasions.|How's your little friend?|I was introduced as Peach to a whole room of children. It's quite official now.
+I'll stick with your name.|I like the way you say it, actually.
+note1|For your eyes only. With love, Peach.
+
+perfect_host grand 6 any
+Are you ever tired of being the host?|Sometimes I finish seeing everyone out and realize I haven't spoken to the person I most wanted to see.
+Do you tell them?|Once I ran all the way down the lane after a friend just to ask how their day had been.|What did they say?|They walked me home to tell me. Then I walked them home. We did that a few times.|Any long goodbyes lately?|One. We got halfway down the lane and decided to sit on the wall till we'd finished talking.
+I can make time for you now.|I was rather hoping you would. I find myself wanting a little more of your time these days.|You're always welcome here.|Then I'll let you in on something. Sometimes I finish my meal very slowly.|Taking your time today?|Quite shamelessly. I brought enough conversation for a second helping.
+I know the feeling.|Then I'll let you get back to it. I'm glad we got a minute.
+note2|Thank you for lingering with me. It's my favorite part of supper.

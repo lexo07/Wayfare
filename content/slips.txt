@@ -1,0 +1,60 @@
+notes
+seed|My niece waters her garden every morning. Could you bring us %s seeds? I can't wait to see what she grows.
+bone_meal|My carrots got a late start while I was sick. Could you bring %s pieces of bone meal to help them along?
+apple|I'm making cider for my brother. Can you spare %s apples? We used to make it together every autumn.
+catch|The kids and I went fishing for supper. All we caught was a boot. Could you bring us %s fish?
+string|My friend broke her fishing line. Can you bring me %s pieces of string? It's been quiet out there without her.
+tide|Find a farmer at least %s blocks from here. Please let them know the water's clear again. They can fill their barrels now.
+copper|Dad has trouble with his buckle when it's cold. Can you bring me %s copper ingots? I want to make one he can use with gloves on.
+padding|I'll need %s blocks of wool to line the armor. Funny how you only notice a sharp bit once you've walked a mile in it.
+rattling|Could you bring %s pieces of leather? I'm fixing a guard's armor. She's tired of everyone hearing her coming.
+meat|A few extra guests are coming for supper. Can you spare %s pieces of raw meat? There's room for you too.
+berry|I'm trying Gran's sauce again. If you find %s sweet berries, would you bring them by? I think that's what I missed.
+stews|Find a farmer or a shepherd at least %s blocks from here and invite them to supper, would you? We'll squeeze in.
+chart|Find a cartographer or librarian at least %s blocks away. Could you ask if their map shows a bend in the river?
+paper|Please bring %s sheets of paper for my apprentice. She's drawn a whole mountain range on the table.
+compass|I'll need a compass after all. I told myself I could always go by the sun. Then it rained.
+bone|I'm trying to save the herb garden. Could you bring me %s bones for bone meal? I think the mint might make it.
+honey|Could you bring me %s bottles of honey? My friend lost her voice. She really misses singing.
+quiet_night|Please take down %s undead. A friend of mine is sick and the noise keeps him up. I'd love for him to get a full night of sleep.
+feather|A young archer needs arrows for her first bow. Could you find me %s feathers? She likes to pick out the colors herself.
+flint|My son's learning to make arrowheads. Could you bring us %s pieces of flint? He's already better at it than I am.
+silk|Those spiders have driven my friend off his usual path. Could you clear out %s of them? He'd like to get home before dark.
+hide|I'll need %s pieces of leather or hide to mend my daughter's boots. She made me promise to leave the scuffs on the toes.
+wax|My boots are leaking again. Could you spare %s pieces of honeycomb? A bit of wax should keep the water out.
+strap|Go at least %s blocks out and ask a leatherworker or toolsmith how to mend a strap that pulls to one side. I owe you one.
+ink|Could you find %s ink sacs for me? My neighbor remembers another story every time I say we're on the last page.
+binding|Three children wrote a story together. Could you bring %s books so each of them gets a copy to take home?
+letter|Ask a librarian or cleric at least %s blocks away who signs letters with a tiny bee. I'd like to return a lost letter.
+clay|Could you bring %s balls of clay? We're saving the little ones' handprints. Nobody can agree on who had the tiniest hands.
+sand|I'm putting in a bigger window for a friend who sews. %s blocks of sand should make enough glass. Could you help?
+moss|Could you find me %s blocks of moss? I want the new path to look like it's always been there.
+grain|I'm trying to make friends with a shy little sheep. Could I have %s bundles of wheat? She came a bit closer today.
+wool|I'm collecting wool for a blanket. Could I have %s blocks from you? Any color. I like seeing where the stripes change.
+missing|Please go at least %s blocks out and ask a shepherd or farmer about a sheep with one crooked ear. She answers to June.
+coal|Could you bring me %s pieces of coal or charcoal? I've got a pile of tools to mend and the fire's nearly out.
+handle|I'm making little garden tools for the kids. Can you bring me %s sticks for the handles? I'll cut them to size.
+shovel|Please bring me a new iron shovel if you can. I promised to help dig, and somehow I've lent out every last one.
+iron|I'll need %s iron ingots for a guard's new sword. She keeps telling me the old one's fine. You should see the edge.
+bones|Please take down %s skeletons. Our archers could use a hand keeping them away from the village.
+whetstone|Can you spare %s pieces of flint? My apprentice wants to practice sharpening them before we try steel.
+pot|Please bring %s flower pots for my cuttings. They've got roots now! I keep lifting them out of the water to look.
+paper_boat|May I have %s sheets of paper? I nearly remember how my sister folded those little boats. Might take a few tries.
+apprentice|Would you ask a toolsmith or mason at least %s blocks from here if they'd take on a beginner? Tell them I'll work hard.
+blue|Could you find me %s cornflowers? I'm going to show my friend how to fit a little bit of sky in a pocket.
+snow|Could you bring %s snowballs for my little cousin? He asked me if snow was soft. I want him to find out for himself.
+cookies|I ate a cookie I'd promised to a friend. Can you help me make it up to her? I think %s cookies should do the trick.
+bread|Would you bring %s loaves of bread for the travelers? They've still got a long walk ahead.
+creepers|If you spot any creepers, could you take care of %s for us? Please don't get too close. We want you back in one piece.
+kindling|We're gathering firewood for our new neighbor. Could you bring %s logs? We'd like the place warm when they get here.
+raiders|Could you take on %s raiders for us? A few of us are walking home together until it's safe to go alone.
+stone|Please bring %s blocks of stone. I'm fixing the step I keep tripping over. I even tripped on it coming to ask you.
+undead|Will you deal with %s of the undead for me? I've been walking people home after dark. It'd be good to have some help.
+word|Walk at least %s blocks and tell a farmer, cleric, librarian or mason that everyone got home safe. They'll pass it on.
+arrows|The new recruits are down to one practice arrow between them. Could you bring us %s more?
+bandages|Can you spare %s blocks of wool for the patrol? A bit of padding now saves us a lot of limping later.
+nightwatch|Help us thin out the undead. Take down %s and come tell me how you got on. I'll be keeping watch here.
+scouts|Please take down %s raiders if you run into them. Bring a friend along if you can. They're tough to fight alone.
+supply|Find a fletcher, weaponsmith or armorer at least %s blocks away. Tell them we found the supplies. They can stop looking.
+torches|Please bring %s torches for the path. I'd rather see what's ahead of me when I'm walking back from patrol.
+wolves|The flock's in trouble. I need someone to put down %s wild wolves. Leave the tame ones be, please.

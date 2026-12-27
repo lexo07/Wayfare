@@ -1,11 +1,11 @@
 cat
-Something smells good.|Is that fish I smell?|I could go for a nap after this.
+Something smells good.|I hope there's something for me.|I could go for a nap after this.
 
 wolf
 My nose led me straight here.|My tail won't sit still.|Did you hear my stomach?
 
 fox
-I should save a bite for later.|I wonder if I can carry it home.|I can smell berries from here.
+I should save a bite for later.|I wonder if I can carry it home.|I should've had those berries.
 
 rabbit
 I think my ears got here first.|Did you hear that too?|I'm hungry enough for seconds.
@@ -26,13 +26,13 @@ polar_bear
 A quick swim sounds good after this.|Am I taking up too much room?|I hope there's fish.
 
 zombie
-Still got time before sunrise.|Hey, I'm just here to eat.|I think my stomach's growling louder than I am.
+I could eat before I get going.|Hey, I'm just here to eat.|I think my stomach's growling louder than I am.
 
 skeleton
-That rattling's just me.|I can wait till sunrise. Almost.|Don't worry, I'm just hungry.
+That rattling's just me.|I'm looking for a late supper.|Don't worry, I'm just hungry.
 
 creeper
-Sorry, I walk pretty quietly.|Did I just hear a cat?|I hope I didn't scare anyone.
+Sorry, I walk pretty quietly.|Anyone seen a cat around here?|I hope I didn't scare anyone.
 
 villager
 Wonder what I should get today.|I could use a break from trading.|I hope I brought enough.

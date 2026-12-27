@@ -8,7 +8,6 @@ def expand(lang, root):
             for k,text in zip(fields,row.split('|'),strict=True):
                 assert text and len(text)<=140,(prefix,i,k,text)
                 lang[f'wayfare.bag.{prefix}.{i}.{k}']=text
-    group('chat','chat choice1 reply1 choice2 reply2 choice3 reply3'.split(),read('exchanges'))
     group('moment','label prompt pick1 answer1 pick2 answer2 later later1 later2 closing'.split(),read('bonded'))
     group('topic',['label','story'],read('topics'))
     lines=iter(read('lines'))
@@ -31,7 +30,7 @@ def expand(lang, root):
                 assert len(line)<100 and '%' not in line
                 lang[f'wayfare.voice.{role}.{phase}.{i}']=line
     assert roles==set(k.split('.')[2] for k in lang if k.startswith('wayfare.visit.'))|set(k.split('.')[2] for k in lang if k.startswith('wayfare.parting.'))
-    for key,rows in [('chat','exchanges'),('moment','bonded'),('topic','topics')]:
+    for key,rows in [('moment','bonded'),('topic','topics')]:
         assert len({row.split('|')[0] for row in read(rows)})==24
     for key,value in {
         'polar_bear':"I saved some of my best finds for you.",

@@ -30,7 +30,7 @@ public final class WayfareSettings extends Screen {
 
     private static final int PAPER = 0xfffff6df, INK = 0xff542f20, RULE = 0xffd8b989, PANEL = 0x62dfb879;
     private static final int ACCENT = 0xffaa402b, HOVER = 0xff844027, EDGE = 0xffb38b5c, MUTED = 0xff77432e;
-    private static final String[] TABS = {"Visits", "Tables", "Orders", "Guests"};
+    private static final String[] TABS = {"Visits", "Tables", "Orders", "Guests", "Village"};
     private static final int BUTTON = 18;
     private final Screen parent;
     private final List<List<Option>> pages = new ArrayList<>();
@@ -79,6 +79,12 @@ public final class WayfareSettings extends Screen {
                 opt(Wayfare.RUDE, "Anger chance (%)", "Chance a guest gets angry at a rude reply."),
                 opt(Wayfare.SEASONAL, "Seasonal orders", "Let weather and the seasons influence requests.")));
         pages.add(List.of());
+        pages.add(List.of(
+                opt(Wayfare.FAVORS, "Offer errands", "Let villagers and guards ask for help. Existing errands stay open."),
+                opt(Wayfare.ERRAND_MARKS, "Errand markers", "Show who needs help and where to return."),
+                opt(Wayfare.GUARD_TALK, "Talk to guards", "Sneak and use an empty main hand to talk."),
+                opt(Wayfare.GUARD_REQUESTS, "Ask guards for help", "Ask for an escort or a guard at a post."),
+                opt(Wayfare.ESCORT, "Escort without Hero", "A willing guard can escort you without Hero of the Village.")));
         for (var page : pages) for (Option o : page) {
             Object value = o.key.getRaw();
             edits.put(o.key, value.toString());
@@ -225,6 +231,8 @@ public final class WayfareSettings extends Screen {
             });
             if (!roster.equals(original)) Wayfare.ROSTER.set(List.copyOf(roster));
             Wayfare.SPEC.save();
+            var server = minecraft.getSingleplayerServer();
+            if (server != null) server.execute(() -> server.getPlayerList().getPlayers().forEach(Keepsakes::sync));
             onClose();
         } catch (Exception e) {
             com.mojang.logging.LogUtils.getLogger().error("Could not save Wayfare settings", e);

@@ -213,7 +213,7 @@ final class PaperMesh implements Ink {
     } else if (mx >= 0) {
       int row = rowAt(my), arrow = arrowAt(mx, my);
       if (now.hasRow(row)) HOVER[row].emit(this, out);
-      if (arrow != 0 && orders.size() > 1) HOVER[arrow > 0 ? SHOWN + 1 : SHOWN].emit(this, out);
+      if (arrow != 0 && pageCount() > 1) HOVER[arrow > 0 ? SHOWN + 1 : SHOWN].emit(this, out);
       now.hover(mx, my);
     }
   }

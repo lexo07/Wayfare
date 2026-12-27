@@ -6,7 +6,7 @@ def conversations(lang,groups,moods):
         assert len(rows) == 7, mood
         for rank, row in enumerate(rows):
             versions = row.split('|')
-            assert len(set(versions)) == len(versions) == 2
+            assert len(set(versions)) == len(versions) == 5, (mood,rank)
             for i, text in enumerate(versions):
                 assert text.count('%s') == 1 and len(text) <= 100, (mood,rank,text)
                 lang[f'wayfare.request.{mood}.{rank}.{i}'] = text
@@ -34,4 +34,4 @@ def conversations(lang,groups,moods):
             write('topic chat',first)
             for num,row in enumerate((a,b),1):
                 write('choice reply followup ending later return',row,str(num))
-            write('choice reply',rude,'3')
+            write('choice reply',rude.removeprefix('!'),'3')

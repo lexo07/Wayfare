@@ -1,0 +1,92 @@
+two_lunches neighborly 0 any
+Do you ever pack an extra lunch?|All the time. Someone usually forgets theirs. And when I forget mine, someone shares with me.
+Who shares with you?|There's a shepherd who makes these enormous sandwiches. She cuts them down the middle with a pair of shears.|With her shears?|Oh, she has a little pair just for lunch. I asked the very same thing.|How's your sandwich friend?|She cut a sandwich into six neat little pieces for some kids. I wish you could've seen their faces.
+What's your favorite thing to share?|An orange. The second you peel it, someone always says, “Oh, that smells good.”|Save me a piece next time.|I'll save you two. I bet by the time I get here you'll have someone to share with, too.|Still sharing your oranges?|My brother brought me a whole basket. I sat down to peel one and he held out his hand.
+I travel light.|Then come find me if you get hungry. I'll have something.
+
+teach_wave neighborly 0 any
+What's new on the road?|There's a little kid who waves at everyone going past. I saw him trying to get a wave out of an iron golem.
+Did he get one?|He got a poppy. Held it up so the rest of us could see it too.|What did he do with it?|Tucked it into a crack on the golem's shoulder. Took three of us to get him up there.|How's the golem looking?|Very smart. Somebody added a second flower. I think he's standing a little taller.
+Did you wave back?|Oh, with everything I've got. Didn't want him to think I hadn't seen him.|Did you make him laugh?|He nearly fell over trying to do it back. His mum had to catch him.|How's that little friend of yours?|His mum waved first today. Gave me a very good impression of the way I do it.
+Wish I'd seen that.|I'll wave for you next time.
+
+new_neighbor neighborly 0 any
+How do you welcome someone new?|I ask them if they know the way to the market. Then I ask if they know the way back.
+Why both?|I knew my way there the first day. Tried coming home with a cart behind me and got thoroughly turned around.|Who helped you out?|Somebody on their way to get flour. We both went round twice before we figured it out.|Anyone need directions lately?|Yes! The person who helped me with the cart. We walked the long way for old times' sake.
+I'd rather get food.|I can do both. The nice thing about a market is you can buy breakfast on the way.|What would you get me?|Something you can eat while it's warm. I'd ask what you like once we got there.|How was the market today?|There's a new stall doing hot little pies. I thought of you straight away.
+I usually just say hi.|I like that. Gives them a chance to say hi back.
+
+mend_fence neighborly 0 any
+Been keeping busy?|A friend and I fixed a gap in a fence. We were so pleased with it. Then the sheep came over.
+Did they get through?|No. They lined up and waited. Apparently that's where the gate used to be.|Oh, did you put one back?|We will. For now we go over and open the other one. They give us a look every time.|Did you put the gate in?|First sheep went straight through and came right back. I think she wanted to check it worked both ways.
+Were they helping?|They kept bringing the old sticks back. Very sweet. A bit of a job to persuade them to stop.|Maybe use the sticks for something?|We're thinking of making a little sign. Giving them credit, of course.|How did the sign turn out?|It says “With help from the flock.” Everyone's signed it. Even the ones who just watched.
+Good luck with those sheep.|Thank you. We might need a few more helpers.
+
+rain_hat neighborly 0 any
+Ever lend somebody something for good?|I lent a friend a hat on a wet day. So far I've seen five different people wearing it.
+Do you want it back?|At this point I just want to find out how far it gets.|How do you know it's yours?|Blue patch right over the left ear. Used to be a very small sock.|Where's the hat now?|On the ferryman, two villages over. I sent word he can keep passing it along.
+What if it rains on you?|Somebody will have to lend me a hat. Wouldn't it be funny if it came all the way back?|I hope it still fits.|It fit the farmer and the farmer's kid. That's quite a range.|Had any luck getting a hat?|I got mine back. There's a new green patch next to the blue one. It looks lovely.
+That sounds like a good hat.|It is. Gets more use now than it ever did with me.
+
+room_for_one neighborly 0 any
+How do you get a whole group to agree?|Oh, was I supposed to? We spent an hour deciding where to have a picnic yesterday.
+Where'd you end up?|We'd been arguing under a tree. Somebody put the bread down. That was it, really.|Did you all like the spot?|Very much. Especially the one who'd wanted to go up the hill. They fell asleep first.|Picked a spot for the next picnic?|Yes. Same tree. We're meeting an hour earlier so there's time to argue about dessert.
+What was your vote?|I wanted to eat by the water. I like to watch the little fish try to swim upstream.|Maybe take a friend another day.|I know just who to ask. Last time she took her shoes off and went in with them.|Did you get your picnic by the water?|Yes. Just the two of us and about a hundred very small fish. Nobody argued about a thing.
+I'd have started eating.|Somebody did. That helped quite a bit.
+
+first_customer neighborly 0 any
+Do you like busy markets?|I love the first few minutes. Everyone's still setting up and you can smell the bread coming in.
+Who do you go see first?|The flower seller. She tells me what sold out last week so I can get there early.|What sold out last week?|The bread. I spent too long talking to the flower seller.|Did you get any bread today?|She had a loaf waiting for me. She said I could stay and talk as long as I liked.
+What are you looking for?|Nothing in particular. I like being somebody's first customer of the day.|Even if all they sell is turnips?|Especially then. Somebody got up awfully early to pull those turnips.|What did you buy this morning?|A little bunch of turnips. I couldn't get them out of my head after we spoke.
+I like going when it's quiet.|Me too. I just like a different bit of quiet.
+
+old_lantern neighborly 0 any
+What made the trip easier today?|Somebody's put a lantern up where the road splits. There's a little arrow underneath it now.
+Did it point this way?|Yes. It used to be a guess. I've made some very good friends going the wrong way.|Who's down the other road?|A family with a little orchard. First thing they asked was if I'd like an apple.|Still taking the wrong road?|Sometimes. I like to call in and see how the apples are doing.
+I wonder who put it there.|I think it's the fellow who keeps getting asked for directions. He lives right at the fork.|You should thank him.|I will. I might ask him for directions one last time while I'm there.|Was it him who put the sign up?|His wife. She said he'd have people in for tea every time they asked. They ran out of cups.
+I'd probably still get lost.|Come find me. I'm quite good at getting unlost.
+
+small_cheer neighborly 0 any
+Have you ever won a contest?|I once came last in a race and got a bigger cheer than the winner. I think half of them were related to me.
+Did you run the whole way?|Most of it. I stopped once to help somebody find a shoe.|Did you find it?|Under a bush. We both had a good laugh trying to work out how it got there.|Still racing?|Yes, and this time my friend tied both shoes to each other before we started. I had to help untie them.
+What about the other half?|They'd been waiting ages for me to finish. There was cake after the race.|Did they save you a slice?|The winner did. Big thick corner piece with extra icing.|Run into the winner again?|We're going to enter as a pair next time. I've promised to do the cake bit.
+I'd cheer for you.|I'd know your voice now. I'd listen for it.
+
+right_name neighborly 0 any
+Are you good with names?|I try. Yesterday I called someone by the name of their horse. Twice.
+What did they say?|“If you're offering me a carrot, yes.” I like them very much.|What was the horse called?|Bramble. In my defense, that would make a fine name for a person.|How's Bramble?|Do you mean the person or the horse? I asked them that yesterday. We're still laughing.
+How do you usually remember?|I use their name when I say goodbye. Then I can hear myself saying it when I see them again.|I might try that.|Try it on me. I'll give you a minute to remember who you're talking to.|Remember my name trick?|I remember promising to give you a minute. You can have another if you like.
+I mix names up all the time.|It's such a relief when somebody says that.
+
+spare_seat neighborly 1 any
+Do you ever eat alone?|Yeah. Sometimes I take my supper somewhere I can hear other people talking. Do you ever do that?
+I like hearing people laugh.|Especially when you hear the end of a joke and have to guess what the start was.|What's the last one you heard?|“And that's how the pig got a job at the bank.” I've been thinking about it all week.|Figure out the pig joke?|Still no idea, but I got to hear your laugh. That's about as good.
+I like eating somewhere quiet.|I know a spot by the river where nobody ever stops. I could tell you how to get there.|Then it wouldn't be yours anymore.|There's a bend in the middle. You could have one side and I'd take the other.|Still got your spot by the river?|Yes. If you ever see me there, you don't have to come over. A wave's nice, too.
+I eat when I have time.|I hope you get a nice long meal soon.
+
+second_try neighborly 2 any
+Ever try something twice in one day?|I went all the way to a friend's door, lost my nerve and went home. Then I went all the way back.
+What helped the second time?|They opened the door while I was still walking up. I barely had time to say hello.|Were they glad to see you?|They were already getting a second cup down. They'd seen me coming the first time, too.|How are things with your friend?|It's their turn to visit me. I've got two cups out already.
+Why were you nervous?|I'd said something unkind. I needed to apologize, and I wanted it to come out right.|Did you find the words?|I said I was sorry. Then I let them do most of the talking. I'd done plenty.|How'd things go after that talk?|A little awkward at first. Yesterday we started laughing about something and forgot to be awkward.
+I'm glad you went back.|Thanks. I was standing there for a while.
+
+kitchen_job neighborly 3 any
+Ever take a break from helping people?|I tried. Everybody came over to see if I was all right. We ended up having a very nice afternoon.
+Who made the food?|They did. That part was lovely. I had to sit on my urge to go and check the pot.|Hard to let somebody else cook?|A bit. I liked it when they asked me to taste it, though.|Have you let them cook again?|I did. I got to be the one who asks when it's ready. Now I see why that's annoying.
+I'll keep you company when you do.|You'd be very welcome. I haven't had a proper lazy day with a friend in a long time.|What would we do?|Take all morning deciding. Then we could have lunch.|Have you got any plans for us?|I was thinking about thinking about it. How's that sound?
+I'll let you put your feet up.|Thanks. I'll just sit a little while.
+
+dear_visitor neighborly 4 any
+Do you miss anybody lately?|A friend of mine moved away. We used to talk every day. I'm starting to forget the sound of their voice.
+What would they say if they were here?|“You've been talking this whole time and your food's gone cold.” Oh. I could hear it just then.|Were they always looking after you?|Yeah. I used to warm their food back up while they told me their side of the day.|Thought about your friend again?|I heard somebody laugh the way they do. I went home and wrote down all the things I wanted to tell them.
+I forget little things too.|Sometimes I remember them doing something silly, then I can picture them all over again.|What comes to mind?|They used to stick a spoon on the end of their nose when I was having a bad day.|Have a good memory to share?|There's a bit I forgot about that spoon. They'd set a second one by me and wait. I always joined in.
+Want a minute?|Yeah. Thanks for asking.
+note2|I got a spoon to stay for a count of six. Thought you'd like to know.
+
+fine_china neighborly 6 any
+Why do you always come back?|First time I ate here I was having a rotten day. I don't think you knew.
+What happened?|Can't even remember, really. I remember being glad I didn't have to tell anyone about it.|You never have to.|I know. That's what I come back for. Well, that and you.|What kind of day is it today?|A good one. I wanted to come here on a good day, too.
+I have days like that.|I'd like to be here for one. You can get on with your cooking. I'll find a way to keep you company.|You already do.|Oh. Well. That was a very nice thing to find out today.|Keep me company again?|You couldn't stop me. Unless you asked, of course.
+I'm glad you're here today.|Me too. I hope it's a good day for you.
+note1|I had such a good day I had to tell somebody. You were the first one I thought of.
+note2|In case I forgot to say it back, you keep me company too.

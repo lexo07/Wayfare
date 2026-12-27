@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.49-beta'
 }
 
-version = '1.7.5'
+version = '1.8.1'
 group = 'io.github.lexlavelock'
 base.archivesName = 'wayfare-neoforge-1.21.1'
 
@@ -12,7 +12,7 @@ neoForge.version = '21.1.268'
 
 def modsDir = file(findProperty('modsDir') ?: 'libs')
 def integrationMods = fileTree(modsDir) {
-    include 'rpg_dialogue-*.jar', 'rpg_villagers-*.jar', 'diegesis-*.jar',
+    include 'rpg_dialogue-*.jar', 'guardvillagers-*.jar', 'diegesis-*.jar',
             'handson_delight-*.jar', 'handson_vanilla-*.jar', 'letsdo-vinery-*.jar',
             'SereneSeasons-*.jar', 'FarmersDelight-*.jar', 'architectury-*.jar',
             'cloth-config-*.jar', 'punchy-*.jar', 'jei-*.jar'
@@ -37,7 +37,25 @@ def generateContent = tasks.register('generateContent', Exec) {
     inputs.dir('content')
     inputs.property('version', project.version)
     outputs.dir(generated)
+    // Retired textures and dialogue pages must also disappear on incremental builds.
+    doFirst { delete generated.get().asFile }
     commandLine findProperty('python') ?: 'python', '-B', 'content/generate.py', generated.get().asFile, project.version
 }
 
 sourceSets.main.resources.srcDir(generateContent)
+
+// Exercise the same selector shipped to players without starting a game or loading mods.
+def verifyStories = tasks.register('verifyStories', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output
+    mainClass = 'iron.wayfare.StoryRotation'
+    maxHeapSize = '128m'
+}
+check.dependsOn verifyStories
+
+def verifyNoteMotion = tasks.register('verifyNoteMotion', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output
+    mainClass = 'iron.wayfare.NoteMotion'
+}
+check.dependsOn verifyNoteMotion

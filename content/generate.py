@@ -21,21 +21,22 @@ displayURL="https://github.com/lexo07/Wayfare"
 modId="wayfare"
 displayName="Wayfare"
 authors="Ember & Iron"
-description="Feed travelers, share village gossip, and tend a roadside serving table."
+description="Cook for passing travelers, make friends with returning guests and help villagers with errands."
 version="{sys.argv[2]}"
 [[mixins]]
 config="wayfare.mixins.json"
 '''.encode()
-for key,v in [('minecraft','[1.21.1,1.21.2)'),('neoforge','[21.1.244,21.2)'),('rpg_dialogue','[1.1.4,2)'),('rpg_villagers','[1.3.3,2)')]:
+for key,v in [('minecraft','[1.21.1,1.21.2)'),('neoforge','[21.1.244,21.2)'),('rpg_dialogue','[1.1.4,2)'),
+              ('rpg_villagers','[1.3.3,2)'),('guardvillagers','[2.4.14,3)')]:
     files['META-INF/neoforge.mods.toml']+=f'''[[dependencies.wayfare]]
 modId="{key}"
 versionRange="{v}"
-type="required"
+type="{'optional' if key in ('rpg_villagers','guardvillagers') else 'required'}"
 ordering="AFTER"
 side="BOTH"
 '''.encode()
 files['pack.mcmeta']=b'{"pack":{"pack_format":34,"description":"Wayfare"}}'
-put('wayfare.mixins',dict(required=True,package='iron.wayfare.mixin',compatibilityLevel='JAVA_21',mixins=['GuestAI','ContainerLock'],client=['PadScene','GuestPortrait'],injectors={'defaultRequire':1}))
+put('wayfare.mixins',dict(required=True,package='iron.wayfare.mixin',compatibilityLevel='JAVA_21',mixins=['GuestAI','ContainerLock','GuardEscort','EscortDistance'],client=['PadScene','GuestPortrait'],injectors={'defaultRequire':1}))
 a='assets/wayfare/'
 d='data/wayfare/'
 lang={'block.wayfare.food_stand':'Serving Table','wayfare.say':'%s','wayfare.give':'Give %s','wayfare.remember':'Order: %s','wayfare.hungry':'Any chance of %s today?',
@@ -46,6 +47,7 @@ def value(name):return dict(value='wayfare:line',part=name)
 def branch(label,to):return dict(label=label,actions=[dict(type='rpg_dialogue:open_dialogue',dialogue='wayfare:'+to)])
 def answer(label,op):return dict(label=label,actions=[dict(type='wayfare:respond',choice=op)])
 def dialogue(name,page,choices):
+    assert name == name.lower(), name
     put(d+'dialogues/'+name,{'pages':[tr('say')],'with':[value(page)],'choices':choices})
 def groups(name):
     entries={}
@@ -93,6 +95,12 @@ from library import expand
 expand(lang,root)
 from tabletalk import conversations
 conversations(lang,groups,moods)
+from story_index import compile_book
+files['wayfare-stories.txt']=compile_book(root,groups,moods,lang)
+from company import compile_company
+compile_company(root,groups,moods,lang)
+from favors import compile_favors
+files['wayfare-favors.txt']=compile_favors(groups,lang)
 put(a+'lang/en_us',lang)
 put(a+'models/item/order_pad',dict(parent='minecraft:item/generated',textures=dict(layer0='wayfare:item/order_pad')))
 put(d+'recipe/order_pad',dict(type='minecraft:crafting_shapeless',category='misc',
@@ -155,6 +163,15 @@ files[a+'textures/item/order_pad.png']=png([
     '.....bbbooob....',
     '........bbb.....'
 ],ticket)
+from scraps import sheet, icons, palette, W, H
+for name, icon in icons.items():
+    assert 'item.wayfare.'+name in lang
+    put(a+'models/item/'+name,dict(parent='minecraft:item/generated',textures=dict(layer0='wayfare:item/'+name)))
+    files[a+'textures/item/'+name+'.png']=png(icon,palette)
+    face,back=sheet(name),sheet(name,True)
+    assert all((v=='.')==(w=='.') for f,b in zip(face,back) for v,w in zip(f,reversed(b)))
+    files[a+'textures/gui/'+name+'.png']=png(face,palette,W,H)
+    files[a+'textures/gui/'+name+'_back.png']=png(back,palette,W,H)
 # A single opaque cube. The north side is also the side visitors walk up to.
 from serving_table import palette,faces
 for face,rows in faces.items():
@@ -170,6 +187,12 @@ for setting,model,prefix in [('false','food_stand_bare','bare_'),('true','food_s
 put(a+'blockstates/food_stand',dict(variants=variants))
 
 out = Path(sys.argv[1])
+for name, payload in files.items():
+    if name.startswith(d+'dialogues/'):
+        for choice in json.loads(payload)['choices']:
+            for action in choice.get('actions',[]):
+                if action.get('type') == 'rpg_dialogue:open_dialogue' and action['dialogue'].startswith('wayfare:'):
+                    assert d+'dialogues/'+action['dialogue'][8:]+'.json' in files, (name,action)
 for name, payload in files.items():
     target = out / name
     target.parent.mkdir(parents=True, exist_ok=True)

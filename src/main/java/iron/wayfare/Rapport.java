@@ -29,7 +29,7 @@ final class Rapport {
 
   static boolean available(Mob m, int minimum) {
     var n = Visits.data(m);
-    if (n.getInt("feeling") < 0) return false;
+    if (n.getInt("feeling") < 0 || (minimum == 3 && n.getInt("memory") > 0 && !n.getBoolean("memoryRead"))) return false;
     if (!Visits.guest(m))
       return minimum == 3; // Owned pets can share quiet moments but never invite a party.
     return Regulars.rank(n) >= minimum && (minimum != 5 || !n.getBoolean("invited"));
@@ -70,6 +70,8 @@ final class Rapport {
     int credit = Patience.credit(n, m.level().getGameTime());
     if (credit <= 0)
       return Component.empty().append(patience(n, credit, 1)).append("\n").append(dish);
+    if (n.getBoolean("quiet"))
+      return Component.empty().append(Company.tone(n, "near")).append("\n").append(dish);
     if (n.getBoolean("accepted") || n.getBoolean("changed") || n.getBoolean("greeted")) {
       if (n.getBoolean("apology") || n.getBoolean("heard") || !Voice.personal(n, "remind", 0))
         return Voice.ask(n, "remind", dish);
@@ -98,8 +100,24 @@ final class Rapport {
           .append(Voice.ask(n, "ask", dish));
     }
     if (!Visits.guest(m))
-      return Voice.personal(n, "ask", 0) ? species(n, "home", dish) : Voice.pick(n, "ask", dish);
-    if (Voice.draw(n, "order", 4, 0) != 0) return Voice.request(n, dish);
+      return Voice.personal(n, "ask", 0) ? species(n, "home", dish) : Company.tone(n, "request", dish);
+    if (rank == Regulars.FAVORITE && n.getString("kind").equals("cat")
+        && n.getString("mood").equals("shy") && !n.getBoolean("homecoming")) {
+      n.putBoolean("homecoming", true);
+      return Component.translatable("wayfare.catHomecoming", dish);
+    }
+    if (n.getBoolean("away") && rank >= 1)
+      return Component.empty().append(Company.tone(n, "away")).append("\n").append(dish);
+    if (n.getBoolean("quietLast") && rank >= 2)
+      return Component.empty().append(Company.tone(n, "again")).append("\n").append(dish);
+    int turn = Voice.draw(n, "order", 9, 0);
+    if (turn < 3) return Voice.request(n, dish);
+    if (turn < 6) {
+      String prefix = "wayfare.simple." + n.getString("mood") + ".";
+      return Component.empty().append(Component.translatable(
+          Voice.flavor(n, rank == 0 ? "new" : rank < 3 ? "known" : "close")))
+          .append("\n").append(Component.translatable(prefix + Voice.draw(n, "simple", 4, 0), dish));
+    }
     if (rank >= 5 && n.getBoolean("usual") && n.getInt("meals") % 2 == 0)
       return species(n, "usual", dish);
     if (rank >= 5 && n.getInt("meals") % 3 == 0)

@@ -1,0 +1,59 @@
+0
+How'd you meet %s?|I got caught in a downpour. There was room under a tree for two, and %s scooted over.|I was under a tree when it started raining. %s asked me very politely if the tree was taken.|Was it a good tree?|Terrible. We were soaked. We stayed there talking till the sun came out.
+Everything okay with %s?|I said we should go back to our tree. %s thought I meant in the rain. We had a bit of a row.|%s wants to sit under that leaky old tree again. I said I'd rather stay dry. Came out a little harsh.|What do you miss about it?|Having all that time to talk, I suppose. We could do that anyway, couldn't we?
+Been back to the tree with %s?|Yes. %s brought lunch. I barely got a bite in between stories.|I took lunch. %s had so much to tell me we were still there at sunset.|Did it rain?|Not a drop. We sat under the tree anyway.
+
+1
+What's %s like to travel with?|%s thinks the shortest way anywhere is straight up the nearest hill.|%s likes going the long way round. I like to see where we're headed from the top.|Who picks the route?|Whoever gets to the fork first. We've been getting faster.
+Still racing %s?|Not today. I got to the fork and waited ages. Turns out %s was waiting at a different fork.|We both took off. I didn't notice I'd lost %s until I was halfway up a hill.|Did you find each other?|After a bit of shouting. Then there was a bit more shouting.
+How are things with %s?|I asked %s about the view. I could see my favorite winding path from all the way up there.|%s took me the long way home. Did you know there are wild strawberries along that path?|So which way's better?|Up the hill on the way out. Strawberries on the way back.
+
+2
+What made you and %s friends?|I had a very bad day once. %s walked all the way home with me without asking what was wrong.|I ran into %s once and I could just tell. We took a long walk. Didn't talk much.|Do you still do that?|Every so often. Sometimes we even have a good day first.
+How's %s lately?|I wanted to do something nice for %s. I made a list. Nothing seemed quite big enough.|%s keeps asking me all these questions about my favorite things. I think something's up.|What would you like to do?|Take a nice long walk together, actually.
+Did you get that walk with %s?|I knocked just as %s was coming out to find me.|I was halfway out the door when %s showed up. Had the very same idea.|Did you talk this time?|The whole way. We went around twice just to finish the story.
+
+3
+Any good stories about %s?|I let %s name a little brown hen I know. Her name is now Duchess of the Entire Hill.|%s asked me for a name. A hen with that much dignity needs a title, don't you think?|What do you call her for short?|Duck. She comes running.
+How's that hen you and %s know?|I called her Duck and a real duck came over. %s laughed so hard I got cross.|A duck came when my friend called the hen. I laughed. I think %s thought I was laughing at them.|Did you clear it up?|We were going to. Then another duck showed up.
+Sorted things out with %s?|%s apologized. Then I admitted how hard I was trying not to laugh.|I told %s I was sorry for laughing. We both started up again.|What about the ducks?|Duke and Earl. They come by for breakfast now.
+
+4
+Does %s like the same food as you?|%s always saves the crispiest bit for me. Says it's too crunchy.|%s likes the crunchy edges best. I always say I don't want mine.|What about the soft middle?|We split it. Very carefully.
+Had a meal with %s lately?|I caught %s sneaking a crispy piece. I've been getting both our shares for ages!|%s caught me eating the crunchy bit. I suppose the secret's out.|What did you say?|Well, we both said sorry at once. I'm still not sure why.
+Sharing with %s again?|Yes. I found a little loaf that was almost all crust. You should've seen %s light up.|%s brought over a loaf about the size of an apple. Nearly the whole thing was crust.|Enough for two?|Just about. We made a terrible racket eating it.
+
+5
+How do you know %s?|I was trying to learn a tune. %s knew the bit I kept forgetting.|I heard %s humming half a tune over and over. I finally went over and finished it.|Did you sing it together?|Yes. Loudly. We got a request to go somewhere else.
+Still singing with %s?|I wanted to sing at the fair. %s said no and I kept asking. I think I pushed too hard.|I like to sing with %s. I don't particularly want the whole fair to hear me.|Have you talked about it?|We should. It's awfully quiet walking home lately.
+Did you and %s work things out?|I told %s I was sorry. We skipped the fair and went for a walk instead.|%s came over and apologized. We took our old walk together.|Did anybody sing?|About halfway home. Just the bit I like.
+
+6
+Did you come far with %s?|We stopped three times. %s keeps finding little heart-shaped stones.|I found three stones shaped like hearts. %s says one of them's a potato.|Was it?|Oh, absolutely. We saved it for supper.
+What did %s do with the stones?|I thought %s was keeping them. Turns out they're all going back where we found them.|%s looked so sad when I said I was putting them back. I just wanted somebody else to find one.|Did you keep a favorite?|The really crooked one. It takes two of us to decide which way up it goes.
+Seen any more hearts with %s?|%s went and put the crooked one right where I'd find it. I knew it straight away.|I hid the crooked one for %s to find. Didn't say a word. Got the biggest smile.|Which way up was it?|Upside down, of course. That's our little joke now.
+
+7
+Is %s a good cook?|You know, %s once made enough soup to feed a village. There were two of us.|I asked %s to bring something to stretch the soup a bit. We both brought potatoes. A whole sack each.|How long did that last?|A week. We started inviting people over on the second day.
+Still making soup with %s?|Well. I invited a few people and %s thought it would be just us. It got a little awkward.|I was looking forward to a quiet supper with %s. Then half the village turned up.|Did you get any time together?|Only while we were washing up. It was the nicest bit.
+How's supper with %s these days?|%s and I have a new rule. If it's a little pot, it's just us.|I found the tiniest pot at the market. %s knew straight away what it was for.|What did you cook first?|Two potatoes. Exactly two.
+
+8
+Have you known %s long?|Since we were little. I was convinced that %s knew how to talk to fish.|When we were small I told %s I could speak to fish. I used to practice the face.|Can you show me?|It's mostly just opening and closing your mouth. Try it. You've got it!
+Still talk about fish with %s?|I found out %s was making it up. I'd spent years saying good morning to trout.|Turns out %s still thinks I can talk to trout. I had to come clean.|Was it hard to hear?|A bit. We both liked the idea of it so much.
+Been fishing with %s?|%s came down to the water with me. We tried saying good morning together.|I went with %s to say good morning. Just for old times' sake.|Did a fish answer?|One came right up and opened its mouth. Make of that what you will.
+
+9
+Why did %s want to come along?|I asked %s if we could get something to eat. I was hoping we'd get to talk on the way.|%s asked me along. I've been meaning to ask for ages, so that worked out nicely.|What did you talk about?|How to ask someone to come along next time. Neither of us is very good at it.
+Heard from %s again?|No. I thought %s was going to ask me this time. Maybe I've got that wrong.|I've been waiting to hear from %s. It was my turn to ask, wasn't it?|Would you like to go again?|Very much. I think I'll go and say so.
+Did you get hold of %s?|We met halfway. %s had set out to find me too.|I ran into %s on the road. We both started asking at once.|Who's asking next time?|We're meeting at the same spot every week. Save ourselves the trouble.
+
+10
+What's %s good at?|Getting lost things back to people. %s once found the owner of a single red mitten.|%s thinks I'm good at finding people. Really, I just keep asking till someone knows someone.|How'd you find the mitten's owner?|Looked for someone wearing one red mitten. Took longer than you'd think.
+Any more lost things with %s?|I found an old wooden spoon. %s gave up on it after a day. I was a bit put out.|%s handed me a spoon and expected me to know whose it was. There must be a thousand like it.|Anything special about it?|A little sun carved in the handle. I keep thinking I've seen it before.
+Did %s find the spoon's owner?|Yes, and %s has been laughing ever since. It was mine.|Yes. It belonged to %s all along. I could've saved myself quite a walk.|How'd you work it out?|Found the bowl that goes with it. Same little sun.
+
+11
+What's it like traveling with %s?|I get the loudest hello from %s. Even if we've only been apart a minute.|I like to give %s a proper welcome. You never know when someone's had a rough day.|How loud are we talking?|Someone waved back from across the river once. That was a good one.
+How's %s doing?|I asked %s to keep it down the other day. I didn't mean to sound quite so cross.|%s asked me for a quieter hello. I was embarrassed. I didn't say anything at all the next time.|Did that feel any better?|No. I missed the big hello.
+Did you talk to %s about it?|We did. %s came up with a new way to say hello. Big wave, tiny voice.|I tried a great big wave and the littlest hello for %s. It went over very well.|How did you say goodbye?|As loudly as we pleased. We were out in the middle of nowhere.

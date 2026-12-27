@@ -66,7 +66,7 @@ final class Voice {
     String mood = n.getString("mood");
     if (!Visits.MOODS.contains(mood)) return pick(n, "ask", dish);
     String key = "wayfare.request." + mood + "." + Regulars.rank(n) + ".";
-    return Component.translatable(key + draw(n, key, 2, 0), dish);
+    return Component.translatable(key + draw(n, key, 5, 0), dish);
   }
 
   static String chat(CompoundTag n) {
@@ -94,7 +94,9 @@ final class Voice {
   }
 
   static int moment(CompoundTag n) {
-    int index = draw(n, "bond", 29, 0) * 11 % 29;
+    // Missing a visit or skipping the personal question shouldn't skip or repeat a story.
+    int visits = n.contains("turn") ? n.getInt("turn") : n.getInt("meals");
+    int index = draw(n, "bond", 29, n.getInt("moments") - visits) * 11 % 29;
     return index + 1;
   }
 

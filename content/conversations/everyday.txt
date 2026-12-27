@@ -1,0 +1,176 @@
+bend_in_path all 0 any
+Have you ever taken a wrong turn?|Once I followed a stranger for half a mile. Turns out they thought I knew the way, too.
+How'd you figure it out?|We got to the same stump for a third time. They said, "I liked it better the first time."|Did you make it home?|Eventually. We took turns being wrong.|Seen that stranger again?|Same stump. Same lost look. This time we'd both come to see if the other one would be there.
+I'd have pretended I meant to.|That's what I did. Told them it was my favorite walk.|Did they believe you?|Asked if we could do it again sometime. Now I've got to find it.|Ever find that walk again?|I got lost looking for it. So yes, I guess I did.
+I've got enough trouble finding my way.|If we ever go for a walk, we'll take a map.
+opening|=|I followed someone who looked like they knew the way. I think they were following me. I'm afraid to ask.|I led a stranger on a splendid tour of the woods. We were both under the impression the other knew the way.|I followed some fool into the woods. Apparently they were following some fool too. Me.|Can two people both be following each other? I think I managed it with a stranger in the woods once.|I let a stranger lead the way. They'd had the same idea. Nice walk, though.
+note1|We're calling it our stump now.
+
+jam_trade all 0 any
+Ever swap lunches with anyone?|I swapped lunches with a friend once. Both of us had brought bread and jam.
+Did you swap back?|No, their jam had the big bits of fruit. Mine was smooth.|Which did you like better?|Theirs. You could tell what kind of fruit it was.|Still swapping lunches?|Every week. My friend likes smooth jam. They say it's like dessert you don't have to chew.
+Was theirs better?|I thought so. I asked what they put in it and they said, "Yours is the good one."|So what's in the jam?|We decided to ask the people who made it. This might take a while.|Ever find out about the jam?|Same person made both. She says if we like it that much we can come help her pick next time.
+Now I want bread and jam.|See? We could've used a third lunch.
+opening|=|I finally asked a friend if we could trade lunches. We both had bread and jam. I felt so silly.|A friend and I unveiled our lunches at the very same moment. Bread and jam. Both of us.|Once. Got bread and jam in exchange for my bread and jam. Great trade.|Want to hear about the time I traded bread and jam for bread and jam?|I came out exactly one lunch ahead. Unfortunately I paid for it with the same lunch. Bread and jam.
+
+forgotten_reason all 0 any
+You look like you forgot something.|I had a question for you. I knew it all the way over here. Gone the second I saw you.
+Maybe it'll come back if I turn around.|Wait... I think it's working.|Got it?|No, but I remembered where I left my other question. I wrote it down.|Did you find that question?|Yes! "Why do I keep forgetting to write things down?" At least I solved that one.
+Was it about food?|It might've been. I remember thinking I hope the answer's yes.|Would you like to come back?|Oh. Yeah. That's a good one. Can I?|I'm glad you came back.|That was the question, by the way. I remembered halfway home and almost came straight back to ask you again.
+Tell me when it comes back to you.|If you see me coming back at a run, that's why.
+opening|=|I had one thing I wanted to ask you. I practiced it all the way here. Now my mind's gone blank.|I had a rather important question prepared. It appears to have gone on ahead without me.|Had a question for you. Lost it. Don't give me that look, I was hungry.|How can I remember exactly where I thought of a question and forget the whole question?|I brought you a question. It didn't survive the trip.
+
+bet_on_rain all 0 any
+Ever won a bet?|I bet a friend it'd rain before we got home. We were nearly there when one drop hit my nose.
+One drop counts.|That's what I said. They wanted a second opinion.|What'd you win?|I get to pick where we eat. I have an idea about that.|Did you collect on that bet?|I did. I chose a picnic. Would you believe it poured the whole time?
+Could've been a drop from a leaf.|Oh. We were under a tree. Whose side are you on?|How about calling it a draw?|Right. Then we both get to be unbearable about it.|Heard from your betting friend?|We've agreed to bet on something easier to check. How many frogs live in a pond. Any idea how to count frogs?
+I don't bet on the weather.|That's probably why you're still on good terms with your friends.
+opening|=|A friend and I bet on rain before we got home. Would you count a single drop on my nose? I don't want to cheat.|There's some dispute over a bet I made on rain. One drop landed squarely on my nose. A ruling, please?|My friend owes me. I bet on rain before we got home. A drop hit my nose. That's rain, isn't it?|If you bet on rain and one drop lands on your nose, do you win? This is about a very real bet.|I bet on rain. Got a drop on the nose. We're looking for a judge.
+
+soup_name all 0 any
+Would you ever name a recipe?|My friend makes a soup called Whatever's Left. It tastes different every time.
+What's the best one you've had?|Carrots, leeks and a little smoky something I never could place.|Did you ask what it was?|They just pointed at the bottom of the pot.|Had that smoky soup again?|Yes, and I know the secret now. You leave it alone just long enough to worry about it.
+What happens if nothing's left?|Then it's a very clear broth.|Sounds like water.|Served hot. We're very particular about that.|What's in the soup these days?|Four potatoes and a bit of onion. We've come up in the world.
+I cook like that sometimes.|Then you know how hard it is to make the good ones twice.
+opening|=|A friend makes something called Whatever's Left. It's a soup. Usually. I like it more than I let on.|A dear friend serves a soup called Whatever's Left. An entirely new experience every time.|My friend calls it Whatever's Left. It's soup. Last week it was practically a salad.|My friend makes a soup called Whatever's Left. If the ingredients change every time, is it still the same soup?|My friend makes a soup called Whatever's Left. A good name. Very difficult to order twice.
+
+old_promise all 0 any
+Know any good tricks?|I can balance an apple on my head. I promised a kid I'd learn. Didn't realize they'd come back to check.
+Can you show me?|Just imagine the apple a little farther to the left.|Did you drop it?|Only once. Well, once since you started watching.|Did the kid see your trick?|They put an apple on their head too. We stood there trying not to make each other laugh.
+Why'd you promise that?|They were scared to try it in front of everyone. I thought it'd help if I looked silly first.|I bet it did.|I hope so. It took some work to look this silly.|How'd the trick go?|They managed three whole steps. On the fourth we both went chasing apples.
+Do I look like I've got time for tricks?|Fair. I'll save the apple for later.
+opening|=|I promised a kid I'd learn to balance an apple on my head. I thought they'd forget. They didn't.|I gave my word to a child. So now, naturally, I must learn to balance an apple on my head.|Some kid's holding me to a promise about balancing an apple on my head. I need to stop making promises.|Have you tried balancing an apple on your head? I promised a kid I'd learn. I need tips.|I made a promise involving a child, an apple and my head. I'm getting quite good at balancing it.
+
+one_in_front all 0 any
+Were you waiting for someone?|I was about to say hi to someone, and then they walked right past me. Now I can't decide if I should've tried harder.
+I've missed people right in front of me.|Yeah? I guess I do that when I've got a lot on my mind.|Try saying hi again tomorrow.|Maybe I'll use their name this time. Mine always gets my attention.|Did they hear you this time?|They did. They were trying to remember a shopping list. We made it as far as carrots before they forgot again.
+Hi.|Oh. Hi.|How was that?|Really nice, actually. It's been a while since someone got there first.|Hi again.|Hi! I was going to try beating you to it. I was smiling too much.
+I might've missed you too. Sorry.|You saw me now. That's good enough for me.
+opening|=|I said hi to someone and they walked right past. Maybe I just thought it really loud.|I went to greet someone and they walked straight past. I can't decide whether to be offended or speak up.|Someone walked past without saying hi. I was right there. Well, I might've mumbled a bit.|How do you tell if somebody heard you say hi? I tried earlier and they walked right past.|I said hello to someone who walked straight past me. A nice warm welcome from the back of their head.
+note2|I thought I'd get there first this time. Hi.
+
+things_i_keep all 0 any
+Keep anything in your pockets?|I carried a pretty stone around for months. Today I found somebody who liked it even more than I did.
+You gave it to them?|They kept turning it over and holding it up to the light. I remember doing that.|Do you miss it?|Every time I reach for it. I'm still glad they have it.|Ever see that stone again?|Yes. They showed me a tiny shell in it I'd somehow missed. I'm glad I got to see it through their eyes.
+I'd have kept it.|I nearly did. I like having something to fiddle with when I'm waiting.|I do that too.|I might go looking for another one. It's a good excuse to walk by the river.|Find another pocket stone?|I found one with a little dip that fits just right. Here, see what you think.
+I always lose things like that.|Maybe you and I have been finding the same stone for years.
+opening|=|I had this smooth little stone I kept with me. Today I met someone who couldn't put it down either.|I had a beautiful stone. No great value, of course. Today I met someone who appreciated it even more than I did.|I had this stone. Carried it for months. Then somebody went and liked it even more than I did.|Have you ever watched somebody discover your favorite thing? That happened with a stone I used to carry.|Used to carry a nice smooth stone. Today I found someone even more easily entertained than I am.
+
+paper_boat all 0 any
+Seen anything fun on the way here?|Someone set a paper boat afloat in a stream. I walked beside it for ages, just to see how far it'd get.
+Did it make it far?|All the way to a bend in the stream. It got caught in the reeds.|Give it a little push next time.|I might. I was hoping it'd reach the big river.|Did that boat get loose?|I nudged it out. It went round the bend and a whole bunch of kids started cheering.
+I could spend all day doing that.|Me too. I almost turned around to make another boat.|Would you put anything in it?|A little message. Maybe just hello, in case someone else is watching.|Did you send that message?|I did! I went back later and somebody had left a boat on the bank that said hello back.
+I'd better keep an eye on the food.|Of course. I get a little carried away. So did the boat.
+opening|=|I followed a paper boat down a stream. It's a silly reason to take the long way, I know.|I escorted a little paper boat down the stream. I thought its maiden voyage deserved an audience.|Lost half the morning following a paper boat downstream. Had to see if it'd make it.|How far can a paper boat go before it sinks? I followed one for ages on the way here.|Accompanied a paper boat down a stream. We were making about the same pace.
+note2|The next boat said, “I like your boats.” I thought you'd like to know.
+
+learn_to_wait all 0 any
+Who taught you to cook?|My aunt let me stir her stew once. I thought that made us partners. I was very small.
+You were partners.|I did keep the whole thing from sticking. At least for the minute she let me stir.|What did she call you?|Chef. Even after I spilled some on her shoes.|Made that stew since?|Made it with my little cousin. He stood a bit taller when I called him Chef.
+Did you get to taste it?|She'd blow on a spoonful and let me tell her what was missing.|Was anything missing?|I always said potatoes. I just really like potatoes.|Still adding potatoes?|Of course. Now I put one extra in for the person doing the tasting.
+My first job was washing up.|Ah, that's what I got promoted to.
+opening|=|My aunt said we made stew together. She did everything except a little bit of stirring. That part was mine.|My aunt and I had a fine arrangement. She made the stew and I gave it one very important stir.|My aunt. I stirred the stew. She'll tell you it was only once, but it was a very good stir.|My aunt let me stir her stew. If you stir something long enough, does that make you one of the cooks?|My aunt did most of the work. I stirred a pot once and took half the credit.
+
+borrow_a_day all 0 any
+How do you spend a day off?|I had one yesterday. I kept thinking of things to do and then sitting right back down.
+I have days like that.|Do you ever get to the end and wish you'd just let yourself sit there in the first place?|Yeah. Was it a nice sit, at least?|It was. A beetle spent ages trying to get up a leaf. I got quite invested.|What happened to the beetle?|Made it up the leaf and flew away. I had no idea it could fly. Felt like I'd been had.
+What did you want to do?|Take a long walk. Maybe see what was past the turn in the road.|There's always another day.|Or a little walk. I can probably manage that much on the way back.|Did you get your walk?|I went as far as the turn. There's a lovely view from there. I'll go a bit farther one day.
+That sounds like a pretty good day.|It got a lot better when I stopped getting up.
+opening|=|I had one yesterday. Is it bad that I just sat there? I kept getting up and then sitting right back down.|I had one yesterday. My grand plans lasted exactly as long as it took me to get comfortable.|Had one yesterday. Sat around all day. I know, I know. I meant to get out and do something.|I had one yesterday. How can you have so much you want to do and still spend the whole day sitting there?|I had one yesterday. Made a list of things to do. I can cross off making the list.
+note2|Went round the bend today. Another bend. I'll keep you posted.
+
+join_in all 0 any
+Do you like big gatherings?|I like them once I'm in. It's the bit where everyone's already talking and you don't know where to stand.
+I head for the food.|So do I. I look awfully interested in the bread until someone talks to me.|Is that how you met anyone?|A friend of mine, actually. They were looking at the same loaf.|How's your friend from the party?|We made a point of standing by the bread again. Somebody else joined us. I think it's a club now.
+I find somebody else standing alone.|I'd love it if someone did that for me.|I'd come find you.|I'd make it easy. I'd be the one pretending to read the same sign for ten minutes.|Read any good signs lately?|One about where to put coats. Then I saw somebody standing alone and went over to say hi.
+I'll take a small group any day.|I like two. Look at us, getting it just right.
+opening|=|I like them after someone says hi. Before that I stand around wondering if I'm in the way.|I love a good party. I just wish I knew what to do with myself for the first five minutes.|Everyone's in little groups and you're just standing there like a turnip. I'm fine once I'm talking.|Where do people stand when they first get to a party? Everyone else seems to know.|Lovely once I get settled. Until then I'm a coat stand with opinions.
+
+bent_spoon all 0 any
+What's the best thing you ever found?|A little silver spoon with a bend in it. Fits right round the last bit of jam in the jar.
+I lose that last spoonful every time.|That's the best spoonful. You can't just leave it there.|I've been using a bit of bread.|Hang on. You eat the spoon, too? That's better.|Tried the bread yet?|Yes. Had to go for a second slice. Just to get the jam off the first one.
+I think somebody bent it on purpose.|You know, there are little teeth marks at the end.|A baby spoon, maybe?|If somebody learned to eat with that, I hope they're getting enough jam these days.|Still got the spoon?|Somebody told me you can get the same bend by leaving a spoon in the road. Seems a bit hard on the spoon.
+I'll stick to licking the lid.|I do that too. While I'm waiting for the toast.
+opening|=|A tiny spoon. It's a little bent, but it gets every last bit of jam. I was so pleased when I figured that out.|A silver spoon with a most elegant curve. I can reach the very bottom of a jam jar with it.|A bent spoon. Go on, laugh. I get every last scrap of jam out with that thing.|Why aren't all spoons bent? I found one that gets the very last bit of jam out of a jar.|A bent spoon. It's made a considerable difference to the amount of jam I've been eating.
+note1|I had toast for breakfast and thought of you.
+
+wind_post all 0 any
+What did you get up to today?|I helped somebody hang out a whole load of washing. Then we spent half an hour catching it.
+Did you get it all back?|Everything except one little stocking. We found a bigger one, though.|Has anyone claimed it?|No. If the little one's still growing, we might just be ahead of things.|Any sign of that stocking?|It was inside the big one. We've been going round asking people if they've seen a sock we had all along.
+That sounds like fun.|It was, once we got the sheets down. You can't see who's chasing who in a sheet.|Did you run into anybody?|A very surprised scarecrow. I said sorry before I realized.|Did the scarecrow recover?|Last time I saw him he had a clean shirt and the nicest cuffs in the field.
+I think I'll do mine another day.|I'd at least get a few extra pegs.
+opening|=|I was so proud I got the washing up before the wind came. It came straight down again. We had to chase it.|Helped a friend with the laundry. For half an hour we had the finest flying linen in the village.|Hung out some washing for a friend. Stupid wind picked the whole lot up. Had to run after it.|How far do you think a wet sheet can fly? I helped with some laundry today and we had to go after it.|Helped hang the washing out. Spent the next half hour taking it down from various trees.
+
+good_news all 0 any
+Did anything nice happen today?|Someone ran over to tell me the berries were ripe. Nobody's ever come looking for me to tell me that before.
+You must've been pleased.|I was. I think they thought I hadn't heard. They said it again, louder.|Did you go picking together?|Yes. They wanted me to have the first one. We ended up splitting it.|How were the berries?|Still a bit sour. I didn't notice till I went back for more on my own.
+Were the berries good?|I have no idea. We got to talking and forgot to try one.|What did you talk about?|All the things we could bake with them. We're going back together tomorrow.|Did you go berry picking again?|We did. So much for baking a pie, though. We ate the whole basket on the way home.
+I should check on the food.|Oh, sure. I'll keep an eye out for good berries.
+opening|=|Someone came looking for me just to say the berries were ripe. I didn't quite know what to say back.|I had a personal invitation to the first berry picking of the season. Someone came running just to tell me.|Somebody ran up yelling that the berries were ripe. Scared the life out of me. Still, they came to tell me.|How did they know? Someone came to tell me the berries were ripe right when I was thinking about them.|Someone came running to tell me the berries were ripe. Most urgent piece of good news I've had in years.
+note1|The next ripe one is yours.
+
+question_game all 0 any
+Want to play a little game?|All right. I'll think of something. You get one question, then you have to guess.
+Would I be happy to see it?|I hope so. It came a long way to see you.|Is it you?|You got it! Was I smiling too much?|Are you thinking of yourself again?|I hadn't even started the game yet. But yes. You win.
+Can I eat it?|I'd really rather you didn't.|Are you thinking of yourself?|I was! Now I'm a little worried about how hungry you are.|Still worried I'll eat you?|A little. I picked a pie for our guessing game this time. Oh, I just gave it away.
+Can we play another time?|Sure. I'll think of a good one.
+opening|=|I have one. I'll think of something and you ask one question before you guess. Is one too hard?|Very well. I'm thinking of something. You may ask one question, then I shall require your best guess.|Fine. One question, one guess. I've got something in mind already.|Can you work out what I'm thinking of with just one question? Let's try!|I'm thinking of something. You get to ask one question before you guess. I'd make it a good one.
+
+map_marks all 0 any
+What's your favorite kind of treasure?|I found a map once with a big red cross on it. Somebody had written "You'll know when you get there."
+What was there?|A patch of blue flowers as far as you could see. I stood there for ages.|Did you keep the map?|No. I put it back where I found it. It would've been a shame to keep that view to myself.|Did anyone else find the map?|There's another cross on it now. Somebody's added a spot where you can see the whole field from above.
+Sounds like a trap.|I thought so too. I waited till someone else came along.|And sent them in first?|No, we talked each other into going. Found a whole field of cornflowers. We both picked one.|Have you seen your fellow explorer?|Yes! They asked if I was up for another terribly dangerous walk to pick flowers.
+I can't get away just now.|I'll tell you about it another time.
+opening|=|I found a treasure map. Just a red cross and "You'll know when you get there." I nearly put it back.|An old map came into my possession once. Beneath a fine red cross it said, "You'll know when you get there."|Found a map with a red cross. "You'll know when you get there." Well, I'd certainly hope so.|What would you expect to find on a map where someone marked a cross and wrote "You'll know when you get there"?|I found a map marked "You'll know when you get there." It turned out to be unusually good advice.
+note1|Somebody drew a little bee in the corner. It looks a bit like a striped potato.
+
+different_song all 0 any
+Been humming anything lately?|I've had the same tune in my head for days. I only know the bit right before it gets good.
+I can make up the next bit.|Go on. Any words that'll go with "The knight set out at dawn"?|And came back for his pants.|Oh, that's going to be the only version I know now. Poor knight.|How's our knight doing?|He's got his pants. He's still going back for the horse.
+How do you know it gets good?|My dad used to sing it. He could never get through the next line without laughing.|Can you remember how he laughed?|Oh, yes. He'd go all squeaky and then he'd have to sit down. I suppose I do know the best bit.|Did the song ever come back to you?|I asked my sister. She can't remember the words either. She does a pretty good impression of Dad.
+Don't get it stuck in my head, too.|Fair enough. I've been trying to think about other things.
+opening|=|A little bit of a song keeps coming back to me. I'm afraid it's just the part before it gets good.|An old ballad. Regrettably, my memory gives out one line before the good bit.|Same stupid tune all week. I can't even get to the good part.|Can you get a whole song back from one little piece? I keep getting stuck right before the good part.|Yes. One line, for several days. There's a much better line just after it, apparently.
+note1|He got as far as the gate today. Then it started to rain.
+
+save_a_seat all 0 any
+Are you much good at saying hello?|I once waved at someone who was waving at the person behind me. Then the three of us just stood there.
+I would've kept waving.|That's what I did. Eventually we all got the hang of it.|Did you introduce yourself?|We forgot that bit. We just waved goodbye. I quite liked them.|Seen your friends again?|They spotted me across a field. You should've seen the fuss we made.
+I've done that. Felt like hiding.|I nearly did. Then the one behind me asked if I'd come to meet them too.|What did you say?|I said, "I have now." I have no idea where that came from.|Did you ever get to know them?|We're going for a walk together. This time I get to say I've come to meet them.
+Just a quick hello today.|Hello, then. I'm glad you did.
+opening|=|I waved back at somebody once. They were waving at the person behind me. I still think about it.|I gave a splendid wave once, only to discover the greeting was meant for the person behind me.|Waved at someone who was waving at the person behind me. I wish people would be more specific.|Is there a way to tell when someone's waving at you? I waved back once and it was for the person behind me.|I once greeted two strangers at once. One of them was waving to the other over my shoulder.
+
+small_steps all 0 any
+Have you learned anything new?|I'm learning to swim. I made it all the way across a puddle yesterday.
+That's a start.|It would've been impressive if I'd taken my feet off the bottom.|Did you get your face wet?|Yes, quite a few times. Only one of them was on purpose.|How's the swimming going?|I floated for a moment. There was a leaf next to me and we both bobbed up at the same time.
+I'm still working up the nerve.|Want to know what helped me?|What helped?|I went with someone who was happy to stay in the shallows all day. Didn't matter to them if I swam or not.|Were you out in the shallows again?|Yes. My friend wanted to try floating, so it was my turn to stay close.
+I'd rather stay dry.|That's what I said on the way home.
+opening|=|I'm trying to learn to swim. I got across a very small puddle yesterday. That counts, doesn't it?|I am taking swimming lessons. I crossed an entire body of water yesterday. A puddle.|Swimming. Go on, get it out of your system. I crossed a puddle yesterday.|When does wading turn into swimming? I crossed a puddle yesterday and I think I was close.|I crossed a puddle yesterday. My swimming teacher thinks we can move on to a larger puddle.
+
+lost_page all 0 any
+Do you ever read the end first?|I had to once. I found the last page of a book tucked into another book.
+How did it end?|Someone said "Here we are, then." That was all. I've been wondering where they got to.|I think they made it home.|So do I. I think the front door stuck a bit, like it always did.|Still thinking about that last page?|The librarian found the book. They got home all right. The first thing they did was look for the key.
+What was the other book about?|Growing enormous turnips. For a while I thought it was part of the instructions.|I like that ending for a turnip.|Me too. It makes me want to plant one, just so I can be there to say it.|Any luck with the turnips?|Pulled up a very small one and said "Here we are, then." Felt pretty good.
+I hate knowing the ending.|Then I won't tell you. I really liked it, though.
+opening|=|Just once. Someone left the last page of a book inside another one. I couldn't help reading it.|I try to resist. But I once came upon the final page of a novel tucked inside an entirely different book.|Someone put the last page of a story in the book I was reading. What was I supposed to do, shut my eyes?|Have you ever found a page from another book in the one you're reading? I found the last page once.|Only when the last page is the only one I have. Found one in the wrong book once.
+note2|Here we are, then.
+
+spare_loaf all 0 any
+What's the nicest thing anyone's made you?|A loaf of bread with a little one baked right alongside it. Just big enough for the walk home.
+Mine never makes it home either.|The baker noticed. He said I'd been asking for smaller and smaller bags.|That was kind of him.|He even put a little extra butter in the small one. Straight through the bag. I smelled lovely.|Still getting that little loaf?|I tried making one for him. He ate it right away. Said he couldn't remember the last time someone baked for him.
+I'd have saved the little one.|I tried that once. It stayed warm in my pocket for ages.|Like a little hand warmer.|Yes, only I had to keep checking if it was still warm. There was hardly any left by the time I got home.|Did you save me a bit of bread?|I had the best intentions. Apparently I need a third loaf.
+Now I'm hungry.|That's what happens when you start talking about warm bread.
+opening|=|The baker used to make a tiny loaf to go with the big one. I thought it was just the right size for the walk home.|A beautiful little loaf to go with my usual one. The baker called it my traveling allowance.|A second, tiny loaf of bread, so I'd quit eating the end off the big one on the way home.|You know what the baker used to make me? A little loaf for the walk home, baked next to the big one.|A loaf of bread with a second, smaller loaf. It kept me out of the main one on the way home.
+
+mirror_wave all 0 any
+Ever been startled by your reflection?|I leaned over a pool once and somebody was looking straight back at me. Took me a moment.
+Did you say hello?|I did. Then I apologized. I only realized when we both tried to leave at the same time.|At least you were polite.|That's something. I'd hate to spend the day with somebody who couldn't even say hello.|How's the one in the pond?|Looking a lot brighter. Might be the company.
+Sometimes I don't recognize myself.|It's odd, isn't it? I still expect to see the face I had when I was little.|Do you miss it?|Sometimes. But when I laugh, there it is. Same silly grin.|Seen that grin of yours lately?|Yesterday. I started laughing before I even got to the water.
+I don't look if I can help it.|That's all right. I think you look nice.
+opening|=|I bent down by a pool and thought someone was staring at me. I'm glad nobody saw what I did next.|Once, in a perfectly still pool. I thought I was in the presence of someone of considerable distinction.|Looked into a pool and thought, "What's that idiot staring at?" Turns out it was me.|How long does it take you to know it's you? I had a very strange moment by a pool once.|I met somebody by a pool once. Took me a while to work out we'd met before.
+
+wooden_dragon all 0 any
+Do you know any good dragon stories?|A kid made a little dragon out of sticks and set it in the road. Told me I had to pay a toll.
+What did the dragon want?|Something shiny. I had a nice, smooth pebble.|Did that get you past?|Yes. Then the kid came running after me. The dragon wanted to know where to find more.|How's that toll road?|Closed for the day. The dragon's down by the stream, picking out pebbles.
+Did you try to sneak past?|I tried going round. You'd be surprised how quickly a wooden dragon can move.|Couldn't you just outrun it?|Probably. But that kid had spent all day making the wings. I wanted to see it fly.|Did the dragon ever fly?|All the way down a hill. The two of us took turns carrying it back up.
+I'll take a different road.|Watch out. That dragon's got a very long reach.
+opening|=|There was a little wooden dragon in the road. A kid made it out of sticks. I was supposed to pay a toll.|I once faced a dragon that demanded tribute. It was made of sticks, and its keeper was about six.|A kid stuck a wooden dragon in the road and tried to charge me to walk past it. The nerve.|Does a dragon have to breathe fire? I met one made of sticks. A kid set it in the road to collect tolls.|I know one about a dragon that took tolls. A kid made it out of sticks. Quite an effective beast.

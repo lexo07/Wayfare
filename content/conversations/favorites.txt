@@ -1,0 +1,47 @@
+bad_batch neighborly 6 any special
+Do you remember the first time we met?|I do. We talked about food. I wanted to ask you something else, but I didn't know how.
+What did you want to ask?|If I could come back on a day when I wasn't hungry.|You know you can, right?|I thought so. It still feels good to hear you say it.|Still feel like you have to come hungry?|No. I had a little something before I came over. Only a little. I do like your cooking.
+I think I was nervous too.|You were? I thought you just had a lot on your mind.|I wanted you to like me.|Oh. We could've saved ourselves a lot of trouble. I liked you right away.|I was thinking about our first hello.|Me too. I'd have stayed a bit longer if I'd known.
+We've got time to talk about it later.|We do, don't we? I like that.
+note1|I like your cooking. There's a reason I come to you when I can get dinner closer to home.
+note2|I liked you right away. Just in case I didn't say it loud enough.
+
+tell_tomorrow shy 6 visitor special quiet1
+What's on your mind?|Do you ever have a really nice time, then get halfway home and wonder if you stayed too long?
+Sometimes I think I talked too much.|I never think that about you. Sometimes I take the longer way home so I can remember all of it.|I like it when you stay a while.|Oh, good. Could we stay like this a little longer, then?|Did you take the long way back?|Yes. I got to the turn and realized I hadn't once wondered if I should've left earlier.
+Are you wondering that now?|A little. I was having such a nice time I forgot to worry about it until just now.|I'll tell you if I need to go.|You will? That would help. I'll try to do the same for you.|Is it easier to stay now?|It is. I even thought about what I wanted to say on the way here instead of how to say goodbye.
+I'd like to talk when I've got more time.|All right. I like knowing that.
+note1|I got home smiling. I wanted you to know.
+note2|Thanks for telling me when you need to go. I get to believe you when you ask me to stay.
+
+proper_name grand 6 any special
+May I ask you something a little silly?|With pleasure. You know, I still sit up a bit straighter when you say "may I."
+You could put your feet up with me.|It's an old habit. My mother used to tell me to sit as if I were expecting a very dear guest.|And now?|Now I am a very dear guest. At least, I rather hope I am.|How's my very dear guest?|Delighted. I was hoping you'd remember.
+How should I ask, then?|Oh, you could just say, "Guess what." My sister used to burst in with that, and I'd drop whatever I was doing.|Guess what.|What? Oh, look at that. It still works.|Guess what.|Yes? Goodness, I've missed being asked that.
+I've gone and forgotten it.|Never mind. I shall look forward to being surprised.
+note1|Addressed to my very dear friend, from your very dear guest.
+note2|Guess what. I wrote my sister today. That's how I started the letter.
+
+last_bite rude 6 any special
+What keeps you coming back here?|You want me to say the food, don't you? Well, you're a pretty good cook. There's that.
+What if I messed up your dinner?|I'd tell you I'd had better. You know I would.|And then?|Then I'd ask what went wrong. You always go quiet when you're upset and it drives me up the wall.|I liked what you said the other day.|Well, don't make a fuss about it. You can tell me when you're having a rotten day. That's all.
+What if I didn't feel like cooking?|Then I'd bring something for once. You think I'd make you stand there and cook just because I turned up?|What would you make?|Toast. If you want something else, tell me now. I'll have to learn it.|How's the cooking coming along?|I can make eggs now. If you ask for them any way other than scrambled you're out of luck.
+I'm only teasing.|Good. Thought you were about to tell me you forgot how.
+note1|You can be rotten company sometimes. Come anyway.
+note2|Two eggs. Bit of salt. Low heat. I wrote it down for me and then remembered you'd want to know.
+
+home_sound curious 6 any special
+What have you been thinking about?|If you could keep one sound from a place you love and hear it whenever you wanted, which would you pick?
+The sound of someone coming home.|Would you know who it was before you saw them?|I think I'd know you.|I think I'd know you too. I know the little pause you take before you answer a question you like.|Have you picked a sound yet?|That little pause. I tried to describe it to somebody and they thought I meant silence. It's different.
+I'd pick your voice.|Even when I'm asking my fifth question in a row?|Especially then.|Well, now I've got about six more. I think I might like to keep the sound of you saying that, though.|Still got those six questions?|Seven. I forgot one and thought of two more. How much time have you got?
+Let me think about that.|Take your time. I've been on this one for ages.
+note1|I just thought of a sound I love. Someone laughing before they get to the end of a story.
+note2|I tried to count how many questions I ask you. I got distracted.
+
+easiest_walk dry 6 visitor special
+Do you still like the walk over here?|Yes. It's got considerably shorter since I met you.
+Found a shortcut?|No. Same walk. Used to take about a hundred and fifty things to worry about.|And now?|I get as far as wondering what you've been up to. Then I'm here.|How long was the walk today?|About half a story I wanted to tell you. I may have to go round again.
+I wish I could say that about the wait.|You wait for me?|Of course I do.|Oh. Give me a moment. I had something clever to say and now I can't remember a word of it.|Did you remember what you meant to say?|Yes. I've decided against it. I missed you too.
+I'd better let you catch your breath.|Good. I used some of it getting here.
+note1|Same distance. Checked twice. I still think it's getting shorter.
+note2|I'm glad you wait for me.

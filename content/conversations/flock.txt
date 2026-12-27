@@ -1,0 +1,71 @@
+mending sheep+neighborly 0 any
+Ever recognize your wool on somebody?|There's a boy with a green scarf who waves every time I pass. I know that green anywhere.
+How do you know it's yours?|A little blue patch at one end. I got into some dye right before shearing.|Does he know where it came from?|I haven't told him. Think he'd like to know?|Did you tell him about the dye?|He showed me the blue bit. It's the end he always leaves out so people can see it.
+Do you miss it when it's cold?|A bit. I can grow more, though. He's got hardly any hair at all.|Maybe he needs a hat too.|You're right. I'll have a word with his mum.|How's the little boy with the scarf?|He's got a hat to match now. All I can see of his face is his smile.
+That's a nice way to say thanks.|Makes me feel warm just thinking about it.
+
+lost_flock sheep+shy 0 any
+Do you like to be in the middle?|I used to. Lately I like the edge. You can see out and still hear everybody.
+What can you see from there?|Yesterday I saw a little brown rabbit trying to keep up with us.|Did you slow down for him?|Yes. I didn't want him to think he'd been left behind.|How's your little rabbit friend?|He took a nap in my shadow. I had to stand very still, but I didn't mind.
+Ever go off by yourself?|A little way. I turn round a lot to make sure they're still there.|I do that too.|Oh, good. I'll try going a little farther tomorrow.|How far did you go?|All the way to the river. I could hear them right up to the last bend.
+I like the edge too.|Maybe we can stand together sometime.
+
+wool_gown sheep+grand 0 any
+How do you keep your wool so nice?|A daily brushing and a careful choice of hedges. Some look quite harmless at a distance.
+Have you had a close call?|A rosebush once sent me to a party wearing most of it.|Did anyone notice?|Everyone. I've been asked to do it again for the spring dance.|Did you wear the roses again?|Yes. This time I had somebody take the thorns off first.
+Can I feel it?|Only if you tell me what you think.|Like a cloud.|Precisely what I was going for. I shall tell my cousin.|What did your cousin think?|She wants the name of my hairdresser. I'm afraid it's a very obliging oak tree.
+I won't mess it up.|How considerate. Here, just a little pat.
+
+woolly sheep+rude 0 any snub
+Do you ever get fed up with shearing?|It's the running commentary. “Oh, look how little you are!” Every single time.
+What would you rather hear?|“Thanks for the sweater.” That'd be a start.|You should tell them.|Maybe I will. Right before I shake the wool off.|Did you ask for a thank-you?|I got one. Then a little kid asked if I wanted a sweater too. Almost said yes.
+I get tired of the same jokes, too.|Got a good way to shut somebody up?|Ask them to explain it.|Oh, that's mean. I'm trying it.|Did you make them explain?|Three times. By the end I was the only one laughing.
+But you are tiny.|There it is.
+
+dye_test sheep+curious 0 any
+What are you trying to work out?|If I stand between a red sheep and a yellow one, will I look orange from far away?
+How far away?|Far enough to see the whole flock. We could make a picture.|What would you make?|A sunset. Think I could get everyone to stand still till dark?|How'd the sunset turn out?|Beautiful for a second. Then the sun ran off after a patch of clover.
+Who gets to look at it?|Oh. If we're all in it, we need somebody else up on the hill.|Ask a shepherd.|I know one who paints. Maybe she'll draw it for us!|Did you get the picture?|Yes! She even got the little bit of grass sticking out of my mouth.
+Now I'm curious too.|Good. I'll have company while I think.
+
+counting sheep+dry 0 any
+What do you count when you can't sleep?|People. Particularly the ones trying to count me.
+Does it work?|Usually. One of them keeps starting over at twelve.|Maybe someone's moving.|I'll ask everyone to keep still. For my sake.|Did you get past twelve?|Yes. It was me. I kept going back to check.
+What do they look like?|Sleepy. A little annoyed. One was wearing a very nice nightcap.|Wool, I suppose?|I certainly hope so. I'll have to ask.|Find out about that nightcap?|Cotton. Disappointing.
+I'll let you get some rest.|Thanks. That's one less to count.
+
+egg_day chicken+neighborly 0 any
+Who gets the first egg of the morning?|Old Mr. Moss. He always says he doesn't need it, then he puts the pan on while I'm still there.
+What does he make?|A little pancake. Very thin so he can roll it up with jam.|Does he make one for you?|I've never stayed long enough. I might tomorrow.|Did you stay for breakfast?|He'd already put out a little saucer of seeds. He said he does it every time.
+Why him?|He used to walk us home when we were tiny. Now he's a bit slow so we walk him home.|Does he like the company?|He takes the longest way he knows.|How's Mr. Moss?|He found an even longer way. We stopped twice to admire the same tree.
+Give him my best.|Oh, he'll like that.
+
+wind_wing chicken+shy 0 any
+Is it hard to learn to fly?|It's the landing. I can do the flying if I don't think about how it'll end.
+Where do you practice?|A little bank with grass at the bottom. There's a duck who comes to watch.|Does she give you tips?|She says to aim for water. I think I'll get a second opinion.|How's the landing going?|I asked a sparrow. Feet out first. You'd think I'd have thought of that.
+Want me to look away while you try?|Would you? I think I fly a bit farther when nobody's watching.|I'll be here when you're ready.|Thanks. I like knowing someone's there for the end of it.|Can I watch this time?|Just the landing. I'm getting proud of that part.
+I like having my feet on the ground.|Oh, so do I. Especially after a flight.
+
+prize_rosette chicken+grand 0 any
+What makes a prize chicken?|Excellent posture and a willingness to stand in one place for far too long.
+Ever won a prize?|I took third at the autumn fair. The judge said I lacked patience.|Did you agree?|I can't say. I'd already gone to look at the cakes.|How was the next fair?|First place. I arranged to face the cake stall. Made all the difference.
+Can you teach me the posture?|Chin up. Chest out. Now take one small step and move your head twice.|Like this?|Lovely. You'd do beautifully in the beginners' class.|Have I still got it?|Chin a little higher. There. Magnificent.
+I'll leave the prizes to you.|Very wise. The competition is fierce.
+
+dawn_call chicken+rude 0 any
+Do you like getting everybody up?|Depends on who I'm waking. There's a farmer who shouted at me for a whole summer.
+What did you do?|Took my mornings off. He missed the market twice.|Did he apologize?|He asked what it would cost to get me back on the job.|What'd you settle on?|A handful of seeds and a good morning. I was holding out for the good morning.
+Do you wake the whole village?|Only the parts that deserve it.|Which parts are those?|Whoever let the fox into the coop. I'll find out one of these days.|Find your culprit?|Wind blew the gate open. I owe several people a lie-in.
+I'd better get an early night.|Couldn't hurt.
+
+backwards chicken+curious 0 any
+Why tip your head when you look at me?|I want a really good look. Have you tried looking at the world one eye at a time?
+Hang on. Now what?|Close the other one instead. Did your nose move?|A little!|Mine too. I'm going to ask someone with a bigger nose.|Any news about noses?|A pig tried it. He got so distracted looking at his nose he walked into a fence.
+What do you see with the other eye?|A completely different bit of the world. Sometimes it's hard to pick.|Which side gets the food?|The left. I'll try the right for a change.|How was eating on the other side?|I found a whole row of seeds I'd been walking right past.
+I'll stick with two.|Good idea. Keep an eye out for crumbs.
+
+small_egg chicken+dry 0 any
+What's the nicest nest you've slept in?|A very expensive straw hat.
+How'd you get in there?|Waited for the owner to take it off. I'm polite.|What happened when they came back?|We agreed to share. I get the night shift.|Still sharing that hat?|Yes. Left an egg in it this morning. Rent.
+Would you recommend it?|Only to small guests. There's very little legroom.|What about a bigger hat?|A wandering trader has one I'm rather keen on.|How's the new nest?|Moves around too much. Still attached to the trader.
+I'll take a bed.|Suit yourself. Harder to travel with.

@@ -1,0 +1,29 @@
+hello|Unusually well for someone who hasn't eaten yet.|I made it here without getting lost. First time for everything.|I was hoping for a quiet day. So far I've only had to speak to you.
+close|Fairly content. I'd keep it to myself, but you did ask.|I've been looking forward to this. I even picked out a good story.|I missed you a bit. Possibly quite a bit.
+pet|I was just wondering when you'd notice me.|A nap, a visit from you. Full day.|I've had worse company. Mostly my own.
+listen|Go ahead. I've had my turn.|Certainly. Both ears are available.|I'm listening. I always look like this.
+worn|Ah. One of those days that could've ended three hours ago.|I've had days where supper was an apple and getting to bed was the big plan. I get it.|We can sit here and do absolutely nothing, if that helps. I've had some practice.
+good|Lovely. I'll file today under days worth having twice.|Is that why I'm smiling? It seems to be catching.|I like good news. Especially when it's yours.
+miss|I still save the worst jokes for an old friend. He was the only one who laughed.|It sneaks up on you, doesn't it? I was fine the other day till I smelled burnt toast.|I miss people in very ordinary places. Waiting for water to boil, mostly.
+worry|I once spent a week worrying about the wrong part. Saved me the trouble of worrying about the right one.|I find it's easier with a friend nearby. I happen to be nearby.|If it goes badly, I'll tell you about my first attempt at swimming. We'll call it even.
+small|I once watched a shadow cross a rock. Took all afternoon. No regrets.|Sounds like my kind of day.|I hope you had a good view of whatever you weren't doing.
+check.worn|Has today been a bit kinder to you?|Excellent. Let's not tempt it.|I can be very quiet for a surprisingly long time, if that helps.
+check.good|Still enjoying that bit of good news?|Good. There's no rush to stop.|Ah. Shall we let this one go by quietly?
+check.miss|I was thinking about the person you miss. Is it a good day to ask about them?|Tell me something small. Those are the things I tend to remember.|As it happens, I have no pressing engagements.
+check.worry|Did you give that thing you were worried about a try?|That takes care of the first try. Often the worst part.|Fair enough. My first attempts have been known to take years.
+check.small|That quiet day of yours. Did it help?|Well spent, then.|Me too sometimes. I find going the long way round helps. At least the view changes.
+quiet|Gladly. I've been meaning to say less.|Yes. Starting now.|An excellent plan. I'll try not to improve on it.
+near|Enjoying the quiet.|I'm in no hurry.|Still here.
+welcome|Ah. My big chance.|Just as well. I was about to run out of things to think about.|After you.
+again|Shall we pick up where we left off and say very little?|I enjoyed our last conversation. Especially the long pause.|Another quiet visit? I remember how.
+away|Well, hello. It's been a few suppers.|Good to see you. Quite a bit to catch up on, I imagine.|There you are. I was beginning to forget how this goes.
+return|I went the long way round. It was lovely. I won't be doing it again.|I missed you too. Frightfully inconvenient.|I thought I was getting used to it. Seeing you again, apparently not.
+hurt|Slightly bruised. I'll be all right.|That was a bit much, even by my standards.|I prefer it when we're both in on the joke.
+sorry|I owe you a better goodbye than the last one. Sorry.|I made rather a mess of that. My apologies.|Yes. I was unpleasant. I wish I hadn't been.
+request|I believe it's time for %s.|Any chance of %s? My schedule's wide open.|%s would improve matters considerably.
+home|I suppose I can stay for the company.|Very well. Back to my other plans. I was asleep.|Sure. I'll simply try again when you least expect it.
+meal|I remember thinking I'd save half. Briefly.|I do. It set an inconveniently high bar.|Yes. I thought about it again at my very next meal.
+rest|I enjoyed the company. Every quiet minute of it.
+note.quiet|I don't often get to say this. That was an excellent silence.|I'd happily do nothing with you again.|Good company. Hardly interrupted my train of thought at all.
+note.visit|I was going to leave a review. This is it. I came back.|I like the walk here much better than the walk home. Thought you should know.|I'll have whatever that was again. Ideally before I forget the name.
+note.favorite|I find I miss you even on days when I'm full. Interesting development.|I never have to think of a good excuse to come here anymore.|Keep this as written evidence that I am, on occasion, quite fond of someone.

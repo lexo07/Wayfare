@@ -1,0 +1,71 @@
+porch_light zombie+neighborly 1 any
+How'd you get so good at finding people?|I used to take soup round to the night watch. You learn who's still up and who needs a hot supper.
+Did they know it was you?|I had a knock. Two quick taps, then one more for luck.|Ever try it these days?|I haven't. There's one old friend who might still know it.|Did you try the old knock?|I heard two taps back. Then one more. I didn't know my hands could still shake.
+Who brought you supper?|A guard named Nell. Always waited till I took the first bite.|Making sure it tasted okay?|Making sure I ate. I gave mine away a lot.|Ever see Nell these days?|I do now. Took her some soup. She made me bring two bowls.
+Sounds like you kept busy.|I liked having somewhere to be.
+
+scarf zombie+shy 0 any
+Do you mind if I ask about the cold?|I don't feel it much. I still get out my scarf in winter, though.
+Is it a favorite?|My sister made it. It's so long I used to have to wrap us both in it.|Did she make it that way on purpose?|I always wondered. Maybe I'll ask her.|What'd she say about the scarf?|She said I used to walk too fast. It was the only way she could keep up.
+What color is it?|It used to be red. I've been meaning to dye it again.|Poppies might work.|I've got a few pressed in a book. Maybe I could use those.|Did you dye your scarf?|Just the ends. I liked seeing the old color next to the new one.
+I'll let you get warm.|Thank you. The thought still feels nice.
+
+midnight_guest zombie+grand 0 any
+Do you still get invited to parties?|Yes, though one invitation did say “until sundown.” I sent a very polite note.
+What did it say?|“Delighted to attend. I may be a little late.”|Did they take the hint?|We'll see. The reply is due any night now.|Did they change the time?|Midnight supper! They've asked me to light the first candle.
+What would your ideal party be like?|Moonlight, music, and enough time for everyone to dance twice.|Who gets the first dance?|My oldest friend. I'll ask before someone else does.|Did you get that first dance?|And the second. We needed the first to remember the steps.
+I'd invite you.|Then I shall consider myself lucky.
+
+gate_watch zombie+rude 0 any snub
+Trouble on the way here?|A golem wouldn't let me past. Fair enough. Then he let a spider walk right in.
+You sound a little jealous.|Of course I am. It didn't even have to explain itself.|Want me to put in a good word?|I can do my own talking. But yeah. That'd be nice.|Any luck at the gate?|Got a nod. Either that or he was looking down at the spider again.
+Did you try a different road?|I took the long way. Found an old apple tree I'd forgotten about.|Any apples?|One. I'm going back before the birds get it.|Beat the birds to it?|No. Sat there and ate what they left. Fine view, though.
+I'd have kept you out too.|You could've just said so.
+
+warm_bread zombie+curious 2 any
+Anything taste different these days?|Bread tastes the same. That's the strange part. Why do I know that when I've forgotten so much?
+What's the first thing you remember?|My dad cutting the end off a loaf. He'd give me the bit he pretended he didn't want.|Was it his favorite?|I have a feeling it was. I'll ask my brother.|Was the end piece his favorite?|It was. My brother got the other end. We never thought to ask what Dad got.
+Do smells help too?|Sometimes. Wet wool reminds me of a room full of people laughing.|Was it raining?|I think so. There's a drip and somebody keeps moving a pot around.|Remember any more about that room?|We put out every pot in the house. When supper came we had to cook in the kettle.
+I like that you remember bread.|So do I. I wonder what else will come back.
+
+late_shift zombie+dry 0 any
+Any advantages to being up all night?|Short lines. Excellent stars. Very few people asking me to help them move.
+What's your favorite star?|The one just over the hill. It comes out before the others.|Can you find it every night?|Usually. It was a little lower than usual yesterday.|How's your star?|A lantern. Someone took it in. Still my favorite.
+Ever get lonely?|Occasionally. There's a spider I play a game with.|What game?|Who can stay still longest. I think it's my turn to win.|Did you beat the spider?|No. We both fell asleep. Nice having someone there when I woke up.
+I won't ask you to lift anything.|That's the nicest thing I've heard all night.
+
+postmark skeleton+neighborly 0 any
+Who do you write to?|My niece. She sends me a drawing of whatever she did that day. I try to do the same.
+What did she draw last?|A red square with two legs and a little white circle on top. Any guesses?|A chicken in a sweater?|Maybe. I'll ask her. I hope she draws me one of those next winter.|Was it a chicken in a sweater?|It was me in my red coat. I told her what we thought. Now she signs every letter with a chicken.
+What are you sending back?|A picture of my supper. Trouble is, I get hungry and forget to draw it.|Draw the empty plate.|Oh, she'll laugh at that. I'll put a crumb in the middle.|How'd she like your drawing?|She sent one back of the same plate, washed and put away.
+I'll let you get to it.|Thanks. I think she'll want to hear about you.
+
+sleepless skeleton+shy 1 any
+Do you ever get lonely at night?|Sometimes. Lately there's been this little tapping at my door. I'm hoping it's someone coming to visit.
+Have you opened the door?|A crack. Just enough to see a little gray tail.|Leave it open a bit longer.|I think I will. I'll put down some water too.|Did your little visitor come in?|A kitten. She sleeps in my coat now. I never knew I could be warm enough for a cat.
+You could tap back.|That's a good idea. Two taps for hello, maybe?|And three for “Come in.”|I like that. I'll try it tonight.|Did anyone tap back?|I heard three taps and opened the door. It was a woodpecker! I think he likes the sound.
+I hope you get some sleep.|Thanks. It helps to tell someone.
+
+perfect_shot skeleton+grand 0 any
+Do you compete in archery contests?|Occasionally. I have an impressive collection of second-place ribbons.
+Who keeps winning?|My little sister. I made the mistake of teaching her everything I know.|Has she taught you anything?|How to lose gracefully. I'm getting rather good at it.|How did the next contest go?|I won! She pinned the ribbon on me herself. Nearly did me in.
+What do you do with all the ribbons?|I'm considering a quilt. I only need another two.|What if you win?|Oh, dear. A gold square in the middle, perhaps.|How's the quilt coming?|One more square. My sister offered to swap a gold for a silver. I think she wants one too.
+Second's still impressive.|Thank you. I've always thought so.
+
+quiver skeleton+rude 0 any
+Bad night for archery?|Someone painted a face on my target. Now I feel bad shooting it.
+What kind of face?|A pleasant one. Looks a bit like my uncle.|Turn it around.|Oh. Right. If anybody asks, I thought of that.|Did you turn the target around?|There was a face on the back too. Same smile. I've taken up fishing.
+Give it a name.|That'll make it worse. It already looks like a Frank.|How's Frank doing?|Smug. Hasn't got a scratch on him.|Still got Frank?|Yeah. Put him up by the turnips. Keeps the crows off.
+I'll leave you two alone.|Thanks. We've got things to work out.
+
+marrow skeleton+curious 0 any
+What's the strangest sound you've heard?|A whistle in my ribs when the wind picked up. Do you think I could play a tune?
+Try turning a little.|Oh! That changes it. What if I lean the other way?|Can you get a lower note?|I can try. Need a pretty good gust, though.|Did you get your low note?|Yes! A cow called back from across the field. I think I said hello.
+Do you hear it when you run?|I don't know. I usually hear my knees.|Try going downhill.|Good idea. There's a long slope I can try after this.|How'd the run go?|I got three notes and a very startled look from a shepherd.
+You'd make a good weather vane.|I'd need a little rooster up top. Know anyone?
+
+folded_map skeleton+dry 0 any
+What was your worst hiding place?|Behind a birch tree. Thought I'd blend right in.
+What gave you away?|A dog carried off my foot.|Did you get it back?|Eventually. We seem to have different ideas about what belongs to whom.|Seen that dog again?|Yes. Brought him a stick. Kept both feet.
+Seems reasonable to me.|Thank you. I'm thinking of trying it again with a taller tree.|Who's looking for you?|My niece. She's five. I've yet to win a round.|Did the taller tree work?|She walked right past. Then she looked back and said she didn't want me to feel bad.
+I'd have walked right past you.|Wonderful. Tell my niece.

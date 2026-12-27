@@ -1,0 +1,83 @@
+kind
+hello|Everything all right? You can walk with me a bit if you like.|Good to see a friendly face. What's up?|Hey there. Need a hand getting somewhere?|I'm listening. I can keep an eye out and talk at the same time.|Oh, hi! You're in luck. I've got a little time.
+escort|Of course. You pick the pace. I'll keep an eye behind us.|Sure. Walk where I can see you, all right?|Lead on. If something comes after you, get behind me.
+patrol|Sure, I'll keep watch around here. Go do what you need to.|All right. I'll make my rounds from here.|I'd be happy to. You know where to find me.
+leave|All right. Let me know if you need me again.|Take care getting back, will you?|Good walking with you. See you around.
+duty|I wish I could. I promised someone I'd stay here.|I'm needed here today. Ask one of the others for me?|I'd feel awful leaving these folks on their own.
+walking|Still with you. How are you holding up?|Need to stop a minute? I don't mind.
+posted|All quiet around here. How about you?|There you are. Everything's been fine at this end.
+busy|Get somewhere safe! We'll talk in a bit.|Give me a minute. I've got my hands full!
+hurt|Could we stop a minute? I'm a bit worse off than I thought.|I don't think I can keep you safe like this. Give me time to recover.
+taken|Someone's counting on me already. I can't let them down.|I've promised to keep watch for somebody else. Sorry.
+hero|I'd like to. These orders need a Hero of the Village, though.|Only a Hero of the Village can ask that of us. I'm sorry.
+distrust|Folks here are still wary of you. Give them some time.|After what happened here, I'm going to say no.
+
+quiet
+hello|Oh. Hi. Sorry, I was listening for footsteps.|Go on. I can hear you.|You can stand a bit closer if you like.|Need something? I've got time.|It's nice to have somebody to talk to out here.
+escort|Yes. If I go quiet I'm just listening. Keep going.|I'll walk a little behind you. I can see more from there.|Of course. I'll be right here.
+patrol|I can do that. I know a good place to stand.|I'll stay near here. Come find me when you're ready.|Yes. I like having a little stretch of ground to look after.
+leave|All right. I liked the company.|See you. You don't have to wait for me.|Thanks for coming to tell me. Take care.
+duty|I'd rather stay. Someone has to hear them if they call.|Sorry. I told them I'd be here.|I don't think I should. I hope you understand.
+walking|Still here. You don't have to keep looking back.|I hope you don't mind how quiet I get out here.
+posted|I can hear quite a way from here. It's a good spot.|I've been listening out for you.
+busy|Please, stay back!|Keep your head down. I'll find you after.
+hurt|I need to rest. I'm sorry.|I tried to walk it off. It's worse than I thought.
+taken|I gave my word to someone else. I can't leave them.|I'm with someone. Maybe another time.
+hero|I can only do that for a Hero of the Village. Sorry.|They said to wait for a Hero of the Village. I ought to listen.
+distrust|Please don't ask me. People here are still upset.|I don't feel safe around you yet.
+
+proper
+hello|Good day. How may I help you?|I'm on duty, but I can spare a moment.|You have my attention. Is there trouble?|A visitor! I was beginning to think I'd be talking to myself all day.|At ease. That was for me. What can I do for you?
+escort|Very well. You lead, I'll take the rear.|I'll see you safely on your way. Shall we?|Gladly. One favor. Give me a little warning before you start running.
+patrol|Consider this my post. I'll check the ground around it.|Very well. I'll make a circuit of the area.|I can watch this spot. Let me know when you're finished.
+leave|Understood. Safe travels.|It was a pleasure. I'll return to my duties.|Thank you. And do try to stay out of trouble.
+duty|I need a good reason to leave my post. Earn our trust first.|I don't know you well enough to take orders from you.|I'm afraid my duty's here. Ask someone who knows you better.
+walking|Everything in order? I prefer to know before the shouting starts.|Still guarding you. Is there a change of plans?
+posted|The post is secure. Anything to report?|I've made my rounds. What do you need?
+busy|Stand clear!|Later, please! I'm occupied.
+hurt|I need to tend to this wound first. Excuse me.|I'd be more hindrance than help in this state.
+taken|I'm under orders already. You'll need another guard.|I can't abandon my current assignment.
+hero|Only a Hero of the Village may give that order.|You'll need to be a Hero of the Village for that. Those are my orders.
+distrust|No. You've some amends to make here first.|I've heard the complaints. I won't be taking your orders.
+
+stern
+hello|State your business.|Make it quick. I'm on watch.|If you've seen trouble, tell me where.|I can spare a minute. One.|Speak up. If it's important, I want to hear it.
+escort|Stay in sight. If I say get down, get down.|I'll cover you. Don't make me regret it.|Go on, then. I've got your back.
+patrol|I'll hold this ground. You get on with it.|Here? Fine. I'll watch the approaches.|Understood. I'll keep this area clear.
+leave|Very well. Watch your step.|All right. Next time, bring a shield.|Back to my duties, then. Keep your eyes open.
+duty|No. My orders are to protect this village. Find someone else.|I have a post. You have your answer.|You're asking me to turn my back on people who need me. No.
+walking|Stay close. What is it?|I'm here. Keep your eyes on the road.
+posted|I'm watching. You don't need to check up on me.|Still at my post. What do you want?
+busy|Out of the way!|Get clear. Now!
+hurt|I need these wounds dealt with first.|Not like this. I won't get us both killed.
+taken|Already on duty for someone else. Move along.|No. I don't abandon an assignment.
+hero|Come back when you're a Hero of the Village.|You need to be a Hero of the Village to give me that order.
+distrust|I've heard about you. Keep moving.|After the trouble you've caused here? No.
+
+keen
+hello|Hi! Is this about a patrol? Or are we just talking? Both are good.|Quiet so far. I can talk for a bit.|Got a minute? I've been out here since... actually, I've lost track.|Hey! What's happening out there?|Need help? I've been hoping somebody would ask.
+escort|Yes! Sorry. Yes. You go ahead. I'll watch our backs.|I'll come! Slow down if I trip. I'll be right up.|Let's go. I've been wanting to see what's out there.
+patrol|Right here? Good view. I'll keep an eye on things.|On it! I'll start my rounds here.|I'll stay close to this spot. I'll try to look serious.
+leave|Already? All right. That was good practice.|Thanks for trusting me. See you soon!|Take care. You know who to ask next time!
+duty|Oh, I wish I could. They've put me on watch here.|I promised I'd stay this time. Last time I got a whole lecture.|I'd better stay put. Ask the others?
+walking|How am I doing? Staying close enough?|Still with you! I can do this all day.
+posted|Nothing to report! I've always wanted to say that.|Hey, you're back! I've got this spot covered.
+busy|Watch out!|Can't talk now! Get back!
+hurt|I thought I was fine. I should probably get this looked at.|I need a break. That last hit hurt quite a bit.
+taken|I'm helping someone already. Can I catch you another time?|They got to me first. Sorry!
+hero|I have to wait for a Hero of the Village. I know, I'd love to.|Have you got Hero of the Village? They won't let me do that without it.
+distrust|I'm sorry. I've heard some things about you.|I want to help, but I saw how people act around you. I'll pass.
+
+wry
+hello|If you're here to relieve me, I've never been happier to see anyone.|Good to see you. For a minute there I was getting along with a fence post.|Trouble? Do say no. I've only just got comfortable.|Another fine day for standing around looking useful.|Got a question? I've had time to think of a few answers.
+escort|Go on ahead. I'll deal with anything that takes a liking to you.|Sure. I'll watch your back. You watch where you're going.|All right. Try to pick a route with fewer teeth this time.
+patrol|Here suits me. I was getting fond of this particular bit of dirt.|I'll keep watch here. Try not to miss me too much.|Fine spot. Good view of anybody trying to ruin our day.
+leave|Off you go. I'll try to stay busy.|See you around. Preferably right side up.|Thanks. I've been neglecting my other duties. Mostly standing about.
+duty|Sorry. They count us when we get back.|I'm on village duty. Yes, that involves quite a bit of standing still.|I would, but I like being paid.
+walking|Still here. Were you hoping I'd got lost?|I've got your back. How's the front looking?
+posted|Nobody's stolen the ground yet. What can I do for you?|Quiet so far. I hope you haven't come to change that.
+busy|Bit busy!|Bad time for a chat!
+hurt|I've sprung a leak. Give me a bit.|I'm barely keeping myself in one piece. Try me later.
+taken|Someone beat you to it. I'm spoken for.|I'd need another pair of legs. These are on loan.
+hero|Hero of the Village only. I'd show you the rules, but they're very dull.|They want a Hero of the Village for that one. I just work here.
+distrust|With your reputation? I'll take my chances here.|I'd wait for the village to forgive you before asking favors.

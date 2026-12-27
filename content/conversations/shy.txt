@@ -1,0 +1,90 @@
+other_greeting shy 0 any
+Do you like being greeted first?|Yes. Especially if someone's got a little wave for me. Then I know I'm the person they meant.
+I'm waving now.|Oh. Hi. I always wave a little late. Sometimes people have turned around by then.|I'll wait for yours.|There. Was that big enough to see? I can do it again.|Hi. I'm looking this time.|Hi! I saw you first this time. I waited for you to look.
+I get that. I've waved at empty boats.|Really? I once said good morning to a scarecrow. I was quite close to it, too.|Did you get an answer?|A crow flew out of its sleeve. I think I woke him up.|How's the scarecrow?|I said good morning again. On purpose this time. It felt rude to stop.
+I can keep it to a nod.|I'd like that. I'll know what you mean.
+
+sweet_spot shy 0 any quiet1
+Where do you like to stand at a party?|Near somebody who's doing something. You don't have to talk the whole time if there's a little job going.
+You can keep me company here.|Would you mind? I like hearing what you're up to.|You can just listen.|Thanks. That's my favorite way to get to know somebody.|Want to keep me company again?|I was hoping you'd ask. I might talk a bit more this time.
+What's your favorite job?|Giving people little cakes. They usually look pleased to see me.|I think they'd be pleased either way.|I might try going over without the plate and see.|Did you try it without the cakes?|Yes. They moved over for me. I stayed for ages.
+I like being on my own sometimes.|Me too. It's nice knowing I can come back when I'm ready.
+
+small_request shy 0 any
+Were you going to ask me something?|It's a little thing. When you make something that smells really good, do you ever stop and enjoy it?
+I do. Sometimes I shut my eyes.|Me too. Everything seems to smell a little stronger that way.|Want to try it?|Oh. There's something sweet in there I didn't notice before. I like that.|Noticed any good smells today?|I shut my eyes by a stack of new wood. I didn't know pine smelled that sweet up close.
+I usually forget to.|I do too when I'm busy. Then I walk away for a bit and come back and it's like somebody else made it.|I'll try that next time.|I hope it works. You ought to get a turn at the nice part.|I tried your trick.|You remembered? I thought about it all the way home. I'm glad I said something.
+I can tell you later.|Okay. I just wondered.
+
+smallest_bite shy 0 any
+What do you do with food you don't like?|I eat it first. Once that went wrong and somebody thought I loved it.
+They gave you more?|A whole second helping of boiled cabbage. I got quite good at hiding it under a potato.|Did you ever tell them?|I said the potatoes were my favorite. That part was true.|Any more cabbage?|A little. And the biggest potato I've ever seen. I think they understood.
+What would've helped?|If someone had asked quietly. It's hard to say it when everybody's looking.|I'll ask you quietly.|Thanks. I'd like to be able to tell you if something's a bit much for me.|Getting better at speaking up?|I asked for a small helping yesterday. I was halfway through before I realized I'd done it.
+I have a few foods like that.|It's nice to hear it isn't just me.
+
+gentle_noise shy 0 any
+What's the quietest place you know?|I found a little hollow in a hill where you can't hear the wind. It took me a while to notice why I liked it.
+What can you hear?|Grass brushing against itself. And once, a mouse chewing something very hard.|Did the mouse see you?|Yes. He stopped. I stopped. Then he got right back to chewing.|How's the little mouse?|He's moved in. I can hear him coming up through the dry grass. I know to keep still now.
+Would you tell a friend where it is?|One friend. I wouldn't like it if people started coming by to see how quiet it was.|You can keep the spot.|Thank you. I think I like having one little place that's just mine.|Found time for your quiet spot?|A few minutes yesterday. I left when I felt ready. That was nice.
+It sounds lovely.|It is. I go there when the day gets a little loud.
+
+say_it shy 0 any
+Do you like compliments?|Yes. I go a bit funny when I get one. I told someone “You too” when they said I had a nice name.
+Maybe they had a nice name too.|They did. I wish I could remember it. I was busy trying to think what to say next.|What did you say?|“You too.” Again. Oh, I can feel myself getting warm just telling you.|Did you remember their name?|June. I told her how much I liked it. She said “You too.” I think she did that for me.
+Want to try with me?|All right. Say something easy, though.|I like talking to you.|Oh. That one was easy. I like talking to you, too.|Still like talking to me?|Yes. I was trying to be the one to say it first today.
+I'll save mine for later.|Okay. That gives me something to look forward to.
+
+hidden_song shy 0 any
+What do you do when nobody's looking?|Sometimes I dance a little when I'm walking. If anyone comes along I pretend I've tripped.
+What's your best step?|There's a little hop at the end of a turn. That one's quite easy to pass off as a stumble.|Can you teach me?|Maybe when it's just us. You'll have to show me how to stop without looking surprised.|Ready to teach me that step?|I figured out the stopping part. You keep turning till you're facing a friend, then you bow.
+Ever catch anybody else doing it?|I saw a farmer doing the same little skip as me once. He pretended there was a stone in his shoe.|Did you let him get away with it?|I looked at the sky for a really long time. I hope that helped.|Seen that farmer since?|We passed each other on the path. We both did a little skip. Then we both looked away.
+I won't look.|Oh, thanks. I might have to wait till I've forgotten I told you.
+
+small_table shy 0 any
+What's the biggest crowd you like?|Three. That way if I don't have anything to say there's still somebody to talk to the other person.
+What if all three are quiet?|That's happened. We ended up watching a snail go all the way across a leaf.|Was it worth the wait?|Yes. We were all talking by the time it got to the end. Mostly about snails.|Seen your friends again?|Yes. One of them asked where the fourth one was. It took me a second to get it.
+I like two.|Two's good if the other person doesn't mind a few gaps.|I don't mind.|I noticed. I like getting a chance to finish what I was thinking.|Got time for the two of us?|I do. I came up with quite a few things to talk about on the way over.
+I'll let you have a little space.|Thanks. Come back when you're ready.
+
+kind_word shy 0 any
+Anything good happen today?|I got a thank you from somebody I didn't think had noticed me helping.
+What were you doing?|Picking up apples that had rolled off a cart. I got the ones underneath it.|Did they all make it back?|Almost. I got to keep one. I picked the one that gave me the most trouble.|How was the apple?|Really sweet. I went past the cart this morning and the driver remembered me.
+How did they thank you?|They told me they'd been having a hard morning and I'd made it easier.|That's a nice thing to hear.|Yes. I've been saying it over in my head. I wanted to tell somebody before I forgot the words.|Still remember what they said?|Every word. I got to say it to somebody else yesterday.
+I'm glad they noticed.|Me too. It meant a lot.
+
+out_loud shy 0 any
+What are you thinking about?|I keep trying to decide whether to ask someone if they want to take a walk.
+How would you ask?|Probably “Are you going that way?” But there's a chance they'd say no and then I'd have to go that way.|What about “Want to come along?”|Oh. Yes. I could go either way with that one.|Did you ask about the walk?|I did. They asked where we were going and I had to admit I hadn't thought that far ahead.
+I'd want to come along.|You would? I wouldn't make you walk fast or anything.|I'd like to stop and look around.|Me too. I know a spot where tiny flowers grow right out of the rocks.|Have you seen those flowers lately?|I went to look. There are white ones now, too. You'd have had me there all afternoon.
+No need to decide today.|That's true. I might just go for a little walk myself.
+
+first_hello shy 1 any
+Did you mean to come by earlier?|I did. I saw somebody I knew on the way and hid behind a tree. Then I was stuck there for a while.
+Why couldn't you come out?|They'd sat down to eat an apple. They take very small bites.|Would it have been so bad to say hi?|No. I just didn't have a good answer for why I was behind their tree.|Run into them again?|I did. I said hello before I could think about it. That helped.
+I hide sometimes, too.|Do you? Is it ever somebody you quite like?|Sometimes I don't feel like talking.|Oh, me too. I like them very much. I just wanted to get here and eat.|How was the walk today?|Quiet. I saw a friend and we just waved. I thought about what you said.
+I'm glad you made it.|I am too. I was getting hungry.
+
+keep_drawing shy 2 any
+What have you been working on?|A picture of the last place I had a really good day. I've been leaving the middle blank.
+What's meant to go there?|A friend of mine. I want to get their face right and that part takes me ages.|What do you want to get right?|The way they look just before they laugh. It's my favorite part of their face.|Did you finish the picture?|Almost. I got the eyes right, finally. You can tell they're about to laugh, even without the smile.
+What made the day so good?|We kept trying to see who could make the other laugh first. I don't remember who won.|Then you're both in the middle?|Oh. I could draw us from behind. You'd see both of us leaning over.|How'd the drawing come out?|I drew us just the way I told you. It looks like the sort of day I'd like to have again.
+You can take your time.|I think I will. I like getting to spend a little longer on that day.
+
+slow_friends shy 3 any
+How do you know we're friends?|I stopped thinking I had to bring you good news every time I came by.
+You can bring the bad stuff, too.|I know. I think it was harder to come here when I didn't have any news at all.|I still want to see you.|Good. Today I saw a nice rock and that's about it.|Any news?|Nothing at all. I came anyway.
+I used to worry about that too.|Really? I like seeing you even if all we talk about is food.|What do you like about it?|I know what happens next. I ask, you tell me if you can, and I get a little time with you.|Up for an ordinary visit?|Yes, please. Those are my favorites.
+I'm glad you don't have to worry.|I like that I can just say hi.
+
+matched_steps shy 4 any quiet2
+Ever feel left out with friends?|Sometimes. Everybody's halfway through a story by the time I think of something to say.
+Did you have something to add?|Yesterday I did. Somebody mentioned a place I used to go with my mum.|Can you tell me about it?|There was a pond and a crooked willow. She'd part the leaves for me like a curtain. I'd forgotten about that.|Did you get to tell them?|I did. Someone else remembered the willow. We used to play there at the same time and never met.
+Want to sit quietly for a minute?|Yes. I don't always know how to ask somebody to do that.|You can just come sit with me.|Thanks. It feels different when somebody picks being quiet with you.|Shall we sit a while?|I was just about to ask. I'm getting a bit better at that.
+I'll let you take a breath.|Thanks. I'm okay. It helped to say it.
+
+back_soon shy 6 any
+Anything you want to ask me?|You know when I say I'll see you soon? I used to wait for you to say it back before I left.
+What if I forgot?|I tried to think if I'd said anything silly. You were probably just thinking about supper.|I do want to see you again.|I know now. I like hearing it all the same.|See you soon?|Yes. We haven't even said goodbye and I'm looking forward to it.
+What changed?|I came back once when I was sure I'd been awful company. You still had time for me.|I have time for you today, too.|I know. Can I have some of it? I've been saving up a story about a mouse.|What happened with the mouse?|It made a bed in an old mitten. I went to check on it today. There's a very small family in there now.
+See you soon.|See? I still wait a little bit.
+note1|See you soon. I like getting to write it where you can keep it.

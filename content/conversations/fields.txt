@@ -1,0 +1,71 @@
+cow_crossing cow+neighborly 0 any
+How do you keep the herd together?|Count noses at the stream. Wait till everyone's had a drink. Count again.
+Ever come up short?|Once. I looked all over for the last calf.|Where was he?|Right under my chin. I'd been counting his ears as mine.|How's your little shadow?|Big enough to count noses himself. He counted me twice, just to be sure.
+What if you get an extra nose?|We did last week. A little pig. Wanted to come along.|Did you let him?|Of course. He had to show us how to get across the muddy bit.|Still got that extra nose?|Two now. His sister heard about the mud.
+I won't keep you from them.|They'll wait. They always do.
+
+hill_song cow+shy 1 any
+Do you like the sound of your voice?|Only when I'm alone. It's much bigger than I feel.
+What's it like when you sing?|Low enough that the grass tickles under my chin.|Do you have a favorite tune?|A lullaby my mum used to sing. I might try it with the calves.|Did the calves like your song?|They were asleep by the second verse. I stayed and sang the rest anyway.
+I like knowing who's coming from far off.|Would you know it was me?|I think I would.|I'll give you a little hello from the hill next time.|Would you say hello for me?|Mmmmoo. Was that too loud? I was trying to make it come out small.
+You sound just fine to me.|Oh. Thanks for saying that.
+
+meadow_dinner cow+grand 0 any
+What makes a good picnic spot?|Grass up to your knees, a view of the water, and absolutely no ants in the cake.
+Aren't you eating the picnic spot?|One must sample the local fare.|How's the grass today?|A touch dry. Nothing a little rain won't fix.|Any better grass lately?|I found a meadow so lovely I stayed through supper.
+Ever had ants in the cake?|One summer we lost an entire corner to them.|An entire corner?|Well, by the time anyone noticed. I may have helped.|How's the ant problem?|I cut myself a corner before we set out. Fewer suspects that way.
+I'd be happy with a patch of shade.|Oh, a fine choice. Especially in a good thick coat.
+
+fence_gap cow+rude 0 any
+Any trouble getting around?|Somebody put a tiny gate in a perfectly good fence. Now everybody watches me go through sideways.
+Can you get through okay?|Course I can. I just wish one of them would hold it open.|Have you asked?|No. I'll try that before I knock the whole thing down.|How'd it go at the gate?|Someone held it open. Then asked why I never used the double gate round the corner.
+You could just take your time.|Make them wait for me, you mean?|Enjoy the view.|Oh, I like you. Might stop halfway for a snack.|Still taking the scenic route?|Yep. Found a lovely patch of clover just inside the gate.
+I won't stare.|Good. We're getting along already.
+
+moon_pool cow+curious 0 any
+Ever wonder what a fish sees?|All the time! Do you think they look up and see four legs with nothing on top?
+Try looking under the water.|I did. Then I sneezed. They all left.|Try going nose first, slowly.|All right. Think they'd like to see a nose?|How'd the fish take it?|One kissed me right on the nose. I held so still I forgot to breathe.
+Maybe they think you're a tree.|A tree that moves from one side of the river to the other?|A very mysterious tree.|Oh! I'll stand still tomorrow and see if they settle in.|Any fish living in your shade?|A whole school. I hated having to leave when it got dark.
+I've never thought about that.|You'll think about it next time you take a swim.
+
+chew_twice cow+dry 0 any
+How long does it take you to eat?|That depends. Are we counting the second time?
+Does it taste as good the second time?|Sometimes better. Gives me a chance to think about it.|So when do I ask how dinner was?|Next time you see me.|So how was dinner?|Even better than I remembered. And I had plenty of time to remember.
+I have to eat in a hurry sometimes.|I could teach you to look busy while you're chewing.|What's the trick?|Nod from time to time. Works especially well in meetings.|Still getting away with it?|No. I nodded once too often. I'm in charge of the next meeting.
+I'll let you take your time.|Lovely. I'll be here a while.
+
+piglets pig+neighborly 0 any
+What do you bring to a picnic?|An extra apple. There's always somebody who thought they weren't hungry.
+Someone in particular?|My little sister. She only wants a bit if she thinks it's mine.|What if you brought her own?|I tried. Guess whose I ended up eating.|Who got the apple this time?|She brought two. Asked me to pick mine first and then took it.
+I do that sometimes.|Show up hungry? Come sit next to me. I've always got enough.|Even if I want more than an apple?|We'll share the rest. I'd like the company.|Did you pack an extra apple today?|Two. I liked the idea of having someone to share with.
+That's thoughtful of you.|I was that somebody once.
+
+clean_snout pig+shy 0 any
+Are you waiting for something?|For the mud on my nose to dry. I've wiped it three times and it's only getting worse.
+Want a hand?|Please. Is there a lot?|Just a little on the end.|Oh, thank goodness. I was trying to see it and going cross-eyed.|How's that nose today?|Clean! Well, it was when I set out. Have a look for me?
+You're welcome here muddy.|Really? I love the first squish when you step in.|Go on. Enjoy it.|Next time I'll go right through the middle.|Did you go through the middle?|All the way. A bit went in my ear. Worth it.
+I'll give you a minute.|Thanks. I'll try one last wipe.
+
+truffle pig+grand 0 any
+Any luck hunting truffles?|My nose has never led me astray. My sense of direction, on the other hand…
+How far did you go?|Past a river, round a hill, through a most familiar gate.|Back home?|Right to my own breakfast. It smelled delicious.|Any more grand expeditions?|A short one. Straight to breakfast this time.
+So what did you dig up?|A potato of extraordinary size. I'm thinking of entering it in the fair.|Could it win?|If they judge by weight. If they judge by looks, I'm afraid it resembles my uncle.|How'd the potato do?|Second prize. My uncle thought it deserved first.
+I'll trust your nose.|Wise of you. It's brought me here, after all.
+
+snack_pig pig+rude 0 any snub
+What's got you in a bad mood?|Someone called me greedy for asking for seconds. They'd already had thirds.
+I'd be annoyed too.|Thank you! I was starting to think it was just me.|Did you get another helping?|No. Next time I'm sitting closer to the pot.|Any luck getting seconds?|Yep. I dished them out myself. Everyone got some.
+Maybe they were kidding.|I know. It still spoils the taste a bit.|I get that. I'm sorry.|Thanks. Next time I think I'll just tell them that.|Did you say something?|Yeah. They apologized. Saved me the crispy bit too.
+Were they wrong?|Oh, good. You and them should have lunch.
+
+thunder_pig pig+curious 0 any
+Why do you sniff the ground so much?|I found a carrot growing in the woods. All by itself. Who planted it?
+Maybe a rabbit dropped it.|Do rabbits drop carrots? All the ones I know are pretty careful.|Maybe a very sleepy rabbit.|I know one of those. I'll ask.|Was it your sleepy friend?|He put it down to yawn and forgot where. He's thrilled it grew.
+What if there's more?|You think there's a whole garden in there?|Go have a look.|I will. Carefully. I don't want to step on somebody's salad.|Find any more vegetables?|A whole row. There used to be a house there. The garden just kept going.
+Let me know if you find out.|All right. I'll start with the carrot.
+
+mud_map pig+dry 0 any
+How can you tell where you've been?|Usually by the state of the floor.
+Ever try walking backwards?|Once. Made a very convincing trail out the door.|Did anybody follow it?|Yes. Took a while to explain why I was still inside.|Any more clever escapes?|I've stopped trying. The curl in my tail gives me away.
+What about wiping your feet?|I have four of them. By the time I get to the last one I've stepped in it again.|Try a bigger mat.|Now there's a thought.|Did the bigger mat work?|Perfectly. Whole thing's brown now. Matches the rest of the floor.
+I'll take your word for it.|Much appreciated. Saves a demonstration.

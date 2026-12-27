@@ -52,6 +52,8 @@ final class TicketFocus extends Screen {
   @Override
   public void removed() {
     tips.clear();
+    former = null;
+    letter = -1;
     if (!previous.isEmpty()) select(id);
   }
 

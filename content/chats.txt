@@ -1,104 +1,450 @@
-zombie
-My sister leaves flowers on my grave. I'd like her to know I'm still around, but I don't want to scare her.|Leave her a note.|She'd know my handwriting. I still get my S's backwards.|What did you call her as a kid?|Pip. Nobody else called her that. I could sign a note that way.|Let her think you're gone.|She lost me once. I don't want her to lose me again.
-I found my old lunch pail. There's another name scratched below mine.|Whose name is it?|My son's. He used to pack us both a lunch and come find me in the fields.|Did he pack enough for two?|For three, sometimes. We never brought any home.|It's just a rusty old pail.|I know. It's the only thing I have of his.
-The village tailor offered to mend my coat. I'd like to pay her, but I've only got a few copper coins.|Could you do a job for her?|I could keep watch outside her shop at night. I'm up anyway.|Have you asked what she charges?|No. I keep turning back when I get to her door. I'll ask tonight.|Then mend it yourself.|I did try. That's how I got the sleeves sewn together.
-I heard a fiddler playing a tune I knew when I was alive. I can't remember a word of it.|Do you remember the dance?|Aye. Two steps to the left. Then my wife used to take my hand.|Would you hum it for me?|If you promise to join in when you know it. I miss singing with someone.|I doubt I know it.|I would've liked to hear the words again.
-There's an old dog in the village who still knows me. He followed me out past the last lantern last night.|Did he get home safely?|I walked him back. He sat by the gate till I was out of sight.|Did you know him as a pup?|I used to carry him in one hand. You should see the size of him now.|You should scare him off.|He's spent his whole life trusting me. I won't do that.
+tale_zombie_0 zombie 4 any
+Is something weighing on you?|My sister leaves flowers on my grave. I'd like her to know I'm still around, but I don't want to scare her.
+Leave her a note.|She'd know my handwriting. I still get my S's backwards.|What would you write?|“It's still me. I'd like to see you when you're ready.” Would that be enough?|Did your sister get the note?|She left one back. One word, “When?” I've read it about a hundred times.
+What did you call her as a kid?|Pip. Nobody else called her that. I could start a note that way.|Start it with “Dear Pip.”|Yes. If she knows who's writing, maybe she'll read the rest.|Did you hear from Pip?|She wrote back using my old nickname. I hadn't heard it in years. I'm keeping that letter.
+Take your time thinking about it.|I will. Thank you for letting me talk it through.
+note1|I wrote back. We're meeting at dusk. She picked the spot.
 
-skeleton
-A wren nested in my ribs last spring. She's back with a beak full of twigs.|Will you let her stay?|For a while. Last year I got to see the little ones learn to fly.|How do you sleep?|Standing up, very carefully. She's a light sleeper.|Chase her off.|She's flown a long way to get here. She can rest.
-A child gave me a pair of red mittens. Do they look all right on me?|That red suits you.|She picked the color herself. I'll tell her you liked it.|A bit big for those fingers.|I know. I'm keeping them anyway. She made them for me.|You look ridiculous.|I was hoping she'd see me wearing them.
-I play the fiddle, but my elbow clicks on every downstroke. You can hear it all the way across the square.|Can you work it into the tune?|On a jig, yes. It's the slow dances that give me trouble.|Does anyone mind?|The drummer likes it. Says it's the first time I've kept a steady beat.|Maybe give up the fiddle.|After forty years? I'd sooner put up with the click.
-A little boy asked if I ever get cold. He was halfway out of his coat before I could answer.|What did you tell him?|That I'm quite comfortable. Then I helped him with his buttons.|Do you miss feeling warm?|Sometimes. Mostly I miss warming my hands around a cup.|Why bother answering?|He was trying to look after me. I don't get much of that.
-An old friend recognized me at the market. I've changed a fair bit since we last met.|How did they know it was you?|My laugh, apparently. She heard it from three stalls away.|Were you glad to see her?|Very. We sat talking until the merchants started packing up.|I'd have walked right past you.|Most people do. That's why I was so pleased she stopped.
+tale_zombie_1 zombie 3 any
+What's that you've been carrying?|I found my old lunch pail. There's another name scratched below mine.
+Whose name is it?|My son's. He used to pack us both a lunch and come find me in the fields.|What did he pack?|Thick slices of bread with butter right to the edges. I'd have to wipe my fingers on the grass.|What happened to the lunch pail?|I cleaned it up. Found another name on the bottom. The dog. That explains all the extra bread.
+Did he pack enough for two?|For three, sometimes. We never brought any home.|Who got the extra share?|We used to have a big argument about that. Then the dog would turn up.|Still packing for three?|I took the pail out to the fields again. Met a very nice dog who thought I should.
+Sounds like he took good care of you.|He did. I like getting to tell someone about him.
 
-creeper
-There was a cat asleep in the middle of the bridge. I waited an hour for her to move.|How did you get across?|A fisherman called her over. I've never been so grateful to see a fish.|Scared of a little kitten?|She looked small from your end of the bridge, maybe.|Just get over it.|I've been trying since I was little.
-It's my friend's birthday. I've made the cake, but I'm nervous about getting near the candles.|Let your friend light them.|Good idea. I'll bring the cake out first and stand well back.|You could use glow berries.|Oh, she'd love those. We used to pick them together.|Maybe skip the party.|I promised I'd be there. She's been looking forward to it for weeks.
-I'm meeting a friend on the road after dark. How do I let them know it's me without giving them a fright?|Agree on a signal.|We both know the same little tune. I could hum the first bit.|Call their name from a distance.|That's easy enough. I'll do it before they round the bend.|They'll be scared either way.|I'd still like to try.
-The baker offered me work keeping mice out of her flour. I'm not sure she knows how quiet I am.|Have you caught any?|I caught one asleep in the scoop. I took him outside, scoop and all.|Why did she pick you?|I can stand still for hours, and she knows I won't eat the flour.|She should get a cat.|Then I'll have to find work somewhere else.
-The village painter put me right in the middle of a portrait. I've never been in one before.|Who stood next to you?|The baker and her little girl. The little one held on to me the whole time.|Did you get to see it?|Yes. He even got the little patch of moss on my cheek.|I'd cut you out.|I was starting to think I belonged there.
+tale_zombie_2 zombie 0 any
+What happened to your sleeve?|The village tailor offered to mend my coat. I've only got a couple of coppers to pay her.
+Could you do a job for her?|I could keep watch outside her shop at night. I'm up anyway.|Know much about sewing?|I can thread a needle by moonlight. Takes me all night, mind you.|Did the tailor take you up on it?|Yes. I keep watch and she leaves a bit of work for me. Three needles threaded last night.
+Have you asked what she charges?|No. I keep turning back when I get to her door. I'll ask tonight.|I get nervous asking prices too.|Especially when they've already got the tape out to measure you.|What did the tailor charge?|Two coppers. I'd spent all that time fretting and I had exactly enough.
+Then mend it yourself.|I did try. That's how I got the sleeves sewn together.
 
-villager
-My little one's opened a shop. Three pebbles for a leaf. I bought the lot.|What's on sale tomorrow?|Pinecones. I've been picking up pebbles all the way here.|Any chance of a discount?|I asked. Apparently family pays full price.|Sounds like a waste of time.|You should've seen her face when she made that first sale.
-I'm cooking for eighteen people at the harvest feast. I've only ever cooked for four.|Ask the others to bring a dish.|I could make the stew and leave the bread to someone else. That's a relief.|How big is your pot?|Big enough for six. Three batches, then. I'd better start early.|You shouldn't have offered.|I wanted everyone to have a good meal.
-The baker wants to pay me in bread for repairing his roof. How much bread is a day's work worth?|A loaf a day for a week?|That would cover breakfast for the family. I'll ask him.|Do you trust him to pay up?|Aye. Last time he brought it round warm before I even got home.|That's your problem.|I only wanted a second opinion.
-I took the afternoon off yesterday. First time I've walked around the market in years.|What did you come home with?|A little wooden horse for my girl. She's been carrying it everywhere.|Who minded the stall?|My brother. He sold more in an hour than I usually do all morning.|Must be nice to have time off.|It was. I'd forgotten how much I needed it.
-My daughter drew a giant coming to supper. She wants to know what to feed him.|A mountain of mashed potatoes.|She'll like that. She can draw a little lake of gravy on top.|What did she suggest?|One enormous pie. She's already drawn six people carrying it.|Tell her giants aren't real.|I'd rather hear how she plans to fit him through the door.
+tale_zombie_3 zombie 3 any
+Do you remember any old songs?|I heard a fiddler playing a tune I knew when I was alive. I can't remember a word of it.
+Do you remember the dance?|Aye. Two steps to the left. Then my wife used to take my hand.|What came after that?|I'd turn her round once. I can't hear that tune without reaching out a little.|Remember any more of the dance?|It's funny. My feet knew every step as soon as the fiddler started up again.
+Would you hum it for me?|If you promise to join in when you know it. I miss singing with someone.|I'll hum the low part.|There. That's the bit I couldn't quite hear in my head. Can we do it once more?|Got time for our tune?|I've been practicing your part so I can do both. Never sounds quite as good on my own.
+I don't know it, but I'd listen.|I'd like that. Give me a moment to find the start.
 
-wolf
-The smallest pup in my pack tried to join the howling last night. He squeaked, then went quiet.|Did you howl with him?|I did the softest howl I could. He tried again with his nose right up against mine.|How did the others react?|They waited for him to finish. Then we all joined in.|I'd have laughed.|He was trying his best. It took courage to start again.
-I found a bigger stick on the way here. Now I can't decide whether to go back for my old one.|What was special about it?|A friend gave it to me when I was little. I think I know which one I want now.|Can you carry both?|I can pick them both up. Getting between the trees is another matter.|They're just sticks.|One of them's been on every walk I've taken this year.
-A pup keeps pouncing on my shadow. How do I get him to follow me all the way home?|Make a game of it.|I could let him catch it every few steps. He'd like that.|What happens after sunset?|He holds on to the end of my tail. It's quite sweet, really.|Leave him behind.|He's little. He needs someone to show him the way.
-I found some old claw marks low down on a tree. I think I made them as a pup.|How can you tell?|One's a little crooked, just like the claw on my left paw.|Can you reach higher now?|Much higher. I put a new mark above the old one to show the pups.|Who cares about scratches?|I haven't been back that way since my mother was alive.
-I can tell when someone's about to get home long before I see them. Want to know how?|Is it the sound of their steps?|Sometimes. My favorite person drags one heel a little when they're tired.|Can you smell them on the wind?|From the far side of a field on a good day. That's when my tail starts going.|I'd rather not hear it.|All right. I'll keep it to myself.
+tale_zombie_4 zombie 1 any
+Who's been keeping you company?|There's an old dog in the village who still knows me. He followed me out past the last lantern last night.
+Did he get home safely?|I walked him back. He sat by the gate till I was out of sight.|You must mean a lot to him.|He'd wait at that gate for me every evening. I didn't think he'd still do it.|Seen the old dog again?|Every night. I wait till he's settled this time. He falls asleep with his nose on my boot.
+Did you know him as a pup?|I used to carry him in one hand. You should see the size of him now.|Does he still try to climb up?|Yes. I sit on the ground for that now. Saves us both a tumble.|How's that great big pup?|He got all the way onto my lap. I'm afraid we're both a bit stiff today.
+I hope you see him again.|I know just where to find him.
 
-cat
-I left a mouse for someone once. You should've heard the shriek. Was it a bad gift?|Some people are scared of mice.|Oh. I thought they'd be pleased I'd caught it for them.|Was the mouse still alive?|Of course. I thought they might like to catch it themselves.|That's disgusting.|I spent all morning catching it.
-I fell asleep in the sun and woke up in the shade. How long was I out?|Long enough to miss lunch?|Possibly. I'd better eat something just in case.|Did you have a good nap?|I dreamt I was asleep in the sun. It was lovely.|How would I know?|I thought you might've seen me earlier.
-I want to be picked up, but I don't like it when people reach for me. How do I explain that?|Ask them to let you climb up.|Yes. A bent knee would help. I can manage the rest.|Where do you like to sit?|On a shoulder. You can see for miles, and there's a warm neck to lean on.|Make up your mind.|I have. I just told you.
-Someone in the village keeps calling me a stray. I've lived there longer than he has.|Does he know your name?|He does now. I introduced myself this morning. He dropped his bread.|Where do you usually sleep?|The baker's, most nights. Her old dog leaves me the warm end of his blanket.|You do look a bit scruffy.|I came through a hedge. What's your excuse?
-I chased a red leaf half the way here. Every time I let it go, the wind brought it back.|Did you finally catch it?|Yes. I put a paw on it and we both had a little rest.|I bet you'd like a bit of string.|Only if you pull it very slowly and pretend you can't see me coming.|You're too old for that.|You'll have to tell the wind to stop, then.
+tale_skeleton_0 skeleton 0 any
+Any news from the treetops?|A wren nested in my ribs last spring. She's back with a beak full of twigs.
+Will you let her stay?|For a while. Last year I got to see the little ones learn to fly.|Where did they land?|On my arm, mostly. I'd hold it out a little farther each time.|How's the nest?|She's lined it with wool. One of last year's little ones helped. I knew him by the way he landed on my elbow.
+How do you sleep?|Standing up, very carefully. She's a light sleeper.|What happens when you sneeze?|She gives me a very hard look. I've been trying to let her know in advance.|Getting any sleep these days?|Plenty. She tucks her head in just as I settle down. We've got it down to a fine art.
+I think she likes you.|That's a relief. I'd hate to think I was her last choice.
 
-fox
-I buried a berry last winter. Now there's a whole bush growing there. Can I get another one that way?|Try planting a few more.|I know a sunny spot. I'll leave room for a path this time.|How many berries did you get?|Enough to share with my sister. She wants to know where I buried the rest.|You just got lucky.|Maybe. I'm still going to try again.
-I found a brass button with a little loaf stamped on it. I think it belongs to the baker, but I'd love to keep it.|Ask if you can have it.|He might say yes. I could offer him a few berries in trade.|Is his coat missing one?|I didn't look. I'll check before I add it to my collection.|Hand it back, thief.|I found it in the road. I haven't stolen anything.
-A hunter followed my tracks right to the middle of a snowy field. Then they just stopped.|How did you get away?|I walked backwards in my own prints, then hopped over a wall.|Did the hunter see you?|No. I watched him scratching his head for ages from the other side of the wall.|He'll catch you next time.|I was hoping you'd be glad I got away.
-I marked a path with shiny stones for my little brother. He picked up every one on his way home.|So he found his way home?|Straight to our den. Then he handed me the stones to put back for tomorrow.|Try marking the trees instead.|A scratch at each turn would work. He can't carry a tree home.|Sounds like a nuisance.|He's learning. I got lost plenty of times at his age.
-I used to run the moment I heard boots on gravel. These days I sometimes stay to say hello.|What's changed?|I got to know a few people. It's easier when you recognize the footsteps.|How do I sound?|You slow down when you see me. That's how I know I can come closer.|You should keep running.|I thought I was safe talking to you.
+tale_skeleton_1 skeleton 0 any snub
+Get anything nice lately?|A child gave me a pair of red mittens. Do they look all right on me?
+That red suits you.|She picked the color herself. I'll tell her you liked it.|Did she make them herself?|She said the first one took a week. The second one went much quicker once she found out how many thumbs I had.|Did you tell her I liked the red?|Yes. She showed me the matching pair she'd made for herself. We stood there waving at each other.
+A bit big for those fingers.|I know. I'm keeping them anyway. She made them for me.|Could she take them in a bit?|I think so. Last time she asked me to take a hand off and leave it with her for size.|Did you get the mittens fitted?|Yes. I stayed for the fitting. All of me.
+You look ridiculous.|I was hoping she'd see me wearing them.
 
-cow
-My calf thinks the moon's a bucket of milk. She asked me where it goes when it's empty.|What did you tell her?|I said I'd find out. She wants a proper answer by moonrise.|Tell her it takes a month to fill.|Oh, we could watch it together. She'll spot the first little sliver before I do.|That's a silly question.|She's only seen a few full moons.
-My calf picked daisies for me today. I nearly ate them before she told me they were a present.|What did you do with them?|She tucked them behind my ears. I stood very still for her.|Did she pick any for herself?|A whole mouthful. Apparently hers were for eating.|I'd have eaten them anyway.|She spent all morning choosing the nicest ones.
-A little bird's been riding on my back. She comes along every time I cross the meadow.|Why do you think she does it?|My hooves stir up grasshoppers. She's figured out where to get an easy breakfast.|Does it tickle?|Terribly, especially when she walks up the back of my neck.|Shake her off.|I like the company. It's a long walk.
-My calf asked if clouds taste like cream. Who do you suppose would know?|Ask a bird.|There's a goose who flies over every morning. I'll call up to her.|Have you ever walked through fog?|Oh, of course. I'll take her up the hill next time the clouds come down.|Tell her to stop asking questions.|But I want to know too.
-The herd follows me home at dusk. I hurt my foot yesterday and I'd like to go a little slower.|Will they wait for you?|I think so. They waited for our oldest cow all last winter.|Could someone else lead today?|My sister knows the way. I'll ask her to take the calves ahead.|Just keep up.|It hurts to put any weight on it. I'll have to rest.
+tale_skeleton_2 skeleton 0 any
+How's your playing coming along?|I play the fiddle, but my elbow clicks on every downstroke. You can hear it all the way across the square.
+Can you work it into the tune?|On a jig, yes. It's the slow dances that give me trouble.|Maybe play those with a friend?|I know a fine cellist. He'd drown me right out if I asked him nicely.|Did the cellist help?|Yes. Took us a while to start, though. His knee clicks in exactly the same spot.
+Does anyone mind?|The drummer likes it. Says it's the first time I've kept a steady beat.|Has he always played with you?|Since the day I asked him to slow down. Says he's waiting for me to catch up.|How's your drummer?|He took the night off and let me keep time. Easiest money my elbow's ever made.
+I bet I'd dance to it.|I'd like to see you try. I've a very quick elbow.
 
-pig
-A friend knitted me a scarf. It keeps slipping off, and I don't want her to think I dislike it.|Ask her to shorten it.|She'd know how. I'll wear it when I go to see her.|What color is it?|A lovely deep green. She dyed the wool with cactus herself.|You look silly in a scarf.|She made it specially for me.
-I marked a truffle patch with a white stone. When I came back, I realized the whole hill's covered in them.|Can you sniff it out again?|After a bit of rain, yes. They smell much stronger then.|What else was nearby?|A split oak with a beehive. Oh, I know just where to look now.|That wasn't very clever.|It was getting dark. I did my best.
-I'm trying to grow potatoes. How long do I have to wait before I can dig one up to see how it's doing?|Wait until the leaves turn yellow.|That long? I'd better find something else for supper.|When did you plant them?|This morning. I've already been back twice to check.|Leave the farming to someone else.|I was looking forward to sharing the first crop.
-My little sister's scared of the dark. I promised I'd stay awake till she fell asleep, but I keep nodding off.|Curl up beside her.|She does like to rest her chin on my back. I could do that every night.|Does a little light help?|She loves fireflies. I'll take her to watch them before bed.|She'll get over it.|Maybe. I'd still like to help her tonight.
-There's an apple tree growing inside a ruined tower. How do you suppose it got there?|Someone tossed an apple core.|I like thinking of someone having their lunch there all those years ago.|Maybe it used to be a garden.|There are roses growing by the old steps. I wonder what else is under the ivy.|Who cares? It's a tree.|I was just wondering about the people who lived there.
+tale_skeleton_3 skeleton 2 any
+Met anyone kind lately?|A little boy asked if I ever get cold. He was halfway out of his coat before I could answer.
+What did you tell him?|That I'm quite comfortable. Then I helped him with his buttons.|Was he happy with that?|He asked if he could give me a hug instead. I took him up on it.|Seen the boy with the coat?|He can do his own buttons now. He ran all the way over to show me.
+Do you miss feeling warm?|Sometimes. Mostly I miss warming my hands around a cup.|I could sit with you for a bit.|I'd like that. A cup used to take a good long while to go cold.|Have time for another sit?|Always. I've been looking forward to the part where neither of us has to get up yet.
+That was sweet of him.|I thought so. Hope he keeps that about him.
 
-sheep
-A robin took a tuft of wool for her nest. Then she came back with friends. Is the bare patch very obvious?|It's already growing back.|Good. I don't mind sharing, but I miss having wool on that side.|You look a bit lopsided.|I was afraid of that. I hope they're warm, at least.|You look awful.|You could've been a little kinder.
-My twin and I keep getting mixed up. How can we help people tell us apart?|Wear different ribbons.|She likes yellow and I like blue. We could pick some out at the market.|Do you sound alike?|Only when we're talking. You'd know her laugh anywhere.|You all look the same to me.|Even our little brother can tell us apart.
-A butterfly landed on my nose just as I felt a sneeze coming. I tried so hard to hold it in.|Did you manage it?|Almost. She flew off just in time and came right back afterwards.|What color was she?|Blue with little silver spots. I got a very close look.|That's hardly a story.|It was the nicest part of my morning.
-I can't see past my fringe anymore. Should I get it trimmed or wait till shearing day?|Get it trimmed now.|Probably wise. I walked straight into my cousin yesterday.|When's shearing day?|Another fortnight. That's a long time to be looking at wool.|You look like a mop.|I was asking for advice.
-A lamb asked what a hug feels like. How would you describe it?|Like being warm all over.|That's just how I feel when the flock curls up together.|Did you offer her one?|I did. She leaned in for a moment, then asked for another.|Why bother explaining?|She asked me. I wanted to give her a good answer.
+tale_skeleton_4 skeleton 3 any
+Catch up with anyone lately?|An old friend recognized me at the market. I've changed a fair bit since we last met.
+How did they know it was you?|My laugh, apparently. She heard it from three stalls away.|What was so funny?|A hat blew off a merchant and landed right on a pig. She'd been laughing at the same thing.|Did she recognize anything else?|Apparently I still tilt my head the same way when I'm trying to hear her. I didn't know I did that.
+Were you glad to see her?|Very. We sat talking until the merchants started packing up.|Did you talk about old times?|A little. Mostly she wanted to know how I'm doing now. That meant a lot.|Are you two still in touch?|We're meeting at the market again. She wants me to meet her kids.
+I'd have liked to see that.|You could've heard us from the other end of the street.
 
-rabbit
-There's a wide puddle right outside my burrow. The little ones are afraid to jump it.|Put a few stones across it.|I've seen them hop from rock to rock for fun. That might just work.|Can they go around?|If we dig out the old side tunnel. I'd forgotten we had one.|Let them get wet.|Cold, wet kits are miserable company.
-I practiced saying hello the whole way here. Then I saw you and forgot every word.|Hello. I'm glad you came.|Hello. Oh, that was easier than I thought.|What were you going to say?|Something about the lovely smell of your cooking. That part's still true.|Get on with it.|Right. I'll keep it short.
-My ears keep giving me away when we play hide and seek. Where would you hide?|In a patch of tall grass.|If I keep still, I bet I can fool my brother this time.|Could you be the seeker?|Oh, I'm good at that. I can hear every little giggle.|Find another game.|But this one's my favorite.
-I found some wild carrots growing where my mother first taught me to dig. I wish I could bring her one.|Does she live far away?|Across the river. I'll take her one when the water goes down.|What did she teach you?|Dig around the carrot first. If you just tug, you get a mouthful of leaves.|It's only a carrot.|I think she'd remember that spot too.
-I crossed an open field on my own today. First time I've gone that far without my sister.|What made you try today?|I saw the first clover blooming on the far side. I wanted to bring her some.|Were you scared?|A bit. I stopped to listen twice, but I made it all the way across.|That's nothing.|It was a long way for me.
+tale_creeper_0 creeper 0 any
+What held you up?|There was a cat asleep in the middle of the bridge. I waited an hour for her to move.
+How did you get across?|A fisherman called her over. I've never been so grateful to see a fish.|Did you thank him?|Twice. Once from each side of the bridge. I don't think he knew what he'd done.|Is the bridge clear these days?|There's a little basket by the fisherman now. I can get all the way across before she even wakes up.
+Scared of a little kitten?|She looked small from your end of the bridge, maybe.|How little are we talking?|She'd fit in a flowerpot. I've seen her do it.|Had any more trouble getting across?|Someone moved the flowerpot to the far bank. I've been keeping a very close eye on it.
+I can wait till you catch your breath.|Thanks. I'm doing a bit better now.
 
-chicken
-One of my eggs came out blue this morning. I've never seen one like it.|How blue are we talking?|Pale blue, like the sky just before sunrise. A few brown freckles at one end.|Have the others seen it?|They've all had a look. Even the rooster came over to see what the fuss was about.|So what?|I thought you might like to hear about it.
-One chick keeps falling behind on our walks. He stops to look under every leaf.|What does he find?|Mostly beetles. Yesterday he found a tiny frog and called us all back.|Could he lead for a while?|We'd take all day to get anywhere. Mind you, the others might like that.|Leave him to catch up.|He's too small to be out there alone.
-My chicks found a round stone and decided it's an egg. They've been taking turns keeping it warm.|Have you told them it's a stone?|Twice. They want to give it one more day, just in case.|Are they taking good care of it?|Very good care. The youngest even brought it some straw.|Toss it out.|I'd rather let them figure it out.
-Our rooster starts crowing long before dawn. Have you ever had any luck getting one to sleep in?|Is something waking him up?|The miller lights his lantern early. I wonder if that's what he sees.|Have you spoken to him?|Yes. He thinks he's the one who makes the sun come up.|Stop complaining.|You'd be tired too if you woke up that early.
-I found a patch of wild wheat by the river. I'd love to take the chicks, but the bank's steep.|Is there a gentler path?|There's a slope by the old mill. A longer walk, but we could manage it.|Could you bring some back?|Yes, I could carry a whole stalk. They'd love picking off the grains.|Let them fend for themselves.|They only hatched a few days ago.
+tale_creeper_1 creeper 0 any
+What's the occasion?|It's my friend's birthday soon. I've made the cake, but I'm nervous about getting near the candles.
+Let your friend light them.|Good idea. I'll bring the cake out first and stand well back.|Could you sing from there?|I can sing from quite a distance. I might even hit the high notes if I'm far enough away.|How'd the birthday song go?|I sang so loud she found me straight away. She came over with the first slice.
+You could use glow berries.|Oh, she'd love those. We used to pick them together.|Could you spell her name with them?|If I make the letters very small. I wish I'd baked a wider cake.|Did the berries work?|She blew on them out of habit. Then we spent ages arranging them to spell other people's names.
+I bet she'll love seeing you.|I hope so. I've been working on this cake all morning.
 
-pet
-I found a lovely spot for a nap. There's room for two if you tuck your feet in.|Save me a spot.|I'll keep it warm for you. Come over when you're done cooking.|What's so nice about it?|It's warm, and you can hear the stream. I fall asleep just listening to it.|I'd rather sleep alone.|Oh. I'll leave you be.
-I like guessing who's coming by the sound of their steps. Want to know how I recognized you?|Go on, tell me.|You stopped when you saw me. Most people just walk on by.|Did I give myself away?|You said hello before I even turned around. That helped.|I haven't got time.|I'll let you get back to it.
-I watched a merchant pull a whole cake from a tiny pouch. How do you suppose he did it?|Sounds like an enchanted pouch.|Imagine all the snacks I could bring on a walk with one of those.|Did you see inside it?|I tried. He closed it rather quickly when he saw me looking.|You imagined it.|I tasted a piece. I remember the icing.
-I dreamt we went looking for treasure together. We dug for hours. Want to know what we found?|Was it gold?|One gold coin and a little map. We were both too muddy to read it.|Was there anything to eat?|A tin of biscuits. You split the last one with me, even in my dream.|I don't care about dreams.|I liked the part where we went together.
-I usually wake up at every little sound. Would you mind if I rested near you for a bit?|Of course. I'll keep watch.|Thank you. I'll be right here if you need me.|Has it been a long day?|A long night, too. Something kept moving around in the bushes.|Go somewhere else.|All right. I'll find a quiet spot.
+tale_creeper_2 creeper 0 any
+Going anywhere later?|I'm meeting a friend on the road after dark. How do I let them know it's me without giving them a fright?
+Agree on a signal.|We both know the same little tune. I could hum the first bit.|How does the tune end?|He knows the end much better than I do. He could sing that part back.|How did your signal work?|We were both humming the first bit. Took us three goes to realize we could just come round the bend.
+Call their name from a distance.|That's easy enough. I'll do it before they round the bend.|What if somebody else answers?|Then I'll have to ask if they've seen a friend of mine with exactly the same name.|Did you find your friend?|Yes. I called out and two people answered. I wish I'd seen your face just now.
+Maybe you could meet before dark.|That'd make it easier. I'll ask.
 
-polar_bear
-I'm trying to walk quietly so I don't scare the little ones. Could you hear me coming?|Only the last few steps.|That's better than yesterday. A whole flock of birds took off when I came over the hill.|I heard a twig snap.|I stepped on a branch. Hard to see what's right under my nose sometimes.|From a mile away.|I was really trying.
-I can swim for hours but I get tired walking up hills. Do you prefer land or water?|I like a good swim.|Then you'd love the cove I came from. You can see straight to the bottom.|I'll stay on dry land.|My brother says the same. He'll walk halfway round a lake to keep his paws dry.|What does it matter?|I was trying to get to know you.
-A snow hare curled up between my paws while I was asleep. I woke up afraid to move.|What happened when it woke up?|It stretched, looked up at me and hopped away. I think I was more nervous than it was.|How long did you wait?|Until my left paw went numb. Then I had to wiggle a toe.|Should've eaten it.|I quite liked having it there.
-I followed the smell of supper a long way once and ended up beside a very surprised fisherman.|Did he share?|He did, once I asked. I brought him a fish the next morning.|Did you scare him?|A little. He nearly went into the water when I said good evening.|You should've stayed away.|I didn't know anyone was there till I got close.
-When I was a cub I used to sit on my brother's back to see over the snow. He tried it on me yesterday.|How did that go?|We both went straight through the crust. It took ages to dig ourselves out.|Is he bigger than you?|Much bigger. I should've known what would happen when he started laughing.|That sounds stupid.|We had fun. We don't see each other often.
+tale_creeper_3 creeper 0 any
+Looking for work?|The baker offered me work keeping mice out of her flour. I'm not sure she knows how quiet I am.
+Have you caught any?|I caught one asleep in the scoop. I took him outside, scoop and all.|What happened to the mouse?|He found his way back before I did. I think he knows another way in.|Any luck with the mouse?|Found a hole under the door. He sat there watching me plug it from the wrong side.
+Why did she pick you?|I can stand still for hours, and she knows I won't eat the flour.|What about the bread?|The bread's another matter. I get a little loaf at the end of every shift.|Still working at the bakery?|Yes. I get to pick the loaf now. I'm trying a different one each week.
+She could get a cat.|I thought we had a good thing going.
 
-traveler
-I promised to bring a friend something from my travels. I've barely a copper left. Any ideas?|Bring a story from the road.|She loves a good tale. I'll tell her about the ferryman and the witch.|What does she like?|Wildflowers. I could press a few between the pages of my map.|Should've saved your money.|I had to pay for a place to sleep.
-A stranger shared a fire with me last night. We sat for hours without saying a word. Was I rude?|Quiet company can be nice.|I thought so too. We were both tired, and the fire was warm.|How did you part?|He wished me safe travels and offered me breakfast. I suppose that answers it.|Yes. I'd have left.|I hope he didn't take it that way.
-The road ahead forks at an old stone arch. A merchant told me to take the longer path.|Did he say why?|The short one's flooded. I was hoping the water might've gone down by now.|Is the long way worth seeing?|It goes past a ruined keep. I've always wanted a closer look at the carvings.|Figure it out yourself.|I was only making conversation.
-I once walked two days just to thank someone. She didn't even remember what she'd done.|What did she do for you?|She gave me a hot meal when I hadn't eaten in days. I still remember the taste.|Was she glad you came?|She was. She asked me to stay for supper, so I did the washing up.|What a waste of a trip.|It mattered to me that she knew.
-I try to learn something from every cook I meet. What's one thing you'd teach a beginner?|Taste as you go.|That would've saved me a whole pot of salty stew last winter.|Start with one simple dish.|My father made a wonderful soup. I think I'll ask him to show me.|Stay out of the kitchen.|I'd still like to learn.
+tale_creeper_4 creeper 2 any
+What was the best part of your week?|The village painter put me right in the middle of a portrait. I've never been in one before.
+Who stood next to you?|The baker and her little girl. The little one held on to me the whole time.|Were you nervous?|I was. She whispered she was afraid she'd sneeze if she had to hold still much longer. That helped.|Did she manage not to sneeze?|Just. The painter caught us both trying not to laugh. That's my favorite bit.
+Did you get to see it?|Yes. He even got the little patch of moss on my cheek.|Does it look like you?|It does. I keep going back to see how I look standing there with everybody.|Is the picture up somewhere?|It's hanging in the bakery. The little girl points me out to everyone. “That one's my friend.”
+I'd love to see it.|I'd like that. It takes me a minute to find myself every time.
+
+tale_villager_0 villager 0 any
+Anything new at the market?|My little one's opened a shop. Three pebbles for a leaf. I bought the lot.
+What's on sale tomorrow?|Pinecones. I've been picking up pebbles all the way here.|Is there a favorite kind of pebble?|The shiny ones are worth two. I'm getting to be quite the expert.|What did a shiny pebble get you?|A pinecone and a kiss on the nose. I think the second bit was just for me.
+Any chance of a discount?|I asked. Apparently family pays full price.|Even on your birthday?|I'll ask. I suspect a birthday means I have to buy for everybody.|Any luck getting that discount?|She's offered to give me the ninth leaf for free. She can only count to eight.
+I'd like to see that shop.|You'll know it by the way she shouts “Open!” at the top of her lungs.
+
+tale_villager_1 villager 0 any
+Need a hand with anything?|I'm cooking for eighteen people at the harvest feast. I've only ever cooked for four.
+Ask the others to bring a dish.|I could make the stew and leave the bread to someone else. That's a relief.|What's going in the stew?|Whatever turns up. If I get another sack of carrots I may have to call it carrot soup.|How was the feast?|I'd hardly set the pot down before everyone started passing things around. I got to sit and eat with them.
+How big is your pot?|Big enough for six. Three batches, then. I'd better start early.|Do you have someone to help you?|I do. My daughter has volunteered to taste all three batches.|How did your taste tester do?|She recommended combining all three. I asked her where she'd like me to put them.
+I hope it all goes well.|Thanks. I might start with a good night's sleep.
+
+tale_villager_2 villager 0 any
+Been offered any interesting trades?|The baker wants to pay me in bread for repairing his roof. How much bread is a day's work worth?
+A loaf a day for a week?|That would cover breakfast for the family. I'll ask him.|Would that be enough?|For a friend, yes. He patched a hole in my roof one winter and never charged me a thing.|What did you settle on for the roof?|A loaf a day and a lesson in baking. I start tomorrow before sunrise. I didn't think to ask about that part.
+Do you trust him to pay up?|Aye. Last time he brought it round warm before I even got home.|How did he manage that?|His daughter ran it over. I took the long way back to see if the tiles looked straight.|How are the new tiles holding up?|His daughter says he stood outside in the rain to check. He brought me a loaf just to say thanks.
+Ask for some butter, too.|You've done this before, haven't you?
+
+tale_villager_3 villager 1 any
+Had any time to yourself?|I took the afternoon off yesterday. First time I've walked around the market in years.
+What did you come home with?|A little wooden horse for my girl. She's been carrying it everywhere.|What's she called it?|So far, Horse. I spent all evening making suggestions. She likes Horse.|How's Horse?|He has a stable, three wooden friends, and a much nicer blanket than I do.
+Who minded the stall?|My brother. He sold more in an hour than I usually do all morning.|Would he do it again?|He offered. I might go to the market next week and come home with nothing at all.|Enjoy your afternoon off?|I sat by the fountain and watched people go by. Someone asked for the time and I had no idea.
+That sounds nice.|It was. I'd forgotten how much I needed it.
+
+tale_villager_4 villager 0 any
+What's for supper at your place?|My daughter drew a giant coming to supper. She wants to know what to feed him.
+A mountain of mashed potatoes.|She'll like that. She can draw a little lake of gravy on top.|How big is his spoon?|She says he can use a shovel. She's already got him a little boat for the gravy.|Did the giant get his potatoes?|Yes, and now there's a tiny fisherman in the gravy. I haven't dared ask what he's fishing for.
+What did she suggest?|One enormous pie. She's already drawn six people carrying it.|How will they get through the door?|Apparently the giant has to wait outside while they take off the roof.|Did they get the pie in?|She drew them eating out in the garden instead. Now she's doing a picture of the washing up.
+I'd ask him what he likes.|Oh, she'll have fun writing that letter.
+
+tale_wolf_0 wolf 0 any
+How's the pack?|The smallest pup in my pack tried to join the howling last night. He squeaked, then went quiet.
+Did you howl with him?|I did the softest howl I could. He tried again with his nose right up against mine.|Did he get a little louder?|Just a bit. I could feel his whiskers buzzing against mine.|How's the little one singing?|He's doing the long notes now. He still leans on me to get started.
+How did the others react?|They waited for him to finish. Then we all joined in.|Who gets to start the next one?|He does, if he wants to. I'm hoping he will.|Who started the last howl?|The pup. He was so excited he woke the lot of us up an hour early.
+I squeak when I sing, too.|You'd fit right in. We could use a few more high voices.
+
+tale_wolf_1 wolf 0 any
+Find a good stick?|I found a bigger stick on the way here. Now I can't decide whether to go back for my old one.
+What was special about it?|A friend gave it to me when I was little. I think I know which one I want now.|Can you still find it?|I could find it in a whole heap of sticks. My teeth fit the dents just right.|Did you get the old stick back?|Yes. I carried it the whole way home. It still fits.
+Can you carry both?|I can pick them both up. Getting between the trees is another matter.|Have you tried going sideways?|I did. Turns out it's hard to see where you're going with a mouth full of branches.|Any luck with both sticks?|Yes. A friend took one end, I took the other and we walked right into the same tree.
+I couldn't choose either.|Thank you. Nobody seems to appreciate how difficult this is.
+
+tale_wolf_2 wolf 0 any
+Who tags along on your walks?|A pup keeps pouncing on my shadow. How do I get him to follow me all the way home?
+Make a game of it.|I could let him catch it every few steps. He'd like that.|What'll you do if he catches it?|Fall over, of course. That's how he knows he got me.|Did he catch your shadow?|Six times on the way home. The last time he fell over too, just for the fun of it.
+What happens after sunset?|He holds on to the end of my tail. It's quite sweet, really.|Does he ever fall asleep that way?|Yes. I have to walk very slowly for the last little bit.|Did the pup stay awake this time?|He let go of my tail and walked ahead for a bit. Kept turning around to see if I was still there.
+Maybe he just likes being with you.|Good. I like being with him.
+
+tale_wolf_3 wolf 3 any
+Been anywhere familiar?|I found some old claw marks low down on a tree. I think I made them as a pup.
+How can you tell?|One's a little crooked, just like the claw on my left paw.|Were you measuring how tall you were?|Mum was. She'd have me stretch up as far as I could.|Go back to your tree?|I found Mum's mark way up the trunk. I can put my paw right over hers now.
+Can you reach higher now?|Much higher. I put a new mark above the old one to show the pups.|Did the pups try it?|One of them got a running start. I've been informed I need to measure again.|How tall are the pups now?|One's almost up to my old mark. I let him stand on my foot for the last little bit.
+I'm glad you found them.|So am I. I'd forgotten how small I was.
+
+tale_wolf_4 wolf 2 any
+How do you know when someone's home?|I can tell when someone's about to get home long before I see them. Want to know how?
+Is it the sound of their steps?|Sometimes. My favorite person drags one heel a little when they're tired.|What happens on those days?|I walk the last bit beside them. We can play later.|How's your favorite person?|I heard both heels dragging yesterday. They were walking backwards to try to fool me. It nearly worked.
+Can you smell them on the wind?|From the far side of a field on a good day. That's when my tail starts going.|Can you stop your tail if you try?|Yes. Briefly. Then it all comes out in one big wag.|Been practicing that tail trick?|Yes. I managed three whole seconds. I think my ears gave me away, though.
+I bet they know you're waiting.|I hope so. I like knowing someone's waiting for me.
+
+tale_cat_0 cat 0 any
+Ever give somebody a present?|I left a mouse for someone once. You should've heard the shriek. Was it a bad gift?
+Some people are scared of mice.|Oh. I thought they'd be pleased I'd caught it for them.|What else could you bring?|I found a very good feather once. Looked a bit like a mouse, actually.|How'd the feather go over?|It went on a hat. They've been wearing my present all week.
+Was the mouse still alive?|Of course. I thought they might like to catch it themselves.|Did they catch it?|Yes. In a cup. No fun at all.|Any more hunting lessons?|They saw a mouse, went straight for the cup and caught it. I was so proud.
+I'd prefer a flower myself.|Excellent. Flowers hardly ever get away.
+
+tale_cat_1 cat 0 any
+Have you been asleep?|I fell asleep in the sun and woke up in the shade. How long was I out?
+Long enough to miss lunch?|Possibly. I'd better eat something just in case.|What if you've had lunch already?|Then this is a late lunch. They do that in the village.|Keeping track of your meals?|I got a friend to wake me for lunch. Now we both have a very pleasant nap afterwards.
+Did you have a good nap?|I dreamt I was asleep in the sun. It was lovely.|Do you ever dream you're awake?|Once. I got up, went outside, got cold and crawled right back into bed.|Any good dreams lately?|I dreamt the patch of sun followed me around. I could sleep wherever I liked.
+I'm a little jealous.|I'll let you know when the sun gets back.
+
+tale_cat_2 cat 2 any
+Want to sit with me?|I want to be picked up, but I don't like it when people reach for me. How do I explain that?
+Ask them to let you climb up.|Yes. A bent knee would help. I can manage the rest.|Claws in, please.|Of course. Unless you stand up suddenly. Then I'm afraid it's every cat for themselves.|How's the climbing going?|Somebody knelt down and waited for me to decide. I was up there in a second.
+Where do you like to sit?|On a shoulder. You can see for miles, and there's a warm neck to lean on.|What if I need that shoulder?|Oh, only for a minute. Just long enough to fall asleep.|Tried any good shoulders lately?|The tailor's, yesterday. She hums while she works. I could feel the tune all the way down to my toes.
+I'll stay down here with you.|Oh. I didn't know that was an option. Yes, please.
+
+tale_cat_3 cat 1 visitor snub
+How's village life?|Someone in the village keeps calling me a stray. I've lived there longer than he has.
+Does he know your name?|He does now. I introduced myself this morning. He dropped his bread.|You spoke to him?|Of course. He's new. Someone ought to make him feel welcome.|Seen your new neighbor?|He greets me by name now. I waited until he put his bread down to answer.
+Where do you usually sleep?|The baker's, most nights. Her old dog leaves me the warm end of his blanket.|How'd you two meet?|We both went for the same spot. He scooted over a bit. I did too.|How's the old dog doing?|He was cold last night, so I gave him the warm end. Once he got settled I slept on top of him.
+You do look a bit scruffy.|I came through a hedge. What's your excuse?
+
+tale_cat_4 cat 0 any
+What were you chasing?|I chased a red leaf half the way here. Every time I let it go, the wind brought it back.
+Did you finally catch it?|Yes. I put a paw on it and we both had a little rest.|Did you let it go again?|I lifted one toe. That was plenty.|Still chasing that leaf?|I found it in a puddle. Fished it out. I'm waiting for it to dry off so we can play again.
+I bet you'd like a bit of string.|Only if you pull it very slowly and pretend you can't see me coming.|How will I know when you're ready?|You'll see the tip of my tail twitch. You're supposed to ignore that.|Any tips for playing with string?|Try looking the other way just when I pounce. I can never quite surprise you otherwise.
+You can catch your breath here.|Just for a minute. I think it's waiting for me.
+
+tale_fox_0 fox 0 any
+How's the berry hunting?|I buried a berry last winter. Now there's a whole bush growing there. Can I get another one that way?
+Try planting a few more.|I know a sunny spot. I'll leave room for a path this time.|Did you have trouble getting in?|In, no. Getting back out with my fur still on was a bit tricky.|Did you leave room for that path?|Yes. Two foxes wide. My sister likes to stop and eat every few steps.
+How many berries did you get?|Enough to share with my sister. She wants to know where I buried the rest.|Do you remember?|I remember exactly how many there are. That's a start.|Found the missing berries?|Two patches so far. My sister's keeping a map. She won't tell me where she hid it.
+I'd be tempted to eat them all.|Me too. That's why I've only got one bush.
+
+tale_fox_1 fox 0 any snub
+Found anything shiny?|I found a brass button with a little loaf stamped on it. I think it belongs to the baker, but I'd love to keep it.
+Ask if you can have it.|He might say yes. I could offer him a few berries in trade.|What do you like about it?|There's a little chip where the crust should be. It looks like someone took a bite.|Did you get to keep the button?|He traded me a spare for a handful of berries. Mine has the little bite out of it.
+Is his coat missing one?|I didn't look. I'll check before I add it to my collection.|You could ask how he lost it.|I will. If a button can pop that far, I want to hear the story.|Was it the baker's button?|His coat had all of them. Turns out there's a whole tin of them at the tailor's. I got to pick one.
+Hand it back, thief.|I found it in the road. I haven't stolen anything.
+
+tale_fox_2 fox 0 any
+Ever have a close call?|A hunter followed my tracks right to the middle of a snowy field. Then they just stopped.
+How did you get away?|I walked backwards in my own prints, then hopped over a wall.|How did you learn to do that?|I used to follow my mother home. One day her tracks stopped, and there she was behind me.|Taught anyone your trick?|My brother. Halfway through the lesson I realized I couldn't find him.
+Did the hunter see you?|No. I watched him scratching his head for ages from the other side of the wall.|Were you scared?|Yes. My legs were shaking so hard I thought he'd hear my knees knocking.|Been back to that field?|I went with my sister. We took a different way home. I much prefer having her there.
+I'm glad you got home.|Thanks. So am I.
+
+tale_fox_3 fox 0 any
+How's your family?|I marked a path with shiny stones for my little brother. He picked up every one on his way home.
+So he found his way home?|Straight to our den. Then he handed me the stones to put back for tomorrow.|Will you put them back?|Yes. I think it's become a game. He checks the first spot every morning.|How's the trail of stones?|He put them out for me this time. Took me all the way round the hill to his favorite patch of berries.
+Try marking the trees instead.|A scratch at each turn would work. He can't carry a tree home.|Want to bet he'll try?|Oh, he'll try. Last week he brought home a branch longer than I am.|Did he bring a tree home?|A sapling, dirt and all. We planted it at the first fork in the path.
+Sounds like he loves those stones.|I washed one for him once. He's kept it under his chin ever since.
+
+tale_fox_4 fox 3 any
+Are you still wary of people?|I used to run the moment I heard boots on gravel. These days I sometimes stay to say hello.
+What's changed?|I got to know a few people. It's easier when you recognize the footsteps.|Can you tell who's coming?|Sometimes. There's a woodcutter with one boot that squeaks. I'm quite fond of that squeak.|Heard those boots lately?|He got a new pair. He whistles when he comes near my den now, so I know it's him.
+How do I sound?|You slow down when you see me. That's how I know I can come closer.|Would it help if I sat down?|If you have time. I like seeing your face without having to tip my head so far back.|Do I still need to slow down?|I know your steps now. I usually start coming over before you see me.
+I'm glad you stopped today.|Me too. I've been wanting to talk to you.
+
+tale_cow_0 cow 0 any
+Been looking at the moon?|My calf thinks the moon's a bucket of milk. She asked me where it goes when it's empty.
+What did you tell her?|I said I'd find out. She wants a proper answer by moonrise.|Where will you look?|I thought we'd look in the pond. Maybe that's where all the spilled milk goes.|What did you tell her about the moon?|We watched the reflection break up in little ripples. She says that's how all the stars get out.
+Tell her it takes a month to fill.|Oh, we could watch it together. She'll spot the first little sliver before I do.|Who do you think fills it?|Ask her and she'll tell you it's her grandmother. Biggest cow she's ever met.|Did she spot the moon filling up?|She did. Woke the whole herd to tell us Grandma was back at work.
+I'm wondering the same thing now.|I'll tell her there's two of us waiting on an answer.
+
+tale_cow_1 cow 0 any
+What made you smile today?|My calf picked daisies for me today. I nearly ate them before she told me they were a present.
+What did you do with them?|She tucked them behind my ears. I stood very still for her.|Did they stay put?|Until I tried to shoo a fly. Then she had to start all over again.|Any more flowers for your ears?|She picked a whole bunch for me. She knows about the flies now. Those are the spares.
+Did she pick any for herself?|A whole mouthful. Apparently hers were for eating.|How'd she choose yours?|She held each one up to her ear to see if it'd fit. She's very particular.|Any new rules about the flowers?|Yes. If she hands them to me, they're for wearing. If she drops them, we share.
+I might've done the same.|They're her favorite snack. It's an easy mistake to make.
+
+tale_cow_2 cow 0 any
+Have any company on the way?|A little bird's been riding on my back. She comes along every time I cross the meadow.
+Why do you think she does it?|My hooves stir up grasshoppers. She's figured out where to get an easy breakfast.|What's in it for you?|She spots flies long before I feel them. And sometimes she sings the whole way home.|Still getting breakfast together?|She brought a grasshopper along for me this time. I let her have it after a polite pause.
+Does it tickle?|Terribly, especially when she walks up the back of my neck.|Can you hold still?|For a little while. She likes to peek over my forehead and look me right in the eye.|Any more rides for that bird?|She took a nap between my ears. I had to turn my whole body to see where I was going.
+Must be nice to have company.|It is. I miss her on the days I go alone.
+
+tale_cow_3 cow 0 any
+Any questions for the cook?|My calf asked if clouds taste like cream. Who do you suppose would know?
+Ask a bird.|There's a goose who flies over every morning. I'll call up to her.|Will you be able to hear her?|She's a goose. I can hear her before I see her most days.|What did the goose say?|“Tastes wet.” My little one's asked me to find a goose who knows more about cream.
+Have you ever walked through fog?|Oh, of course. I'll take her up the hill next time the clouds come down.|What if the clouds tickle?|She'll laugh so hard she'll get a good taste. That's our answer either way.|Get to taste a cloud?|We went up in the fog and stuck our tongues out. She's decided she prefers milk.
+I'd like to know too.|If I find out, you'll be the first to hear.
+
+tale_cow_4 cow 2 any
+How's the herd?|The herd follows me home at dusk. I hurt my foot yesterday and I'd like to go a little slower.
+Will they wait for you?|I think so. They waited for our oldest cow all last winter.|Could you ask them today?|I will. It feels funny being the one who needs them to wait.|How did the walk home go?|I got up to ask and saw the whole herd moving at my pace. I didn't have to say a word.
+Could someone else lead today?|My sister knows the way. I'll ask her to take the calves ahead.|Who'll stay with you?|My oldest friend, I think. She's always happy to walk a bit and talk a lot.|How's that foot?|Better. We still take the slow way sometimes. We've got a lot to catch up on.
+I hope you can rest a bit here.|I can, thank you. That's part of why I came.
+
+tale_pig_0 pig 0 any
+Is something bothering you?|A friend knitted me a scarf. It keeps slipping off, and I don't want her to think I dislike it.
+Ask her to shorten it.|She'd know how. I'll wear it when I go to see her.|What if she asks why?|I'll tell her the truth. I'm tired of finding it in my dinner.|Did you get the scarf shortened?|Yes. She made the extra bit into a little one for my sister. We went out wearing them together.
+What color is it?|A lovely deep green. She dyed the wool with cactus herself.|How does green look on you?|Very nice, I think. I keep stopping to look in puddles.|Still admiring that scarf?|Yes. Right up until I walked into a puddle. Good thing a little mud washes right out.
+I'd love a scarf that long.|I could probably spare you half of mine.
+
+tale_pig_1 pig 0 any
+Looking for something?|I marked a truffle patch with a white stone. When I came back, I realized the whole hill's covered in them.
+Can you sniff it out again?|After a bit of rain, yes. They smell much stronger then.|What do they smell like?|A little like wet leaves. A lot like something I'd rather eat than explain.|Find the truffles yet?|I followed my nose right there. Would you believe the stone I picked was the only one with a spot?
+What else was nearby?|A split oak with a beehive. Oh, I know just where to look now.|How do you get past the bees?|I take the long way round. I learned that the hard way.|Remember to look by the hive?|Found the oak, found the stones, found my patch. And I still had time for a nap before the bees woke up.
+That sounds just like me.|Two of us could turn over a lot of stones.
+
+tale_pig_2 pig 0 any
+Growing anything?|I'm trying to grow potatoes. How long do I have to wait before I can dig one up to see how it's doing?
+Wait until the leaves turn yellow.|That long? I'd better find something else for supper.|What's the plan till then?|Stay away from the garden when I'm hungry. Starting now.|How's the potato crop?|I've left them alone. If I want to check, I go and look at somebody else's potatoes.
+When did you plant them?|This morning. I've already been back twice to check.|What do they look like so far?|Exactly like potatoes, if I'm being honest. I put them straight back.|Any signs of life?|A little green sprout. I had to sit there and watch it for a bit, just to be sure.
+I think you know the answer.|I do. I was hoping you'd give me a different one.
+
+tale_pig_3 pig 2 any
+Did you sleep all right?|My little sister's scared of the dark. I promised I'd stay awake till she fell asleep, but I keep nodding off.
+Curl up beside her.|She does like to rest her chin on my back. I could do that every night.|Who used to do that for you?|She did, funnily enough. Before she was old enough to be scared of anything.|Sleeping any better?|I woke up with her chin still on my back. Neither of us remembers who fell asleep first.
+Does a little light help?|She loves fireflies. I'll take her to watch them before bed.|Will you stay till she's ready?|As long as she likes. I'm usually the one who asks to count a few more.|How was the light show?|She spent the whole walk back trying to blink in time with them. Asleep by the time we got home.
+I was scared of the dark too.|Mind if I tell her? She thinks she's the only one.
+
+tale_pig_4 pig 0 any
+Been exploring?|There's an apple tree growing inside a ruined tower. How do you suppose it got there?
+Someone tossed an apple core.|I like thinking of someone having their lunch there all those years ago.|What would you take up there?|Bread and cheese. And an apple. I'd like to leave one for the next person.|Have lunch in that tower yet?|Right at the top. I planted the seeds by the old steps. I'd like to leave another tree for somebody to find.
+Maybe it used to be a garden.|There are roses growing by the old steps. I wonder what else is under the ivy.|Go have a look.|I'll have to get my snout dirty. One of my favorite things to do.|What was under the ivy?|A little stone path, just wide enough for two. There were flowers growing in the cracks.
+I wonder if the apples are good.|There's a very simple way to find out. I'll report back.
+
+tale_sheep_0 sheep 0 any
+Had any visitors yourself?|A robin took a tuft of wool for her nest. Then she came back with friends. Is the bare patch very obvious?
+It's already growing back.|Good. I don't mind sharing, but I miss having wool on that side.|How many friends came by?|I lost count after six. I started turning around to give them a fair shot at the other side.|How's the wool growing in?|Nice and even. I left the loose bits on a fence for them. Much less ticklish that way.
+You look a bit lopsided.|I was afraid of that. I hope they're warm, at least.|Maybe offer them the other side?|There's a magpie who might be interested. She was watching the whole thing.|Did you find that magpie?|Yes. I had to run a little to keep up with her. She thought I wanted the wool back.
+I think you look cozy.|Thanks. I hope they do, too.
+
+tale_sheep_1 sheep 0 any
+Got any family nearby?|My twin and I keep getting mixed up. How can we help people tell us apart?
+Wear different ribbons.|She likes yellow and I like blue. We could pick some out at the market.|Would you ever swap colors?|For a day, maybe. I'd like to find out who can tell even without the ribbons.|Did you switch ribbons?|Our little brother knew straight away. Said I kept looking over to see what color I was wearing.
+Do you sound alike?|Only when we're talking. You'd know her laugh anywhere.|What's her laugh like?|It starts with a little snort. Don't tell her I told you. Mine's worse.|Any luck telling you two apart?|People have taken to telling us jokes. I have to admit it's quite nice.
+I mix people up too.|We'll make it easy on you. Ask who came for the food. That's me.
+
+tale_sheep_2 sheep 0 any
+What did you see today?|A butterfly landed on my nose just as I felt a sneeze coming. I tried so hard to hold it in.
+Did you manage it?|Almost. She flew off just in time and came right back afterwards.|Could you hold still the second time?|Yes. She stayed until I went cross-eyed trying to see her.|Seen your butterfly since?|She landed on my knee this time. I could finally see how pretty she was.
+What color was she?|Blue with little silver spots. I got a very close look.|Do you think she'd land on me?|Maybe. She seemed to like the little yellow flowers in my wool. You could try one.|Any more tiny visitors?|A yellow one this time. I think she mistook me for a very big flower.
+I would've sneezed.|I did in the end. Frightened myself more than her.
+
+tale_sheep_3 sheep 0 any snub
+Thinking about a haircut?|I can't see past my fringe anymore. Should I get it trimmed or wait till shearing day?
+Get it trimmed now.|Probably wise. I walked straight into my cousin yesterday.|Did your cousin mind?|She suggested a haircut too. Once she'd got her breath back.|How's the new haircut?|I can see my cousin from the other end of the field now. She's very relieved.
+When's shearing day?|Another fortnight. That's a long time to be looking at wool.|Could you tie it up for now?|I could ask for a ribbon. I think I look quite nice with a little tuft on top.|Did you find a ribbon?|A purple one. I've been asked to keep the tuft even after shearing day.
+You look like a mop.|I was asking for advice.
+
+tale_sheep_4 sheep 2 any
+What did the little ones ask today?|A lamb asked what a hug feels like. How would you describe it?
+Like being warm all over.|That's just how I feel when the flock curls up together.|Would she know that feeling?|She sleeps right in the middle, always wriggling a little closer. Yes, I think she would.|Did she understand your answer?|She squeezed in beside me and said, “Like this?” Exactly like that.
+Did you offer her one?|I did. She leaned in for a moment, then asked for another.|How would you describe hers?|A little bony at first. Then she settled in and I didn't want to move.|Any more hugs?|She came looking for me yesterday. Said it was her turn to give me one.
+I don't always like hugs.|Fair enough. I like it best when I get to choose.
+
+tale_rabbit_0 rabbit 0 any
+Everything okay at home?|There's a wide puddle right outside my burrow. The little ones are afraid to jump it.
+Put a few stones across it.|I've seen them hop from rock to rock for fun. That might just work.|Can you find enough flat ones?|Plenty. I know where the little ones keep the good skipping stones.|Did the stones work?|They did. The puddle's gone now, but we still use the stones. It's a game now.
+Can they go around?|If we dig out the old side tunnel. I'd forgotten we had one.|How much digging is that?|One good evening if everyone helps. Two if they keep digging under each other.|Did you open up the old tunnel?|Yes, and they like it so much we're keeping it open. There's even a little room for muddy feet.
+Could they stay in for a bit?|They could. I just know how badly they want to go outside.
+
+tale_rabbit_1 rabbit 0 any
+Was there something you wanted to say?|I practiced saying hello the whole way here. Then I saw you and forgot every word.
+Hello. I'm glad you came.|Hello. Oh, that was easier than I thought.|So am I. How was the trip?|Good. I knew the way. I was mostly worried about this bit.|Hello again. How was the trip?|I had a whole answer ready for that! I saw a red fox and three butterflies. From a very safe distance.
+What were you going to say?|Something about the lovely smell of your cooking. That part's still true.|I'm glad you told me.|Oh, was that all I had to say? I had a whole speech worked out.|Any more speeches?|One. It starts with hello and ends with “Can I come again?” It's a very short speech.
+No rush. We can talk later.|Thanks. I'll have a second go in a bit.
+
+tale_rabbit_2 rabbit 0 any
+Played any good games?|My ears keep giving me away when we play hide and seek. Where would you hide?
+In a patch of tall grass.|If I keep still, I bet I can fool my brother this time.|What if he sees you twitch?|I'll pretend I'm two little tufts of grass in the wind. Think he'll fall for it?|Did you fool your brother?|For ages. Then I sneezed. He was in the grass right next to me the whole time.
+Could you be the seeker?|Oh, I'm good at that. I can hear every little giggle.|Who's the hardest to find?|My little sister. She can curl up so small. I have to tell her a joke to find her.|Find your little sister?|I heard giggling from under a leaf. When I lifted it, she told me the end of the joke.
+I bet you'd win a race instead.|I'm fast. I'd still like to win this one.
+
+tale_rabbit_3 rabbit 2 any
+Where'd you learn to dig?|I found some wild carrots growing where my mother first taught me to dig. I wish I could bring her one.
+Does she live far away?|Across the river. I'll take her one when the water goes down.|How will you keep it fresh?|Back in the cool earth, the way she showed me. I'll remember where I put it.|Did your mum get her carrot?|I took it across. She knew where it came from by the little red crumbs of dirt.
+What did she teach you?|Dig around the carrot first. If you just tug, you get a mouthful of leaves.|Speaking from experience?|I got leaves every time. She'd quietly dig up the rest and put it beside me.|Still getting leaves?|I left a carrot half dug for a little one. The look on his face when he pulled the whole thing out!
+I bet she'd like that.|I think so. I'm picking out the biggest one for her.
+
+tale_rabbit_4 rabbit 1 any
+Done anything new?|I crossed an open field on my own today. First time I've gone that far without my sister.
+What made you try today?|I saw the first clover blooming on the far side. I wanted to bring her some.|Did she like it?|She did. She kept asking me how far I'd gone. I got to tell her twice.|Any more trips for clover?|We went together. I showed her where to find the sweetest bit. I got to lead the way.
+Were you scared?|A bit. I stopped to listen twice, but I made it all the way across.|What helped you keep going?|I picked out one yellow flower at a time to walk to. There were just enough of them.|How's the field looking now?|I know every yellow flower in it. I still stop at the one in the middle for a breather.
+I'm glad you made it.|Thanks. It's a long way when you're this close to the ground.
+
+tale_chicken_0 chicken 0 any
+Anything new in the nest?|One of my eggs came out blue this morning. I've never seen one like it.
+How blue are we talking?|Pale blue, like the sky just before sunrise. A few brown freckles at one end.|How close did you look?|Close enough to count all thirteen spots. I hardly ever get a quiet minute like that.|Any more blue eggs?|A little one with just one spot. I called everyone over to see it. Yes, again.
+Have the others seen it?|They've all had a look. Even the rooster came over to see what the fuss was about.|What did the rooster think?|He walked around it three times, puffed himself up and called the whole farm over.|Still getting visitors?|The rooster keeps announcing every egg now. I'm starting to miss the peace and quiet.
+I'd have to see it to believe it.|That was my first thought too. I went back for another look.
+
+tale_chicken_1 chicken 0 any
+How are the little ones?|One chick keeps falling behind on our walks. He stops to look under every leaf.
+What does he find?|Mostly beetles. Yesterday he found a tiny frog and called us all back.|Did you all come back?|We did. He was so pleased to show us. The frog had already gone, of course.|What has he found this time?|The same frog, he says. This one was twice the size and a different color. I took his word for it.
+Could he lead for a while?|We'd take all day to get anywhere. Mind you, the others might like that.|Try a short walk.|Just to the end of the path. There can't be that many leaves between here and there.|How long did the short walk take?|Most of the morning. I found a beetle I'd never seen before. He wanted to know its name.
+I like a slow walk too.|Come along sometime. We can look under different leaves.
+
+tale_chicken_2 chicken 0 any
+What's all the fuss about?|My chicks found a round stone and decided it's an egg. They've been taking turns keeping it warm.
+Have you told them it's a stone?|Twice. They want to give it one more day, just in case.|What'll you tell them tomorrow?|I might ask what they think. They know an awful lot about stones for their age.|How's the little stone?|They decided it'd hatched while they were out and left a pebble in its place. Nobody admits to putting it there.
+Are they taking good care of it?|Very good care. The youngest even brought it some straw.|Have they named it?|Egg. If it hatches, I'm told it can pick a new name.|How's Egg?|He's moved out of the nest. The chicks have started teaching him to roll down a hill.
+They've got more patience than I do.|More than I have too. I keep going back to check.
+
+tale_chicken_3 chicken 0 any
+How early did you get up?|Our rooster starts crowing long before dawn. Have you ever had any luck getting one to sleep in?
+Is something waking him up?|The miller lights his lantern early. I wonder if that's what he sees.|Have you asked the miller?|He's offered to light it a bit later. We'll see what the rooster makes of that.|Did you get to sleep in?|A little. The rooster got up to check if the miller was all right. I suppose that's fair.
+Have you spoken to him?|Yes. He thinks he's the one who makes the sun come up.|Who tells him when to start?|I asked him the same thing. He told me he has a feeling for it.|How's the sunrise business?|He slept in yesterday. He took one look at the sun and took credit for the fine weather.
+I'd be tired, too.|Thanks. It's nice to meet someone who can keep their voice down.
+
+tale_chicken_4 chicken 0 any
+Any plans for the chicks?|I found a patch of wild wheat by the river. I'd love to take the chicks, but the bank's steep.
+Is there a gentler path?|There's a slope by the old mill. A longer walk, but we could manage it.|Could you stop halfway?|There's a shady patch just before the bend. We could have a little rest there.|Did the chicks make it to the river?|Yes. We stopped twice on the way there. Neither time was my idea. I needed both.
+Could you bring some back?|Yes, I could carry a whole stalk. They'd love picking off the grains.|Who'll get the first pick?|The smallest chick usually gets there first. She's very quick when there's food about.|How did they like the wheat?|One stalk was plenty. They've been carrying it around like a prize ever since.
+I'd wait till they're a bit bigger.|I might. I can always bring some back for them.
+
+tale_pet_0 pet 1 any quiet1
+Where do you go when you're tired?|I found a lovely spot for a nap. There's room for two if you tuck your feet in.
+Save me a spot.|I'll keep it warm for you. Come over when you're done cooking.|Can I be the one to fall asleep first?|Yes. I'll listen out for you till you start breathing nice and slow.|Is my spot still open?|I stretched out a bit while you were gone. Come on, I'll scoot over.
+What's so nice about it?|It's warm, and you can hear the stream. I fall asleep just listening to it.|What do you hear when it's quiet?|Little plips in the water. I try to count them. I never get very far.|How many plips did you count?|Four. Maybe there was a fifth. You'll have to count with me sometime.
+I'd rather sleep alone.|Sure. I'll show you the spot and you can have a turn.
+
+tale_pet_1 pet 0 any
+What do you listen for?|I like guessing who's coming by the sound of their steps. Want to know how I recognized you?
+Go on, tell me.|You stopped when you saw me. Most people just walk on by.|Is that all it takes?|Well, you stayed. I like the bit where you stay.|Know my steps yet?|I'm getting better at them. I still like it when they stop by me best.
+Did I give myself away?|You said hello before I even turned around. That helped.|So you guessed?|A very good guess. I was right, wasn't I?|Care to guess who it is?|I knew it was you. I was hoping, anyway.
+Can we talk later?|Sure. I'll listen for you.
+
+tale_pet_2 pet 0 any
+Seen any good tricks?|I watched a merchant pull a whole cake from a tiny pouch. How do you suppose he did it?
+Sounds like an enchanted pouch.|Imagine all the snacks I could bring on a walk with one of those.|What would you pack first?|Something for you. You never know how long a walk's going to take.|Decide what to pack for me?|I thought we'd split an apple. I've been looking for one absolutely enormous apple.
+Did you see inside it?|I tried. He closed it rather quickly when he saw me looking.|How did you get so close?|He was looking for a volunteer. I heard the words “free cake.”|Any more magic tricks?|He made a cake disappear this time. I got to help.
+Are you sure that was real?|I tasted a piece. I remember the icing.
+
+tale_pet_3 pet 2 any
+Dream about anything nice?|I dreamt we went looking for treasure together. We dug for hours. Want to know what we found?
+Was it gold?|One gold coin and a little map. We were both too muddy to read it.|Where did the map lead?|Right back to where we'd started. We looked at each other and started digging again.|Figure that map out yet?|New dream. Same map. This time we'd brought a picnic so we could take our time.
+Was there anything to eat?|A tin of biscuits. You split the last one with me, even in my dream.|Did you like your half?|Yes. You gave me the big half. I was trying to even them up when I woke up.|Any more biscuits in your dreams?|A whole tin again. I got to give you the big half this time.
+I'm glad we went together.|That was the best part for me too.
+
+tale_pet_4 pet 2 any quiet1 quiet2
+Are you getting enough rest?|I usually wake up at every little sound. Would you mind if I rested near you for a bit?
+Of course. I'll keep watch.|Thank you. I'll be right here if you need me.|What's the last thing you hear?|Usually your voice. I like when it gets softer as I fall asleep.|Rested up a little?|I didn't even hear you go. That hasn't happened in a long time.
+Has it been a long day?|A long night, too. Something kept moving around in the bushes.|Find out what it was?|A hedgehog. A very small one. I'm sure it sounded bigger in the dark.|How's your prickly neighbor?|Still rustling about. Now that I know it's him, it's quite a nice sound to fall asleep to.
+I need a little room right now.|Okay. I'll see you in a bit.
+
+tale_polar_bear_0 polar_bear 0 any
+Am I supposed to hear you coming?|I'm trying to walk quietly so I don't scare the little ones. Could you hear me coming?
+Only the last few steps.|That's better than yesterday. A whole flock of birds took off when I came over the hill.|What did you do?|I got such a fright I sat down. They probably heard that on the next hill.|Getting any quieter?|I got halfway through a flock of geese before anybody noticed. Then everybody noticed.
+I heard a twig snap.|I stepped on a branch. Hard to see what's right under my nose sometimes.|What else is hard to see?|Small friends. I ask them to walk beside me. That way I know where they've gone.|Still stepping on twigs?|Only on purpose. I like to give my little friends a bit of warning when I'm coming up behind them.
+I felt you coming.|That might be harder to fix.
+
+tale_polar_bear_1 polar_bear 0 any
+Where do you like to go for a walk?|I can swim for hours but I get tired walking up hills. Do you prefer land or water?
+I like a good swim.|Then you'd love the cove I came from. You can see straight to the bottom.|What can you see down there?|A little boat. I keep meaning to go down and look inside.|Did you get down to the boat?|I did. There's a whole family of fish living in it. I suppose it's still in use.
+I'll stay on dry land.|My brother says the same. He'll walk halfway around a lake to keep his paws dry.|Do you wait for him?|I swim across and meet him on the other side. He likes to see if he can beat me.|Who's winning those races?|My brother. I keep finding interesting things under the water.
+I like sitting by the water.|Me too. It's the getting up I have trouble with.
+
+tale_polar_bear_2 polar_bear 0 any
+Sleep well?|A snow hare curled up between my paws while I was asleep. I woke up afraid to move.
+What happened when it woke up?|It stretched, looked up at me and hopped away. I think I was more nervous than it was.|Who moved first?|The hare. I held my breath till I couldn't see his ears anymore.|Seen the hare again?|He was waiting at my usual spot. I've been washing my paws before bed just in case.
+How long did you wait?|Until my left paw went numb. Then I had to wiggle a toe.|What did it do?|Put a paw on my toe and went straight back to sleep.|Got the feeling back in your paw?|Yes. I've decided if he comes back I'll put a little pile of snow under that elbow.
+That sounds warm.|It was. I'd be happy if he came back.
+
+tale_polar_bear_3 polar_bear 0 any
+Ever make a friend by accident?|I followed the smell of supper a long way once and ended up beside a very surprised fisherman.
+Did he share?|He did, once I asked. I brought him a fish the next morning.|How'd you know he'd be there?|I didn't. I was prepared to eat the fish myself if I had to.|Still sharing supper?|He brings the lemons. I bring the fish. I let him have both halves of the lemon.
+Did you scare him?|A little. He nearly went into the water when I said good evening.|Did he forgive you?|Once he worked out I was asking about the fish and not him.|Seen your fisherman lately?|He calls out good evening as soon as he sees me. Even if it's morning.
+I'd be surprised too.|I do seem to sneak up on people. No idea how.
+
+tale_polar_bear_4 polar_bear 1 any
+How's your brother?|When I was a cub I used to sit on my brother's back to see over the snow. He tried it on me yesterday.
+How did that go?|We both went straight through the crust. It took ages to dig ourselves out.|Who dug you out?|We helped each other. After we got done arguing about whose leg was whose.|Out in the snow together again?|We walked side by side. He still offered to carry me over the deep bits.
+Is he bigger than you?|Much bigger. I should've known what would happen when he started laughing.|What was so funny?|I'd said I'd be big enough to carry him one day. I was a very ambitious cub.|Still hoping to carry him?|Managed it in the water. He said it counted.
+I bet you both needed a rest.|We did. He's still very good to lean against.
+
+tale_traveler_0 traveler 0 any
+Souvenirs for anyone?|I promised to bring a friend something from my travels. I've barely a copper left. Any ideas?
+Bring a story from the road.|She loves a good tale. I'll tell her about the ferryman and the witch.|What happened with the witch?|He offered her a lift. She turned the boat into a duck and gave him one. I'm still working on the ending.|Did the witch story go down well?|She laughed. Then she told me the ending. I'd forgotten who told it to me in the first place.
+What does she like?|Wildflowers. I could press a few between the pages of my map.|Will you remember where you got them?|I could press them right where I picked them on the map. That's two presents in one.|How'd the flowers travel?|Beautifully. My friend picked a little violet and put it where her house is. That one's for me.
+I could spare you a story.|I'd like that. I'll tell her who I heard it from.
+
+tale_traveler_1 traveler 0 any
+Have you been traveling alone?|A stranger shared a fire with me last night. We sat for hours without saying a word. Was I rude?
+Quiet company can be nice.|I thought so too. We were both tired, and the fire was warm.|Did anything need saying?|Just “Mind the sparks.” And we both said it at once.|Share a fire with anybody since?|Yes. I remembered what you said. We watched the last few embers go out in peace.
+How did you part?|He wished me safe travels and offered me breakfast. I suppose that answers it.|Did you stay to eat?|I did. He was much chattier over breakfast. So was I.|Did your paths cross again?|We met at a crossroads. Neither of us had time to stop, but he asked if I'd had breakfast.
+I get quiet when I'm tired too.|That's good to hear. I thought I might've offended him.
+
+tale_traveler_2 traveler 0 any
+Where does the road take you next?|The road ahead forks at an old stone arch. A merchant told me to take the longer path.
+Did he say why?|The short one's flooded. I was hoping the water might've gone down by now.|Maybe check the river first.|I'll ask at the mill upstream. They always know which way the water's going.|Which road did you take?|The long one. The miller pointed to a fish swimming across the short one. That settled it.
+Is the long way worth seeing?|It goes past a ruined keep. I've always wanted a closer look at the carvings.|What kind of carvings?|Little animals. People say there's one hidden in every stone. I've got all afternoon.|What did you find at the keep?|A fox, five snails, and a pig the size of a thumbnail. I spent an hour on the first step.
+Travel safe.|Thanks. I'll let you know which way I go.
+
+tale_traveler_3 traveler 3 any
+What was your longest walk for?|I once walked two days just to thank someone. She didn't even remember what she'd done.
+What did she do for you?|She gave me a hot meal when I hadn't eaten in days. I still remember the taste.|Do you remember what she made?|A little onion soup. She put a piece of toast on top and covered it with cheese.|Have you had that soup since?|I've made it for a few people. I always ask if they'd like a little more cheese. She did that for me.
+Was she glad you came?|She was. She asked me to stay for supper, so I did the washing up.|Did you tell her why it mattered?|I tried. My voice went a bit funny. She stayed and dried the dishes with me.|Do you two keep in touch?|I visit when I can. She keeps a tea towel by the door for me now.
+I'm glad you got to see her.|So am I. I'd been carrying that thank you a long way.
+
+tale_traveler_4 traveler 0 any
+Want a cooking tip?|I try to learn something from every cook I meet. What's one thing you'd teach a beginner?
+Taste as you go.|That would've saved me a whole pot of salty stew last winter.|How much salt did you put in?|I can't say exactly. The top came off the little pot.|How's the seasoning these days?|Much better. I tasted my soup so often there was barely any left when I was done.
+Start with one simple dish.|My father made a wonderful soup. I think I'll ask him to show me.|What kind of soup was it?|He called it garden soup. It tasted a bit different every time.|Did you learn the recipe?|He took me out to the garden with a basket and told me to surprise him. I had a good teacher.
+I'm still learning myself.|Then I hope you don't mind me watching.

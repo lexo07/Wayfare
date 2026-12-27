@@ -1,0 +1,60 @@
+old_bowl all 2 usual meal
+The usual today?|Yes, please. I started looking forward to %s about halfway here.
+What's so good about it?|The first bite. I spend the whole walk trying to remember exactly how it tastes.|And the second bite?|That's when I stop thinking about it and just enjoy my lunch.|Remember that first bite?|You'll laugh. I was thinking about the second one on the way over this time.
+I think I could make it in my sleep.|Then I'd better try something else soon. Can't have you dozing off.|I'd miss making it for you.|Well. In that case I might come back a little sooner.|Back for the usual?|I almost asked for it out of habit. I do like that you know what I mean.
+I'll get on with it.|Thanks. I've got a good feeling about this one.
+opening|=|If that's all right. I thought about %s the whole way over.|Yes, please. I've been looking forward to your %s.|Yes. If I wanted something else I'd have spent the walk thinking about something other than %s.|You knew! How did you know I was thinking about %s?|Of course. I'd hate to break a perfectly good streak. One order of %s, please.
+note2|I do like it when you call it my usual.
+
+past_time all 2 away
+What did I miss?|Well, I saw a very little thing that made me laugh. And I thought, I'll tell you next time. Then it was ages.
+What was it?|A bird sat on a scarecrow's head, singing away.|I'd like to have seen that.|I thought you might. I went back twice to see if he'd do it again.|Any more songs from the scarecrow?|There are two birds now. One sings a little and the other one yells over him.
+I do that too.|Do you ever forget the whole story by the time you see the person?|Sometimes I just remember who'd laugh.|Oh, I like that. I've got loads of stories that are just you laughing, then.|Any more stories for me?|A whole armful. For the life of me I can't remember how one of them goes.
+I'll catch you up later.|All right. It's good seeing you again.
+opening|=|I saw something funny ages ago. I've been keeping it for you. I hope it's still funny.|I have a very small piece of news, saved for a very long time. I thought it might amuse you.|I saved a story for you and now it's old news. Took us long enough to see each other again.|Do you remember anything you wanted to tell me ages ago? I just remembered something funny.|I saved you a very small story. If I'd known how long it would be I'd have saved you a bigger one.
+note2|Saw something you'd have liked today. I'll tell you as soon as I remember what it was.
+
+familiar_silence all 1 quiet quiet1
+Like last time?|I liked being quiet with you. I didn't spend the whole time trying to think of something to say.
+Let's do that again.|Good. I'll be right here.|I like knowing that.|Me too.|Same quiet spot today?|Yes, please. I'll be just as quiet, give or take a yawn.
+I feel like talking today.|Oh, good. I've got a little confession.|Go on.|I spent the first minute last time thinking of a really good joke. It's gone now.|Remember the joke yet?|I remember that I was going to do a voice. Possibly for the best.
+I could use a little space today.|All right. I'll give you some.
+opening|=|I liked being quiet together. It was nice knowing I didn't have to say the right thing.|Last time was lovely. It's rare to find someone I can be quiet with so comfortably.|Was nice last time. Neither of us trying to fill every second with chatter.|How come I find it so easy to be quiet with you? I liked that last time.|I enjoyed our conversation last time. Particularly the long bits where neither of us said anything.
+
+crowded_table all 0 group
+Getting along with everyone?|We had the same idea on the way here. Give the other one first choice of where to stop.
+So who picked?|Neither of us. We just stood there smiling.|How'd you end up here?|Somebody's stomach growled and we both started walking this way.|Did you work out who picks next time?|We're taking turns. First turn went to the loud stomach.
+That's pretty sweet.|I thought so until we took the wrong turn because neither of us wanted to lead.|Was it a nice walk at least?|We found a little stream with stepping stones. I'd take that wrong turn again.|Find those stepping stones again?|Yes, and we went across twice. They wobble just enough to be fun.
+I'll get back to your food.|Thanks. We've been looking forward to it.
+
+place_in_line all 0 line
+What are you looking at?|I'm trying to guess what everybody else is having. It's making me hungry.
+Any good guesses?|Somebody ahead of me looks like they're hoping for pie.|What does that look like?|A lot like me right now, I imagine.|Get any of those guesses right?|Just yours. I guessed you'd ask how I did.
+I used to do that too.|Ever guess right?|Once. I could smell it cooking.|Oh, I didn't know we could use our noses. That changes everything.|How's the guessing game?|I guessed bread. Turned out I could smell what I'd had for breakfast.
+I'd better keep the line moving.|I'll be right here.
+
+small_pause all 1 before
+Got a minute before I start?|Sure. I like the bit where we both know what's for dinner and neither of us has to do anything yet.
+Me too.|Do you ever finish something and wish you could go back to this bit?|I like having it to look forward to.|That's it. That's what I was trying to say.|Got anything to look forward to?|Well, I woke up today thinking I might see you.
+I like the end better.|When you can put everything down?|When someone takes the first bite.|Oh. I'll try not to have my mouth too full to tell you what I think.|How was that first bite?|I was going to say something clever. Then I went back for another one.
+I'm ready now.|All right. Thanks for the company.
+opening|=|Of course. I like this part, before things get busy. We get a moment to talk.|Certainly. I rather enjoy these few minutes before supper, when there's nothing to do but look forward to it.|One minute. I do like the bit where I get to look forward to dinner, though.|Sure. What's your favorite part of dinner? Mine might be right now, before anyone starts.|I've got a minute. This is the only part of dinner where neither of us has to do anything.
+
+wet_paws wolf 0 home
+What are you thinking about?|Every time you go out I think I should go with you. Then I find a warm spot and have to think it over.
+Warm spots are important.|I know. But you might see something good.|I'd come back and tell you.|Will you start with the smells? That's usually the best bit.|Still want to hear what I saw?|All of it. Especially anything that moved when you got close.
+I like having you along.|Even when I get in front of you and stop to look back?|Especially then.|Good. I'm checking you're having fun too.|Checking on me again?|You were right behind me. Just how I like it.
+You take your time.|I'll do some more thinking right here.
+
+half_eye cat 0 home quiet2
+Are you awake?|One eye is. What's going on?
+I just wanted to see you.|Oh. Both eyes, then.|Hi.|Hi. I'm glad you came over.|Both eyes open today?|They are now. Hello, you.
+Nothing. Go back to sleep.|Will you stay a little while?|Right here.|Good. If I start dreaming, I'll know where to find you when I wake up.|Did you dream about anything?|I heard you moving around in my dream. I almost woke up to see what you were doing.
+Sorry, I didn't mean to wake you.|You didn't. The other eye slept through the whole thing.
+note1|I opened both eyes before you even got here today.
+
+little_hello pet 0 home
+Want some company?|Yes. I was trying to think of a good reason to come over. You saved me the trouble.
+You can always say hi.|Just hi? I can do that.|Try it now.|Hi. Oh, I like the way you look at me when I say that.|Hi again.|Hi! I practiced while you were busy.
+What reason were you going to use?|I thought I might tell you I was hungry.|Was that true?|Well, it is now. I got hungry thinking about it.|What brings you over today?|Just you. Well, and maybe a little something to eat.
+I've got to go in a second.|Then I'm glad I got to see you for a second.

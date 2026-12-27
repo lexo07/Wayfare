@@ -1,0 +1,42 @@
+walk_home wolf+neighborly 0 any
+How far will you walk with a friend?|I walked my friend home last night. Then he walked me home so I wouldn't have to go back alone.
+Did you walk him back again?|Well, it seemed rude not to.|How'd you get any sleep?|We stopped about halfway the third time and slept there.|Any more long goodbyes?|We found a place to meet in the middle. We still go the long way home.
+Sounds like you like the walk.|It's the talking part. I always remember one more thing at the very end.|Save one thing for tomorrow.|Oh, that'll give me a reason to go see him again.|What did you save for tomorrow?|A really good stick. Too hard to describe. Had to take it with me.
+That's a lot of walking.|I know! Best night I've had in ages.
+
+first_howl wolf+shy 0 any
+Do you howl with the others?|I do the last little bit when everyone's loud enough to cover me.
+What do you sound like?|A little higher than you'd think. My sister says she can always hear me.|Does she mind?|No. She said she waits for me to join in. I didn't know that.|Did you sing with your sister?|I started a little earlier. She came right over and leaned against me.
+Would you do it for me?|Maybe a little one. Will you do it too?|Awooo?|Oh, you're worse than me. Sorry! I meant that in a good way.|Ready for another duet?|Yes. You start. I like the little question at the end.
+I'll listen for you sometime.|You might have to listen pretty hard.
+
+proper_fetch wolf+grand 0 any
+Is there a proper way to play fetch?|There is. You must admire the stick before you throw it. Someone went to some trouble to find it.
+What should I say?|“An excellent stick” will do. If it has a nice bend, do mention it.|Why the bend?|It makes the throw a little unpredictable. Keeps the game interesting.|Found an excellent stick lately?|A splendid forked one. Two of us carried it home, one on either side.
+And when you bring it back?|A brief chase is traditional.|I thought you were giving it to me.|In a moment. You must show some enthusiasm first.|Still making people chase you?|Only the ones who laugh when I turn around. That's how you know they're enjoying it.
+A stick's a stick.|Then I shall have to show you a really good one.
+
+shadows wolf+rude 0 any snub
+Do you always stick this close?|I'm keeping an eye on things. You'd be amazed what sneaks up when people are busy.
+Like what?|A hen got within an inch of my breakfast once.|What did you do?|Growled. She sat on my foot and ate it anyway.|Seen that hen again?|She comes looking for me at breakfast. I get her a little pile of seeds now.
+You can relax around me.|I am relaxed. Look. One ear's down.|Can you do both?|For about a second. Then I start wondering what I've missed.|Both ears down today?|For a minute. Knew you'd tell me if anything happened.
+Can't you go bother somebody else?|I can. You could've just asked me to move.
+
+lost_smell wolf+curious 0 any
+What does a trail smell like?|Which part? Who went by, what they had for breakfast, or where they stopped to think?
+How do you smell someone thinking?|A lot of footprints in one place, then a few going back the way they came.|Maybe they forgot something.|Oh! I should go see if they found it.|What'd you find on that trail?|Two sets of tracks heading home together. Maybe they were waiting for somebody.
+Could you tell what I had?|Probably. Would it be rude to check?|A little sniff is fine.|Hmm. Mostly I can tell you've been near some very good food.|Any guesses today?|I'm getting better at telling your smell apart from the cooking. I like both.
+I'll leave that work to you.|Good. It takes a lot of nose.
+
+slow_tail wolf+dry 1 any
+Do you ever try to hide a surprise?|Often. The front half of me is excellent at it.
+And the back half?|Tells everybody about it before I get through the door.|Try sitting down.|I've tried. Then I start scooting across the floor.|Manage to keep a secret yet?|Yes. Had to deliver the news with my back to a hedge.
+What was the last surprise?|I found my brother's favorite toy. I'd been looking for weeks.|How'd he react?|He took one look at my tail and started wagging before I could tell him.|Still got that toy?|Two pieces now. We each have half.
+I like that I can tell.|Good. Saves me explaining myself.
+
+last_guard wolf+neighborly 5 any quiet1
+Who keeps watch when you're asleep?|I usually wake up to check. The other day I woke up and my little brother was watching for me.
+You must've been proud.|I was. Then I went straight back to sleep.|Did he mind?|I thought he would. He told everyone I trusted him enough to sleep.|How's the new watch going?|I slept till noon. He was so pleased with himself.
+How little is he?|Big enough to cover my paw with his. Just barely.|I bet he learned it from you.|Maybe. I do that when he has bad dreams.|How's your brother?|Big paws now. He still puts one on mine when I'm asleep.
+I can keep watch for a bit.|Oh. That's really nice of you.
+note1|You can sleep on my watch, too. I know what it means now.

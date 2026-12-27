@@ -1,0 +1,91 @@
+own_bowl rude 0 any
+Are you always this picky?|Last cook said the same thing. Served me soup in a bowl with a hole in it. I think I was reasonable.
+How big was the hole?|Big enough. I was following a trail of soup back to the kitchen to complain.|Did you get a fresh bowl?|Yes. And an apology from a kid who'd been learning to make bowls. I felt awful.|Seen the kid with the bowls?|Made me a new one. I filled it right to the top. Didn't lose a drop.
+Maybe it was a strainer.|Oh, very funny. What am I meant to do, catch my supper underneath it?|Was there anything left?|Three carrots and the world's driest stew.|How was the next bowl?|They gave me two. One under the other. Apparently you're both very funny.
+I'll double check yours.|Thank you. Once should do.
+
+worst_job rude 0 any
+What's a job you'd never take?|Giving directions. Everyone wants the short way. Nobody likes it when I point through the swamp.
+How bad is the long way?|Lovely. Dry, too. Three whole minutes longer. Apparently that's a terrible price to pay.|Tell them about the view.|It's a field full of sheep. How do I make that sound exciting?|Selling anyone on the long way?|I tell them there's a little lamb that jumps when it sneezes. There is. I went back to make sure.
+Ever go through the swamp yourself?|Once. Got halfway across, lost a shoe, went back for it and lost the other one.|Did you get them back?|A frog had moved into one. Seemed a shame to put it out.|Still sending people through the swamp?|No. Last thing I need is someone stepping on my tenant.
+I like swamps.|Take both roads. Tell me which mud you like best.
+
+last_bun rude 0 any
+You look pleased with yourself.|Got the last sweet roll at the market. Waited half the morning. Some kid tried to talk me out of it.
+Did you give her any?|I said she could have the smaller half. Then she asked if she could cut it.|Did she give herself the bigger piece?|No. She handed it to me. And there I was, feeling like a jerk over half a roll.|Seen that kid at the market again?|Yeah. I bought two rolls this time. She got first pick.
+Would you share one with me?|Depends. Are you going to look at me like you've never had a sweet roll in your life?|Is it working?|A little. Stop it.|Any sweet rolls today?|Sold out. I was ready for the look, too. Go on, give me a practice run.
+I won't ask for a bite.|Well, now I feel like I should offer.
+
+fishing_boast rude 0 any
+Catch anything worth bragging about?|I caught the biggest trout I've ever seen. I'm getting real tired of people telling me how small it probably was.
+How big are we talking?|Longer than a shovel. And no, I didn't stretch the fish.|I believe you.|I had a whole argument ready. Thanks, I suppose.|Another big one?|A tiny one. I'm telling you because you believed me about the big one.
+Bring a witness next time.|I did. He said it was twice as big as I remembered. Now I don't believe him.|Maybe it grew on the way home.|That's what he said. You're a matched pair.|What's the latest from your witness?|Apparently it was a whale. I've stopped inviting him to tell the story.
+Sounds fishy.|Very good. You and the last seven people I told.
+
+goose_enemy rude 0 any snub
+Anyone give you trouble today?|A goose blocked my way, charged me twice and stole a bit of my breakfast. I respect her. I also hate her.
+What did you do?|Walked around the pond. Where she was waiting for me. Nobody told me she could fly that fast.|What did she want this time?|The rest of my breakfast. We settled on a crust.|Truce with the goose?|She lets me past if I have a crust. Now she brings friends. I've made a terrible mistake.
+Sounds like you'd get along.|We both like a quiet morning. We both think the other one ruins it.|Try saying good morning.|To the goose? Fine. If I get bitten, I'm coming back here to complain.|Any bites?|No. She said something back. I'm going to assume it was polite.
+I'd have paid to see you run.|Yeah? Well, I didn't enjoy it much.
+
+straight_answer rude 0 any
+What's wrong with the weather today?|Nothing. It's doing a lovely job. You think I complain about everything?
+I was hoping for a good complaint.|Fine. There's a pebble I've kicked three times now. I want to know how it keeps getting ahead of me.|Maybe stop kicking it forward.|All right, clever. Explain the first time.|Did you outrun the pebble?|Picked it up and carried it home. Now I know exactly where it is.
+What do you like about today?|I got here. Smells good. Nobody's asked me to help move a cart.|Happens a lot?|Three times this week. Same cart. Same puddle.|Any carts today?|One. I stopped and showed him the road around the puddle. He looked genuinely surprised.
+I'll leave you to enjoy it.|See, there's another thing I like.
+
+spare_cake rude 0 any
+Ever bake something that went wrong?|I made a cake so dense I could've used it to hold a door open.
+What did you do with it?|Cut it up. Took the good knife. Had to get a better knife.|Was it any good?|Dipped in milk? Yes. You just had to leave it there awhile.|Baked a second cake?|Got distracted and left the first slice in my cup. Much better. I'm calling it pudding.
+Did anyone else have a slice?|My brother went back for a second. Of course, he's also eaten a candle.|By mistake?|He says so. I was there. There was a pause before the second bite.|What did your brother say about it?|Asked for the recipe. I've decided to take it as a compliment and never bake it again.
+I'll stick to my own cooking.|Good. That's why I'm here.
+
+cheap_seat rude 0 any
+What do you do at a festival?|Go early. Find the best spot. Spend the rest of the night telling people it's taken.
+Who's it for?|My little sister. She's short. If she doesn't get up front she spends the whole night looking at elbows.|Does she like the show?|She likes telling me what's happening. We're both sitting right there, mind you.|How's your little sister?|Saved me a spot this time. Described the whole show right into my ear. Wouldn't have missed it.
+Do you stay till the end?|No. I leave five minutes early to beat the crowd.|What about the fireworks?|I climb the hill on the way back. Best view in the village. Keep it to yourself.|Did you get your spot on the hill?|Yes. Only one other person knew about it. We agreed to keep quiet and got on fine.
+I'll stand at the back.|Oh, don't do that. Find me. I'll move over.
+
+hard_sell rude 0 any
+Good at haggling?|I got a whole bag of apples for half price. Pretty sure the seller felt sorry for me, though.
+What did you say?|Nothing. I stood there frowning at an apple till he lowered the price.|Was it a bad apple?|Best apple I've ever had. Think the same trick would work on you?|Any good bargains lately?|I tried frowning at a loaf of bread. The baker asked if I was feeling sick.
+You could always say thank you.|I did. Twice. Surprised us both.|Did he say anything?|Asked if I wanted another bag. I'm starting to see how he stays in business.|Go back for more apples?|Yeah. Paid full price. He knew I liked them. Never let them see you enjoy a thing.
+I don't haggle.|That's a shame. I like the argument almost as much as the apples.
+
+knotted rude 0 any
+Anything you need to get off your chest?|I helped a man untangle a fishing line. The whole time he's going, “Careful, careful.” He tied the knot.
+How long did it take?|Longer every time he said “careful.”|Were you doing that on purpose?|Towards the end? A little.|Did he tangle his line again?|Yeah. He sat down quietly and let me work. Almost missed the commentary.
+How did he thank you?|Gave me his lucky hook. Which I watched him get stuck in a tree less than a minute before.|Lucky for who?|The fish, near as I can tell.|Had any luck with that hook?|Not a single bite. Fish are having an excellent week.
+I'd have cut the line.|That was my first suggestion. You should've seen his face.
+
+short_queue rude 1 any
+Would you let someone cut in line?|Depends. If they're in a hurry, sure. And if they stand any closer to me, I'll let them through just to get some space.
+Ever regret it?|Let an old man through once. He knew the cook. Half an hour later they were still discussing somebody's roof.|How was the roof?|Apparently it leaks over the bed. Ask me anything. I know the whole house now.|How's that old man's roof?|Fixed. He told me in line yesterday. I've heard shorter stories about wars.
+And if they're really hungry?|Yeah, well. I know what that's like. I'll wait.|That's kind of you.|Don't go around telling everybody. I'd like to eat occasionally.|Did you get to go first today?|Someone stepped aside for me. I must've looked hungry. Don't answer that.
+I'll give you a bit of room.|Much appreciated.
+
+one_more rude 2 any
+Has anybody surprised you lately?|My neighbor asked for help with a job. “Five minutes,” he said. It took five minutes.
+What was the job?|Holding a gate open. I set half a day aside. Had no idea what to do with myself after.|What'd you decide?|Went back to ask if he needed anything else. I heard myself say it and couldn't believe it.|Did he find you another job?|We spent the afternoon deciding where to put a gate. That's more like it.
+Can I borrow him?|You'll have to get in line. He's doing my roof next.|Five minutes again?|He said two days. I'm half expecting it to be done by supper.|How long did the roof take?|Two days. Right down to the last nail. I don't trust him.
+Glad you got a break.|Me too. It took a bit to get used to.
+
+old_mistake rude 3 any
+Still cross with somebody?|Me. Gave somebody a hard time for taking too long. Found out they were covering for a sick friend.
+Did you get to say sorry?|Yeah. Then I stood there like an idiot waiting for them to tell me I wasn't one.|What did they say?|Asked me to grab the other end of a crate. So I did.|How are you two getting on?|Worked a shift together. If I'd known how heavy those crates were I'd have offered a lot sooner.
+I've been short with people too.|Yeah? What do you do when you see them again?|I try to be glad to see them.|Huh. I can probably manage that much. Glad to see you, by the way.|Did you see them again?|Told them I was sorry. Turns out we both wanted to get past it. Still glad to see you, too.
+Want to finish this another time?|Yeah. Talking about it isn't my strong suit.
+
+get_home rude 4 any
+How do you say you care about someone?|Usually I tell them their pack's open. Or that the path's slippery. You know.
+I think that counts.|Good. Because if I have to say it out loud, we're going to be here a while.|Take as long as you need.|Fine. I'm glad you're here. And watch your step if it rains.|Anything I should watch out for today?|Nothing. I checked. Glad you're here.
+How do you know when somebody cares?|When they do it back. Nobody warns you about a loose board if they want you to fall through it.|Watch the road on the way home.|Oh. Yeah. You too.|Get home in one piece?|Yeah. Went the long way round a hole I usually jump. Thought you'd want to know.
+I think I've got the idea.|Good. Saves me the trouble.
+note1|If you must go out after dark, take a torch. Yes, this is me saying it again.
+
+no_excuse rude 6 any
+Didn't expect you today.|I was going to tell you I was passing through. But it's a long walk to be just passing through.
+Quite a walk just for lunch.|Yeah. Might've wanted to see you. A bit.|I missed you too.|I didn't say that. I mean, I did. Good. Now can we eat?|Just passing through?|No. I came to see you. See? Getting quicker at that.
+You don't need an excuse.|I know. It's easier with one.|Want me to come up with one?|Yeah. Something good. I've used the weather about four times.|How about a very urgent lunch?|Perfect. Couldn't wait another minute. Good to see you.
+I'm happy you're here.|Yeah. Me too.
+note1|I missed you. There. Easier to write it.

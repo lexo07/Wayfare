@@ -1,0 +1,76 @@
+pier skeleton+dry 2 visitor special
+Ever build anything?|Spent a whole winter building a bridge once. Got about halfway across.
+I leave things half done, too.|I kept meaning to finish it. Then I caught a trout off the end.|Did you ever go back?|Oh, every evening. Took a fishing rod.|How's that bridge of yours?|Two kids were fishing out there last night. They call it the pier.
+What was on the other side?|A very nice spot to go fishing.|Was the fishing any good?|Wouldn't know. Turned out it was pretty good halfway across.|Any trips to the far bank?|Took my brother fishing. He brought planks. Still thinks we can do better on the far bank.
+I'd better get back to cooking.|Good idea. I'll leave you to it.
+note1|They've put a sign up. It really does say Pier.
+note2|Caught a trout on the far bank. Smaller than ours. My brother requests a second opinion.
+
+long_menu zombie+rude 3 line special
+Can you wait a few minutes for your food?|Yeah, I can wait. Have you had a chance to eat yet?
+No, I've been too busy.|Go eat. If anyone complains about the wait, send them to me.|You're usually the one complaining.|Exactly. If I can wait five minutes, so can they.|Mind if I eat with you this time?|About time. I was getting sick of eating alone.
+I ate before you got here.|Good. I hate eating in front of someone who's hungry.|I didn't know you cared.|I just don't like you eyeing my food.|Still worried I'll steal your food?|A little. How much did you have for breakfast?
+I've got to get back to work.|All right. Save yourself a plate, will you?
+note1|Next time, let's eat together.
+note2|Fine. You can have one bite.
+
+quiet_cat cat+shy 4 any special quiet1 quiet2 quiet3
+Want some company?|Can I stay here and be quiet for a bit? I've talked an awful lot today.
+That sounds nice, actually.|Good. Can I sit close?|Right here.|Purring still counts as quiet, right?|Want to sit together again?|Do you feel like talking today, or shall we do what we did last time?
+It's been a long day for me, too.|Oh. Want to tell me about it?|I don't think I've got the words yet.|That's all right. I'm staying anyway.|Can we have another minute together?|Is today any easier? We can sit a bit if you like.
+I need a little room.|Okay. I'll give you some space.
+close1|Thanks. I didn't even notice when I started purring.
+note1|I checked. Purring counts as quiet.
+
+frog_race wolf+neighborly 5 alone special
+What was the hurry?|I just lost a jumping contest to a frog. I ran all the way here to tell you.
+You raced a frog?|He jumped over a puddle. I thought, well, I can do that.|Did you make it across?|No. I got both ears wet. He sat there and watched me climb out.|How's your jumping coming along?|I made it across! Of course, the puddle's a lot smaller today.
+You ran all that way to tell me?|Yeah. You know when something funny happens and you know just who you want to tell?|I'm glad you picked me.|I always pick you. Sometimes I wish you were there when it happened.|Got any good stories for me today?|I met that frog again. This time we both went for a swim.
+Tell me more when I'm done cooking.|Sure. My ears might even be dry by then.
+note1|I think I could beat him in a race. On dry land.
+note2|Being able to tell you about it is half the fun.
+
+birthday_tilt sheep+grand 3 any special
+Ever bake for anyone?|I baked my friend an apple cake for her birthday. Her father's recipe. Mine came out terribly lopsided.
+Did you ask him what went wrong?|I did. He asked if the cake leaned to the left.|Did it?|Yes! He laughed and said every cake he's ever made leans that way.|Did she like her cake?|She said it looked just like the ones her father used to make. Then she asked for a second slice.
+What did you do?|I put the candles on the low side. Much more dignified.|Did anybody notice?|Of course. I'd put all nine candles on one slice.|Any more birthdays?|I've been asked to make another cake. With the candles in a nice little bunch, by special request.
+I need to get back to work.|Of course. I do go on about cake.
+note1|I baked another cake. It leans to the left, too. I think it's part of the recipe.
+
+seventh_berry fox+curious 1 any special
+Found anything good lately?|I hid six berries yesterday. This morning I went back for breakfast and there were seven!
+Who left the extra one?|I think it was a rabbit. I found little paw prints next to the berries.|Maybe leave him one, too?|I'll save him the biggest one. I hope he likes the sour ones.|Did the rabbit find his berry?|Yes! He left me half a carrot. I ate it before I even got home.
+Sounds like someone wants a picnic.|Oh! What if they've been waiting for me every morning?|Try going a little earlier.|I will. I'll bring some apples this time.|How was the picnic?|A rabbit was waiting for me! He'd already eaten breakfast, so we had a second one.
+I'd better get back to work.|I'll go count my berries again. Maybe there's eight by now.
+note1|Another carrot today. I left him half my apple.
+note2|We have breakfast together now. I still have to get up awfully early.
+
+morning_grumps zombie+neighborly 5 night special
+What do you miss about mornings?|Being cross about getting up. I'd give quite a bit to be grumpy in the sunshine again.
+What's the first thing you'd do?|Eat my breakfast out in the sun. I used to sit there till the butter melted on my toast.|We could have breakfast at sunset.|Oh, I'd like that. It'd be nice to have someone to eat with again.|Still up for breakfast at sunset?|You remembered! I've been looking forward to it all day.
+Were you always grumpy?|Until the smell of bread made it upstairs. Then I was a delight.|Just bread?|Toast, if my sister got there first. She liked it almost black.|Ever have toast at night?|I did the other night. Burned it a bit on purpose. I could almost hear her scraping it.
+I don't want to make you sad.|It's a nice thing to remember. Thanks for asking.
+
+distant_wave creeper+shy 0 visitor special
+How come you stop so far away?|I don't like sneaking up on people. Sometimes I scare them before I even get to say hi.
+I'll call out when I see you coming.|Then I'll know it's okay to come closer.|You're welcome here any time.|Thanks. I wasn't sure, so I kept walking past.|Hey! Good to see you!|Hi! Oh, it's nice to hear that. I almost walked past again.
+What do people usually say?|Nothing, sometimes. They just hold very still.|I'm glad you came over.|Me too. I was hoping we'd get past hello.|Ready to say hello today?|I said it to three people on the way here. One of them waved back.
+I should get back to your order.|Okay. Thanks for listening.
+
+rain_ears cow+curious 0 rain special
+Do you mind the rain?|Only in one ear. The other one folds over just right. Do you think I could teach this one to do it?
+Can you wiggle one ear at a time?|Only when a fly lands on one.|Try pretending there's a fly.|Hey, it worked! Now if I could just keep my ear like that…|Any luck keeping your ears dry?|I keep forgetting to wiggle my ear until it's full of water.
+What if you tipped your head?|Wouldn't I have to walk sideways the whole way home?|Just till the water runs out.|Oh! Sorry, did I splash you?|How are your ears doing?|Much better. I tip my head like you said. I just check who's standing next to me first.
+Let me get back to cooking.|Okay. I'll keep trying.
+
+rabbits_minute rabbit+shy 0 introduced special
+So you know %s?|We met on the path. I was told if I forgot what I wanted to say, you'd give me a minute.
+Take all the time you need.|I had it all ready. It's such a short thing, too.|I'll wait.|Hello. I'm really glad to meet you.|Hello again!|Hi! I thought of a second thing to say. How are you?
+I forget things when I'm nervous, too.|You do? Even when you're the one people come to see?|Especially then.|Well, I don't mind if you need a minute either.|Got a minute?|For you? As many as you like.
+We can talk another time.|Okay. Thank you for letting me decide.
+
+cloud_walk polar_bear+dry 0 warm special
+Bit warm for you today?|I'm waiting for a cloud big enough to follow home.
+What if it goes the wrong way?|I'll get to see somewhere new. In the shade.|How far would you go?|Depends on the cloud. I like the fat slow ones.|Did you find a good cloud?|Excellent shade. Walked it all the way to a pond and stayed in there instead.
+I'd take a swim first.|I did. Found a very small pool.|How small?|When I sat down, the water left.|Find a bigger pool?|Yes. I'm pleased to report we both fit this time. Me and the water.
+I'll let you get on with it.|Let me know if you see a good one.

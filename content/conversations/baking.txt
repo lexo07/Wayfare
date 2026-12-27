@@ -1,0 +1,48 @@
+ends baking 0 any
+Best part of a loaf?|The heel. When I was little, we used to argue over who got it. There were three of us.
+Why not make two loaves?|Oh, we asked. The baker made us one shaped like a Y instead.|Did that work?|Perfectly, till someone asked who got to eat the middle.|Made a loaf with three ends yet?|Four. I was doing so well I decided to make a spare.
+I'd take the middle.|Oh, you'd have been very popular at breakfast.|What do you do with the heel?|Rub a bit of garlic on it while it's warm. Makes all the difference.|Any breakfast arguments lately?|No. I told them about you. Now we're trying to find a fourth person who likes the middle.
+I eat whatever's left.|Then I'm saving you the bit you like best.
+
+sleepy_dough baking 0 any
+How early do you start baking?|Sometimes I make the dough before bed. If I get it right, it wakes up just before I do.
+And if it wakes up early?|I woke up once to find it halfway out of the bowl. It was making a run for the door.|Did you catch it in time?|I got most of it. Made a little roll out of the bit hanging over the edge.|Any more escapes?|I use a bigger bowl now. I do miss that little roll.
+How do you know when it's awake?|Give it a little poke. If it springs back slowly, it's ready.|I think I'd fail that test.|Oh, me too. You'd have to poke me at least twice.|Who got up first today?|The dough. I let it show me how it's done.
+I just like waking up to the smell.|Yes, that's why I started. Somebody has to be up first.
+
+jam_thumb baking 0 any
+What have you been baking?|Little biscuits with a dent in the middle for jam. I keep making the dents bigger.
+Does the jam run out?|Only down the sides. The ones at the edge of the tray stick together.|I'd take two stuck together.|You'd have to fight me for those. Unless we could get two pairs.|Did you save a pair for me?|I was practicing. Made six in a row. I'll try to stop at two next time.
+What do you fill them with?|Half sweet berry, half apple. I put a bit of both in one by accident.|How did that one taste?|I made an entire second batch, if that tells you anything.|Still mixing the jam?|Apple and berry, with a pinch of cinnamon. I keep one plain to wipe out the pot.
+I like mine plain.|Those go in the middle. Safe from all the drips.
+
+oven_games baking 0 any
+What's the hardest part of baking?|Leaving the oven shut. I want to see what's going on in there.
+What do you do while you wait?|Count to a hundred. The last twenty go by suspiciously fast.|Try singing a song instead.|I know one with twelve verses. Takes a whole trip round the hill to sing it.|How long does it take to bake now?|Eleven verses and half a chorus. I'm saving the last bit for when I do the washing up.
+Could you peek through a little gap?|I tried. I could just see the front of one loaf. Lovely crust on that bit.|What about the rest of it?|A bit pale. I've learned to turn it around when I go in for a peek.|Did you get the color right?|Yes. Golden on every side. I had to take it round the corner to show the baker.
+I always look too soon.|You and me both. Hard to leave it alone when it smells so good.
+
+shapes baking 0 any
+Ever bake bread in funny shapes?|I made a little hedgehog once. Snipped the dough all over for spikes. Came out looking like a pinecone.
+How'd it taste?|Fine. I had trouble deciding which end to bite first.|I'd start with the spikes.|I did. By the time I was done it looked more like a hedgehog than when I started.|Made any more hedgehogs?|A whole family. I put a raisin on the end of each nose. That helped.
+Make a loaf shaped like a tree.|Oh, and hang all the little pinecones off it?|Who gets the biggest one?|The first person who can tell me what they're meant to be.|Did anyone guess?|A kid shouted “Hedgehogs!” the second I brought the tree out. I gave him two.
+I like the sound of pinecones.|Much easier to eat than the real thing.
+
+cakes_for_one baking 1 any
+Do you bake just for yourself?|I did yesterday. Made a little cake for one. Stood there for ages trying to decide if it needed icing.
+It did.|That's what I thought. I made it pink. Nobody else likes the way I do it.|How pink are we talking?|Bright enough that you could find it at the bottom of a cave.|Any more little cakes?|I made one with pink icing and a little flower on top. I don't often get flowers.
+I like it warm without any.|While it's still a little soft in the middle? That was the other thing I was thinking.|You could always make two.|You know, I can. I've even got a second little pan.|How'd those cakes come out?|I got to eat one warm while the other cooled. That's going to be my way from now on.
+I'm glad you made one.|It was nice getting to cut the biggest slice for once.
+
+bread_lesson baking 3 any
+Ever teach anyone to bake?|My little cousin wanted to make a loaf from scratch. Five minutes in, they were nearly in tears.
+What happened?|The dough was sticking to everything. They thought it meant they'd ruined it.|What did you say?|I showed them how much I had stuck to me. By the time we got it off we had enough for a second loaf.|Still giving lessons?|Yesterday they came looking for me with flour all over them. “Don't worry,” they said, “I know how to fix it.”
+Did they want to keep going?|Only if I helped. We took turns till the dough came together.|Who got to cut the first slice?|They did. Left it by the window for their mum, so she'd smell it on her way in.|How'd their mum like the bread?|She asked for a lesson. I've been invited to come over and watch.
+I'm still learning too.|I learn something every time. Last time it was how to get dough out of a rug.
+
+borrowed_flour baking 5 any
+What do you bake when you miss home?|I used to knock next door to borrow flour. We had flour. I just liked how they'd ask me in.
+Did they know?|Must've. One day I was halfway home before I realized they'd given me an empty bag.|What did you do?|Went straight back and had another cup of tea.|Ever borrow that flour again?|I went back to visit. Took flour of my own. We stayed up late making buns for the morning.
+I like having a reason to visit, too.|It's easier, isn't it? I can always find room for a little more supper.|You could come just to see me.|I thought you might say that. It's nice to hear it out loud.|What brings you here today?|I wanted to see you. I could eat, too. I thought I'd say that bit second for a change.
+I'm glad you knocked.|So am I. I remember the welcome better than anything we baked.
+note2|You can borrow a cup of flour from me any time.

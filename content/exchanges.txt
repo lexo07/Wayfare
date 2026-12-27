@@ -1,24 +1,143 @@
-I always think of the right thing to say after I've walked away. Does that happen to you?|All the time. What did you want to say?|I meant to thank someone for walking with me. I was too shy to say it then.|Can you tell them next time?|I think so. We take the same road most mornings.|Just say it and be done.|I wish it came that easily.
-Do you save the best bite for last? I always mean to, but it smells so good.|I save it. It's worth the wait.|I'll set a little aside this time and see if I can manage it.|I eat it while it's hot.|Now there's a good reason. I like your way better.|Who cares? Just eat.|I was only asking.
-I met someone with my name at the market. We both turned round every time somebody called.|Did you get to talking?|We did. Turns out we were both named after our grandmothers.|How did you tell who they wanted?|We couldn't. We just went over together in the end.|I'd have ignored you both.|We were only trying to help.
-A friend of mine loves hugs. I'm never sure if I should offer one first.|You could ask.|I will. I'd hate to catch them by surprise.|How do they usually greet you?|They come running up with a great big smile. I suppose that's a good sign.|Keep your distance.|I'd like them to know I'm glad to see them.
-I meant to surprise a friend with a visit. I got so excited I told them when I'd be coming.|Were they excited too?|They came all the way to the crossroads to meet me.|You could still bring a surprise.|They do love wild berries. I know a good patch along the road.|You've spoiled it.|I know. I just couldn't keep it to myself.
-A minstrel started playing a tune I knew. Halfway through, I realized I was singing along.|Did anyone join in?|An old woman beside me knew every verse. Even the ones I'd forgotten.|Was the minstrel pleased?|He slowed down a little so I could keep up.|I'd have asked you to stop.|I thought it was all right to sing along.
-Sometimes I miss the day before a feast more than the feast itself.|What do you miss about it?|Everyone cooking together. Somebody always slipped me a taste before it was ready.|I like the anticipation too.|Exactly. Even the walk there feels special when you know who's waiting.|Sounds like a lot of work.|It was, but I loved having everyone together.
-An innkeeper taught me a riddle. What gets smaller the more friends you invite to share a pie?|Your slice?|That's it. I had to watch him cut the pie before I got it.|The chance of getting seconds?|Especially if my cousins turn up. They can finish a pie between them.|Spare me the riddles.|All right. I thought you might enjoy it.
-Someone called out my name from across the road today. I hadn't heard that voice in years.|Who was it?|A friend I grew up with. We used to meet by the river every morning.|Did they recognize you right away?|They did. It took me a little longer, but I knew that laugh.|I've got my own friends to think about.|I wasn't asking you to do anything.
-I passed a little roadside shrine. Someone had left a honey cake for the forest spirits.|Did you see any spirits?|Only a little blue light in the trees. It stayed till I walked on.|Do you think they like honey?|If the stories are true, it's the one thing they'll come out for in daylight.|What a waste of cake.|It was a gift. I thought it was kind.
-I waved back at a stranger and then realized they were waving at someone behind me.|I've done that too.|Oh, good. I've been feeling silly about it all day.|Did they wave at you afterwards?|They did. We both had a laugh and went on our way.|How embarrassing.|Yes. I'd rather forget it now.
-If you could have one meal from your childhood again, what would you pick?|Something warm after a cold day.|For me it'd be the first bowl of stew after coming in from the snow.|Whatever my family made.|I'd like that too. Especially if we could all sit together again.|None of your business.|Sorry. I didn't mean to pry.
-I took the long way round today. There's an old wishing well on that road.|Did you make a wish?|I did. I'm keeping it quiet till it comes true.|What do people throw in?|Usually a copper coin. I saw a little wooden boat floating down there too.|Wishes are for children.|I like making one now and then.
-Someone asked me what I was good at. I went completely blank.|You're good company.|Oh. I hadn't thought of that. Thank you.|Finding someone to feed you.|I suppose I've had plenty of practice.|I'm drawing a blank too.|I hoped you might think of something.
-A peddler let me try his enchanted spoon in a cup of tea. He claims it makes everything taste like honey. How could I check?|Try a spoonful of plain water.|That would work. He kept insisting I use his own tea.|Try the tea without the spoon.|Of course. He could've sweetened the whole pot.|You'd believe anything.|That's why I wanted to test it first.
-Is it rude to ask a cook for the same dish every time?|I'd take it as a compliment.|I'm glad. It's nice knowing there's something to look forward to on the way here.|Only if you never say thanks.|Then let me say it now. Thank you for making time for me.|It gets old.|Oh. I didn't realize it bothered you.
-A friend told me I made the walk home feel shorter. I think that's the nicest thing anyone's said to me.|You must be good company.|I hope so. I was worried I'd talked the whole way.|Did you tell them how you felt?|I did. We've been walking home together ever since.|Maybe you just walk fast.|I thought they meant they liked having me there.
-At the last village feast, everyone went quiet the moment the food came out. Is that a good sign?|Usually. Were the plates empty?|Every one. They even asked the cook to come out for a cheer.|How did the cook take it?|She looked worried till someone asked for another helping. Then she beamed.|Sounds dull.|We had plenty to say afterwards.
-I walked a mile with someone today. We talked the whole way and I still don't know their name.|What did you talk about?|Places we'd been. We both knew the same little inn up in the hills.|Could you ask them next time?|I will. We agreed to meet at the same bend in the road tomorrow.|They probably forgot you already.|I hope they haven't. We made plans.
-I heard laughter in the woods. Every time I laughed back, I heard it again.|Could it have been an echo?|That's what I thought, until it started laughing before I did.|Did you see who it was?|Two little faces peering out from behind an oak. They ran when I waved.|You're hearing things.|I know what I heard.
-An old friend is coming back to the village. I want to tell them I've missed them without making a fuss.|Just say you're glad they're back.|I can do that. I'll meet them on the road tomorrow.|Bring them something they like.|They used to love the apples from the orchard. I'll see if any are ripe.|I doubt they missed you.|I suppose I'll find out.
-I dreamt somebody set a wonderful meal in front of me. I woke up just before the first bite.|What were you about to eat?|A warm berry pie with a little steam coming out of the crust.|Did you try going back to sleep?|Three times. I just got hungrier.|Keep your dreams to yourself.|All right. I thought you might like the part about the food.
-I tried going a whole day without asking a question. Want to guess how long I lasted?|Until breakfast?|Almost. I asked what smelled so good before I even saw the food.|Why were you trying?|A friend bet me a plum I couldn't do it. I owe them a plum.|Try it again. Starting now.|I can tell when I'm not wanted.
-I heard a lovely song by the river this morning. I followed it round the bend and found a ferryman singing to his dog.|Was the dog listening?|He was fast asleep with his head on the man's boot.|Do you remember any of the words?|Only the bit about a sailor trying to find his way home. I wish I'd stayed for the end.|I don't have time for this.|I'll let you get back to work.
+tale_all_0 all 0 any
+Ever think of a reply too late?|I always think of the right thing to say after I've walked away. Does that happen to you?
+All the time. What did you want to say?|I meant to thank someone for walking with me. I was too shy to say it then.|You could still tell them.|I might try it now, while I have the words. “I liked walking with you.” Yeah. That's all I wanted to say.|Did you get to thank them?|I did. They said they take the long way just so we'll meet.
+Can you tell them next time?|I think so. We take the same road most mornings.|How does that walk usually start?|One of us slows down till the other catches up. We don't even have to ask anymore.|How's your walking buddy?|It was my turn to slow down this time. I let them get a little ahead so I could catch up and say thanks.
+Sometimes I never find the words.|I know that feeling. I'll keep you company while you look.
+
+tale_all_1 all 0 any
+What's your favorite bite?|Do you save the best bite for last? I always mean to, but it smells so good.
+I save it. It's worth the wait.|I'll set a little aside this time and see if I can manage it.|What if you forget you saved it?|Oh, that's the best part. You think you're all done and there's a little bit left!|Any luck saving that last bite?|I saved a little piece for last. Then I ate it first. I'm going to need some practice.
+I eat it while it's hot.|Now there's a good reason. I like your way better.|And if it's too hot?|Then I do the thing where you breathe in really fast with your mouth open. Elegant, isn't it?|Still eating the best bit first?|Always. I give it an extra minute now. I'd forgotten how nice it is to taste the second bite, too.
+I go back and forth.|We could settle it once and for all. We'd each need two dinners.
+
+tale_all_2 all 0 any
+Meet anybody interesting lately?|I met someone with my name at the market. We both turned round every time somebody called.
+Did you get to talking?|We did. Turns out we were both named after our grandmothers.|Did you like your name growing up?|I liked the way Gran said it. It sounded like she was pleased about something.|Seen your namesake again?|Yes, and we met a third! I had to ask about their gran. Same story.
+How did you tell who they wanted?|We couldn't. We just went over together in the end.|What if they only needed one of you?|Then the other one got to stick around for a chat. That's how we got to be friends.|Did you ever sort the names out?|We tried nicknames. I liked theirs better, and they liked mine. We're back where we started.
+I'm terrible with names.|If we ever come by together, you'll get two for the price of one.
+
+tale_all_3 all 1 any
+What's on your mind?|A friend of mine loves hugs. Do you think I should offer one first?
+You could ask.|I will. I'd hate to catch them by surprise.|How about “Fancy a hug?”|Oh, I like that. Sounds like I'm offering them a biscuit.|Did you ask for a hug?|I went and said “Fancy a biscuit?” instead. We got a good laugh and I got my hug.
+How do they usually greet you?|They come running up with a great big smile. I suppose that's a good sign.|Do you smile back?|How could I help it? I'd be smiling right now if you did that.|Any luck with the hugs?|They ran up, stopped, and asked me first. We'd both been wondering the same thing.
+I like a little space myself.|Good to know. You get a wave, then.
+
+tale_all_4 all 0 any
+Can you keep a secret?|I wanted to surprise a friend. Got so excited I told them I was coming before I could do it.
+Were they excited too?|They came all the way to the crossroads to meet me.|How did you know they'd be there?|They'd drawn an arrow in the dirt at every fork. The last one pointed right at them.|Any more surprises?|We have a rule now. I can tell them the day I'm coming. They get to surprise me with where we meet.
+You could still bring a surprise.|They do love wild berries. I know a good patch along the road.|Could you hide some for them to find?|They like a good treasure hunt. I'll leave hints along the way.|Did they find the berries?|A fox got to them first. Luckily the two of us knew where to find more.
+I'd probably do the same.|I got as far as “Guess what?” and it all came out.
+
+tale_all_5 all 0 any
+Know any good tunes?|A minstrel started playing a tune I knew. Halfway through, I realized I was singing along.
+Did anyone join in?|An old woman beside me knew every verse. Even the ones I'd forgotten.|Did she teach you the missing bits?|She tried. I'd always thought the song ended when the dragon went to sleep.|Remember the last verse yet?|I do. The dragon snores, the hill shakes and the whole village has to move.
+Was the minstrel pleased?|He slowed down a little so I could keep up.|Did you finish the song?|Yes. Usually I get a bit shy when I hear my own voice. It helped that he waited for me.|Heard the minstrel again?|He was there yesterday. I got to hear the bit I usually sing right over. He's very good.
+I only know how to hum.|Good. Then you can help when I forget the words.
+
+tale_all_6 all 2 any
+What's your favorite part of a feast?|Sometimes I miss the day before a feast more than the feast itself.
+What do you miss about it?|Everyone cooking together. Somebody always slipped me a taste before it was ready.|Who used to sneak you a taste?|My aunt. She'd say it needed salt, even if she was making a cake.|Still get to taste things early?|I got to pass a little piece to a kid yesterday. Told him the cake might need salt.
+I like the anticipation too.|Exactly. Even the walk there feels special when you know who's waiting.|What if you're the first one there?|Then I get to be the one who runs out to meet everybody. I love that part.|Get to greet anybody lately?|I ran out to meet my cousin. Turns out we both do that. We met halfway.
+I like the day after.|Leftovers for breakfast. I hadn't given those enough credit.
+
+tale_all_7 all 0 any
+Know any riddles?|An innkeeper taught me a riddle. What gets smaller the more friends you invite to share a pie?
+Your slice?|That's it. I had to watch him cut the pie before I got it.|Was your slice big enough?|It was till he started asking more people to guess.|Learn another riddle?|Here's one. What disappears when you say its name? Silence. I keep spoiling that one.
+The chance of getting seconds?|Especially if my cousins turn up. They can finish a pie between them.|How many cousins have you got?|Depends. How many pies are there?|Any pie left for you this time?|I made two. My cousins were very grateful for both of them.
+The pie itself?|See, that's what I said. He was terribly particular about it.
+
+tale_all_8 all 1 any
+Hear from anyone lately?|Someone called out my name from across the road today. I hadn't heard that voice in years.
+Who was it?|A friend I grew up with. We used to meet by the river every morning.|What did you do there?|We'd look for flat stones to skip. I never did get one to go more than twice.|Did you two go back to the river?|Yes! We spent an hour debating whether a stone that hit a duckweed patch counted. We decided it did.
+Did they recognize you right away?|They did. It took me a little longer, but I knew that laugh.|Was it easy to talk again?|I was worried I'd have nothing to say. Then we both started at once.|Still talking to that old friend?|We met for a short walk and had to stop twice for something to eat. I'd missed that.
+I hope you had a good visit.|I did. I kept looking over at them to make sure it really was them.
+
+tale_all_9 all 0 any
+Seen anything unusual?|I passed a little roadside shrine. Someone had left a honey cake for the forest spirits.
+Did you see any spirits?|Only a little blue light in the trees. It stayed till I walked on.|Did you wave?|I whispered hello. Felt a bit silly till the light came closer.|Been past the shrine again?|Yes. Heard a tiny voice say hello before I'd even opened my mouth.
+Do you think they like honey?|If the stories are true, it's the one thing they'll come out for in daylight.|Would you leave them a cake?|Maybe a little one. I'd like to stay and see if they have to carry it off together.|Did you leave a cake?|I did. Came back to find a ring of tiny footprints in the icing.
+I think I'd keep the cake.|I'd need two. One to leave and one for the walk back.
+
+tale_all_10 all 0 any
+Anything funny happen today?|I waved back at a stranger and then realized they were waving at someone behind me.
+I've done that too.|Oh, good. I've been feeling silly about it all day.|I usually just keep waving.|Till somebody waves back? I could make a friend that way.|Any luck with the waving?|A little kid waved at me from a cart. We kept it up till we couldn't see each other anymore.
+Did they wave at you afterwards?|They did. We both had a laugh and went on our way.|Would you say hi if you saw them again?|Oh, definitely. I'm pretty sure I can recognize them from the elbows up.|Run into your waving friend?|I did. They got me first this time. I even looked behind me to be sure.
+I hide when that happens.|I did consider it. Not a single tree in sight.
+
+tale_all_11 all 3 any
+What meal do you miss?|If you could have one meal from your childhood again, what would you pick?
+Something warm after a cold day.|For me it'd be the first bowl of stew after coming in from the snow.|Did you get to help make it?|I was in charge of fetching the carrots. Took forever, since I had to show everyone the funny ones.|Made that stew again?|Yes. Found a carrot with two legs. Went looking for someone to show before I even thought about it.
+Whatever my family made.|I'd like that too. Especially if we could all sit together again.|Who would you sit next to?|My brother. We used to trade the bits we liked least under the table.|What would your brother want to trade?|He'd give me his crusts for my peas. I used to think I was getting away with something.
+I'd rather talk about something else.|Sure. We can leave that one for another day.
+
+tale_all_12 all 0 any
+Where'd you go today?|I took the long way round today. There's an old wishing well along that road.
+Did you make a wish?|I did. I'm keeping it quiet till it comes true.|Will you tell me if it does?|Yes. It's a small wish. You might laugh.|How's that wish coming along?|I wanted somebody to ask how it went. I was hoping it'd be you.
+What do people throw in?|Usually a copper coin. I saw a little wooden boat floating down there too.|How'd the boat get down there?|It had a little string tied to it. I think somebody was lowering it in for a sail.|Is the boat still in the well?|Yes, with a little wooden dock now. Somebody visits that well quite often.
+I never know what to wish for.|I walk around it a few times. Gives me a minute to decide.
+
+tale_all_13 all 2 any
+Something on your mind?|Someone asked me what I was good at. I went completely blank.
+You're good company.|Oh. I hadn't thought of that. Thank you.|I'd notice if you stopped coming.|Really? I've been wondering whether I ought to come by less often. I'm glad I asked.|Glad you came by.|I almost turned back at the last bend. Then I remembered you said you'd notice.
+Finding someone to feed you.|I suppose I've had plenty of practice.|And you picked a good cook.|Well, of course. Finding a good cook is the tricky part. Eating's easy.|How's your search for good cooks going?|I found one. I'm hoping you'll put in a good word for me. You know them quite well.
+I'm awful at answering that too.|I could think of a few things for you. Maybe we should do each other's.
+
+tale_all_14 all 0 any
+Any good finds at the market?|A peddler let me try his enchanted spoon in a cup of tea. He claims it makes everything taste like honey. How could I check?
+Try a spoonful of plain water.|That would work. He kept insisting I use his own tea.|Did he let you take it home?|No. He said the spell wore off outside his stall. I left my money right where it was.|See that spoon seller again?|He was selling enchanted water this time. Tastes just like tea if you add leaves.
+Try the tea without the spoon.|Of course. He could've sweetened the whole pot.|How sweet was it?|I could hardly get the spoon back out.|Find out how the trick works?|I saw him buying honey. A whole cartful. Fine tea, though.
+I like my tea plain.|He'd have a hard time making a sale here.
+
+tale_all_15 all 1 any
+Something you wanted to ask me?|Is it rude to ask a cook for the same dish every time?
+I'd take it as a compliment.|I'm glad. It's nice knowing there's something to look forward to on the way here.|Do you ever get tired of it?|Sometimes I try something else. Then I spend the whole meal thinking about the other thing.|Still have a favorite?|Two now. I spend most of the walk over deciding between them.
+Only if you never say thanks.|Then let me say it now. Thank you for making time for me.|You're welcome. Glad to see you.|Good. Sometimes when I'm hungry I forget that part until I'm halfway home.|Forget anything on the walk home?|I said thank you twice at the gate yesterday. I think that makes us even.
+Depends on the cook.|Well, I know which cook I'd like to keep coming back to.
+
+tale_all_16 all 2 any
+What's the nicest thing you've heard?|A friend told me I made the walk home feel shorter. I think that's the nicest thing anyone's said to me.
+You must be good company.|I hope so. I was worried I'd talked the whole way.|Did they get a word in?|Now that you mention it, they did tell me a rather long story about their uncle.|What's the news about the uncle?|He's finally sold his boat. I can't believe I'm this interested in a man I've never met.
+Did you tell them how you felt?|I did. We've been walking home together ever since.|Who does most of the talking?|Some days me. Some days neither of us. The walk's just as short those days.|How are the walks home?|We took the long way yesterday. Then we stood at the fork and talked some more.
+I like walking on my own.|Me too, sometimes. There's a little path I like to keep to myself.
+
+tale_all_17 all 0 any
+How was the last village feast?|At the last village feast, everyone went quiet the moment the food came out. Is that a good sign?
+Usually. Were the plates empty?|Every one. They even asked the cook to come out for a cheer.|Did she come out?|Just far enough to wave a spoon at us. I'd never seen her so red.|See that cook again?|Yes. She's taught everybody a new way to say thanks. Bring the dishes back clean.
+How did the cook take it?|She looked worried till someone asked for another helping. Then she beamed.|What was she serving?|Potatoes with a crisp, salty skin. I can see why everyone went quiet.|Had those potatoes again?|Yes. I got to tell her how good they were before I took a bite this time.
+I'm hungry just hearing about it.|Me too. How about we get back to the food?
+
+tale_all_18 all 0 any
+Who'd you meet on the road?|I walked a mile with someone today. We talked the whole way and I still don't know their name.
+What did you talk about?|Places we'd been. We both knew the same little inn up in the hills.|Were you there at the same time?|I think so. We both remember the night the roof blew off.|Did you ask about the inn?|We were there together! Turns out I spent a whole night under their spare blanket.
+Could you ask them next time?|I will. We agreed to meet at the same bend in the road tomorrow.|What if they've forgotten yours?|Then we can introduce ourselves properly. I'm looking forward to it.|Did you catch their name?|Kit. We were nearly home before either of us thought to ask.
+I'm always forgetting names.|I can remember their entire breakfast. How does that happen?
+
+tale_all_19 all 0 any
+Hear anything out in the woods?|I heard laughter in the woods. Every time I laughed back, I heard it again.
+Could it have been an echo?|That's what I thought, until it started laughing before I did.|Maybe you were the echo.|Now that's going to keep me up. I wonder what else I've been doing second.|Who laughed first this time?|A pair of kids hiding up a tree. One had the hiccups. Gave the whole game away.
+Did you see who it was?|Two little faces peering out from behind an oak. They ran when I waved.|Were they little kids?|I saw two pairs of very muddy boots. One of them was on the wrong foot.|Find those two again?|Yes. They taught me how to throw my voice. I'm dreadful at it. They think I'm wonderful.
+Easy to get the giggles out there.|You'd have liked it. We went on for ages.
+
+tale_all_20 all 1 any
+Are you looking forward to anything?|An old friend is coming back to the village. I want to tell them I've missed them without making a fuss.
+Just say you're glad they're back.|I can do that. I'll meet them on the road tomorrow.|I'm glad you're back.|Oh. So that's how it sounds. I'd like to hear that myself. I can do that.|How was the welcome home?|We both made a bit of a fuss in the end. I think we needed it.
+Bring them something they like.|They used to love the apples from the orchard. I'll see if any are ripe.|How do they like their apples?|Cut in little slices. I'll have to remember how thin they like them.|Did your friend like the apples?|They brought me a little pot of honey to dip them in. I'd forgotten we used to do that.
+I'd probably make a fuss.|I might, too. I've missed them an awful lot.
+
+tale_all_21 all 0 any
+Have any good dreams?|I dreamt somebody set a wonderful meal in front of me. I woke up just before the first bite.
+What were you about to eat?|A warm berry pie with a little steam coming out of the crust.|Was it a whole pie?|A whole pie and a spoon. I remember worrying the spoon was too small.|Dream about that pie again?|Got as far as one bite this time. I'll have the rest over the next few nights.
+Did you try going back to sleep?|Three times. I just got hungrier.|Where'd the dream pick up?|Right back at the start. I had to sit through the whole thing baking again.|Any more dreams about food?|I woke up, had breakfast, went back to sleep and dreamt I'd forgotten to eat. Ridiculous.
+At least you're awake now.|I'm going to check again before I take a bite.
+
+tale_all_22 all 0 any
+How long can you go without talking?|I tried going a whole day without asking a question. Want to guess how long I lasted?
+Until breakfast?|Almost. I asked what smelled so good before I even saw the food.|How long did you think you'd last?|Till lunch. I hadn't considered breakfast.|Try going quiet again?|I made it to lunch. I had to sleep till noon, but it counts.
+Why were you trying?|A friend bet me a plum I couldn't do it. I owe them a plum.|What if you bet them two plums?|That they couldn't do it either? Oh, they'd lose before I finished explaining.|Did you win your plum back?|They said, “Starting when?” I gave them back one of the plums for making me laugh.
+I think you just lost again.|Oh. I did, didn't I?
+
+tale_all_23 all 0 any
+What's the last song you heard?|I heard a lovely song by the river this morning. I followed it round the bend and found a ferryman singing to his dog.
+Was the dog listening?|He was fast asleep with his head on the man's boot.|Does he sing to him every day?|He said it's the only way he can get the little fellow to sit still in the boat.|How's the ferryman's dog?|Singing along now. He can hold the last note a good bit longer than his owner.
+Do you remember any of the words?|Only the bit about a sailor trying to find his way home. I wish I'd stayed for the end.|What do you think happens?|I hope somebody's waiting for him. Maybe a dog like that one.|Did you hear the rest of the song?|The sailor's nearly home when he hears barking. His old dog's swum all the way out to meet him.
+I'll let you hum it.|I can do that. Give me a second to find the first note.

@@ -16,7 +16,7 @@ def friendships(lang,groups):
     kinds=set(groups('stories.txt'))
     moments=groups('moments.txt')
     voices=groups('visits.txt')
-    assert kinds==set(moments)==set(voices)==set(groups('chats.txt'))
+    assert kinds==set(moments)==set(voices)
     for kind in sorted(kinds):
         assert len(moments[kind])==5,kind
         for index,scene in enumerate(moments[kind],1):

@@ -8,7 +8,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.item.*;
 import net.pixeldreamstudios.rpgdialogue.dialogue.DialogueManager;
 
@@ -41,11 +40,13 @@ final class Conversation {
     var n = Visits.data(m);
     int answer = n.getInt("reply");
     var body = Component.empty();
-    if (n.getBoolean("counterReply"))
+    if (n.getBoolean("counterReply") && n.getBoolean("pieOffer"))
+      body.append(Component.translatable(n.getBoolean("changed") ? "wayfare.pieYes" : "wayfare.pieNo"));
+    else if (n.getBoolean("counterReply"))
       body.append(Talk.voice(m, n.getBoolean("changed") ? "agree" : "firm"));
     else if (n.getBoolean("apology")) body.append(Talk.voice(m, "forgive"));
-    else if (n.getBoolean("heard")) body.append(TableTalk.part(n, "ending"));
-    else body.append(Component.translatable(tale(m) + "reply" + answer));
+    else if (n.getBoolean("heard")) body.append(TableTalk.part(m, "ending"));
+    else body.append(TableTalk.line(m, "reply" + answer));
     // Let the visitor finish the story. Order changes have a separate, factual line.
     boolean revised = n.getBoolean("revisedAfterChat");
     if (n.getBoolean("changed")
@@ -91,7 +92,7 @@ final class Conversation {
 
   static boolean offended(Mob m, int answer) {
     var n = Visits.data(m);
-    if (answer != 2) return answer == 3;
+    if (answer != 2) return answer == 3 && TableTalk.snub(n);
     if (!Visits.guest(m) || Regulars.rank(n) >= 3 || !Voice.teasing(n)) return false;
     return switch (n.getString("mood")) {
       case "shy", "rude" -> true;
@@ -105,9 +106,12 @@ final class Conversation {
     if (!n.contains("reply")) {
       n.putInt("reply", answer);
       n.remove("counterReply");
-      n.putInt("feeling", offended(m, answer) ? -1 : 1);
+      n.putInt("feeling", offended(m, answer) ? -1 : answer == 3 ? 0 : 1);
+      if (n.getBoolean("tableTalk") && TableTalk.scene(n) != null && TableTalk.scene(n).has("quiet" + answer))
+        n.putBoolean("quiet", true);
       if (gentle(m)) heart(m);
       else if (answer == 3
+          && n.getInt("feeling") < 0
           && Visits.guest(m)
           && n.getString("mood").equals("rude")
           && !Regulars.friends(m)
@@ -128,6 +132,12 @@ final class Conversation {
     page(p, m, Visits.data(m).getInt("feeling") < 0 ? "hurt" : "reaction");
   }
 
+  static boolean pieOffer(CompoundTag n) {
+    return n.getString("kind").equals("pig") && n.getString("mood").equals("rude")
+        && n.getString("item").equals("farmersdelight:pumpkin_soup")
+        && n.getString("alternative").endsWith("_pie");
+  }
+
   static void bargain(ServerPlayer p, Mob m) {
     var n = Visits.data(m);
     if (n.getBoolean("accepted")
@@ -139,6 +149,7 @@ final class Conversation {
     }
     n.putBoolean("bargain", true);
     n.putBoolean("counterReply", true);
+    if (pieOffer(n)) n.putBoolean("pieOffer", true);
     int odds =
         gentle(m)
             ? 100
@@ -175,13 +186,18 @@ final class Conversation {
     if (soldOut) {
       if (gentle(m)) risk = 0;
       else if (touchy(m)) risk = n.getInt("feeling") < 0 ? risk : risk / 2;
-      else risk = risk / 12;
+      else risk = 0;
     } else if (!touchy(m)) risk = 0;
     int roll = m.getRandom().nextInt(100);
     boolean angry = canAttack && roll < risk;
     boolean friend = Regulars.friends(m);
     Regulars.missed(p, m);
+    n.putBoolean("leftUpset", angry);
     Visits.finish(p, m, angry);
+    if (!Visits.guest(m)) {
+      Visits.say(m, Company.tone(n, "home"), false);
+      return;
+    }
     if (friend) {
       Visits.say(m, Talk.voice(m, "no"), false);
       return;
@@ -191,73 +207,17 @@ final class Conversation {
       return;
     }
     String response =
-        gentle(m) || !Visits.guest(m)
+        gentle(m)
             ? "kindbye"
             : roll < (touchy(m) ? 72 : 13)
                 ? "sourbye"
                 : roll < (touchy(m) ? 93 : 43) ? "plainbye" : "kindbye";
+    if (response.equals("sourbye") && n.getInt("feeling") >= 0) {
+      // Only an actual sharp farewell gives the guest a reason to apologize next visit.
+      var book = Regulars.book(p);
+      if (!p.isCreative() && book.contains(n.getString("name")))
+        book.getCompound(n.getString("name")).putString("misunderstanding", "sorry");
+    }
     Visits.say(m, Talk.voice(m, response), false);
-  }
-
-  // Keep the most recent conversations per player. Never replace the villager's trades
-  // or give another player somebody else's answer.
-  static final String MEM = "wayfare:neighbors";
-
-  static String key(Villager v) {
-    return v.getUUID().toString();
-  }
-
-  static int prior(ServerPlayer p, Villager v) {
-    var value = p.getPersistentData().getCompound(MEM).getCompound(key(v));
-    if (!Talk.job(v).equals(value.getString("job"))) return 0;
-    return value.getInt("answer");
-  }
-
-  static Component neighbor(ServerPlayer p, Villager v, String field) {
-    String path = "wayfare.neighbor." + Talk.job(v) + ".";
-    int answer = prior(p, v);
-    if (field.equals("topic"))
-      return Component.literal(answer == 0 ? "What's on your mind?" : "How did it turn out?");
-    if (field.equals("then") || field.equals("reply"))
-      return Component.translatable(path + field + answer);
-    return Component.translatable(path + field);
-  }
-
-  static void visit(ServerPlayer p, Villager v, String action) {
-    int last = prior(p, v);
-    if (action.equals("localchat")) {
-      page(p, v, last == 0 ? "neighbor" : "followup");
-      return;
-    }
-    if (action.equals("localreset")) {
-      p.getPersistentData().getCompound(MEM).remove(key(v));
-      page(p, v, "neighbor");
-      return;
-    }
-    if (last != 0) {
-      page(p, v, "followup");
-      return;
-    }
-    int answer =
-        switch (action) {
-          case "local1" -> 1;
-          case "local2" -> 2;
-          case "local3" -> 3;
-          default -> 0;
-        };
-    if (answer == 0) return;
-    var memories = p.getPersistentData().getCompound(MEM);
-    if (memories.size() >= 32)
-      memories.getAllKeys().stream()
-          .min(java.util.Comparator.comparingLong(k -> memories.getCompound(k).getLong("when")))
-          .ifPresent(memories::remove);
-    var val = new CompoundTag();
-    val.putInt("answer", answer);
-    val.putLong("when", p.level().getGameTime());
-    val.putString("job", Talk.job(v));
-    memories.put(key(v), val);
-    p.getPersistentData().put(MEM, memories);
-    if (answer == 1) heart(v);
-    page(p, v, "localreply");
   }
 }

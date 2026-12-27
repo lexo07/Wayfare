@@ -12,7 +12,7 @@ public final class Friendship {
   public static final int GAP = 2, HEIGHT = 24;
 
   public static int score(LivingEntity speaker) {
-    if (!Visits.guest(speaker)) return -1;
+    if (speaker == null) return -1;
     var data = speaker.getPersistentData();
     return data.contains(Wayfare.FRIENDSHIP)
         ? Math.clamp(data.getByte(Wayfare.FRIENDSHIP), -1, Regulars.FAVORITE)

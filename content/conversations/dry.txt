@@ -1,0 +1,90 @@
+short_note dry 0 any
+Anything exciting happen lately?|I met the same fellow on my walk three times today. By the third time we were both pretending to look at the trees.
+Did you at least say hello?|The first time. I said goodbye the second time. I'd run out of ideas by the third.|How about “See you in a minute”?|Good. I'll use that tomorrow.|Seen your walking buddy lately?|He said “See you in a minute” before I could. I think we'd get along.
+How'd you keep running into each other?|Lovely little path around a lake. We were going in opposite directions.|Why didn't you walk together?|That would have saved us both a lot of waving.|Did you end up walking together?|Yes. Turns out he knows the names of all those trees.
+Nice chat.|One of my longer ones this week.
+
+haystack dry 0 any
+Ever find something you'd given up on?|I found a needle in a haystack. I'd been looking for somewhere to sit.
+Oh no. Are you okay?|I am now. At the time I said something fairly loud.|Did anybody come running?|The tailor. He'd been looking for that needle for six months.|Did you get a thank you?|He mended a small hole for me. Free of charge, which I thought was fair.
+What are the odds?|Better if you aren't looking, apparently. I'm going to try ignoring a pile of diamonds next.|Start with a gravel patch.|Good. I'm already quite good at ignoring those.|Any luck ignoring diamonds?|None. I found another needle. Starting to think I should take up sewing.
+I don't think I need the details.|You have the important ones.
+
+early_start dry 0 any
+Do you like an early start?|Certainly. Gives you a lot more day to put things off in.
+What are you putting off?|There's a pile of sticks I need to sort by length. I keep finding new ones on the way to do it.|How many so far?|Two piles. I don't see an end to this.|Get those sticks sorted?|Long and short. Took five minutes. I'm going to need something else to put off tomorrow.
+What do you get done instead?|Everything else. I have never been so useful to people I hardly know.|Need another job?|Depends. Is it urgent? I do my best work when something else is urgent.|How was your day?|Very productive. Everything I meant to do is a job for tomorrow.
+I'll let you get to it.|No rush.
+
+lost_bet dry 0 any
+What was the last bet you made?|I bet a fisherman I could be more patient than him. We both sat down. Terrible mistake.
+Who won?|Don't know. I came here. He may still be there.|Surely that means he won?|He told me to save his place. I have a feeling he left first.|Who got up first?|Turns out we both did, depending on who tells it. We're calling it a draw.
+How long did you last?|Long enough to recognize individual ducks. Three hours, give or take a duck.|Did you name them?|Just the one. He was there at the start and the end. I call him the Judge.|How's the Judge?|He followed a man with a loaf of bread out of the water. I question his impartiality.
+I'm not a betting person.|I'll give you good odds I can change that.
+
+door_squeak dry 0 any
+What's the finest thing you own?|A spyglass I bought at the market. The seller told me I could see all the way to the moon.
+Can you?|Yes. Just as well as I could before I bought it.|What'd you do with it?|Gave it to my nephew. He wanted to see the moon too.|How does he like the spyglass?|He found a nest right outside his window. Now I get a daily report on three very small birds.
+What can you see with it?|Last thing I saw was a man in a boat fishing with his hat over his eyes.|Was he getting any bites?|Hard to tell. He'd left the rod on the bank.|How's the fishing looking today?|Much improved. He took the rod this time. Left the bait.
+Sounds like a good deal.|I thought so at the time.
+
+tall_tale dry 0 any
+Can you tell a good story?|Once upon a time I went to get supper. The ending depends a great deal on you.
+Needs a villain.|There was a hill. Steep, unreasonable. Right in the way.|Did you defeat it?|I went round. I prefer a peaceful solution.|How's the villain of your story?|Still there. I suppose we're doing a second chapter.
+How about a little romance?|I saw a pie cooling on a windowsill. We shared a moment.|And then?|The baker shut the window. Very moving. I nearly cried.|Any news of your lost love?|I went back. There was a loaf in the window. I'm trying to move on.
+Let's skip to supper.|I like your instincts.
+
+foggy_morning dry 0 any
+Ever get caught in the fog?|Yes. Had a perfectly pleasant conversation with a fence post. Thought it was a friend of mine.
+What did you talk about?|The fog, mostly. My friend usually has a lot to say about it. I was enjoying the change.|What gave it away?|A horse came over and scratched its neck on him. He's never stood still for that.|Seen your quiet friend recently?|Yes. Someone's hung a hat on it. I'm not the only one who sees the resemblance.
+Did you tell your friend?|Of course. He asked which post. Then he went to have a look.|Was he offended?|A little. Apparently the post is quite a bit taller.|How's your friend taking it?|He's got a new hat. Adds a good few inches.
+I've done worse.|Good. I'll save you a turn to tell that story.
+
+slow_cart dry 0 any
+Best way to travel?|I like a nice slow cart. Time to look around. Time to get out and help push it up a hill.
+Why not walk?|Then who'd help the horse? Lovely fellow. Terrible sense of direction.|Doesn't the driver steer?|Only when he's awake. We try not to wake him on the flat bits.|Taken the cart again?|The horse found a shortcut. Went straight to the stable. We walked the rest.
+What's the best seat?|The back. You get to see everything the driver shouts about a few seconds later.|Like what?|“Mind that branch.” He could do with a slightly earlier start on that one.|Did you get a warning in time?|Yes. He shouted as we left. Spent a lovely afternoon ducking under nothing.
+Sounds like a walk with luggage.|You have a gift for description.
+
+busy_night dry 0 any
+What's your idea of a big night?|Two suppers. Stay out till the stars are up. Possibly three suppers.
+Do you have room for all that?|I've been training. Had breakfast twice the other day.|How do you fit the third one in?|Very slowly. Usually the sun's up again and I can call it breakfast.|Still in training?|I've taken a rest day. Just the usual number of meals. Ask me again after this one.
+Ever take anyone with you?|Last time I invited a friend they thought I meant three different places.|You stay in one spot?|Ideally. If the first meal's good, why risk the trip?|How'd the next big night go?|We got as far as dessert and decided that was quite big enough.
+I turn in early.|I respect a firm plan.
+
+old_apples dry 0 any
+Learn any useful tricks lately?|Apparently if you leave an apple in a bag for long enough, the bag eventually smells like apples.
+How long is long enough?|There's a very short stretch between a pleasant smell and a need for a new bag. I missed it.|Can you wash the bag?|I have. Twice. It's now the bag I keep the soap in.|How's the bag?|Smells like soap. I'm going to let it stay that way.
+Were you trying to make that happen?|I was trying to find an apple I bought a week ago.|Did you find it?|In a sense. I wouldn't call it an apple anymore.|Lose any more fruit?|I make a point of eating it before I leave the stall now. Very little can go wrong in that distance.
+That's a very specific trick.|I can't recommend it.
+
+helpful_advice dry 1 any
+Ever get good advice from a stranger?|“Stop walking.” I did. A tree came down a little way ahead of me. Hard to improve on that.
+Did you get to thank them?|Eventually. My first few words were about the tree.|Were they the one chopping it down?|Yes. I learned that halfway through thanking them. Changed the tone a bit.|Any more advice from the woodcutter?|“Walk on the other side.” I was already there.
+Passed it on to anyone?|Once. A friend had something stuck to the bottom of their foot.|What was it?|My map. I needed the part they were standing on.|Did you get the map back?|Yes. There's a very large footprint exactly where it happened. Quite helpful.
+I'll keep it in mind.|Do. It's also very good advice when you get where you're going.
+
+public_notice dry 2 any
+Anything worth reading lately?|A notice looking for a lost sheep. White. Four legs. Answers to “Oi” if you've got wheat.
+Did you find her?|I found about thirty good candidates. I'm trying to narrow it down.|What does the owner say?|He can tell her by her face. He's gone off to draw a picture. This may take a while.|Did the drawing help?|It was awful. We all knew which sheep he meant straight away.
+Doesn't she have a name?|She does. The shepherd said she likes to keep that information to herself.|I'd offer the wheat first.|I did. Very popular. Couldn't see the sheep for the sheep.|Any news of the missing sheep?|She went home. She must've liked the wheat better there.
+I hope they find her.|They will. The sign's attracted quite a crowd. Mostly sheep.
+
+second_plate dry 3 any
+Ever make a meal for somebody else?|I made a friend supper when he hurt his ankle. He called it unforgettable. I chose to take that kindly.
+What did you make?|Soup. I started with a pie. Some adjustments were necessary.|What happened to the crust?|We used it as a lid. It did a fine job of keeping the soup warm.|How's your friend's ankle?|Fine. He's offered to teach me to make pie. I think that answers the question about supper.
+Did he ask for more?|He asked me to stay. I was quite pleased about that.|Did you stay long?|Long enough to find out he was more fed up with being alone than with the ankle.|Keeping your friend company?|Yes. He cooks and I make sure there's still something for him to complain about.
+I'm sure it meant a lot.|He kept the bowl. That's a good sign.
+
+long_day dry 4 any quiet1
+What do you do on a hard day?|I try to get to the end of it. I'm getting quite good at that part.
+Mind if I sit with you till then?|No. You can have this bit of quiet. I've got plenty.|Thanks. I'll take some.|Good. It's been hanging about all day doing nobody any good.|Got any more of that quiet?|Enough for two. I saved you a bit.
+What helps with the middle?|Something to eat. A familiar voice. Occasionally a very long bath.|How many have you managed today?|You can count yourself as one. Two if you keep cooking. I'll see about the bath.|How'd the rest of your day go?|Got all three in. Yours was the part I was most pleased about. Keep that to yourself.
+I'll let you get on with it.|Thanks. I think I've got a fair chance.
+
+busy_tomorrow dry 6 any
+Do you ever plan your visits?|I have a very full day tomorrow. I'm setting aside some of it to wonder how you're doing.
+Why not ask me now?|Because then I'd have to find something else to do tomorrow.|I could ask you how you're doing.|That would take care of the afternoon. Rather looking forward to tomorrow now.|Well, how are you doing?|Better for being asked. I had prepared a much longer answer. That's the whole of it, really.
+I think about you too.|Good. We can split the work. I'll take mornings.|What if I think of you in the morning?|I suppose a little overlap won't hurt. It's already happened once today.|How's the morning shift?|Going well. I put in a few extra hours yesterday evening.
+Don't let me keep you.|I'm exactly where I planned to be.
+note2|Thought of you this morning. As agreed.

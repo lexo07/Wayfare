@@ -19,6 +19,12 @@ final class AfterMeal {
         return "wayfare.favoriteCat";
       return voice + "dearest";
     }
+    if (n.getBoolean("heard")) {
+      var scene = TableTalk.scene(n);
+      String closing = "close" + n.getInt("reply");
+      if (scene != null && scene.has(closing)) return scene.key() + closing;
+    }
+    if (n.getBoolean("quiet")) return "wayfare.parting." + n.getString("mood") + ".rest";
     if (n.getBoolean("invited")) return social + "invite";
     if (n.getBoolean("brought")) return social + "host";
     if (n.contains("sentBy")) return social + "guest";
@@ -116,6 +122,9 @@ final class AfterMeal {
     var n = Visits.data(m);
     if (n.getBoolean("late")) return Component.translatable("wayfare.taste.late");
     if (n.getInt("feeling") < 0) return Component.translatable("wayfare.taste.quiet");
+    if (n.getString("kind").equals("chicken") && n.getString("mood").equals("grand")
+        && Voice.draw(n, "leftovers", 3, 0) == 0)
+      return Component.translatable("wayfare.taste.leftovers");
     String id = n.getString("item");
     String food =
         switch (id) {

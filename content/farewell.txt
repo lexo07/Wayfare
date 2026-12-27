@@ -2,7 +2,7 @@ rude
 Did I get a smile out of you?|Maybe. You're gonna make it go away if you keep pointing at it.
 I'm glad you stopped by.|You are? Oh. Well, I might do it again, then.
 You can come over just to talk.|Good. I was running out of excuses to get hungry.
-You know I missed you, right?|Yeah? I missed you too. I almost said it first this time.
+You know I missed you, right?|Yeah? I missed you too. I nearly said it on the way in.
 You're stuck with me now.|Good. I get halfway home and start thinking of stuff I forgot to tell you.
 I shouldn't have said that.|No, you shouldn't have. Thanks for saying so. I didn't think you would.
 I'm glad we made up.|Yeah. I was gonna stomp off. Then I thought I'd miss you, so I stayed.
@@ -25,7 +25,7 @@ Can I wave if I see you again?|Please do. Sometimes I wave and then pretend I wa
 I'm happy you came over.|You mean that? Oh, good. I almost turned around.
 I look forward to our little talks.|I do too. I think of things to tell you on the way here.
 I missed you.|I missed you too. I was going to say it on my way out so you wouldn't see me blush.
-You're one of my favorite people too.|Really? Can you say it one more time? I wanna remember exactly how it sounded.
+You're one of my favorite people.|Really? Can you say it one more time? I wanna remember exactly how it sounded.
 I'm sorry I hurt your feelings.|I didn't know how to tell you. I'm glad you noticed.
 Can we start over?|Okay. Hi. I'm really happy to see you. That's what I meant to say earlier.
 Sorry it took a while.|That's okay. I got to spend a little extra time with you.
@@ -45,21 +45,21 @@ Sorry it took so long.|Thanks for saying that. Next time, tell me if you're swam
 curious
 Got one last question for me?|About a dozen. I'll save them so I've got a reason to come back.
 Did you figure out my secret?|Almost. I think I'll need a few more taste tests. For research.
-What do you wanna know about me?|What do you cook for yourself when you need cheering up? I'd like to know that one.
-Can I ask you something next time?|Please! I've been doing all the asking. I'm curious what you're curious about.
+Do you ever run out of questions?|Sometimes. And then you ask me that, and I've got six more.
+Can I ask the questions next time?|Please! I've always wondered what you'd ask me.
 Wanna know who's my favorite too?|Wait. Is it me? Oh, it's me! I was really hoping it'd be me.
-Did I make you feel bad?|Yeah. I get excited about things, and I hate feeling silly about it.
+I'm sorry I made you feel silly.|I get a little carried away sometimes. I was just excited to tell you.
 We're okay, right?|Yeah. Can I ask you something? How'd you know I needed to hear that?
 Sorry I was a little slow.|That's okay. I spent half the time making up a recipe in my head.
 I should've told you. I'm sorry.|Thanks. I kept trying to figure out if you were busy or if I'd done something wrong.
 
 dry
-Good enough for a second visit?|Oh, absolutely. I'll wear my good face next time.
+Would you come back?|I'd be here again in a minute if I could make room.
 Did I make your day a little better?|Quite a bit, actually. I was all set to have a terrible one.
 Same time next time?|I'll try. My schedule's packed with thinking about coming back here.
 It's good having you around.|Careful. Two more compliments and I'll start believing you.
-You're my favorite too.|That's going to ruin my reputation. Tell me again.
-I went too far. I'm sorry.|Yeah. I know I joke a lot. I still feel things.
+You're my favorite.|That's going to ruin my reputation. Tell me again.
+I went too far. I'm sorry.|Thanks. I tried to laugh it off. Didn't quite manage it.
 Are we all right?|Yeah. I was about to give you the silent treatment. Terrible idea. I'd miss talking to you.
 Sorry I took a little while.|That's okay. I got to catch up on my staring into space.
 I lost track of time. I'm sorry.|I noticed. I had plenty of it to keep track of. Thanks for saying sorry.
@@ -121,5 +121,5 @@ Want a little company?|Yeah. You can go back to being busy in a minute. Just sta
 All full?|Right up to here. I've still got room for a little attention, though.
 
 traveler
-How's the road looking now?|A lot shorter on a full stomach. Thanks for looking out for me.
+Ready to get back on the road?|I am. Funny how much shorter it looks on a full stomach.
 Worth making the trip again?|I already caught myself planning the way back. Thanks for making me feel at home.

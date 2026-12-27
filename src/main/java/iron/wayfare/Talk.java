@@ -17,6 +17,7 @@ public final class Talk {
     DialogueCondition.register(Wayfare.id("conversation"), TableTalk.Available.CODEC);
     DialogueValue.register(Wayfare.id("line"), Line.CODEC);
     DialogueAction.register(Wayfare.id("respond"), Answer.CODEC);
+    DialogueSpeakers.NAMING.register(Names::neighbor);
   }
 
   static Component voice(Mob m, String part) {
@@ -37,22 +38,23 @@ public final class Talk {
   static Component call(Mob m, int i) {
     var n = Visits.data(m);
     // A greeting or browsing the menu isn't a promise to cook anything yet.
-    if (!n.getBoolean("accepted") && !n.getBoolean("guided") && n.getInt("feeling") == 0) {
+    if (!discussed(n)) {
       if (i % 3 == 0) return i == 0 ? Voice.action(n, "call", 0)
           : Component.translatable(Voice.key(n, "hungry", i / 3), dish(m));
-      if (i % 3 == 1) return !discussed(n)
-          ? Component.translatable(Voice.tone(n, "ask", i / 3), dish(m))
-          : Component.translatable(Voice.tone(n, "remind", i / 3), dish(m));
+      if (i % 3 == 1) return Component.translatable(Voice.tone(n, "ask", i / 3), dish(m));
       String prefix = "wayfare.waiting." + n.getString("kind") + ".";
       return Component.translatable(prefix + Voice.draw(n, "waiting", 3, i / 3));
     }
-    String event =
-        n.getBoolean("follow")
-            ? "follow"
-            : n.contains("stay")
-                ? "stay"
-                : n.getInt("feeling") < 0 ? "huff" : Conversation.gentle(m) ? "happy" : "wait";
-    return Voice.action(n, event, Math.max(1, i - n.getInt("answeredAt") + 1));
+    // Following and staying are directions to acknowledge once, not ongoing chatter.
+    int step = n.getInt("asides");
+    n.putInt("asides", step + 1);
+    if (n.getInt("feeling") < 0) return Voice.action(n, "huff", step + 1);
+    if (step % 3 == 1 && !n.getBoolean("follow") && !n.getBoolean("guided"))
+      return Component.translatable(Voice.key(n, "remind", step / 3), dish(m));
+    String group = Regulars.friends(m) ? "friend" : "new";
+    String start = "wayfare.aside." + n.getString("mood") + "." + group + ".";
+    return Component.translatable(start + Voice.draw(n, start, 6,
+        step - (n.getBoolean("guided") ? 0 : (step + 1) / 3)));
   }
 
   static boolean discussed(net.minecraft.nbt.CompoundTag n) {
@@ -83,17 +85,21 @@ public final class Talk {
     public Component resolve(DialogueContext ctx) {
       if (!(ctx.target() instanceof Mob m)) return Component.empty();
       var p = ctx.player();
+      if (part.startsWith("favor") && !Visits.guest(m)) return Errands.line(p, m, part);
+      if (!Visits.guest(m) && GuardTalk.handles(m))
+        return part.startsWith("watch") ? GuardTalk.line(p, m, part) : Neighbors.line(p, m, part);
       if (m instanceof Villager v && !Visits.guest(m)) {
         if (part.equals("village")) {
+          Wayfare.mark(p, m);
           var mem = v.getPersistentData();
           int i =
               mem.contains("wayfare:story")
                   ? (mem.getInt("wayfare:story") + 1) % 12
                   : v.getRandom().nextInt(12);
           mem.putInt("wayfare:story", i);
-          return Component.translatable("wayfare.village." + job(v) + "." + i);
+          return Component.translatable("wayfare.village." + (v.isBaby() ? "young" : job(v)) + "." + i);
         }
-        return Conversation.neighbor(p, v, part);
+        return Neighbors.line(p, v, part);
       }
       if (!Visits.owns(p, m) || (Visits.waiting(m) && !Menu.ensure(p, m))) return Component.empty();
       var n = Visits.data(m);
@@ -104,12 +110,14 @@ public final class Talk {
         case "label", "prompt", "pick1", "pick2", "answer" -> Rapport.moment(m, part);
         case "invite" ->
             Voice.personal(n, "invite", 0) ? Rapport.species(n, "invite") : voice(m, "invite");
-        case "chat", "choice1", "choice2", "choice3" ->
-            Component.translatable(Conversation.tale(m) + part);
+        case "chat", "choice1", "choice2", "choice3" -> TableTalk.line(m, part);
         case "chatLabel" -> n.contains("reply") ? Component.translatable("wayfare.resume")
-            : n.getBoolean("tableTalk") ? Component.translatable(TableTalk.episode(n) + "topic")
-            : Component.literal("How's it going?");
-        case "followup", "ending", "later", "return" -> TableTalk.part(n, part);
+            : n.getBoolean("tableTalk") ? TableTalk.line(m, "topic")
+            : Component.translatable("wayfare.defaultTopic");
+        case "followup", "ending", "later", "return" -> TableTalk.part(m, part);
+        case "companyLabel", "company", "delayed", "friendLabel", "friendStory", "friendQuestion", "friendReply", "check",
+            "check1", "check2", "checking", "listening", "listen", "peace", "reunion", "frog",
+            "mealLabel", "meal", "quietReply" -> Company.line(m, part);
         case "reply" -> Conversation.reply(m);
         case "pay" ->
             pet
@@ -132,13 +140,15 @@ public final class Talk {
         case "goodbye" -> AfterMeal.goodbye(m);
         case "directions" ->
             Component.empty().append(voice(m, "wait")).append("\n").append(dish(m));
-        case "trade" ->
-            n.getBoolean("accepted")
+        case "trade" -> {
+          if (n.getBoolean("accepted")
                     || n.getBoolean("bargain")
                     || n.getBoolean("changed")
-                    || servings(m) > 1
-                ? Component.literal("Let's stick with that.")
-                : Voice.pick(n, "trade", Conversation.alternative(p, m).getDescription());
+                    || servings(m) > 1) yield Component.literal("Let's stick with that.");
+          Item other = Conversation.alternative(p, m);
+          yield Conversation.pieOffer(n) ? Component.translatable("wayfare.pieOffer")
+              : Voice.pick(n, "trade", other.getDescription());
+        }
         case "missing" ->
             Component.empty().append(voice(m, "missing")).append("\n").append(dish(m));
         case "thanks" -> {
@@ -176,9 +186,10 @@ public final class Talk {
       pet.getNavigation().stop();
     }
     n.putLong("speak", Math.max(n.getLong("speak"), m.level().getGameTime() + 125));
-    n.putInt("answeredAt", n.getInt("calls"));
     Chits.issue(p, m);
-    Visits.say(m, voice(m, stay ? "stay" : "follow"), false);
+    if (stay && n.getString("kind").equals("wolf") && Voice.personal(n, "wolfWait", 0))
+      Visits.say(m, Component.translatable("wayfare.wolfWait." + n.getString("mood")), false);
+    else Visits.say(m, voice(m, stay ? "stay" : "follow"), false);
   }
 
   public record Answer(String choice) implements DialogueAction {
@@ -205,8 +216,17 @@ public final class Talk {
           || p.level() != m.level()
           || p.distanceToSqr(m) > 36
           || !p.hasLineOfSight(m)) return;
+      if (choice.startsWith("favor")) {
+        Errands.respond(p, m, choice);
+        return;
+      }
+      if (!Visits.guest(m) && GuardTalk.handles(m)) {
+        if (choice.startsWith("local")) Neighbors.visit(p, m, choice);
+        else if (choice.startsWith("watch")) GuardTalk.request(p, m, choice);
+        return;
+      }
       if (m instanceof Villager v && !Visits.guest(m) && choice.startsWith("local")) {
-        Conversation.visit(p, v, choice);
+        Neighbors.visit(p, v, choice);
         return;
       }
       if (!Visits.owns(p, m) || !Visits.waiting(m) || !Menu.ensure(p, m)) return;
@@ -217,10 +237,10 @@ public final class Talk {
         case "moment" -> Rapport.share(p, m, 0);
         case "pick1", "pick2" -> Rapport.share(p, m, choice.equals("pick1") ? 1 : 2);
         case "invite" -> Rapport.invite(p, m);
-        case "chat" -> {
-          if (n.contains("reply")) Conversation.reaction(p, m);
-          else Conversation.page(p, m, "chat");
-        }
+        case "chat" -> TableTalk.start(p, m);
+        case "recall" -> TableTalk.recall(p, m);
+        case "worn", "good", "miss", "worry", "small", "silence", "speak", "check1", "check2",
+            "friend", "reunion", "peace", "memory", "delayed" -> Company.respond(p, m, choice);
         case "warm", "joke", "brusque" ->
             Conversation.respond(p, m, choice.equals("warm") ? 1 : choice.equals("joke") ? 2 : 3);
         case "apology" -> Conversation.apologize(p, m);
@@ -229,15 +249,15 @@ public final class Talk {
         case "accept" -> {
           if (!n.getBoolean("accepted")) {
             n.putBoolean("accepted", true);
-            n.putInt("answeredAt", n.getInt("calls"));
             if (visitor) Patience.start(p, m);
             else n.putLong("until", p.level().getGameTime() + Wayfare.WAIT.get() * 20L);
           }
           Chits.issue(p, m);
           int credit = Patience.credit(n, m.level().getGameTime());
           n.putLong("speak", Math.max(n.getLong("speak"), m.level().getGameTime() + 125));
-          Visits.say(m, credit <= 0 ? Rapport.patience(n, credit, 0)
-              : voice(m, n.getInt("feeling") < 0 ? "huff" : "wait"), false);
+          if (!n.getBoolean("quiet"))
+            Visits.say(m, credit <= 0 ? Rapport.patience(n, credit, 0)
+                : voice(m, n.getInt("feeling") < 0 ? "huff" : "wait"), false);
           p.displayClientMessage(Component.translatable("wayfare.remember", dish(m)), true);
         }
         case "refuse", "sorry" -> Conversation.decline(p, m, choice.equals("sorry"));

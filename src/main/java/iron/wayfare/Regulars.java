@@ -112,15 +112,15 @@ final class Regulars {
     n.putInt("hearts", previous.getInt("hearts"));
     n.putBoolean("cherished", previous.getBoolean("cherished"));
     n.putInt("memory", previous.getInt("memory"));
-    if (previous.contains("lastTalk")) n.put("lastTalk", previous.getCompound("lastTalk").copy());
     if (n.getInt("memory") > 0 && previous.getInt("storyVersion") < 2)
       n.putBoolean("priorStory", true);
     if (n.getInt("memory") > 0 && !previous.contains("storyVersion"))
       n.putBoolean("earlyMemory", true);
     n.putBoolean("loyal", previous.getInt("hearts") >= 5);
     n.putInt("meals", previous.getInt("meals"));
-    n.putInt("turn", previous.getInt("meals"));
+    n.putInt("turn", previous.contains("visits") ? previous.getInt("visits") : previous.getInt("meals"));
     if (previous.contains("voiceSeed")) n.putInt("voiceSeed", previous.getInt("voiceSeed"));
+    TableTalk.load(n, previous, p.level().getGameTime());
     if (n.getInt("meals") > 0)
       n.putBoolean("usual", n.getString("item").equals(previous.getString("favorite")));
     if (m instanceof Cat cat) {
@@ -206,10 +206,9 @@ final class Regulars {
       if (n.getBoolean("invited")) record.putBoolean("invited", true);
     }
     AfterMeal.remember(n, record);
-    TableTalk.remember(n, record);
-    record.putInt("storyVersion", 2);
-    if (n.contains("momentChoice")) record.putInt("memory", n.getInt("momentChoice"));
-    else record.remove("memory");
+    TableTalk.remember(n, record, m.level().getGameTime());
+    record.putString("lastMeal", n.getString("item"));
+    if (credit > 0 && n.getInt("feeling") >= 0) Keepsakes.afterMeal(p, n, record);
     record.remove("tale");
     record.putString(
         "visitorType",

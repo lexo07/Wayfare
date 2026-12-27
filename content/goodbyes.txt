@@ -3,7 +3,7 @@ Thanks for the meal. And the scratch. Especially the scratch.|Thanks for sharing
 Thanks. I nearly walked right past the turn until I caught the smell.|That was good. I think I've got a bit on my whiskers.|Thank you. I like eating here with you.
 
 wolf
-Thanks for lunch. I'll try to wipe my paws next time.|That hit the spot. Listen for me on the way home. I'll try our howl again.|Thank you! Now, which end of the stick was mine?|Thanks for letting me lean on you. I've had a long walk.|That was good. Let's race those shadows again sometime.
+Thanks. Next time I'll check between my toes before I come over.|That hit the spot. Listen for me on the way home. I'll try our howl again.|Thank you! Now, which end of the stick was mine?|Thanks for letting me lean on you. I've had a long walk.|That was good. Let's race those shadows again sometime.
 I ate that a little fast, didn't I? Thanks!|Thanks. I could smell that from halfway down the path.|That was worth the run over here. See you soon!
 
 fox
@@ -11,24 +11,24 @@ Thanks. I'll let you know as soon as our acorn sprouts.|Thanks for looking at my
 Thanks! I meant to take some home, but it was too good.|That was lovely. I had to lick the last bit off my whiskers.|Thanks for saving me a spot. I'll be back.
 
 cow
-Thanks for lunch. I'm going to try to get this daisy all the way home.|Thank you. I can't wait to tell my little one about you.|I'm glad you had a minute to sit with me. Thanks for the meal.|That was just what I needed. Thanks for taking a break with me.|Thanks. Can we bring some of this on our picnic?
+Thanks. Think I can get my flowers home without losing a petal?|Thank you. I can't wait to tell my little one about you.|I'm glad you had a minute to sit with me. Thanks for the meal.|That was just what I needed. Thanks for taking a break with me.|Thanks. Can we bring some of this on our picnic?
 Thanks for letting me take my time. That was lovely.|That was good. I might take the long walk home today.|Thank you. I'm glad I came down from the field.
 
 pig
 Thanks! I'll keep an eye out for another button on my way home.|Thank you. I'm going to have that tune in my head all afternoon.|That was delicious. And you found the perfect spot behind my ear.|Thanks! I'll try to keep the mud off your boots next time.|Thank you. I never get tired of playing that game with you.
-I think I got every last bit. Thank you!|Thanks for lunch. Do I have anything on my snout?|Oh, that was good. I'll be back for more.
+I think I got every last bit. Thank you!|Thanks! Be honest. Is there any left on my snout?|Oh, that was good. I'll be back for more.
 
 sheep
-Thanks for lunch and for getting those burrs out. I can finally stop scratching.|Thank you. I can't wait to show the flock my ribbon.|Thanks for the meal. Are your hands feeling any warmer?|I'm going to find a soft patch of grass for a nap. Thank you.|Thank you. I think we'll have that blanket finished before the frost.
-Thanks. It's lovely to eat somewhere quiet.|I took my time with that last bite. It was worth it.|Thank you. I always feel welcome here.
+Thanks for getting those burrs out, too. I made it a whole meal without scratching!|Thank you. I can't wait to show the flock my ribbon.|Thanks for the meal. Are your hands feeling any warmer?|I'm going to find a soft patch of grass for a nap. Thank you.|Thank you. I'll save you the first nap under our blanket.
+Thanks. I didn't even look up till I was done.|I took my time with that last bite. It was worth it.|Thank you. I always feel welcome here.
 
 rabbit
 Thanks for sitting so still. I liked eating beside you.|That was delicious. Can you still hear my stomach?|Thanks! Give me a minute before I try another hop.|Thank you. I felt safe sitting that close to you.|Thanks. Listen for four little taps next time.
 Thank you. I didn't feel like I had to hurry today.|That was lovely. I'm going to tell everyone at home.|Thanks! I think I can manage the big hill now.
 
 chicken
-Thanks. It's hard to believe my chick was ever that small.|Thanks. I'd better catch up with the little ones.|I liked the view from up there. Thanks for lunch!|Thanks. Try that little cluck when you see me coming.|Thank you. I'll count you in tonight too.
-Thanks for lunch! I got every little bit.|That was good. I'd better get back to the flock.|Thank you. I was hoping you'd be here today.
+Thanks. It's hard to believe my chick was ever that small.|Thanks. I'd better catch up with the little ones.|Thanks! Now I've seen what the world looks like from up there.|Thanks. Try that little cluck when you see me coming.|Thanks. I'll remember to count both of us from now on.
+I got every last crumb! Thanks!|That was good. I'd better get back to the flock.|Thank you. I was hoping you'd be here today.
 
 zombie
 Thanks for helping me with that key. I'll let you know what I find.|Thanks for helping me read my name. I'm keeping that scrap of paper.|I'll think of what you told me when the sun comes up. Thank you.|I'm glad you'll remember it too. Thanks for the meal.|Thank you. I'll look for our star on my way home.
@@ -43,15 +43,15 @@ Thanks. I think I can manage the bridge on the way home now.|Thanks for the meal
 Thank you. I can relax here.|That was good. Thanks for keeping me company.|Thanks for letting me sit with you today.
 
 villager
-Thanks. My daughter will be thrilled when I tell her what you said.|Thank you. I've got time to finish my errands now.|Thanks. Next time I'll have you over for supper.|Thank you. I'll see to the crossroads on my way home.|Thanks. I'll keep an eye out for a good path for our walk.
+Thanks. My daughter will be thrilled when I tell her what you said.|Thanks. I think my neighbor's going to love that idea.|Thanks. Next time I'll have you over for supper.|Thank you. I'll see to the crossroads on my way home.|Thanks. I'll keep an eye out for a good path for our walk.
 That was delicious. Thanks for taking a break with me.|Thanks. I needed a few minutes away from the market.|I could get used to eating here. Thank you.
 
 pet
 Thanks. I'll sit right here with you.|Can we play again after a nap?|I'm glad you're home.|That was nice. Can we stay here a bit?|Thanks. I like our little hello.
-Thank you!|That was good.|I was hungry. Thanks!
+Thanks! Got a minute to sit with me?|I think I got every crumb. Can I check again?|I love it when you make a little extra for me.
 
 polar_bear
-Thanks for being gentle with me.|Thanks. Are your fingers warm now?|Thank you. I tried to chew quietly, too. How did I do?|Thanks for the hug and the food.|I might need a nap too. Thank you.
+Thanks for being gentle with me.|How are your fingers now? Warm enough?|Thank you. I tried to chew quietly, too. How did I do?|Thanks for the hug and the food.|I might need a nap too. Thank you.
 I haven't eaten that well in ages.|Thank you. That'll keep me warm on the way home.|Good food makes me sleepy. I could sleep for a week.
 
 traveler

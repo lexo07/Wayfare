@@ -1,0 +1,42 @@
+tiny_thief fox+neighborly 0 any
+What's the nicest thing you've found?|A little blue mitten. I carried it halfway through the snow before I heard a kid crying.
+Did you give it back?|Yeah. Had to spit it out first. It was pretty wet.|Did the kid mind?|She put it right on and patted my head with it.|See the girl with the mitten again?|She waved with both hands. I was glad to see she still had the pair.
+How'd you know it was hers?|Her other hand was blue.|From the cold?|From the other mitten, silly.|Any more lost mittens?|Same one. I'm starting to think she likes seeing me run over.
+I hope she got warm.|She did. We sat together till her dad came.
+
+fox_shadow fox+shy 0 any
+Where do you go when it's busy?|I find a quiet spot and watch the interesting people go by.
+Who's interesting?|Anyone walking slowly enough to see me. There's a little boy who always waves.|Do you wave back?|I let him see the end of my tail. I think he knows what I mean.|Did that boy wave again?|He waved a red scarf at me. It looked just like a tail.
+You can come say hi to me.|Even if you're talking to somebody?|Yeah. Just come sit close.|Okay. If I get nervous I'll start with my nose.|Was it hard coming over today?|Only for a second. Then I saw you looking for me.
+I like quiet spots too.|I know a really good one. Maybe we can share it.
+
+silver_spoon fox+grand 1 any
+Do foxes really love shiny things?|I have perfectly ordinary tastes. For instance, I love spoons. Silver ones.
+Where do you keep them?|Under a very distinguished spruce. Would you believe I once grew a spoon tree?|A spoon tree?|A magpie dug one up and hung it from a branch. Dazzling in the morning light.|How's the spoon tree?|It's got a fork now. The magpie has excellent taste.
+Do you use them?|I tried once. Rather difficult with paws.|What about as a mirror?|Oh, clever. I shall check my whiskers after dinner.|Did the mirror work?|Yes, but I appear to be upside down. I'll stick to puddles.
+I won't ask where you found them.|Very gracious of you.
+
+lost_glove fox+rude 0 any snub
+Ever get blamed unfairly?|A baker chased me halfway down the road over a missing pie. I don't even like pumpkin.
+Did he find the pie?|Yeah. In the oven. Right where he'd left it.|Did he say sorry?|He offered me a slice of pumpkin pie. I told him I like apple.|Been past the bakery lately?|He saved me a slice of apple pie. I think we're friends now.
+How'd you know what kind it was?|I have a nose. It's the long bit at the front.|Fair point.|Besides, I'd already had a good look at it through the window.|Still looking in that window?|Yep. He waves now. Quite nice once he stops waving that rolling pin.
+I'd have blamed you too.|Yeah. That's the problem.
+
+berry_clock fox+curious 0 any
+How's the berry picking going?|Every day I check the same bush. Every morning the ripest berry's gone. Someone always beats me to it.
+Who beats you to it?|I think it's a bird. I've been getting up earlier to check.|How early?|Early enough to feel sorry for birds.|Did you catch the early bird?|Yes. A little thrush. I fell asleep waiting for her and she woke me up singing.
+Maybe you ate it yesterday.|I do go back for a snack before bed.|Leave a mark by the next one.|I'll put a leaf under it. Then I can tell which one it was.|Did you solve the mystery?|Yep. It was me. Found the leaf stuck to my chin.
+I'd wait for the second berry.|I like how you think.
+
+winter_coat fox+dry 0 any
+Is that tail hard to look after?|Half my day is spent looking for burrs. The other half is spent collecting them.
+Found anything else in there?|Once found a snail. Quite far from home by then.|Did you take it back?|I did. Slow trip. Kept stopping to see if it had fallen off.|How's your passenger?|It got back on. Apparently we're going somewhere.
+Must make a good blanket.|It does. Hard to share, though.|Too small?|Everyone else wants the end that tickles.|Did you find a way to share?|Two kits, one on each side. Now I can't move. Fair trade.
+At least it looks nice.|You're very kind. Don't look underneath.
+
+cache_home fox+shy 4 any
+Ever hide anything besides food?|Little things that remind me of places. I have a whole patch of them under a tree.
+What's your favorite?|A flat stone. It smells like the creek where I learned to jump.|Does it really still smell like it?|A little less every year. I pick it up and I can still hear the water, though.|How's your collection?|I took the stone back for a dip. Now my whole hiding place smells like the creek.
+Do you have anything from here?|No. I was hoping I might take a crumb when I go.|Of course you can.|I'll try very hard not to eat it.|Did the crumb make it home?|Almost. I got hungry and then I felt silly. I'll just have to come back here instead.
+I won't ask where the tree is.|Thanks. I like telling you about it.
+note2|I kept the ticket this time. Much harder to eat.
