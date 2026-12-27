@@ -115,7 +115,7 @@ Right-click a villager to talk or trade. Look for a gold **!** over someone who 
 
 Right-click a note to read it. **Drag sideways** to turn it over. A click or the **Space** key works too. The back shows where you met, your progress and the reward. A green **?** means you can turn in the errand. Check back later to hear how it went.
 
-Lost a note? Press **N** with no note in either hand to find your errands. If you have several, use `/wayfare errands read 2` to open the second one. Use `/wayfare errands cancel 2` to set it aside.
+If you lose a note, go back to the villager or guard who gave it to you and ask them to write it down again. You’ll keep your progress. If you find the old note later, the ink will have faded.
 
 ## Village guards
 

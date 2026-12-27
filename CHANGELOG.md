@@ -12,7 +12,7 @@
 - Added 58 errands, including six for village guards. Gather supplies, deliver messages or hunt mobs. Visit again later to hear how it went.
 - Carry up to three errands at once, with no time limit. Each one gets its own handwritten note. A gold **!** marks a new request and a green **?** shows where to turn it in.
 - Drag a note sideways, click it or press **Space** to turn it over. The back shows your progress, payment and where to return.
-- Press **N** to read a held note or find your errands. If you lose a note, use `/wayfare errands read <number>` to read it again.
+- Right-click a note to read it. If you lose it, ask the villager or guard who gave it to you for another copy. You keep your progress.
 - Wayfare can pick up supported unfinished errands after you remove RPG Errands.
 - With Guard Villagers installed, sneak and right-click a guard with an empty main hand. Ask them to escort you, guard a spot or return to their post. Willing guards can follow you without Hero of the Village. Some may refuse.
 - Added a Village settings tab for errands, markers, guard conversations, patrols and escorts.

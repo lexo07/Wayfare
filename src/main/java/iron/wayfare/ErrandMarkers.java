@@ -69,10 +69,12 @@ public final class ErrandMarkers {
       if (t == null) continue;
       if (job.getString("giver").equals(m.getStringUUID())) {
         ongoing = true;
-        if (Errands.progress(mc.player.getInventory().items, job) >= t.need(job)) return Mark.RETURN;
+        if (ErrandNote.carried(mc.player, job)
+            && Errands.progress(mc.player.getInventory().items, job) >= t.need(job)) return Mark.RETURN;
       }
       if (t.letter() && m instanceof Villager v && FavorBook.recipient(job, v.getStringUUID(),
-          Talk.job(v), v.level().dimension().location().toString(), v.blockPosition())) return Mark.TALK;
+          Talk.job(v), v.level().dimension().location().toString(), v.blockPosition())
+          && ErrandNote.carried(mc.player, job)) return Mark.TALK;
     }
     int day = FavorBook.day(m.level().getDayTime());
     if (ongoing || !offers || jobs.size() >= FavorBook.LIMIT || !FavorBook.offers(m.getUUID(), day))

@@ -77,7 +77,7 @@ public final class ErrandNote extends Item {
     refreshLabel(p, job);
   }
 
-  private static int slot(ServerPlayer p, CompoundTag job) {
+  private static int slot(Player p, CompoundTag job) {
     String slip = job.getString("slip");
     var bag = p.getInventory();
     if (!slip.isBlank()) {
@@ -85,6 +85,21 @@ public final class ErrandNote extends Item {
         if (slip.equals(id(bag.getItem(i)))) return i;
     }
     return -1;
+  }
+
+  static boolean carried(Player p, CompoundTag job) {
+    return slot(p, job) >= 0;
+  }
+
+  // Only replace the paper. A missing sheet might still be in a chest or on the ground.
+  static boolean replace(ServerPlayer p, CompoundTag job) {
+    var bag = p.getInventory();
+    int free = bag.getFreeSlot();
+    if (free < 0 || carried(p, job)) return false;
+    job.putString("slip", UUID.randomUUID().toString());
+    bag.setItem(free, label(job, ItemStack.EMPTY));
+    bag.setChanged();
+    return true;
   }
 
   static void refreshLabel(ServerPlayer p, CompoundTag job) {
@@ -122,8 +137,7 @@ public final class ErrandNote extends Item {
   public InteractionResultHolder<ItemStack> use(Level world, Player user, InteractionHand hand) {
     var stack = user.getItemInHand(hand);
     if (user instanceof ServerPlayer p) {
-      String slip = id(stack);
-      if (slip.isBlank() || Errands.show(p, slip) == 0)
+      if (!Errands.openNote(p, hand))
         p.displayClientMessage(FavorBook.text("noLetter"), true);
       stack = user.getItemInHand(hand);
     }

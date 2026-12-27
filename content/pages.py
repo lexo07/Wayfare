@@ -106,13 +106,14 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
                       actions=[dict(type='rpg_dialogue:open_trades')])
     def favor(field,verb):
         return when(answer(tr('errands.'+field),'favor'+verb),'favor'+verb)
-    favors=[when(option('favorTell','favorTell'),'favorTell'), favor('active','Active'),
+    favors=[when(option('favorTell','favorTell'),'favorTell'), favor('replace','Replace'), favor('active','Active'),
             favor('later','Later'),favor('offer','Offer')]
     village_chat=when(option('topic','localchat'),'resident')
     dialogue('village_hello','village',[trade_button,dict(slot='rpg_errands:business'),
         *favors,village_chat,branch('Any more news?','village_hello'),done])
     dialogue('village','village',[*favors,village_chat,other,dict(label='Back to our conversation.',actions=[dict(type='rpg_dialogue:go_back')]),done])
     dialogue('favor_offer','favorOffer',[favor('accept','Accept'),favor('decline','Decline'),done])
+    dialogue('favor_replaced','favorResult',[favor('active','Active'),dict(label=tr('errands.thanks'))])
     dialogue('favor_detail','favorActive',[when(option('favorFinish','favorFinish'),'favorFinish'),
         dict(label=tr('errands.keep')),favor('cancel','Cancel')])
     dialogue('favor_check','favorCheck',[dict(label=tr('errands.keep')),favor('confirm','Confirm')])

@@ -342,17 +342,6 @@ public final class Wayfare {
   @SubscribeEvent
   public void commands(RegisterCommandsEvent e) {
     var command = Commands.literal("wayfare");
-    command.then(Commands.literal("errands")
-        .executes(c -> Errands.show(c.getSource().getPlayerOrException(), ""))
-        .then(Commands.literal("list").executes(c -> Errands.list(c.getSource().getPlayerOrException())))
-        .then(Commands.literal("read")
-            .then(Commands.argument("number", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1))
-                .executes(c -> Errands.read(c.getSource().getPlayerOrException(),
-                    com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "number")))))
-        .then(Commands.literal("cancel")
-            .then(Commands.argument("number", com.mojang.brigadier.arguments.IntegerArgumentType.integer(1))
-                .executes(c -> Errands.cancel(c.getSource().getPlayerOrException(),
-                    com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "number"))))));
     command.then(
         Commands.literal("status").requires(s -> s.hasPermission(2))
             .executes(ctx -> {

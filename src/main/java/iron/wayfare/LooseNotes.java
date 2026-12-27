@@ -6,7 +6,6 @@ import net.minecraft.Util;
 import com.mojang.blaze3d.systems.RenderSystem;
 import java.util.ArrayList;
 import java.util.List;
-import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
@@ -18,14 +17,12 @@ import net.minecraft.util.FormattedCharSequence;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.client.event.*;
+import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import org.lwjgl.glfw.GLFW;
 
 /** A single loose errand. The two faces always belong to the same slip, even after an update. */
 @EventBusSubscriber(modid = Wayfare.ID, value = Dist.CLIENT)
 public final class LooseNotes extends Screen {
-  private static final KeyMapping READ =
-      new KeyMapping("key.wayfare.notes", GLFW.GLFW_KEY_N, "key.categories.wayfare");
   private static final int INK = 0xff353338, PENCIL = 0xff4d5158;
   private final List<FormattedCharSequence> lines = new ArrayList<>();
   private final NoteTurn turn = new NoteTurn();
@@ -43,26 +40,6 @@ public final class LooseNotes extends Screen {
     String base = "textures/gui/" + ErrandNote.paper(note);
     front = Wayfare.id(base + ".png");
     reverse = Wayfare.id(base + "_back.png");
-  }
-
-  @SubscribeEvent
-  public static void register(RegisterKeyMappingsEvent e) {
-    e.register(READ);
-  }
-
-  @SubscribeEvent
-  public static void duringPlay(ClientTickEvent.Post e) {
-    var mc = Minecraft.getInstance();
-    while (READ.consumeClick()) {
-      if (mc.screen != null || mc.player == null || hasControlDown() || hasAltDown()) continue;
-      var stack = mc.player.getMainHandItem();
-      if (!(stack.getItem() instanceof ErrandNote)) stack = mc.player.getOffhandItem();
-      if (stack.getItem() instanceof ErrandNote) {
-        var job = ErrandMarkers.find(ErrandNote.id(stack));
-        if (job != null) mc.setScreen(new LooseNotes(job));
-        else mc.player.displayClientMessage(text("noLetter"), true);
-      } else mc.player.connection.sendCommand("wayfare errands");
-    }
   }
 
   @SubscribeEvent
@@ -139,7 +116,7 @@ public final class LooseNotes extends Screen {
   }
 
   @Override public boolean keyPressed(int key, int scan, int mods) {
-    if (READ.matches(key, scan) || minecraft.options.keyInventory.matches(key, scan)) onClose();
+    if (minecraft.options.keyInventory.matches(key, scan)) onClose();
     else if (key == GLFW.GLFW_KEY_SPACE || key == GLFW.GLFW_KEY_ENTER) {
       if (turn.tap(Util.getMillis())) PaperSounds.turn();
     } else return super.keyPressed(key, scan, mods);

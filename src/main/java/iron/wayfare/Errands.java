@@ -7,6 +7,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.*;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.entity.player.Player;
@@ -124,7 +125,8 @@ final class Errands {
     if (!(m instanceof Villager v)) return null;
     for (var raw : active(p)) {
       var job = (CompoundTag) raw;
-      if (recipient(job, m.getStringUUID(), Talk.job(v), dim(p), m.blockPosition())) return job;
+      if (recipient(job, m.getStringUUID(), Talk.job(v), dim(p), m.blockPosition())
+          && ErrandNote.carried(p, job)) return job;
     }
     return null;
   }
@@ -155,10 +157,11 @@ final class Errands {
     String id = m.getStringUUID();
     var job = find(p, id);
     return switch (action) {
-      case "favorActive", "favorCancel" -> job != null;
-      case "favorConfirm" -> job != null && matches(p, m, "check", job);
+      case "favorReplace" -> job != null && !ErrandNote.carried(p, job);
+      case "favorActive", "favorCancel" -> job != null && ErrandNote.carried(p, job);
+      case "favorConfirm" -> job != null && matches(p, m, "check", job) && ErrandNote.carried(p, job);
       case "favorTell" -> delivery(p, m) != null;
-      case "favorFinish" -> job != null && ready(p, job);
+      case "favorFinish" -> job != null && ErrandNote.carried(p, job) && ready(p, job);
       case "favorLater" -> news(p, past(p, id));
       case "favorOffer" -> openForWork(p, m);
       case "favorAccept", "favorDecline" -> matches(p, m, "ask", null);
@@ -180,6 +183,7 @@ final class Errands {
     p.getPersistentData().put(SESSION, session);
     Conversation.page(p, m, switch (step) {
       case "ask" -> "favor_offer";
+      case "replaced" -> "favor_replaced";
       case "remind" -> "favor_detail";
       case "check" -> "favor_check";
       default -> "favor_result";
@@ -207,7 +211,12 @@ final class Errands {
     if (t == null || !s.getString("npc").equals(m.getStringUUID())) return text("closed");
     int qty = job.getInt("amount");
     if (field.equals("favorFinish")) return t.fetch() ? text("bring", qty, t.line("what")) : text("finish");
-    if (step.equals("check") || step.equals("closed") || step.equals("full")) return text(step);
+    if (step.equals("check") || step.equals("closed") || step.equals("full") || step.equals("noRoom"))
+      return text(step);
+    if (step.equals("replaced")) {
+      if (m instanceof Villager) return text("replacement." + Math.floorMod(m.getUUID().hashCode(), 3));
+      return text("replacement." + GuardTalk.voice(m));
+    }
     if (step.equals("yes") || step.equals("no")) {
       int i = Math.floorMod(m.getUUID().hashCode() + t.id().hashCode(), 3);
       return text((m instanceof Villager ? "villager." : "watch.") + step + "." + i);
@@ -245,6 +254,15 @@ final class Errands {
       case "favorDecline" -> {
         if (job == null) end(p, offered, false);
         page(p, m, offered, "no");
+      }
+      case "favorReplace" -> {
+        if (job.getString("who").isEmpty()) job.putString("who", DialogueSpeakers.nameOf(m).getString());
+        if (!ErrandNote.replace(p, job)) {
+          page(p, m, job, "noRoom");
+          return;
+        }
+        sync(p);
+        page(p, m, job, "replaced");
       }
       case "favorActive" -> {
         if (job.getString("who").isEmpty()) {
@@ -313,9 +331,11 @@ final class Errands {
       int done = job.getInt("done") + 1;
       job.putInt("done", done);
       sync(p);
-      var update = Component.empty().append(t.line("title")).append("  " + done + "/" + t.need(job));
-      if (done == t.need(job)) update.append("  ").append(text("done", who(job)));
-      p.displayClientMessage(update, true);
+      if (ErrandNote.carried(p, job)) {
+        var update = Component.empty().append(t.line("title")).append("  " + done + "/" + t.need(job));
+        if (done == t.need(job)) update.append("  ").append(text("done", who(job)));
+        p.displayClientMessage(update, true);
+      }
       break;
     }
   }
@@ -324,62 +344,23 @@ final class Errands {
     return job.getString("who").isBlank() ? text("giver") : Component.literal(job.getString("who"));
   }
 
-  static Component location(CompoundTag job) {
-    BlockPos pos = start(job);
-    return text("loc", pos.getX(), pos.getY(), pos.getZ());
-  }
-
-  static int list(ServerPlayer p) {
-    int i = 0;
-    for (Tag raw : active(p)) {
-      var job = (CompoundTag) raw;
-      i++;
-      var t = task(job);
-      if (t == null) continue;
-      var title = Component.literal(i + ". ").append(t.line("title")).withStyle(ChatFormatting.GOLD);
-      var body = Component.empty().append(title).append(" · ").append(who(job)).append("  ")
-          .append(location(job)).append(" (" + job.getString("dim") + ")\n")
-          .append(t.objective(job.getInt("amount"))).append("  " + progress(p.getInventory().items, job)
-          + "/" + t.need(job) + "  ").append(t.pay(job));
-      p.sendSystemMessage(body);
-    }
-    p.sendSystemMessage(text(i == 0 ? "empty" : "list"));
-    return i;
-  }
-
-  static int cancel(ServerPlayer p, int index) {
-    var jobs = active(p);
-    if (index <= 0 || index > jobs.size()) return list(p);
-    var job = jobs.getCompound(index - 1);
-    var t = task(job);
-    end(p, job, false);
-    p.sendSystemMessage(text("removed", t == null ? job.getString("task") : t.line("title")));
-    return 1;
-  }
-
   /** Pushed only to the owner, on changes. No mob scans and no custom item data for other players. */
   static void sync(ServerPlayer p) { send(p, -1); }
 
-  static int read(ServerPlayer p, int number) {
+  static boolean openNote(ServerPlayer p, InteractionHand hand) {
+    String id = ErrandNote.id(p.getItemInHand(hand));
+    if (id.isBlank()) return false;
     var open = active(p);
-    if (number < 1 || number > open.size()) return list(p);
-    send(p, number - 1);
-    return 1;
-  }
-
-  static int show(ServerPlayer p, String id) {
-    var open = active(p);
-    if (id.isEmpty()) return open.size() == 1 ? read(p, 1) : list(p);
     for (int i = 0; i < open.size(); ++i) {
       var job = open.getCompound(i);
       if (id.equals(job.getString("slip")) && task(job) != null) {
         // A note left in a chest may have missed the inventory update on login.
         ErrandNote.refreshLabel(p, job);
         send(p, i);
-        return 1;
+        return true;
       }
     }
-    return 0;
+    return false;
   }
 
   private static void send(ServerPlayer p, int page) {
