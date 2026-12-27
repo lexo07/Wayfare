@@ -4,13 +4,17 @@ import static iron.wayfare.FavorBook.*;
 import java.util.*;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.*;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.npc.Villager;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.item.*;
 import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
@@ -21,6 +25,7 @@ final class Errands {
   private Errands() {}
 
   private static final String SESSION = "wayfare:errand_page";
+  private static final String STORED = "storedLetters";
   private static final int HISTORY = 48;
 
   private static CompoundTag data(ServerPlayer p) {
@@ -76,15 +81,77 @@ final class Errands {
     open.add(job);
     book.put("open", open);
     save(p, book);
+    ErrandGivers.get(p.serverLevel().getServer()).track(p, job.getString("giver"));
     return true;
   }
 
   static void restoreNotes(ServerPlayer p) {
     var open = active(p);
-    for (var raw : open) {
+    var writers = ErrandGivers.get(p.serverLevel().getServer());
+    for (var raw : List.copyOf(open)) {
       var job = (CompoundTag) raw;
-      if (task(job) != null) ErrandNote.restore(p, job, open);
+      if (task(job) == null) continue;
+      ErrandNote.restore(p, job, open);
+      String giver = job.getString("giver");
+      if (writers.gone(giver)) closeForDeath(p, giver);
+      else writers.track(p, giver);
     }
+    checkStoredNotes(p, p.containerMenu);
+  }
+
+  static void writerDied(Entity entity) {
+    if (!(entity.level() instanceof ServerLevel level) || !(entity instanceof Mob)) return;
+    if (!(entity instanceof Villager)
+        && !BuiltInRegistries.ENTITY_TYPE.getKey(entity.getType()).toString().equals("guardvillagers:guard")) return;
+    ErrandGivers.get(level.getServer()).died(level.getServer(), entity.getStringUUID());
+  }
+
+  // This is neither a failed favor nor a hand-in. Keep the text, without setting up a reward or follow-up.
+  static void closeForDeath(ServerPlayer p, String giver) {
+    var job = find(p, giver);
+    ErrandGivers.get(p.serverLevel().getServer()).forget(p, giver);
+    if (job == null) return;
+    var book = data(p);
+    var open = active(p);
+    open.remove(job);
+    book.put("open", open);
+    var letter = new CompoundTag();
+    for (String key : List.of("slip", "paper", "who", "task", "dim"))
+      letter.putString(key, job.getString(key));
+    letter.putInt("amount", job.getInt("amount"));
+    letter.putLong("start", job.getLong("start"));
+    letter.putBoolean("crossed", true);
+    var stored = book.getCompound(STORED);
+    stored.put(letter.getString("slip"), letter);
+    book.put(STORED, stored);
+    save(p, book);
+    var session = p.getPersistentData().getCompound(SESSION);
+    if (giver.equals(session.getCompound("job").getString("giver"))) p.getPersistentData().remove(SESSION);
+    checkStoredNotes(p, p.containerMenu);
+    send(p, -1, letter, false);
+  }
+
+  static boolean waitingForPaper(ServerPlayer p) {
+    var keep = p.getPersistentData();
+    return keep.contains(Player.PERSISTED_NBT_TAG) && keep.getCompound(Player.PERSISTED_NBT_TAG).contains(KEY)
+        && data(p).contains(STORED);
+  }
+
+  // A sheet may be in a chest, on the ground, or on the cursor. Only mark the current slip.
+  static void checkStoredNotes(ServerPlayer p, AbstractContainerMenu menu) {
+    var book = data(p);
+    if (!book.contains(STORED)) return;
+    var waiting = book.getCompound(STORED);
+    var bag = p.getInventory();
+    for (int i = 0; i < bag.getContainerSize() && !waiting.isEmpty(); i++) {
+      if (ErrandNote.crossOut(p, bag.getItem(i), waiting)) bag.setChanged();
+    }
+    ErrandNote.crossOut(p, menu.getCarried(), waiting);
+    for (var slot : menu.slots) {
+      if (waiting.isEmpty()) break;
+      if (slot.container != bag && ErrandNote.crossOut(p, slot.getItem(), waiting)) slot.setChanged();
+    }
+    if (waiting.isEmpty()) book.remove(STORED);
   }
 
   private static boolean news(ServerPlayer p, CompoundTag row) {
@@ -99,6 +166,7 @@ final class Errands {
     ErrandNote.putAway(p, job);
     book.put("open", open);
     String uuid = job.getString("giver");
+    if (job.contains("slip")) ErrandGivers.get(p.serverLevel().getServer()).forget(p, uuid);
     var all = book.getCompound("past");
     if (!all.contains(uuid) && all.size() >= HISTORY)
       all.getAllKeys().stream().min(Comparator.comparingLong(k -> all.getCompound(k).getLong("time")))
@@ -345,27 +413,35 @@ final class Errands {
   }
 
   /** Pushed only to the owner, on changes. No mob scans and no custom item data for other players. */
-  static void sync(ServerPlayer p) { send(p, -1); }
+  static void sync(ServerPlayer p) { send(p, -1, null, false); }
 
   static boolean openNote(ServerPlayer p, InteractionHand hand) {
-    String id = ErrandNote.id(p.getItemInHand(hand));
+    var stack = p.getItemInHand(hand);
+    String id = ErrandNote.id(stack);
     if (id.isBlank()) return false;
+    checkStoredNotes(p, p.containerMenu);
+    var letter = ErrandNote.letter(p, stack);
+    if (letter != null) {
+      send(p, -1, letter, true);
+      return true;
+    }
     var open = active(p);
     for (int i = 0; i < open.size(); ++i) {
       var job = open.getCompound(i);
       if (id.equals(job.getString("slip")) && task(job) != null) {
         // A note left in a chest may have missed the inventory update on login.
         ErrandNote.refreshLabel(p, job);
-        send(p, i);
+        send(p, i, null, false);
         return true;
       }
     }
     return false;
   }
 
-  private static void send(ServerPlayer p, int page) {
+  private static void send(ServerPlayer p, int page, CompoundTag letter, boolean unfold) {
     var packet = new CompoundTag();
     if (page >= 0) packet.putInt("read", page);
+    if (letter != null) packet.put(unfold ? "letter" : "crossed", letter.copy());
     packet.put(KEY, active(p).copy());
     packet.putBoolean("enable", enabled());
     packet.putBoolean("watch", Wayfare.GUARD_TALK.get());

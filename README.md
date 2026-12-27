@@ -117,6 +117,8 @@ Right-click a note to read it. **Drag sideways** to turn it over. A click or the
 
 If you lose a note, go back to the villager or guard who gave it to you and ask them to write it down again. You’ll keep your progress. If you find the old note later, the ink will have faded.
 
+If you ever find the writer’s name crossed out, the errand is over. You can keep the note. The place you met is still on the back.
+
 ## Village guards
 
 <p align="center">

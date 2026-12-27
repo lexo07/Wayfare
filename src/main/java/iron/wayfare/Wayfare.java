@@ -24,6 +24,7 @@ import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.*;
 import net.neoforged.neoforge.event.*;
+import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
 import net.neoforged.neoforge.event.entity.living.*;
 import net.neoforged.neoforge.event.entity.player.*;
 import net.neoforged.neoforge.event.level.ChunkEvent;
@@ -255,6 +256,37 @@ public final class Wayfare {
   @SubscribeEvent(priority = EventPriority.LOWEST)
   public void hunt(LivingDeathEvent e) {
     Errands.kill(e);
+  }
+
+  // LivingDeathEvent can still be cancelled. The drops event runs after death is committed,
+  // even with mob loot turned off. Cancelling the loot does not bring the writer back.
+  @SubscribeEvent(receiveCanceled = true)
+  public void writerDied(LivingDropsEvent e) {
+    if (e.getEntity().isDeadOrDying()) Errands.writerDied(e.getEntity());
+  }
+
+  @SubscribeEvent
+  public void fatalConversion(LivingConversionEvent.Post e) {
+    // A villager killed and converted by a zombie skips the normal loot step.
+    if (e.getEntity().isDeadOrDying()) Errands.writerDied(e.getEntity());
+  }
+
+  @SubscribeEvent
+  public void writerRemoved(EntityLeaveLevelEvent e) {
+    if (e.getEntity().getRemovalReason() == Entity.RemovalReason.KILLED)
+      Errands.writerDied(e.getEntity());
+  }
+
+  @SubscribeEvent
+  public void checkStoredNotes(PlayerContainerEvent.Open e) {
+    if (e.getEntity() instanceof ServerPlayer p) Errands.checkStoredNotes(p, e.getContainer());
+  }
+
+  @SubscribeEvent
+  public void foundNote(ItemEntityPickupEvent.Post e) {
+    if (e.getPlayer() instanceof ServerPlayer p && Errands.waitingForPaper(p)
+        && e.getOriginalStack().getItem() instanceof ErrandNote)
+      Errands.checkStoredNotes(p, p.containerMenu);
   }
 
   @SubscribeEvent

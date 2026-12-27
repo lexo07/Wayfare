@@ -14,7 +14,7 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.Level;
 
-/** Each unstackable sheet has one owner-side errand. Only its label travels with the item. */
+/** A live errand belongs to its reader. A crossed-out note keeps just the writing on the paper. */
 public final class ErrandNote extends Item {
   static final List<String> PAPERS = List.of("errand_note", "creased_note", "worn_note");
 
@@ -120,15 +120,43 @@ public final class ErrandNote extends Item {
     p.getInventory().setChanged();
   }
 
+  static boolean crossOut(ServerPlayer p, ItemStack stack, CompoundTag waiting) {
+    if (!(stack.getItem() instanceof ErrandNote) || waiting.isEmpty()) return false;
+    var tag = read(stack);
+    String slip = tag.getString("slip");
+    if (slip.isBlank() || !waiting.contains(slip)) return false;
+    var letter = waiting.getCompound(slip);
+    tag.putString("who", letter.getString("who"));
+    tag.putUUID("reader", p.getUUID());
+    tag.put("letter", letter.copy());
+    stack.set(DataComponents.CUSTOM_DATA, CustomData.of(tag));
+    waiting.remove(slip);
+    return true;
+  }
+
+  static CompoundTag letter(ServerPlayer p, ItemStack stack) {
+    var tag = read(stack);
+    if (!tag.hasUUID("reader") || !p.getUUID().equals(tag.getUUID("reader"))) return null;
+    var letter = tag.getCompound("letter");
+    return letter.getBoolean("crossed") && FavorBook.task(letter) != null
+        && tag.getString("slip").equals(letter.getString("slip")) ? letter : null;
+  }
+
   @Override
   public Component getName(ItemStack stack) {
-    String who = read(stack).getString("who");
+    var tag = read(stack);
+    String who = tag.getString("who");
+    if (tag.contains("letter")) {
+      var writer = who.isBlank() ? FavorBook.text("giver").copy() : Component.literal(who);
+      return FavorBook.text("by", writer.withStyle(ChatFormatting.DARK_GRAY, ChatFormatting.STRIKETHROUGH));
+    }
     return who.isBlank() ? super.getName(stack) : FavorBook.text("by", who);
   }
 
   @Override
   public void appendHoverText(ItemStack stack, TooltipContext ctx, List<Component> lines, TooltipFlag flag) {
-    var task = FavorBook.task(read(stack));
+    var tag = read(stack);
+    var task = tag.contains("letter") ? null : FavorBook.task(tag);
     if (task != null) lines.add(task.line("title").copy().withStyle(ChatFormatting.GRAY));
     lines.add(FavorBook.text("readNote").copy().withStyle(ChatFormatting.DARK_GRAY));
   }

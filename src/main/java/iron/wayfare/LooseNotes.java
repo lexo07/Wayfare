@@ -31,6 +31,7 @@ public final class LooseNotes extends Screen {
   private CompoundTag job;
   private NoteSurface sheet;
   private int lastCount = -1;
+  private int nameLines;
   private boolean opened, flexed, turned;
 
   private LooseNotes(CompoundTag note) {
@@ -50,11 +51,13 @@ public final class LooseNotes extends Screen {
   static void receive(CompoundTag packet) {
     ErrandMarkers.read(packet);
     var mc = Minecraft.getInstance();
-    if (packet.contains("read")) {
-      var target = packet.getList(KEY,Tag.TAG_COMPOUND).getCompound(packet.getInt("read"));
+    if (packet.contains("read") || packet.contains("letter")) {
+      var target = packet.contains("letter") ? packet.getCompound("letter")
+          : packet.getList(KEY,Tag.TAG_COMPOUND).getCompound(packet.getInt("read"));
       if (task(target) != null && !target.getString("slip").isBlank()) mc.setScreen(new LooseNotes(target));
-    } else if (mc.screen instanceof LooseNotes visible) {
-      var update = ErrandMarkers.find(visible.slip);
+    } else if (mc.screen instanceof LooseNotes visible && !visible.crossed()) {
+      var letter = packet.getCompound("crossed");
+      var update = visible.slip.equals(letter.getString("slip")) ? letter : ErrandMarkers.find(visible.slip);
       if (update == null) visible.onClose();
       else if (!visible.job.equals(update)) {
         visible.job = update;
@@ -125,16 +128,20 @@ public final class LooseNotes extends Screen {
 
   private void write(Component c) { lines.addAll(font.split(c, W - 44)); }
 
+  private boolean crossed() { return job.getBoolean("crossed"); }
+
   private void compose(boolean back) {
     Task t = task(job);
     int count = lastCount;
     lines.clear();
+    nameLines = 0;
     if (!back) {
       write(Component.translatable("wayfare.favor." + t.id() + ".note", job.getInt("amount")));
       return;
     }
     BlockPos pos = start(job);
     write(Errands.who(job));
+    nameLines = lines.size();
     write(text("place", pos.getX(), pos.getY(), pos.getZ()));
     String dim = job.getString("dim");
     if (!dim.equals(minecraft.level.dimension().location().toString())) {
@@ -145,6 +152,7 @@ public final class LooseNotes extends Screen {
       };
       write(text("dimension", place));
     }
+    if (crossed()) return;
     lines.add(FormattedCharSequence.EMPTY);
     if (t.letter()) {
       if (count >= t.need(job)) write(text("wrote"));
@@ -161,6 +169,28 @@ public final class LooseNotes extends Screen {
         : text("paid", t.emeralds(), reward.getCount(), reward.getHoverName()));
   }
 
+  // Print three quick passes of the pen on the sheet itself, following the actual name width.
+  private static void strike(GuiGraphics g, int x, int y, int width) {
+    if (width < 1) return;
+    pen(g, x - 2, y, width + 6, 0xff59545a, 6, 5, 4, 4, 3, 2, 1);
+    pen(g, x - 1, y, width + 5, 0xff38353b, 2, 2, 3, 3, 4, 5, 5, 6);
+    pen(g, x - 3, y, width + 5, 0xff48434a, 5, 4, 4, 3, 2, 3, 3);
+  }
+
+  private static void pen(GuiGraphics g, int x, int y, int width, int color, int... points) {
+    int start = 0, row = points[0];
+    for (int i = 1; i < width; i++) {
+      float t = i * (points.length - 1f) / width;
+      int j = (int) t;
+      int next = Math.round(points[j] + (points[j+1] - points[j]) * (t - j));
+      if (next == row) continue;
+      g.fill(x + start, y + row, x + i, y + row + 1, color);
+      start = i;
+      row = next;
+    }
+    g.fill(x + start, y + row, x + width, y + row + 1, color);
+  }
+
   private void print(GuiGraphics g, boolean back) {
     compose(back);
     RenderSystem.enableBlend();
@@ -172,13 +202,17 @@ public final class LooseNotes extends Screen {
     g.pose().pushPose();
     g.pose().translate(22, top, 0);
     g.pose().scale(size, size, 1);
-    for (int i = 0; i < lines.size(); ++i)
-      g.drawString(font, lines.get(i), 0, i * lineHeight, back ? PENCIL : INK, false);
+    for (int i = 0; i < lines.size(); ++i) {
+      boolean crossedName = crossed() && i < nameLines;
+      g.drawString(font, lines.get(i), 0, i * lineHeight, crossedName ? 0xff96918b : back ? PENCIL : INK, false);
+      if (crossedName) strike(g, 0, i * lineHeight, font.width(lines.get(i)));
+    }
     g.pose().popPose();
     if (!back) {
       String sender = Errands.who(job).getString().split(" · ", 2)[0];
       String sig = "– " + font.plainSubstrByWidth(sender, 106);
-      g.drawString(font, sig, W - 24 - font.width(sig), 145, INK, false);
+      g.drawString(font, sig, W - 24 - font.width(sig), 145, crossed() ? 0xff96918b : INK, false);
+      if (crossed()) strike(g, W - 24 - font.width(sig) + font.width("– "), 145, font.width(sig) - font.width("– "));
     }
     g.flush();
   }
@@ -186,7 +220,7 @@ public final class LooseNotes extends Screen {
   @Override public void render(GuiGraphics g, int mx, int my, float partial) {
     if (minecraft.player == null || minecraft.level == null) return;
     if (sheet == null) sheet = new NoteSurface();
-    int count = Errands.progress(minecraft.player.getInventory().items, job);
+    int count = crossed() ? 0 : Errands.progress(minecraft.player.getInventory().items, job);
     if (count != lastCount) {
       lastCount = count;
       sheet.invalidate();
