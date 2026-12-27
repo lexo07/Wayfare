@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.8.1](https://github.com/lexo07/Wayfare/releases/tag/v1.8.1)
+## [0.8.1](https://github.com/lexo07/Wayfare/releases/tag/v0.8.1)
 
 ### Features
 

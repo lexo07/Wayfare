@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Minecraft Java 1.21.1 &nbsp;·&nbsp; NeoForge &nbsp;·&nbsp; Singleplayer and multiplayer</strong><br>
-  <a href="https://github.com/lexo07/Wayfare/releases/latest"><strong>Latest release</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/lexo07/Wayfare/releases/download/v0.8.1/wayfare-neoforge-1.21.1-0.8.1.jar"><strong>Download 0.8.1 (prerelease)</strong></a> &nbsp;·&nbsp;
   <a href="#serving-table">Serving Table</a> &nbsp;·&nbsp;
   <a href="#friendship">Friendship</a> &nbsp;·&nbsp;
   <a href="#village-errands">Errands</a> &nbsp;·&nbsp;
@@ -28,7 +28,7 @@ A fox stops by for supper. A few days later, she comes back with a friend who’
 
 **To play**, install Wayfare and [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue) 1.1.4 or newer in the 1.x series on both the client and server. Use Minecraft 1.21.1 and NeoForge 21.1.244 or later in the 21.1 series.
 
-See [what changed in Wayfare 1.8.1](https://github.com/lexo07/Wayfare/releases/tag/v1.8.1).
+See [what changed in Wayfare 0.8.1](https://github.com/lexo07/Wayfare/releases/tag/v0.8.1).
 
 ## Serving Table
 
