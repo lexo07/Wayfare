@@ -22,12 +22,20 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
     def do(key,label):return words(key,label,answer)
     give=answer(tr('give'),'give')
     give['with']=[value('dish')]
+    when(give,'socialOrder')
     accept=when(do('accept',"I'll get started."),'newOrder')
-    refuse=do('refuse','No, thank you.')
-    sorry=do('sorry',"Sorry, I can't make that today.")
-    back=go('order','About your order…')
-    visit=go('directions','Wait, follow or swap meals…')
-    pay=go('pay','What did you bring?')
+    refuse=when(do('refuse','No, thank you.'),'socialOrder')
+    sorry=when(do('sorry',"Sorry, I can't make that today."),'socialOrder')
+    lang['wayfare.choice.order']='About your order…'
+    lang['wayfare.dropin.back']='What else is new?'
+    back=link('backLabel','order')
+    visit=when(go('directions','Wait, follow or swap meals…'),'socialOrder')
+    pay=when(go('pay','What did you bring?'),'socialOrder')
+    hello=when(do('socialHello',"I'm glad you came."),'socialHello')
+    gift=when(option('snackAsk','socialGift'),'socialGift')
+    share=when(branch('Can I tell you about my day?','listen'),'socialListen')
+    stay=when(do('socialStay','Stay here with me for a bit?'),'socialStay')
+    bye=when(do('socialBye',"See you next time."),'socialBye')
     moment=bond(None,'moment',3)
     invite=bond('Bring a friend next time?', 'invite',5)
     trade=when(option('trade','bargain'),'swap')
@@ -40,6 +48,9 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
     check=when(go('check','About the other day…'),'check')
     listen=when(go('listen','Can I tell you something?'),'listen')
     friend=when(option('friendLabel','friend'),'friend')
+    news=when(link('newsAsk','news'),'news')
+    regards=when(option('passHello','passHello'),'passHello')
+    dialogue('pass_hello','heardHello',[back,chat,company,give,accept])
     quiet=when(do('silence','Can we just be quiet for a bit?'),'quiet')
     speak=when(do('speak',"I'm up for a chat now."),'speak')
     peace=when(do('peace','Are we okay after last time?'),'peace')
@@ -49,9 +60,21 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
     goodbye={'label':tr('say'),'with':[value('goodbye')]}
     parting=link('parting','farewell')
     # The first two actions always stay within easy reach. Extra subjects live off the order page.
-    dialogue('order','order',[give,accept,apology,delayed,recall,story,chat,company,pay,visit,sorry,refuse])
+    offer=when(do('tasteOffer','Can I surprise you instead?'),'tasteOffer')
+    likes=when(go('preferences','Any foods you love or dislike?'),'tasteLikes')
+    remember_meal=when(option('tasteRecall','tasteMemory'),'tasteMemory')
+    dialogue('surprise','tasteOffer',[when(option('tasteGive','tasteGive'),'tasteGive'),likes,back])
+    dialogue('preferences','tasteLikes',[offer,back,company])
+    dialogue('memorable','tasteMemory',[likes,back,company])
+    lang['wayfare.dropin.thanks']="Thank you, %s."
+    dialogue('drop_in_gift','snack',[link('snackThanks','drop_in_thanks'),back,chat,company,stay,bye])
+    dialogue('drop_in_thanks','welcome',[chat,share,company,stay,bye,back])
+    dialogue('order','order',[give,accept,gift,hello,share,apology,delayed,recall,friend,regards,news,story,chat,company,stay,bye,offer,pay,visit,sorry,refuse])
     dialogue('delayed','delayed',[give,back,sorry,quiet])
-    dialogue('company','company',[peace,reunion,check,friend,listen,quiet,speak,moment,meal,invite,back])
+    dialogue('news','newsAbout',[when(do('newsSeen',"We caught up recently."),'newsSeen'),
+        do('newsHello',"I'll say hi for you next time."),back])
+    dialogue('news_answer','newsAnswer',[company,back,give,accept])
+    dialogue('company','company',[peace,reunion,check,friend,regards,news,listen,quiet,speak,moment,remember_meal,meal,likes,invite,back])
     dialogue('listen','listen',[do('worn',"Today's been a lot."),do('good','Something went right today!'),
         when(do('miss','I miss somebody.'),'personal'),when(do('worry',"I'm scared I'll mess something up."),'personal'),
         do('small',"I didn't do much today."),quiet,back])
@@ -60,7 +83,7 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
     dialogue('check','check',[option('check1','check1'),option('check2','check2'),back])
     dialogue('checking','checking',[quiet,company,back,accept,give])
     dialogue('friend','friendStory',[link('friendQuestion','friend_reply'),back])
-    dialogue('friend_reply','friendReply',[company,back,give,accept])
+    dialogue('friend_reply','friendReply',[friend,company,back,give,accept])
     dialogue('reunion','reunion',[when(go('frog','Was it the frog?'),'frog'),chat,moment,back])
     for name in ('frog','meal','peace'):
         dialogue(name,name,[chat,company,back,give,accept])
@@ -70,6 +93,11 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
     slept=when(go('slept','I slept right through it.'),'breakfast')
     forgot=when(go('forgot',"I can't remember!"),'breakfast')
     toast=when(go('toast','Just a bit of bread.'),'breakfast')
+    chapters=[when(option('replyTo'+str(i),'chapter'+str(i)),'chapter') for i in (1,2)]
+    dialogue('chapter','response',[back,chat,recall,company,give,accept])
+    dialogue('paused_story','paused',[when(option('resume','resume'),'unfinished'),back,company,give,accept])
+    dialogue('resumed_story','resumed',[back,chat,recall,company,give,accept])
+    dialogue('next_chapter','return',[*chapters,back,company,give,accept])
     dialogue('last_time','return',[slept,forgot,toast,chat,recall,company,back,give,accept])
     aside('slept',"Oh, to pull the covers over my head and get another hour. That counts. Tell me about that.",[back,chat,give,accept])
     aside('forgot',"Good. That means it was a nice ordinary morning. That's the sort I miss.",[back,chat,give,accept])
@@ -106,7 +134,10 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
                       actions=[dict(type='rpg_dialogue:open_trades')])
     def favor(field,verb):
         return when(answer(tr('errands.'+field),'favor'+verb),'favor'+verb)
-    favors=[when(option('favorTell','favorTell'),'favorTell'), favor('replace','Replace'), favor('active','Active'),
+    memory_note=when(branch("Show the crossed-out note.",'memory_note'),'memoryNote')
+    dialogue('memory_note','memoryNote',[when(link('memoryNoteAsk','memory_end'),'memoryNote'),dict(label="I'll keep it safe.")])
+    dialogue('memory_end','memoryNoteEnd',[dict(label='Thanks for telling me.')])
+    favors=[memory_note,when(option('favorTell','favorTell'),'favorTell'), favor('replace','Replace'), favor('active','Active'),
             favor('later','Later'),favor('offer','Offer')]
     village_chat=when(option('topic','localchat'),'resident')
     dialogue('village_hello','village',[trade_button,dict(slot='rpg_errands:business'),
@@ -134,6 +165,9 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
     ]): lang['wayfare.village.young.'+str(i)]=s
     dialogue('neighbor','question',[option('choice'+str(i),'local'+str(i)) for i in range(1,4)]+[other])
     dialogue('localreply','reply',[other,done])
+    for prefix in ('','watch_'):
+        dialogue(prefix+'street','question',[option('choice1','local1'),option('choice2','local2'),done])
+        aside(prefix+('local_rest' if not prefix else 'rest'),"Let's catch up a bit later. I've got a few things to do.",[done])
     dialogue('followup','then',[option('topic','localchat'),other,done])
     lang.update({'wayfare.local.ask':"What's on your mind?", 'wayfare.local.next':"What else is going on?",
                  'wayfare.local.later':"How did it turn out?"})
@@ -173,6 +207,8 @@ def pages(lang,groups,dialogue,put,d,tr,value,answer,branch,root):
         assert len(rows)==(28 if voice=='common' else 6),(voice,len(rows))
         for i,episode in enumerate(rows):neighborhood(f'watch.{voice}.{i}',episode)
     lang['wayfare.local.watch']="How's your shift going?"
+    from neighborhood import neighborhood_stories
+    neighborhood_stories(lang, groups, set(first), set(watch))
     guard_back=branch("Can I ask you something?",'watch')
     help_requests=[when(do(key,label),key) for key,label in [
         ('watchEscort','Walk with me and watch my back?'),

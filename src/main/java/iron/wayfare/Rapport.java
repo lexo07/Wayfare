@@ -30,6 +30,7 @@ final class Rapport {
   static boolean available(Mob m, int minimum) {
     var n = Visits.data(m);
     if (n.getInt("feeling") < 0 || (minimum == 3 && n.getInt("memory") > 0 && !n.getBoolean("memoryRead"))) return false;
+    if (n.getBoolean("social")) return false;
     if (!Visits.guest(m))
       return minimum == 3; // Owned pets can share quiet moments but never invite a party.
     return Regulars.rank(n) >= minimum && (minimum != 5 || !n.getBoolean("invited"));
@@ -106,6 +107,8 @@ final class Rapport {
       n.putBoolean("homecoming", true);
       return Component.translatable("wayfare.catHomecoming", dish);
     }
+    if (n.getBoolean("recentRequest")) return Tastes.words(n, "fresh", dish);
+    if (n.getBoolean("usual") && rank >= 1) return Tastes.words(n, "usual", dish);
     if (n.getBoolean("away") && rank >= 1)
       return Component.empty().append(Company.tone(n, "away")).append("\n").append(dish);
     if (n.getBoolean("quietLast") && rank >= 2)

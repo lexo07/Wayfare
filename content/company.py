@@ -88,11 +88,3 @@ def compile_company(root, groups, moods, lang):
         ('small',"I think I needed the rest.","I still feel a little stuck.")]:
         add(f'check.{f}.cook.check1',a,42)
         add(f'check.{f}.cook.check2',b,42)
-    arcs=groups('friends.txt')
-    assert set(arcs)=={str(i) for i in range(12)}
-    for index,stages in arcs.items():
-        assert len(stages)==3, index
-        for stage,row in enumerate(stages):
-            for part,text in zip(['topic','a','b','question','reply'],row.split('|'),strict=True):
-                add(f'friends.{index}.{stage}.{part}',text,42 if part in ('topic','question') else 118,
-                    1 if part in ('topic','a','b') else 0)

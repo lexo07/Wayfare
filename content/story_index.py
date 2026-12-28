@@ -5,7 +5,7 @@ INTERESTS = {'birding','baking','mapping','gardening','collecting','music'}
 SCENES = {'any','visitor','home','rain','storm','snow','warm','spring','summer','autumn','winter',
           'night','day','morning','line','alone','away','introduced','usual','quiet','late','before','frog',
           'group','wet','dry','dusk','hungry','rested'}
-FLAGS = {'snub','quiet1','quiet2','quiet3','special','meal','opening','note1','note2','close1','close2'}
+FLAGS = {'snub','quiet1','quiet2','quiet3','special','meal','opening','note1','note2','close1','close2','serial'}
 
 
 def compile_book(root, groups, moods, lang):
@@ -31,7 +31,7 @@ def compile_book(root, groups, moods, lang):
     def put(key, field, text):
         addr = f'wayfare.talk.{key}.{field}'
         assert addr not in lang and text and text.strip() == text, (key,field,text)
-        limit = 42 if field.startswith(('topic','choice','later','followup')) else 125
+        limit = 42 if field.startswith(('topic','choice','later','followup','replyTo','askAgain')) else 125
         assert len(text) <= limit and '%' not in text.replace('%s',''), (addr,len(text),text)
         lang[addr] = text
 
@@ -51,8 +51,13 @@ def compile_book(root, groups, moods, lang):
                 row('choice reply followup ending later return',line,str(branch))
             row('choice reply',third,'3')
             assert len({line.split('|')[0] for line in (a,b,third)}) == 3, key
+            paths = set()
             for extra in extras:
                 name, *parts = extra.split('|')
+                if re.fullmatch('path[12][12]', name):
+                    paths.add(name[4:])
+                    row('replyTo response askAgain conclusion', '|'.join(parts), name[4:])
+                    continue
                 if name == 'opening':
                     for mood, text in zip(moods,parts,strict=True):
                         put(key,'chat.'+mood,lang[f'wayfare.talk.{key}.chat'] if text=='=' else text)
@@ -60,6 +65,10 @@ def compile_book(root, groups, moods, lang):
                     assert name in {'note1','note2','close1','close2'} and len(parts)==1, (key,name)
                     put(key,name,parts[0])
                 flags.add(name)
+            if paths:
+                assert paths == {'11','12','21','22'} and voice in moods, (key,paths)
+                assert not any('%' in line for line in section.splitlines()), key
+                flags.add('serial')
             register(key,voice,int(level),needs,flags)
 
     # The shorter versions used by pre-1.7 orders have these translation addresses.

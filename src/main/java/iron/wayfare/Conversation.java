@@ -84,6 +84,7 @@ final class Conversation {
     n.putString("item", BuiltInRegistries.ITEM.getKey(other).toString());
     if (Visits.guest(m)) Menu.remember(p, other);
     n.remove("usual");
+    n.remove("recentRequest");
     n.remove("craving");
     n.putBoolean("changed", true);
     n.putInt("portions", 1);
@@ -109,7 +110,10 @@ final class Conversation {
       n.putInt("feeling", offended(m, answer) ? -1 : answer == 3 ? 0 : 1);
       if (n.getBoolean("tableTalk") && TableTalk.scene(n) != null && TableTalk.scene(n).has("quiet" + answer))
         n.putBoolean("quiet", true);
-      if (gentle(m)) heart(m);
+      if (gentle(m)) {
+        heart(m);
+        Gestures.respond(m, answer == 2);
+      }
       else if (answer == 3
           && n.getInt("feeling") < 0
           && Visits.guest(m)

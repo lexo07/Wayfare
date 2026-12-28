@@ -15,18 +15,20 @@ final class StoryDeck {
     boolean has(String flag) { return flags.contains(flag); }
 
     boolean fits(Reader r) {
-      return r.rank >= rank && (needs.equals("any") || r.context.contains(needs))
+      return (!r.context.contains("social") || has("serial")) && r.rank >= rank && (needs.equals("any") || r.context.contains(needs))
           && (voice.equals("all") || voice.equals(r.kind) || voice.equals(r.mood)
               || voice.equals(r.kind + "+" + r.mood) || voice.equals(r.interest));
     }
 
     int weight(Reader r) {
+      if (has("serial")) return rank >= 3 ? 42 : 27;
       if (has("special")) return needs.equals("line") || needs.equals("introduced") ? 1600 : 120;
       if (Set.of("morning", "day", "night", "alone", "rested", "before").contains(needs)) return 4;
       if (!needs.equals("any") && !needs.equals("visitor")) return 16;
       if (voice.indexOf('+') >= 0) return 24;
       if (voice.equals(r.interest)) return 6;
-      if (voice.equals(r.kind) || voice.equals(r.mood)) return 4;
+      if (voice.equals(r.mood)) return 9;
+      if (voice.equals(r.kind)) return 4;
       return 1;
     }
   }
@@ -66,6 +68,9 @@ final class StoryDeck {
       available.add(scene);
       oldest = Math.min(oldest, age.getOrDefault(scene.key(), -1));
     }
+    // A regular may have a whole backlog of unread serials. Never force a repeat
+    // over a pending chapter while another appropriate story is available.
+    if (available.isEmpty() && !party.isEmpty()) return choose(who, seen, recent, Set.of(), seed);
     int cutoff = oldest < 0 ? -1 : oldest + Math.max(1, available.size() / 4);
     available.removeIf(s -> age.getOrDefault(s.key(), -1) > cutoff);
     if (available.stream().anyMatch(s -> !recent.contains(s.key())))

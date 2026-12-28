@@ -95,6 +95,7 @@ public final class Menu {
     }
     Pantry.indexMenu();
     Specials.index(menu);
+    Tastes.index();
     LogUtils.getLogger().info("Wayfare menu: {}", summary());
   }
 
@@ -137,29 +138,41 @@ public final class Menu {
   }
 
   static Item choose(ServerPlayer p, String kind) {
-    return choose(p, kind, Items.AIR, Specials.at(p));
+    return choose(p, kind, new CompoundTag(), Specials.at(p));
   }
 
-  static Item choose(ServerPlayer p, String kind, Item favorite, Specials specials) {
+  static Item choose(ServerPlayer p, String kind, CompoundTag tastes, Specials specials) {
     if (menu.isEmpty()) return null;
     var r = p.getRandom();
     var seen = recent(p);
-    if (r.nextInt(100) < 75) {
+    Item favorite = Cookbook.item(tastes.getString("favorite"));
+    var avoid = Tastes.avoided(tastes);
+    if (r.nextInt(100) < 80) {
       var pantry = Pantry.read(p, kind);
+      pantry.ready.removeIf(avoid::contains);
+      pantry.cookable.removeIf(avoid::contains);
+      if ((pantry.ready.contains(favorite) || pantry.cookable.contains(favorite))
+          && r.nextInt(100) < (tastes.getBoolean("loyal") ? 32 : 16)) return favorite;
+      if (r.nextInt(100) < 35) {
+        Item fresh = Tastes.recent(p, tastes, pantry, seen);
+        if (fresh != null) return fresh;
+      }
       pantry.ready.removeIf(seen::contains);
       pantry.cookable.removeIf(seen::contains);
-      if ((pantry.ready.contains(favorite) || pantry.cookable.contains(favorite))
-          && r.nextInt(6) == 0) return favorite;
       Item local = pantry.pick(p, kind, null, specials);
       if (local != null) return local;
     }
-    Item fresh = specials.pick(p, kind, menu, null, seen);
+    var skip = new HashSet<>(seen);
+    skip.addAll(avoid);
+    Item fresh = specials.pick(p, kind, menu, null, skip);
     if (fresh != null) return fresh;
     // Very small menus cycle oldest first, while still respecting reloads and diets.
     for (Item old : seen)
-      if (Pantry.foods.contains(old) && old.isEnabled(p.level().enabledFeatures()) && fits(kind, old))
-        return old;
-    return null;
+      if (!avoid.contains(old) && Pantry.foods.contains(old) && old.isEnabled(p.level().enabledFeatures())
+          && fits(kind, old)) return old;
+    // A tiny datapack may have only one suitable meal. Never promise to avoid its ingredients.
+    tastes.remove("avoid");
+    return specials.pick(p, kind, menu, null);
   }
 
   static final Set<String> PEOPLE = Set.of("zombie", "villager", "skeleton", "creeper", "traveler");
@@ -187,11 +200,13 @@ public final class Menu {
 
   // Revalidate saved orders before a visitor speaks, including pets and reloaded chits.
   static boolean ensure(ServerPlayer p, Mob m) {
+    if (Visits.data(m).getBoolean("social")) return true;
     Item current = dish(m);
     if (Pantry.foods.contains(current) && current.isEnabled(p.level().enabledFeatures()))
       return true;
     var n = Visits.data(m);
-    Item replacement = choose(p, n.getString("kind"));
+    n.remove("recentRequest");
+    Item replacement = choose(p, n.getString("kind"), n, Specials.at(p));
     if (replacement == null) {
       Visits.finish(p, m, false);
       return false;
@@ -213,12 +228,14 @@ public final class Menu {
     var specials = Specials.at(p);
     var seen = recent(p);
     var pantry = Pantry.read(p, kind);
+    var avoid = Tastes.avoided(Visits.data(m));
+    seen.addAll(avoid);
     pantry.ready.removeIf(seen::contains);
     pantry.cookable.removeIf(seen::contains);
     Item local = pantry.pick(p, kind, original, specials);
     if (local != null) return local;
     var other = specials.pick(p, kind, menu, original, seen);
-    if (other == null) other = specials.pick(p, kind, menu, original);
+    if (other == null) other = specials.pick(p, kind, menu, original, avoid);
     return other == null ? original : other;
   }
 

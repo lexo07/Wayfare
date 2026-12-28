@@ -11,7 +11,6 @@ final class Company {
   private Company() {}
 
   static final List<String> FEELINGS = List.of("worn", "good", "miss", "worry", "small");
-  static final int PAIRS = 12;
 
   static Component tone(CompoundTag n, String part, Object... args) {
     String voice = n.getString("mood");
@@ -29,7 +28,7 @@ final class Company {
       boolean first = n.getBoolean("leader");
       String key = first ? n.getString("name") + "/" + other : other + "/" + n.getString("name");
       pair.putString("name", other);
-      pair.putInt("story", Math.floorMod(key.hashCode() + n.getInt("partyDay"), PAIRS));
+      pair.putInt("story", Math.floorMod(key.hashCode() + n.getInt("partyDay"), PairDeck.ORIGINAL));
       pair.putString("side", first ? "a" : "b");
       n.put("companion", pair);
     }
@@ -39,6 +38,9 @@ final class Company {
   static boolean available(CompoundTag n, String event) {
     if (n.getInt("feeling") < 0) return false;
     return switch (event) {
+      case "passHello" -> n.contains("greeting") && !n.getBoolean("passed");
+      case "news" -> n.contains("otherFriend") && !n.contains("heardNews");
+      case "newsSeen" -> n.contains("otherFriend") && n.getBoolean("seenFriend") && !n.contains("heardNews");
       case "friend" -> n.contains("companion") && !n.getBoolean("pairRead");
       case "listen" -> !n.contains("disclosed");
       case "check" -> FEELINGS.contains(n.getString("checkBack")) && !n.contains("checkAnswer");
@@ -53,13 +55,13 @@ final class Company {
   }
 
   static Component pairLine(CompoundTag n, String field) {
-    var pair = n.getCompound("companion");
-    int stage = n.getInt("pairStage");
+    var pair = n.getCompound(field.equals("friendLabel") || !n.contains("heardPair") ? "companion" : "heardPair");
+    int stage = pair.getInt("stage");
     String part = switch (field) {
       case "friendLabel" -> "topic";
       case "friendStory" -> pair.getString("side");
-      case "friendQuestion" -> "question";
-      default -> "reply";
+      case "friendQuestion" -> "question" + pair.getString("side");
+      default -> "reply" + pair.getString("side");
     };
     return Component.translatable("wayfare.friends." + pair.getInt("story")
         + "." + stage + "." + part, pair.getString("name"));
@@ -129,8 +131,22 @@ final class Company {
       }
       case "friend" -> {
         if (available(n, "friend")) {
-          n.putBoolean("pairRead", true);
+          Relationships.hear(p, n);
           page = "friend";
+        }
+      }
+      case "passHello" -> {
+        if (available(n, choice)) {
+          Relationships.deliver(p, n);
+          page = "pass_hello";
+        }
+      }
+      case "newsSeen", "newsHello" -> {
+        boolean seen = choice.equals("newsSeen");
+        if (available(n, seen ? "newsSeen" : "news")) {
+          n.putBoolean("heardNews", seen);
+          if (!seen) Relationships.sendRegards(p, n);
+          page = "news_answer";
         }
       }
       case "reunion" -> {
@@ -166,7 +182,7 @@ final class Company {
     }
     if (n.contains("disclosed")) record.putString("checkBack", n.getString("disclosed"));
     else if (n.contains("checkAnswer")) record.remove("checkBack");
-    if (n.getBoolean("pairRead")) {
+    if (n.getBoolean("pairRead") && !n.getCompound("companion").contains("tie")) {
       var pair = n.getCompound("companion").copy();
       int stage = n.getInt("pairStage") + 1;
       if (stage == 3) record.remove("companion");

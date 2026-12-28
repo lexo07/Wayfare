@@ -24,6 +24,7 @@ final class VisitSchedule {
   static void start(ServerPlayer p) {
     var mem = p.getPersistentData();
     mem.remove("wayfare:until"); // Retired single-guest lock from older saves.
+    Social.reset(p);
     mem.putLong(SINCE, p.level().getGameTime());
     mem.putDouble(ROLL, p.getRandom().nextDouble());
     retries.remove(p);
@@ -81,7 +82,11 @@ final class VisitSchedule {
     else if (!mem.contains(ROLL)) mem.putDouble(ROLL, p.getRandom().nextDouble());
     var retry = retries.get(p);
     if (retry != null && now < retry.until) return;
-    if (now < due(p, table, now, false)) return;
+    long next = due(p, table, now, false);
+    if (now < next) {
+      if (lastAttempt != now && Social.tryVisit(p, mem.getLong(SINCE), now, next)) lastAttempt = now;
+      return;
+    }
     if (table == null) {
       if (p.isUnderWater() || p.isFallFlying() || p.isPassenger() || p.isInLava()
           || (!p.level().canSeeSky(p.blockPosition())

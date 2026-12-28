@@ -77,6 +77,7 @@ final class Errands {
     if (find(p, job.getString("giver")) != null || task(job) == null) return false;
     var book = data(p);
     var open = active(p);
+    Remembrance.connect(p, job);
     ErrandNote.handOver(p, job, open);
     open.add(job);
     book.put("open", open);
@@ -91,6 +92,7 @@ final class Errands {
     for (var raw : List.copyOf(open)) {
       var job = (CompoundTag) raw;
       if (task(job) == null) continue;
+      Remembrance.connect(p, job);
       ErrandNote.restore(p, job, open);
       String giver = job.getString("giver");
       if (writers.gone(giver)) closeForDeath(p, giver);
@@ -121,6 +123,8 @@ final class Errands {
     letter.putInt("amount", job.getInt("amount"));
     letter.putLong("start", job.getLong("start"));
     letter.putBoolean("crossed", true);
+    if (job.hasUUID("neighbour")) letter.putUUID("neighbour", job.getUUID("neighbour"));
+    if (job.getBoolean("bystander")) letter.putBoolean("bystander", true);
     var stored = book.getCompound(STORED);
     stored.put(letter.getString("slip"), letter);
     book.put(STORED, stored);

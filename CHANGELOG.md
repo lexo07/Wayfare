@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.9.0
+
+Wayfare now has **1,000 stories to follow** and **13,654 unique lines of English dialogue**. [Meet the regulars](README.md#meet-the-regulars) or [see who’s on duty](README.md#guard-personalities).
+
+### Friends and regulars
+
+- Rewrote the way guests talk about the weather, arrive with friends and say goodbye at sunrise. Each personality has its own lines.
+- Added 72 guest stories that play out over three visits. There are two decisions in each story and four possible endings.
+- Added 42 stories for pairs of visitors and expanded the original 12. Friends and rivals can chat while they wait, tell you different sides of the same outing and bring it up when they visit alone.
+- You can ask about a mutual friend and pass along a hello. If the two meet again first, they’ll catch up in person.
+- Best Friends and Favorites can stop by between orders in Survival. They might bring you a snack or stay to talk. There’s no ticket, payment or patience penalty.
+- Regulars can ask for a favorite dish or something you made recently. Ask which ingredients they dislike, or hold a different meal and offer them a surprise.
+- A Favorite can give you a named keepsake with a message about why they chose it.
+- Wolves sometimes tilt their heads. Shy guests may glance away, and an excited animal can hop when you make them happy.
+
+### Around the village
+
+- Added 114 continuing stories for villagers, children and guards. Adults talk about their own work more often. Guards have different stories depending on their personality.
+- When a villager or guard dies, their errand ends and the space opens up for another one. Their name is crossed out on the note.
+- Hold on to that note. If you show it to a neighbor who knew them, they may tell you why the errand mattered.
+
+### Fixes and settings
+
+- Paused the wait for all your guests during Wayfare conversations, including while you read or choose a reply.
+- Kept unfinished village conversations through player deaths, job changes and children growing up.
+- A story shared by two guests advances once per outing, even if you hear both sides.
+- Added **Social visits (%)** to the settings. The default is a 22% chance between orders when a close enough friend is available. Set it to 0 to turn it off.
+
 ## [0.8.1](https://github.com/lexo07/Wayfare/releases/tag/v0.8.1)
 
 ### Features
@@ -13,7 +41,6 @@
 - Carry up to three errands at once, with no time limit. Each one gets its own handwritten note. A gold **!** marks a new request and a green **?** shows where to turn it in.
 - Drag a note sideways, click it or press **Space** to turn it over. The back shows your progress, payment and where to return.
 - Right-click a note to read it. If you lose it, ask the villager or guard who gave it to you for another copy. You keep your progress.
-- When a villager or guard dies, their errand ends and frees up a slot. You can keep the note with their name crossed out.
 - Wayfare can pick up supported unfinished errands after you remove RPG Errands.
 - With Guard Villagers installed, sneak and right-click a guard with an empty main hand. Ask them to escort you, guard a spot or return to their post. Willing guards can follow you without Hero of the Village. Some may refuse.
 - Added a Village settings tab for errands, markers, guard conversations, patrols and escorts.

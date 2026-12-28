@@ -8,8 +8,9 @@
 
 <p align="center">
   <strong>Minecraft Java 1.21.1 &nbsp;·&nbsp; NeoForge &nbsp;·&nbsp; Singleplayer and multiplayer</strong><br>
-  <a href="https://github.com/lexo07/Wayfare/releases/download/v0.8.1/wayfare-neoforge-1.21.1-0.8.1.jar"><strong>Download 0.8.1 (prerelease)</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/lexo07/Wayfare/releases"><strong>GitHub downloads</strong></a> &nbsp;·&nbsp;
   <a href="#serving-table">Serving Table</a> &nbsp;·&nbsp;
+  <a href="#meet-the-regulars">Regulars</a> &nbsp;·&nbsp;
   <a href="#friendship">Friendship</a> &nbsp;·&nbsp;
   <a href="#village-errands">Errands</a> &nbsp;·&nbsp;
   <a href="#village-guards">Guards</a> &nbsp;·&nbsp;
@@ -20,15 +21,27 @@
   <img src="docs/serving-table.png" width="800" alt="A cat, a fox and a creeper waiting at the Serving Table in a kitchen.">
 </p>
 
-A fox stops by for supper. A few days later, she comes back with a friend who’s heard all about your cooking. Put out a Serving Table, take their orders and get to know the regulars. When you’re out in the village, you can check in on a neighbor or help with an errand.
+Put out a Serving Table and you might find a fox waiting for supper. Feed her a few times and she may bring a friend along. Ask how the walk went and you’ll get two different answers about whose idea it was to take that shortcut.
 
 <p align="center">
-  <strong>500 guest stories &nbsp;·&nbsp; Over 4,000 lines of guest dialogue &nbsp;·&nbsp; 58 errands</strong>
+  <strong>13,654 unique lines of English dialogue &nbsp;·&nbsp; 1,000 stories to follow &nbsp;·&nbsp; 58 errands</strong>
 </p>
+
+<details>
+<summary>What’s in those 1,000 stories?</summary>
+
+- **572 guest stories.** Ask about a regular’s day and see how things turned out next time. In 72 of these stories, two of your answers shape what happens over three visits.
+- **54 stories about pairs of visitors.** Listen to friends chat in line and hear both sides of a story. If one comes back alone, you can ask how the other’s doing.
+- **275 stories from the village.** A farmer’s little brother wants to sell his first pumpkin. A guard has just found out someone’s been working double shifts. Ask what happened next time you see them.
+- **99 little moments.** Make up a secret greeting or find just the right spot to scratch a cat’s chin. They’ll remember which one you picked.
+
+Of the 13,654 lines, **9,073** are part of these stories. You’ll hear the rest when you take orders, help with errands or just stop to say hello. A line counts once even if several guests can say it. You also get **6,994 different things to ask, say or do** in the stories.
+
+</details>
 
 **To play**, install Wayfare and [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue) 1.1.4 or newer in the 1.x series on both the client and server. Use Minecraft 1.21.1 and NeoForge 21.1.244 or later in the 21.1 series.
 
-See [what changed in Wayfare 0.8.1](https://github.com/lexo07/Wayfare/releases/tag/v0.8.1).
+[What’s new in Wayfare 0.9.0](CHANGELOG.md)
 
 ## Serving Table
 
@@ -56,6 +69,12 @@ Right-click a guest with a speech bubble. Ask what they brought to trade, tell t
 
 Guests order prepared foods made with at least two ingredients. They often pick something you have on hand or can make with ingredients in nearby storage. Weather and the time of year can change what sounds good.
 
+### The usual
+
+A regular might ask for a dish you made a few days ago. Ask **Any foods you love or dislike?** to learn what they’d like to eat again and which ingredients they’d rather skip.
+
+To try something new, hold a different prepared meal in either hand. Choose **Can I surprise you instead?** If they’re up for it, check the name after **Give** before handing it over. They’ll pay for the dish you served. You might even change their usual.
+
 ### Order Ticket
 
 <p align="center">
@@ -73,11 +92,36 @@ Your first order comes with a ticket. **One ticket holds all your current orders
 | Find a substitute | Right-click the ingredient |
 | Put the ticket away | Click outside the paper or press Esc |
 
-Bring the meal back and choose **Give** followed by the dish’s name. The guest eats and drops your payment. A wolf might bring meat or wool. A skeleton might bring arrows. More involved recipes earn better rewards.
+Bring the meal back and choose **Give** followed by the dish’s name. The guest eats and pays you. A wolf might bring meat or wool. A skeleton might bring arrows. More involved recipes earn better rewards.
+
+## Meet the regulars
+
+Two wolves can have very different ideas about what counts as polite. One might ask if you’ve had lunch. The other will bring you a baked potato and shrug when you try to thank them. Here’s who you might meet.
+
+| Personality | What they’re like | In their own words |
+| --- | --- | --- |
+| **Neighborly** | They’ll happily wait a little longer. Tell them you’ve had a rough day and they’ll ask you to sit with them. | “That hit the spot. Have you had a chance to eat?” |
+| **Shy** | They sometimes look away when they’re nervous. It takes a few visits before they’ll admit how much they missed you. | “I missed you, too. I didn’t know if I should say that first.” |
+| **Grand** | They mind their manners, have strong opinions about supper and love a bit of family gossip over tea. | “Naturally. A whole pie, mind you. I couldn’t possibly turn up with a slice.” |
+| **Rude** | They hate waiting and they’ll let you know. It’s fun catching them doing something kind when they think nobody’s looking. | “I had a whole list of complaints. Can’t remember a single one. Thanks.” |
+| **Curious** | Ask what they saw on the way over and you’ll probably end up guessing how far a bee can fly. | “How do the bees find the very first flower?” |
+| **Dry** | They’ll tell you the most ridiculous thing that happened to them today with a perfectly straight face. | “I went the long way round. It was lovely. I won’t be doing it again.” |
+
+<details>
+<summary>How did Lady Bea and Bram meet?</summary>
+
+<p align="center">
+  <img src="docs/lady-bea.png" width="700" alt="Lady Bea remembers tearing her best coat on a thorn. She still admires Bram’s neat stitches.">
+  <img src="docs/bram.png" width="700" alt="Bram says he couldn’t stand to watch Lady Bea trying to hold her coat together with string.">
+</p>
+
+Ask Bram about the coat next time they come in. Lady Bea would quite like a pocket.
+
+</details>
 
 ## Friendship
 
-Ask a visitor how their day went. You might hear about a jumping contest with a frog, get asked for advice or spend a quiet minute with a shy cat. Friends remember what you said. Next time, you can ask how things turned out.
+Ask a guest about their day. You might find out why they’re scared to use their best teacup or how they lost a pie contest. On their next visit, ask how it went. Your answer can change the ending when they come back a third time.
 
 <p align="center">
   <img src="docs/garrick.gif" width="800" alt="When the cook says they’ve been too busy to eat, Garrick offers to handle anyone who complains about the wait.">
@@ -85,10 +129,16 @@ Ask a visitor how their day went. You might hear about a jumping contest with a 
 
 The hearts under each portrait track your friendship. A **Stranger** can become an **Acquaintance**, a **Regular**, a **Friend**, a **Close Friend** and a **Best Friend**.
 
-- **Guests** get to know you over meals. Once you agree to cook, the wait matters. A friend will usually give you more time. A long wait can cost you a heart.
-- **Returning guests** can recommend you to others. Set the table and they may bring friends along. Ask both visitors about their trip and you might hear two sides of the same story.
+- **Guests** get to know you over meals. Once you agree to cook, the wait matters. A friend will usually give you more time. A long wait can cost you a heart. Everyone waiting for you gets that time back while you’re in a Wayfare conversation.
+- **Returning guests** can recommend you to others. Set the table and they may bring friends along. Ask each of them about the trip. They might even disagree on who spotted the first rabbit. If one comes back alone, ask about their friend or pass along a hello.
 - **Pets** start as friends. Sneak and right-click your own pet with an empty main hand to talk.
 - **Villagers and guards** remember you between visits. Chat on different days, follow up on a story or help with a request.
+
+**Best Friends** can stop by in Survival just to see you. You can talk, ask them to stay a little longer or say goodbye. Sometimes they bring you a snack. These visits leave the Serving Table free and never cost you a heart for taking your time.
+
+<p align="center">
+  <img src="docs/visit.png" width="800" alt="Lady Bea brings pumpkin pie and catches up on news of Bram.">
+</p>
 
 A close friend might leave you a message. Turn past the orders on your ticket to read the last eight.
 
@@ -96,6 +146,8 @@ A close friend might leave you a message. Turn past the orders on your ticket to
 <summary>What happens after five hearts?</summary>
 
 A **Favorite** has five shining gold hearts. For a visiting guest, serve at least seven meals in Survival and earn enough friendship to move past Best Friend. Make at least two of those visits especially good by chatting and serving the food while your guest is still happy.
+
+A Favorite can bring you a keepsake. Read the item’s tooltip to find out why they chose it for you. They may have something else for you after another dozen meals.
 
 </details>
 
@@ -117,7 +169,7 @@ Right-click a note to read it. **Drag sideways** to turn it over. A click or the
 
 If you lose a note, go back to the villager or guard who gave it to you and ask them to write it down again. You’ll keep your progress. If you find the old note later, the ink will have faded.
 
-If you ever find the writer’s name crossed out, the errand is over. You can keep the note. The place you met is still on the back.
+If you ever find the writer’s name crossed out, the errand is over. You can keep the note. The place you met is still on the back. Take it there and talk to the neighbors while holding it. Someone who knew the writer may recognize it. With a guard, sneak and right-click.
 
 ## Village guards
 
@@ -128,6 +180,19 @@ If you ever find the writer’s name crossed out, the errand is over. You can ke
 With **Guard Villagers** installed, sneak and right-click a guard with an empty main hand. Ask them to walk with you or guard their current spot. Talk to them again to send them back to their usual duties.
 
 Willing guards can escort you without Hero of the Village. Some want to know you better first. A stern guard may refuse to leave their post. The usual equipment menu and patrol rules still apply.
+
+### Guard personalities
+
+Guards have six personalities of their own. Some are delighted to get out for a walk. Others take a little warming up.
+
+| Guard | What you can expect | In their own words |
+| --- | --- | --- |
+| **Kind** | They’ll ask if you’re all right before you’ve even had a chance to ask for help. | “Of course. You pick the pace. I’ll keep an eye behind us.” |
+| **Quiet** | They’ll listen while you talk. Sometimes they’re listening for footsteps, too. | “Oh. Hi. Sorry, I was listening for footsteps.” |
+| **Proper** | Polite, careful, and keen to do things by the book. They’ll want to know they can trust you before they go along. | “Very well. You lead, I’ll take the rear.” |
+| **Stern** | The village comes first. Some will stay at their post even if you’re old friends. | “No. My orders are to protect this village. Find someone else.” |
+| **Keen** | They’ve been waiting all morning for someone to ask them to come along. | “Yes! Sorry. Yes. You go ahead. I’ll watch our backs.” |
+| **Wry** | They’ve spent a long time on watch and found a few ways to amuse themselves. | “If you’re here to relieve me, I’ve never been happier to see anyone.” |
 
 ## Other mods
 
@@ -164,6 +229,7 @@ Open **Mods → Wayfare → Config** or edit `config/wayfare-common.toml` to cho
 
 - `minimumSecondsBetweenVisits` and `maximumSecondsBetweenVisits` set the usual interval. `placedTableIntervalPercent` and `setTableIntervalPercent` change it near a table. Only one applies at a time.
 - `percentGroupVisits` and `groupChancePerFriendshipRank` control how often friends come along.
+- `percentSocialVisits` sets the chance of a friendly visit between orders. The default is 22%. Set it to 0 to turn those visits off.
 - `villageErrands`, `errandMarkers`, `talkToGuards`, `askGuardsForHelp` and `escortWithoutHero` control village features.
 - If no guests arrive, check that mob spawning is on. With commands enabled, use `/wayfare status` to see what’s holding up the next visit or `/wayfare menu` to see which dishes are available.
 

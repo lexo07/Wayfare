@@ -215,9 +215,8 @@ final class Regulars {
         n.contains("visitorType") ? n.getString("visitorType") : n.getString("kind"));
     record.putString("kind", n.getString("kind"));
     record.putString("mood", n.getString("mood"));
-    if (!record.contains("favorite")
-        || !Pantry.foods.contains(Cookbook.item(record.getString("favorite"))))
-      record.putString("favorite", n.getString("item"));
+    Tastes.remember(p, n, record, credit);
+    Mementos.share(p, m, record, credit);
     if (m instanceof Cat cat)
       cat.getVariant()
           .unwrapKey()
@@ -227,19 +226,17 @@ final class Regulars {
     p.getPersistentData().put(Player.PERSISTED_NBT_TAG, persisted);
   }
 
-  static String remark(Mob m) {
-    var n = Visits.data(m);
-    return switch (n.getString("craving")) {
-      case "snow" -> "It's bitter out in the snow. Anything hot today?";
-      case "storm" -> "Can I wait out the thunder here?";
-      case "rain" -> "I'm soaked! Something warm would be lovely.";
-      case "spring" -> "I can smell spring in the air!";
-      case "summer" -> "I'd love a bite in the shade.";
-      case "autumn" -> "I love the smell of harvest cooking.";
-      case "winter" -> "A hot meal would keep the cold out.";
-      case "wet" -> "A warm meal would make up for this rain.";
-      case "dry" -> "I'd love something light in this heat.";
-      default -> "";
+  static Component remark(CompoundTag n, String event, Object... args) {
+    String mood = n.getString("mood");
+    if (!Visits.MOODS.contains(mood)) mood = "neighborly";
+    return Component.translatable("wayfare.arrival." + mood + "." + event, args);
+  }
+
+  static Component weather(CompoundTag n) {
+    String sky = n.getString("craving");
+    return switch (sky) {
+      case "snow", "storm", "rain", "spring", "summer", "autumn", "winter", "wet", "dry" -> remark(n, sky);
+      default -> Component.empty();
     };
   }
 }

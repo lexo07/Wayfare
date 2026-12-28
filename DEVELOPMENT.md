@@ -34,7 +34,7 @@ From the repository root, run the command for your system. Omit the `-PmodsDir` 
 
 The finished JAR is in `build/libs/`. The build runs two checks that don’t need a Minecraft client.
 
-- `verifyStories` checks story selection across guest types, personalities, interests and friendship ranks. It also checks for repeated stories before the pool runs out.
+- `verifyStories` checks story selection across guest types, personalities, interests and friendship ranks. It checks rotation before the pool runs out, every pairing of guest personalities and the mix of village topics for each profession and guard personality.
 - `verifyNoteMotion` checks turning a note in both directions, stopping partway, changing direction, grabbing it mid-turn and using the keyboard.
 
 ## Editing dialogue
@@ -44,9 +44,12 @@ Edit the text under `content/`. Run `./gradlew generateContent` to check it and 
 | To change | Start in |
 | --- | --- |
 | Guest stories and later visits | `content/conversations/`, `content/tabletalk.txt` |
-| Reactions and personal check-ins | `content/voices/`, `content/friends.txt` |
-| Villager and guard conversations | `content/neighbors.txt`, `content/local_life.txt`, `content/watch_stories.txt` |
-| Errand goals, rewards and dialogue | `content/favors.txt` |
+| Three-visit guest stories | `content/conversations/chapters.txt`, `content/conversations/second_helpings.txt` |
+| Two guests and their next solo visits | `content/friends.txt`, `content/together.txt`, `content/apart.txt`, `content/news.txt` |
+| Social visits, favorite meals and gifts | `content/drop_ins.txt`, `content/preferences.txt`, `content/mementos.txt` |
+| Reactions and personal check-ins | `content/voices.txt`, `content/voices/` |
+| Villager and guard conversations | `content/neighbors.txt`, `content/local_life.txt`, `content/watch_stories.txt`, `content/neighborhood.txt` |
+| Errand goals, rewards and dialogue | `content/favors.txt`, `content/remembrance.txt` |
 | Handwritten requests and paper art | `content/slips.txt`, `content/scraps.py` |
 
 Keep story and errand IDs stable. Saved guests use them to remember the player’s choice, and active errands use them to find the right request.
@@ -59,10 +62,24 @@ The first row sets the ID, who can tell the story, the minimum friendship rank, 
 - The next two rows each follow a different answer. Keep the six parts in order — the player’s choice, the guest’s reply, the player’s follow-up, the guest’s answer, the question on a later visit and the guest’s response.
 - The short option lets the player end the conversation. Optional `note1` and `note2` lines refer to the corresponding answer.
 
-Read each path out loud from the start. A follow-up should still make sense after a few days away.
+For a three-visit story, add four rows named `path11`, `path12`, `path21` and `path22`. The digits are the player’s first and second decisions. Each row holds the second choice, the guest’s reply, the question for the final visit and the ending. Read each path from the start. A follow-up should still make sense after a few days away.
+
+### Writing for two friends
+
+Keep the numeric IDs and the order of speakers in both pair files stable. The first 12 stories in `friends.txt` can happen to any pair. The stories in `together.txt` are written for specific combinations of personalities. Each of the three rows covers one outing. Write the topic, both accounts, one follow-up question per speaker, two individual answers and a short exchange they can have while waiting at the table. In `apart.txt`, give each guest one line about that outing for a later solo visit. Use `%s` for the other guest’s name.
+
+In `neighborhood.txt` keep the order of rows within each job or guard personality. Each row starts with the speaker’s opening line. Write two branches with a choice, a reply, a question for a later visit, an update, a final question and an ending. Saved conversations remember which person told them, including after a job change.
 
 ### Adding an errand
 
 Add the task under the appropriate profession in [favors.txt](content/favors.txt). Add its request under the same ID in [slips.txt](content/slips.txt). Use `%s` where the number of items, number of targets or distance belongs. The reverse side reads its progress and payment directly from the errand.
 
 The physical item identifies a single errand. Its paper design stays with that errand across saves. The Order Ticket holds meal orders and messages from friends.
+
+## Counting dialogue
+
+Run `python content/count_dialogue.py build/libs/wayfare-neoforge-1.21.1-0.9.0.jar` on the finished build. Use the new filename when you change the version.
+
+Every guest story, village story, shared outing and little moment counts once. The two sides of a conversation, later visits and alternate endings all belong to the same story. The counter checks for duplicate openings and checks the guest IDs against the story index.
+
+The total comes from spoken English lines in the JAR. It includes short remarks guests make in the world. It ignores capitalization and punctuation and counts a line with a name or dish in it once, whichever name or dish you see in play. The story choice count is separate. Written notes, item names, hints and old save aliases are left out.

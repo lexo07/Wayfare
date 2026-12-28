@@ -97,6 +97,9 @@ public final class Wayfare {
   static final ModConfigSpec.IntValue RETURNS =
       CFG.comment("Chance to invite a familiar face first when one is available.")
           .defineInRange("percentReturningGuests", 50, 0, 100);
+  static final ModConfigSpec.IntValue SOCIAL =
+      CFG.comment("Chance per visitor interval for an extra visit with no order. Requires a Best Friend or Favorite.")
+          .defineInRange("percentSocialVisits", 22, 0, 100);
   static final ModConfigSpec.BooleanValue SEASONAL = CFG.define("seasonalAndWeatherOrders", true);
   static final ModConfigSpec.BooleanValue FAVORS =
       CFG.comment("Let adult villagers and guards offer new errands. Existing errands can still be finished.",
@@ -206,7 +209,8 @@ public final class Wayfare {
     if (!(e.getTarget() instanceof Mob m)) return;
     var player = e.getEntity();
     boolean visitor = Visits.guest(m);
-    boolean guard = !visitor && player.isShiftKeyDown() && player.getMainHandItem().isEmpty()
+    boolean guard = !visitor && player.isShiftKeyDown()
+        && (player.getMainHandItem().isEmpty() || player.getMainHandItem().getItem() instanceof ErrandNote)
         && GuardTalk.handles(m);
     boolean pet =
         !visitor
@@ -309,13 +313,25 @@ public final class Wayfare {
   }
 
   @SubscribeEvent
+  public void crafting(PlayerEvent.ItemCraftedEvent e) {
+    if (e.getEntity() instanceof ServerPlayer p) Tastes.cooked(p, e.getCrafting().getItem());
+  }
+
+  @SubscribeEvent
+  public void smelting(PlayerEvent.ItemSmeltedEvent e) {
+    if (e.getEntity() instanceof ServerPlayer p) Tastes.cooked(p, e.getSmelting().getItem());
+  }
+
+  @SubscribeEvent
   public void chew(ServerTickEvent.Post e) {
     Eating.advance();
+    Patience.afterTurns();
   }
 
   @SubscribeEvent
   public void logout(PlayerEvent.PlayerLoggedOutEvent e) {
     if (e.getEntity() instanceof ServerPlayer p) Eating.cancel(p);
+    Patience.close(e.getEntity());
     Pantry.cache.remove(e.getEntity().getUUID());
   }
 
@@ -329,6 +345,8 @@ public final class Wayfare {
     Pantry.foods.clear();
     Cookbook.clear();
     Meals.clear();
+    Tastes.clear();
+    Patience.clear();
     VisitSchedule.reset();
   }
 
@@ -355,12 +373,18 @@ public final class Wayfare {
   @SubscribeEvent
   public void login(PlayerEvent.PlayerLoggedInEvent e) {
     if (e.getEntity() instanceof ServerPlayer p) {
+      Neighbors.migrate(p);
       Tables.current.migrate(p);
       Errands.restoreNotes(p);
       LegacyErrands.migrate(p);
       Errands.sync(p);
       Chits.check(p, true);
     }
+  }
+
+  @SubscribeEvent
+  public void reading(PlayerTickEvent.Pre e) {
+    if (e.getEntity() instanceof ServerPlayer p) Patience.tick(p);
   }
 
   @SubscribeEvent

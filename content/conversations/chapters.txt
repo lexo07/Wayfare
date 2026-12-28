@@ -1,0 +1,359 @@
+grand_seating grand 0 any
+Do you enjoy a big dinner party?|Immensely, provided I'm nowhere near my cousin Philip. He insists on telling the same story over pudding.
+What's the story?|He once met a prince. Over the years the prince has invited him to stay, adopted him and left him a castle.|What's next, a kingdom?|I shall ask him. We're dining together on Friday.|Any news of Philip's prince?|Philip has turned down the throne. Too far to walk, apparently.
+Sit by someone new.|There's a rather shy chap who always ends up by the door. I might join him.|Think he'd like that?|I hope so. We've been exchanging sympathetic looks across the table for years.|How was your new dinner companion?|A delight. We excused ourselves after the first course and went for chips.
+Enjoy your pudding.|I intend to. Quickly.
+path11|Very sensible of him.|Quite. I'll suggest he keep the castle as a holiday home.|Did Philip keep his castle?|He's let it to a duke. I'm beginning to look forward to these dinners.
+path12|Has anyone actually met this prince?|A very good question. I shall consult my aunt.|What did your aunt say about Philip?|The prince was a horse. A very fine horse, she assures me.
+path21|Invite him out again.|I shall. Somewhere we needn't make an escape.|Did you go out for chips again?|We did. This time we went back for pudding. Philip was still talking.
+path22|I bet he was glad you asked.|He did say he'd nearly stayed at home. I'm rather glad he didn't.|Seen your new friend lately?|He saved me a seat by the door. We spent the entire evening there.
+
+grand_good_china grand 0 any
+What's the fanciest thing you own?|A teacup so thin you can see the pattern from the inside. I'm absolutely terrified of using it.
+Who gave it to you?|My grandmother. She used her best china every morning, even when it was just the two of us.|What did you drink?|Mostly milk. She'd warm the cup first so I could pretend it was tea.|Have you used your gran's cup yet?|This morning. Warm milk, just as she used to make it. I'd forgotten how much I liked it.
+I'd use it for something ridiculous.|Oh, do go on. You've caught me at a particularly bad moment for sensible decisions.|A single pea.|Perfect. I shall serve it with my smallest spoon.|Did you serve the pea?|Yes. My brother asked for seconds. I was quite unprepared.
+I'd keep it somewhere safe.|Very wise. It's currently in a sock.
+path11|Make it a Sunday thing.|What a lovely idea. Sunday mornings are usually rather quiet.|Still having milk on Sundays?|Yes, with toast cut into little fingers. One may as well do it properly.
+path12|Did she teach you to make tea too?|She did. I still have her little handwritten instructions somewhere.|Did you find her tea instructions?|Yes. The last line says, “Come and get me if the kettle's too heavy.”
+path21|You'll need a second cup.|Absolutely not. I'll have the servants wash the first one. That's me, by the way.|Any more tiny dinners?|Three peas this time. We were celebrating.
+path22|What did he serve you in return?|He's promised a banquet. I've been advised to eat beforehand.|How was your brother's banquet?|Half a grape on an enormous plate. Beautifully presented.
+
+grand_letters grand 1 any
+Do you write many letters?|I do. I've been trying to write to an old friend for a fortnight. I'm stuck on “Dear Arthur”.
+What's stopping you?|We quarrelled over something terribly small. It's been so long that writing feels rather grand.|Do you miss him?|Dreadfully. I think I'll start with that.|Did you hear back from Arthur?|A postcard arrived. “About time, you old fool.” I could hear him saying it.
+Send him something he'd laugh at.|He did once fall asleep at a concert and wake himself up applauding.|Remind him of that.|I shall. In fairness, it was the finest part of the performance.|Did Arthur remember the concert?|He sent me the programme. Apparently he'd kept it all these years.
+I'll let you think it over.|Thank you. I may need more ink.
+path11|Are you going to see him?|Tea on Saturday. I confess I'm a little nervous.|How was tea with Arthur?|We were asked to leave at closing time. I hadn't noticed it was dark.
+path12|That sounds like a good friend.|The very best. I'll tell him you helped me find the words.|Did Arthur say anything about me?|He sends his thanks. And a warning about lending me books.
+path21|Take him to another one.|I happen to know a string quartet playing next week.|Did Arthur stay awake this time?|Perfectly. I'm afraid I nodded off during the second piece.
+path22|You must've meant a lot to him.|I'd rather hoped so. I have a whole drawer of things he sent me.|Did you show Arthur the drawer?|He recognised every scrap. We spent hours putting them in order.
+
+grand_guestbook grand 2 any
+What do people put in a guest book?|Ideally, something gracious. I've just written “Excellent potatoes” at an extremely elegant inn.
+That's a proper compliment.|Do you think so? They were quite exceptional. I might add a word about the gravy.|I'd sign it proudly.|Very well. Full name and everything.|Any news from that elegant inn?|The cook came out to thank me. Apparently everyone else writes about the view.
+What did everyone else write?|Pages and pages of poetry. One gentleman has managed to rhyme “splendour” with “tender”.|You could write a poem too.|About a potato? Well, it would be a shame to waste the opportunity.|Did you write the potato poem?|I did. The innkeeper has asked for a copy to put above the fireplace.
+Now I want potatoes.|I'm afraid I've rather done that to myself as well.
+path11|Did you ask for the recipe?|I didn't dare. Perhaps if I offer one of mine in exchange.|Did you get the potato recipe?|Yes. The secret is an absolutely scandalous amount of butter.
+path12|I hope you told them about the gravy.|I did, at considerable length. I've been invited back on Sunday.|How was Sunday lunch at the inn?|Magnificent. I was given my own little jug of gravy.
+path21|Can I hear a line?|“Beneath a coat of crispest brown...” No, I'm sorry, I can't keep a straight face.|Can you recite the poem yet?|Only after dark and in very select company. You qualify, of course.
+path22|You'll be famous.|Good heavens. I'd best choose a pen name.|What pen name did you settle on?|Lord Mash. My family need never know.
+
+grand_dance grand 3 any
+Would you ever take dancing lessons?|Between us, I've just booked one. I spent an entire ball pretending to admire a vase.
+Were you afraid of getting it wrong?|A little. Everyone else seemed to know where to put their feet.|I get nervous too.|Really? You always look so at ease when we talk. That's rather reassuring.|How was your first dance lesson?|I went the wrong way twice. So did my partner. We were delighted to find each other.
+Was it a nice vase?|Hideous. Although I grew rather attached to it by the end of the evening.|Say hello to it next time.|I shall. Then I'm going straight onto the dance floor.|Did you get to dance at the ball?|Oh yes. I gave my regards to the vase on the way past.
+Good luck with the lesson.|Thank you. I'll warn the instructor about my left foot.
+path11|Same partner next week?|I do hope so. We've agreed to be beginners together.|How's your dancing partner?|We've mastered the first dance. We've also made rather a mess of the second.
+path12|Would you show me sometime?|I'd be honoured. Let me get the turns right first.|Got those turns down yet?|I have. May I have the next dance? We can start with a very small turn.
+path21|Who did you dance with?|Someone who was admiring the vase. I recognised the symptoms.|Did you see your dance partner again?|Yes. We've decided to rescue one wallflower apiece at the next ball.
+path22|Do you miss the vase?|Terribly. I may ask the hostess where she got it.|Did you track down that vase?|It arrived yesterday, with her compliments. I strongly suspect she's relieved.
+
+grand_invitations grand 5 any
+What do you like about coming here?|Honestly? I can arrive without an invitation and know you'll be pleased to see me. That's rather precious.
+I'm always glad you came.|I'm glad you said that. I used to walk past twice before I dared come over.|What changed?|You remembered my name. I hadn't expected you to.|Did you walk past twice today?|Straight over. I did check my reflection in a puddle first. Old habits.
+You're welcome even on a bad day.|Even if I'm frightfully dull company? I've had a few of those days lately.|We can sit quietly.|I'd like that very much. Thank you.|Are things a bit easier today?|A little. I nearly stayed home, then I remembered what you said about quiet company.
+I'm glad we met.|So am I, my dear.
+path11|Looking good, as always.|Flattery will get you absolutely everywhere. I'll pass it on to my tailor.|What did your tailor say?|“Finally, someone notices.” He's been quite impossible since.
+path12|Next time just come say hi.|I shall endeavour to resist the puddle.|Any stops on the way over?|One. A friend was coming the other way. I told them all about you.
+path21|Want to do that again?|Yes, please. Come a little closer, if you like.|Did our quiet afternoon help?|It did. I'd forgotten how restful it is to be with someone who knows you well.
+path22|Want to talk about it?|I've missed my family. I'll write to them this evening, I think.|Have you heard from your family?|Three letters in one morning. My sister drew a tiny portrait of me on the envelope.
+
+rude_umbrella rude 0 any
+You look annoyed. What happened?|Some idiot gave me their umbrella in the rain. Now I've got to find them and give it back.
+That was nice of them.|Yeah, I know. They ran off before I could say anything.|Did you catch their name?|No. Big yellow coat, though. Hard to miss.|Did you find the yellow coat?|Found her. She had a cold. Said it was nothing. Sounded like a frog.
+Is there a name on the umbrella?|Hang on. There's a little tag. Oh, for the love of...|What is it?|It's mine. Lost it last week.|Still got your umbrella?|No. I left it somewhere I knew I'd remember.
+I'll let you get on with it.|Cheers. I hate owing people.
+path11|Did you bring her anything?|Soup. Before you ask, yes, I made it myself.|How's your friend with the cold?|Better. She asked for the recipe. I'm trying to remember what went in it.
+path12|Did you get to say thanks?|Yeah. Made a complete mess of it. Might try again tomorrow.|How'd the second thank-you go?|She said she got it the first time. Then she gave me a hug. Wasn't ready for that.
+path21|Where were you when it stopped raining?|Outside the bakery. Oh. I know exactly where it is.|Get the umbrella back?|Yeah. The baker's got a hook with my name on it now. Very funny.
+path22|Maybe that stranger will find it again.|Don't even joke about that.|Any sign of your umbrella?|Same woman. Same yellow coat. She made me tie it to my bag.
+
+rude_pie rude 0 any
+What put you in such a bad mood?|I came second in a pie contest. They gave first place to a pie with a little pastry flower on it.
+Did you taste the winning pie?|No. I was busy being a terrible loser.|Go try a slice.|Fine. If I can get near the thing. There's a queue.|So, how was the winning pie?|Incredible. Really annoying, actually.
+What did you put on top of yours?|A lid. It's a pie.|Put a bigger flower on next year.|I'll put a whole garden on it. See how they like that.|Been practising your pastry flowers?|Made one that looks like a cabbage. I'm calling that progress.
+Second's pretty good.|Tell that to the flower.
+path11|Did you tell the winner?|I'm working up to it. I've got as far as “Nice plate.”|Did you compliment the pie yet?|Yeah. She said mine was better. Now I'm annoyed at the judges again.
+path12|Ask them to bake one with you.|If I do the filling, maybe. I'm still better at that bit.|How'd the joint pie turn out?|We ate it straight out of the dish. Took about six minutes.
+path21|Enter a savoury pie.|You've got a point. Cabbage on a cabbage pie. Hard to argue with that.|How did the cabbage pie go?|My neighbour ordered two. He's paying in cabbage.
+path22|I'd eat a pastry cabbage.|Good. I've got about thirty to get rid of.|Still making pastry cabbages?|No. I can do roses now. Nobody likes them as much as the stupid cabbages.
+
+rude_nickname rude 1 any
+Do you have a nickname?|My little sister calls me Sunshine. She thinks she's hilarious.
+I like it.|Don't you start. She's been doing it since she learned to talk.|What do you call her?|Trouble. You should meet her. You'd get on.|How's Trouble doing?|She heard you like my nickname. Thanks for that. She's told all her friends.
+Why Sunshine?|I used to get her up for school. I'd open the curtains and she'd yell it at me.|That's kind of sweet.|Yeah, well. Try getting her up in winter.|Does she still need waking up?|No. She came round at dawn yesterday to return the favour.
+Your secret's safe.|It better be.
+path11|Hello, Sunshine.|Oh, brilliant. Now there's two of you.|Still mad about the nickname?|Nah. My sister's away for a bit. It's nice hearing it again. Once.
+path12|I won't use it, I promise.|Good. I'll tell her you're the only decent one here.|What did Trouble say about me?|She wants to give you a nickname too. I told her to go easy.
+path21|Did she bring breakfast?|No. I'm making that a condition next time.|Did breakfast turn up?|Yes. Two eggs, toast and a very loud knock at five in the morning.
+path22|I bet you were thrilled.|Absolutely. I told her exactly how thrilled I was through the door.|Is your sister still waking you up?|No. We agreed on lunch. Somewhere around two.
+
+rude_lost_game rude 2 any
+Play any cards lately?|I keep losing to this kid. Tiny little thing. Can't even hold the whole hand at once.
+Maybe they're just good.|I know they're good. I'm trying to figure out how they're that good.|Have you asked?|No. Fine, I'll ask.|Did you learn the kid's trick?|Apparently my face gives me away. The cheek of it.
+Do you play for anything?|Loser does the dishes. Haven't had dry hands in a week.|Change the stakes.|Next time the winner does the dishes. See how keen they are then.|How are the new rules working?|We both tried to lose. Longest game of my life.
+I'll leave you to practise.|I'll need it.
+path11|Show me your winning face.|This is it. Stop laughing. I'm going to practise in a mirror.|Any luck with the poker face?|Won two games. Then I got excited and ruined it.
+path12|Ask for lessons.|I'm going to regret telling you this, but I already have.|How's your little teacher?|Strict. Makes me put my cards down when I start muttering.
+path21|Maybe wash up together?|If it gets me out of another game like that, sure.|Did they help with the dishes?|Yeah. We finished in half the time. Then they got the cards out again.
+path22|Did anybody actually win?|We're finishing it tomorrow. I'm bringing lunch.|Who finally won that game?|We called it a draw. I'd already eaten tomorrow's lunch.
+
+rude_apology rude 3 any
+You all right? You seem distracted.|Snapped at a friend earlier. They were trying to help. I knew it the second I said it.
+You can still apologise.|I know. I hate the bit where you have to knock on the door.|Want to practise on me?|All right. “I'm sorry I took it out on you. You didn't deserve that.”|Did you go see your friend?|Yeah. Got through half of it before I started crying. Fantastic.
+What were they helping with?|I was carrying too much. They offered to take some. I said I could manage.|Could you?|Dropped the lot about six steps later.|Did you get the mess sorted?|They came back and helped me pick it up. I still owe them an apology.
+Hope you two work it out.|Yeah. Me too.
+path11|Hey, you still went.|Yeah. They stayed with me till I could get the rest out.|How are you two doing now?|Good. Spent yesterday together. Felt normal again.
+path12|Did they hear what you wanted to say?|I think so. I'll check when I see them tomorrow.|Did you talk it through?|Yeah. Turns out they'd been worried I didn't want them around. I put that right.
+path21|Tell them what you just told me.|That I was a jerk and they were decent about it? Fair enough.|Did you get to say sorry?|Yeah. They said next time they're taking half whether I like it or not.
+path22|Could you ask for help next time?|I could. I should probably start by saying sorry.|How did it go with your friend?|I apologised. Asked them to help on the way home, too. Didn't drop a thing.
+
+rude_fed rude 5 any
+Do you ever make lunch for anyone?|I made extra yesterday. Took it over to a friend. They looked at me like I'd grown a second head.
+You cooked for them?|Yeah. They feed me all the time. Figured it was my turn.|That's really sweet.|Keep your voice down. I've got a reputation.|Been cooking much since we last talked?|A bit. Turns out making someone lunch is nice. Don't make a big deal out of it.
+Did you really make too much?|No. I made exactly enough for two. Happy now?|Did you eat together?|Yeah. We ended up talking half the afternoon.|Had any more long lunches?|One. I was thinking we could do that sometime, you and me.
+That was nice of you.|It was a sandwich. Don't get carried away.
+path11|Your secret's safe.|Good. I'm trying a new recipe tomorrow. You can be the judge.|How did the new recipe go?|Burned the first batch. Second one was good enough that I ate the lot myself.
+path12|You know I like cooking for you too.|Yeah? I worry I ask too much sometimes.|You still worried about asking me?|Less than I was. Just tell me if you need a break, all right?
+path21|I like having you around.|You too. I know I don't say it much.|Coming back soon?|Yeah. I've missed this. You and me, just talking.
+path22|I'll get the first one.|All right. But you sit down and eat with me too.|Still up for our lunch deal?|Absolutely. Best part of my week.
+
+shy_waving shy 0 any
+Did you wave at me earlier?|I did. I wasn't sure you'd seen me, so I turned it into a stretch.
+I waved back!|Oh, good. I was looking the other way by then.|Try again?|Hi! Oh. That was easier when you were further away.|Are we still waving from a distance?|Yes! I saw you first this time. I didn't even have to pretend to stretch.
+I do that all the time.|Really? I thought everyone else just knew what to do with their arms.|Sometimes I fix my hair.|That's a good one. I'll remember it.|Had to use the hair trick yet?|Once. Then the person I was waving at came over and fixed my hair for me.
+Hi, then!|Hi. I'm glad you saw me.
+path11|We need our own wave.|Maybe two little waves? Just so I know it's you.|Remember our secret wave?|Of course. I practised on the way here. Two little ones.
+path12|You could come over next time.|I will if you're sure. I always worry I'm interrupting.|Was it easier coming over today?|A little. I remembered you actually asked me to.
+path21|Did you know them?|It was my aunt. She's been trying to tidy me up for years.|How's your aunt?|She's given up on my hair. She's started on my cousin's.
+path22|Was your hair that bad?|I didn't think so. I might need a second opinion.|Any more trouble with your hair?|No. I tried waving properly instead. That worked much better.
+
+shy_song shy 0 any
+Were you humming something?|Oh. I thought I was doing that in my head. Sorry.
+I liked it. What was it?|I made it up while I was walking. It fits my steps.|Does it have words?|Only one so far. “Left.”|Have you finished your walking song?|I added “right”. It's twice as long now.
+I hum when I'm nervous.|Me too. There's one tune I always come back to when I don't know anyone.|Where did you learn it?|My cousin used to sing it when we got caught in storms.|Heard that old song lately?|I asked my cousin to sing it. I'd been getting the last bit wrong for years.
+You can keep humming.|Okay. I'll try to keep it down.
+path11|What happens when you turn?|I hadn't thought of that. I'll try it on the way home.|How did the turns go?|I walked in a circle three times. I think I need a chorus.
+path12|Could I hum along?|I'd like that. I can go slowly.|Still know our walking song?|Yes. I leave a little gap where you joined in.
+path21|Which ending do you like better?|Mine, I think. I haven't told her yet.|Did you tell her about your ending?|She asked me to teach it to her. We sang both on the way back.
+path22|Did she remember singing it for you?|She did. I thought she'd forgotten all about those nights.|Have you sung together again?|Yes. She told me she was just as scared of thunder as I was.
+
+shy_collecting shy 1 any
+What have you been collecting?|Little bits of coloured glass. The ones the water's worn smooth. I like holding them up to the light.
+Which colour is hardest to find?|Blue. I found one piece years ago and gave it away.|Who got it?|A friend who was moving away. I wanted them to have the best one.|Ever find a second piece of blue glass?|Yesterday. I nearly walked right past it. It's exactly the colour I remember.
+What do you do with them?|I put them in a jar. It's getting quite full.|You could make a little window.|Oh. I'd love to see those colours all over the floor in the morning.|Did you make anything with the glass?|A little square for the window. I had help with the edges.
+I'd love to hear more later.|Okay. I'll remember where I got to.
+path11|Keep this one for yourself.|I think I will. I'll put it somewhere I can see it.|Where'd you put the blue glass?|In my pocket, actually. I keep taking it out to have another look.
+path12|Tell your friend you found a match.|I haven't written in ages. That's a nice way to start.|Did your friend write back?|Yes. They still have theirs. I didn't think they'd even remember.
+path21|Which colour looks best?|The green. I want to see what happens when the sun gets higher.|How's the light through your glass?|There's a little green patch that moves across the room. I follow it when I read.
+path22|Who helped you with it?|Someone who works with glass. I nearly walked away twice before I asked.|Seen the glassmaker again?|She asked me to help her pick colours for a much bigger window.
+
+shy_dayoff shy 2 any
+What did you do on your day off?|I spent most of it alone. I had a really nice time. Is that awful?
+Sounds pretty good to me.|It was. I went down to the water and watched the little fish.|What did they do?|Followed my shadow. I'd move a bit and they'd all come rushing over.|How are your little fish?|There's a new one with an orange spot. It comes right up to me now.
+Were you meant to meet someone?|A friend asked me to come over. I said I was busy. I wish I'd just told the truth.|You could tell them now.|I think I will. I don't want them thinking I don't like them.|Did you tell your friend about that day?|Yes. They said they sometimes want a day alone too. I felt so relieved.
+Enjoy the next one.|Thanks. I think I will.
+path11|Have you given it a name?|I wanted to. Is Spot too obvious?|What did you name the fish?|Spot. It felt right. I say hello every morning.
+path12|Can I come watch with you one day?|Yes. We'll have to sit very still.|Do the fish mind an extra shadow?|I tried it with a friend. Twice as many fish turned up.
+path21|Did you make plans for another day?|We're going for a short walk. Just the two of us.|How did your walk go?|We kept stopping to talk. A very short walk took us all afternoon.
+path22|I like my own space too.|It's nice to hear you say that. I'll try saying it sooner next time.|Has it been easier to ask for space?|A bit. I said I wanted a quiet morning and nobody minded.
+
+shy_first_friend shy 3 any
+What were you like when you were little?|I used to stand near kids who were playing and hope someone would ask me to join in.
+Did anyone ask?|One girl did. She asked if I'd look after her imaginary horse.|What was its name?|Toast. I took looking after Toast very seriously.|Do you still know the girl with Toast?|Yes! I asked her about him. Apparently he's retired by the sea.
+I used to do that too.|I wish we'd known each other then.|What would we have played?|I'd have shown you my best hiding place. Nobody ever found me there.|Was that hiding place really that good?|I went back to look. It was a tiny gap between two bushes. I must've been so little.
+I was shy too.|I think we'd have got along.
+path11|What does a retired horse do?|I'll have to ask her. I hope he gets lots of apples.|Any news from Toast?|He spends his days chasing seagulls. She sent me a drawing.
+path12|Tell her I said hi.|I will. She's going to love that you asked about him.|Did your friend say hi back?|Yes. She wants to know if you'd like to look after his imaginary foal.
+path21|I'd have looked for you.|I think I'd have liked that. Sometimes I waited a long time.|Did anyone ever find you there?|My brother did. I asked him about it. He used to sit nearby so I wouldn't be alone.
+path22|We'd need a bigger spot now.|Much bigger. Maybe somewhere with a view.|Found a bigger hiding place?|There's a little dip on a hill where you can see the whole sky. Room for two.
+
+shy_knock shy 5 any
+Can I ask why you keep coming back?|You seem happy when I turn up. Even when I don't have much to say.
+I look forward to seeing you.|Really? Sometimes I save up things to tell you and forget them the minute I get here.|What's one thing you remembered?|I saw a tiny frog asleep inside a flower. I thought you'd like that.|See anything nice on the way over?|Two frogs in the same flower. I wish you could've seen how small they were.
+I like the quiet bits too.|Oh, good. I wanted to ask if we could just stay here for a minute.|Of course we can.|Thanks. I'll stay right here.|Want another quiet minute together?|Yes, please. I've been looking forward to it.
+I'm glad you came.|Me too.
+path11|What colour was the flower?|Yellow. I'll check on them when I go back.|Are the frogs still in the yellow flower?|One's moved into the flower next door. They still sit together when it's sunny.
+path12|I love that you think of me.|I do it all the time. I just don't always tell you.|Did anything remind you of me today?|A really good smell coming from someone's kitchen. I came straight over.
+path21|Stay as long as you want.|Just a little longer, then.|How have you been since our last chat?|Much better. I slept really well that night.
+path22|I'm glad I don't have to talk either.|Oh. You have days like that too? Come sit by me.|Could we do that again sometime?|Any time. You don't even need to ask.
+
+dry_directions dry 0 any
+Do you know this area well?|I know where I am now. Half an hour ago I had quite a few theories.
+Were you lost?|I passed the same cow three times. By the third time we were nodding at each other.|Could've been three cows.|That's very kind of you. It had the same expression of concern each time.|See your cow friend on the way here?|Yes. Once. I'm making excellent progress.
+Did you ask for directions?|I did. A man told me to turn left where the big tree used to be.|Did he say what happened to it?|Firewood, apparently. I was tempted to ask which chimney.|Did you find that missing tree?|Found the stump. Someone's written LEFT on it.
+At least you're here now.|Yes. Entirely on purpose.
+path11|You should give that cow a name.|How about Compass? Seems to know where it's going.|How's Compass doing?|Gone to a new field. Took me a while to find the old field without her.
+path12|Think you can get home from here?|Perfectly. I just have to do everything wrong in reverse.|Did you make it straight home?|Almost. Took a wrong turn into a bakery. Might do it again.
+path21|What if you come the other way?|Excellent question. I shall inspect the other side.|What did the other side say?|ALSO LEFT. I have a few questions for the sign maker.
+path22|You could draw yourself a map.|I could. I'll mark the stump in case that goes missing too.|How's the map coming along?|Finished. Sold a copy to a man looking for a big tree.
+
+dry_holiday dry 0 any
+Been anywhere nice lately?|Had a holiday. Went all the way to the far side of a pond.
+How was the trip?|Longer than expected. Had to go round the wet bit.|What was on the other side?|A very fine view of where I'd just been.|Any plans for your next holiday?|I've heard good things about the other end of a nearby field.
+Who did you go with?|Just me and a duck. I can't say for certain we were travelling together.|Did it follow you home?|Yes, but we live in the same direction.|How's your travelling companion?|The duck? Brought a friend this time. Word's getting round.
+Welcome back.|Thank you. I've missed the local cuisine.
+path11|Pack a picnic.|I will. That should take up most of the morning.|How was the picnic in the field?|Lovely. The walk back took ages. I had to stop for a nap.
+path12|Send me a postcard.|Of course. Might get here before I do.|Where's my postcard?|I gave it to a passing traveller. He handed it straight back. He was on holiday too.
+path21|Did you share your lunch?|I don't remember being offered a choice.|Any more surprise lunch guests?|Four. I now eat before I leave.
+path22|Maybe they're showing you around.|That would explain why we keep ending up in water.|Where did the ducks take you today?|A patch of wild berries. Their first good suggestion.
+
+dry_haircut dry 1 any
+Ever tried changing your look?|I wore a hat for a week. People kept asking where I'd gone.
+Did you tell them it was you?|Eventually. First I asked what they thought of me.|Anything interesting?|Apparently I'm taller than I look. I've been trying to work that out.|Worn the hat again lately?|Yesterday. Someone introduced me to my own brother.
+What kind of hat was it?|Big brim. Very small hole to see out of.|Why were you wearing it?|It was a gift. The person who made it was standing right there.|What happened to the big hat?|I got caught in a shower. It's a little hat now.
+You look fine as you are.|Good. That's the easiest one to keep up.
+path11|Did he recognise you?|He asked to borrow the hat. I think he has plans.|What did your brother do with it?|Went to work in it. Got the day off because nobody knew who he was.
+path12|You could have a second name.|Something fancy. I'll try it out tomorrow.|What's your new name?|Lord Somebody. People are always saying they need Somebody to help.
+path21|Does it fit any better?|It might fit an apple. I'll try one.|Did the apple like the hat?|Hard to tell. It certainly looked smarter.
+path22|Did you tell the person who made it?|Yes. They offered to make another one.|Did you get a replacement hat?|A scarf. We both agreed my neck was a safer bet.
+
+dry_sundial dry 2 any
+Why do you keep looking up?|I'm learning to tell the time by the sun. I've got it down to two possibilities.
+Which two?|Before lunch and after lunch. The second one's usually easier.|How do you tell?|I check whether I still have my lunch.|How's your new way of telling time?|Ran into a problem. I ate my lunch at breakfast.
+What if it's cloudy?|Then I ask someone with a clock. Very accurate so far.|Do you know anyone with a clock?|One person. I'm trying to make friends with them.|How's the friend with the clock?|We've agreed to meet once a week. They've asked me to be on time.
+I'll let you get back to it.|Thanks. I think it's still today.
+path11|Bring two lunches.|An elegant solution. I shall test it immediately.|Did you try bringing two lunches?|Yes. Best breakfast I've had in ages.
+path12|Have you considered a clock?|I hear they're very useful. I'll see what I can find.|Did you ever get a clock?|Yes. Apparently I eat lunch at nine in the morning.
+path21|Meet at sunrise.|Good idea. Hard to miss a big ball of fire.|Did you make it by sunrise?|I was there. They slept in. Apparently the clock doesn't make a sound.
+path22|Let them come to you.|That does seem to play to my strengths.|Did your friend come over?|Yes. Stayed all afternoon. Neither of us looked at the time.
+
+dry_lonely dry 3 any
+Having a quiet week?|So quiet I've started saying good morning to my own reflection.
+Does it say it back?|Word for word. I'd quite like to hear what someone else has been up to.|Want to hear about my day?|I do. Start anywhere. Even the boring bits.|Had much company since we talked?|An old friend came over. I let them tell me about their day too. That's been nice.
+Want some company?|Yes, actually. I was hoping you'd ask.|You can always come find me.|Careful. I know where you are now.|Have you been feeling any less lonely?|Yes. Knowing I can come here helps quite a bit.
+Good morning!|Oh, that's much better.
+path11|Do you want to make a habit of it?|I think I would. I'll ask them over next week.|How's the weekly visit going?|We meet twice a week now. Turns out there's a lot of boring stuff to catch up on.
+path12|And how was your day?|Someone's just asked me that. Best bit so far.|Got a highlight for me today?|I saw a chicken sneeze. You're the first person I've told.
+path21|I'm happy to see you.|You too. I'm going to leave it there before I ruin it with a joke.|Still saving that joke?|No. I told it to my reflection. Tough crowd.
+path22|I get lonely sometimes too.|Then I'd better keep coming round. We can take turns talking.|Whose turn is it to talk?|Yours, I think. I've been looking forward to it.
+
+dry_gift dry 5 any
+Something you wanted to tell me?|I've been trying to think of a way to tell you I like spending time with you.
+That worked pretty well.|Did it? Good. I'd been considering a much longer speech.|Can I hear the beginning?|“Friends, neighbours, assorted livestock.” That's as far as I got.|Ever finish that speech?|Yes. Took out the first three words and everything after them. Much better in person.
+I like spending time with you too.|Well. That's my whole week sorted.|Was it that hard to ask?|I can be funny in front of strangers. This was harder.|Was it worth asking?|Absolutely. I went home smiling. Bit of a shock for the neighbours.
+Likewise.|Good. We're both very eloquent today.
+path11|I liked the bit about livestock.|I'll save it for a wedding, then.|Found a use for your speech yet?|A birthday. I was asked to stop after the first line.
+path12|Just say it to me again.|I like spending time with you. There. Easier the second time.|Still glad we met?|Yes. That's getting easier to say too.
+path21|Nice to know I can make you smile.|You do it quite often. I'm usually looking away when it happens.|What's made you smile today?|Oh, take a wild guess. I'm looking right at you this time.
+path22|What did the neighbours say?|One asked if I'd won something. I suppose I had.|Any more questions from the neighbours?|They want to meet you. I've said some very nice things. Terribly embarrassing.
+
+curious_rain curious 0 any
+What are you thinking about?|When it starts raining, where do all the butterflies go? I've never seen one in a downpour.
+Look under the leaves.|Big ones or little ones? Actually, I'll check both.|Try the biggest first.|I know a patch of huge leaves. I'll have a look next time it rains.|Did you find any hiding butterflies?|Three under one leaf! One was upside down. How do they sleep like that?
+Maybe they know before we do.|Do you think they can feel a storm coming? I want to watch for that now.|Let me know if it works.|You'll be the first person I tell.|Can you predict the rain yet?|I thought so. Then all the butterflies disappeared on a lovely sunny afternoon.
+Great question. I'm stumped.|Me too. I'll keep looking.
+path11|Maybe that feels normal to them.|Do you think they'd find the way we sleep strange?|Still thinking about sleeping upside down?|Yes. I asked a bat about it. He wanted to know why we bother with pillows.
+path12|Did you wait for them to come out?|I got soaked waiting. I'd like to try again somewhere drier.|Did you see them fly off this time?|Yes! They sat in the sun with their wings open for ages first.
+path21|Where did they go?|I lost them by a hedge. I'm going back round the other side.|What was behind that hedge?|An entire field of flowers. I stayed for ages too.
+path22|Were you disappointed?|A bit. I was looking forward to being right about the weather.|Any better at predicting rain now?|I've got one reliable sign. My nose gets wet.
+
+curious_echo curious 0 any
+Why are you whispering?|I found a place where you can hear your own voice come back twice. I think I wore mine out.
+What did you shout?|My name, mostly. Then I tried asking questions.|Did you get any answers?|One! I said “Is anybody there?” and somebody said “Give it a rest!”|Find out who answered you?|A shepherd on the other side of the hill. I went round to apologise.
+Did you try singing?|I can barely carry a tune on my own. Imagine three of me.|Try one long note.|Oh! I could start another while the first one's still coming back.|How did the singing experiment go?|For about a second I was my very own choir.
+Save your voice.|Good idea. I'll nod for a bit.
+path11|Did the shepherd forgive you?|Yes. He wanted to hear it from my side of the hill.|Did he hear his own echo?|He did. He spent ten minutes shouting his name. I got to tell him to give it a rest.
+path12|Could you use it to send messages?|We could try. I'll ask him what time he gets there.|Did the messages get through?|“Hello” worked. So did “Lunch?” We decided to meet in the middle.
+path21|Could you teach somebody else?|Yes! Imagine what two of us could do.|Did you find a singing partner?|I did. We had to stop when we started laughing. Have you ever heard six people laugh at once?
+path22|What would clapping sound like?|Like applause, maybe? I have to try that.|Did the hill applaud you?|It did! I took a bow. Nobody saw that bit, thankfully.
+
+curious_seeds curious 1 any
+What would you grow if you could?|A tree with two different kinds of apple. Could you do that? I want one sweet side and one sour side.
+Ask someone with an orchard.|There's a grower who lets me ask as many questions as I like.|Sounds like the right person.|I'll ask about pears while I'm there. Just in case.|Can you grow two kinds of apple?|Yes! You can join a twig from one tree to another. I saw it!
+What would you do with the apples?|Make a pie and see if anyone could tell which side they got.|What if they swap slices?|Even better. I'll get everyone to swap halfway through.|Did you try the two-sided pie?|Yes. The juice ran across the middle. It was delicious, but now I need a better plan.
+I'd grow strawberries.|Good choice. I'd be out there checking them every morning.
+path11|Are you going to try it?|They offered to teach me. I've got to find a good twig.|How's your little tree experiment?|There's a bud! I made everyone come and look at it.
+path12|And what about the pears?|I forgot! I got so excited about the apples. I'll go back.|Did you finally ask about pears?|Yes. They showed me a tree with four kinds of pear. Four!
+path21|Try two little pies.|Oh, of course. Then I can make the crusts match.|Did the little pies work?|Perfectly. I mixed them up before serving, so I got to guess too.
+path22|Put a strip of pastry in the middle.|Like a little dam! I've got just enough left to try it.|How did the pastry dam hold up?|One little leak. The person who got the middle bit asked for the same slice next time.
+
+curious_maps curious 2 any
+What are you trying to remember?|The first place I ever got to all by myself. Do you remember yours?
+I remember the way better than the place.|Oh! Maybe that's it. I can picture a path and a funny crooked tree.|Could you follow it again?|I think so. I'll see how much I remember without asking anyone.|Where did that old path take you?|My aunt's garden. I used to walk there for a piece of cake.
+I don't remember either.|Maybe someone walked behind us the first time to make sure we got there.|Ask your family.|I'll ask my dad. He's terrible at keeping secrets.|Did your dad follow you that first time?|He did! I stopped at every puddle and he had to keep hiding.
+Tell me when you remember.|I will. Now it's going to bother me all afternoon.
+path11|Does your aunt remember those walks?|She remembers the cake. I'll ask about the rest.|What did your aunt remember?|I always asked for two pieces. One for me and one for the walk back.
+path12|Was the crooked tree still there?|Yes! I want to find out why it grew that way.|Any luck with the crooked tree?|My aunt said it grew round an old fence. The fence has been gone longer than I've been alive.
+path21|Where did he hide?|He wouldn't tell me. I might be able to guess.|Did you guess your dad's hiding spot?|No. He was behind a different tree each time. He drew me a map.
+path22|Did you ever catch him?|He says I never did. I'll see if Mum remembers it that way.|Did your mum agree?|Not at all! She says I kept turning round to check he was still coming.
+
+curious_kindness curious 3 any
+You wanted to ask me something?|Yeah. When you have good news, who do you want to tell first?
+Someone who'll get excited with me.|Me too! I found a bird's nest yesterday and wanted to run straight over here.|What kind of bird?|I'm not sure yet. I'll watch from a little further back next time.|Find out who built that nest?|Two little brown birds. There's a bit of blue wool woven into the side.
+Sometimes I keep it to myself.|Oh. Do you like having a little secret for a while?|Yeah, I do.|I'm going to try it. It'll be hard. I usually tell the first person I see.|Did you keep any good news to yourself?|For a whole morning. I've been waiting to see you so I can finally tell someone.
+I need to think about that.|Take your time. I love hearing people's answers.
+path11|Any eggs yet?|I can't see in from here, but I'll listen for little chirps.|Heard any baby birds?|Yes! The tiniest squeaks. I could hear them before I could see the tree.
+path12|I wonder where they got the wool.|Now I do too. I'll ask around.|Find the source of the blue wool?|A shepherd hung a scarf out to dry. It's got a very fuzzy end now.
+path21|Go on, tell me!|My best friend is moving closer! We'll be able to see each other all the time.|Has your friend moved yet?|Yes! We met for breakfast today just because we could.
+path22|Was it worth waiting?|It was! I got to imagine your face when I told you I finally learnt to swim.|Been swimming again lately?|Yes, and I can float on my back now. I watched the clouds for ages.
+
+curious_hello curious 5 any
+Do you remember when we first met?|I remember wondering if you'd know me the next time. What made you remember?
+Your questions.|Really? I used to worry I asked too many.|I look forward to them.|That's good. I've got about six saved up for you.|What's first on that list of questions?|If you could hear one sound from when you were little, what would you pick?
+I was hoping you'd come back.|You were? I went home trying to think of a good excuse to come see you again.|You never needed one.|I'm going to remember that.|Did you need an excuse today?|Nope. I wanted to see you. That's the whole reason.
+I'm glad I got to meet you.|Me too. Very, very glad.
+path11|Somebody laughing.|Oh, I'd know my brother's laugh anywhere. I'm going to tell him that.|Did you tell your brother?|Yes. He did the laugh! I wish you could've heard it.
+path12|Rain when I'm warm and dry.|That's a good one. I'll listen next time it rains.|Did you listen to the rain?|I did. I could almost smell the blankets I used to hide under.
+path21|What was your best excuse?|I was going to say I needed directions. I even made up a place.|What was that made-up place called?|Apple Hill. Turns out it's real. I got directions from someone else yesterday.
+path22|I feel the same way.|Can I tell you how much I like hearing that? A lot.|Anything you wanted to ask today?|Just one thing. Have you got time to stay with me a little longer?
+
+neighborly_loaf neighborly 0 any
+What's making you smile?|Somebody left me a loaf of bread this morning. The end was still warm when I got home.
+Who was it?|I think it's the neighbour I helped move last week. I should pop over and ask.|Take a slice with you.|Good thinking. I have some jam we can share, too.|Did you find out who made the bread?|Yes. My neighbour had a whole second loaf ready. We had quite a breakfast.
+What's your favourite bit of a loaf?|The heel. My brother and I used to race to get the first one.|There are two ends, though.|I know! All those years of arguing. I'll have to tell him.|Did you tell your brother about the bread?|He knew all along. He just liked racing me.
+Save me a slice next time.|All right. I'll put your name on it.
+path11|Did they like your jam?|Loved it. We've worked out a little trade for next week.|How's the bread and jam trade going?|A third neighbour's joined in. She brings butter.
+path12|Sounds like you made a friend.|I think I did. I'm going to invite them over to mine.|Did your neighbour come over?|Yes. I haven't laughed that much in ages. We've both got stories about moving day.
+path21|You should race him again.|Oh, he'd love that. I'll call round on my way back.|Who won the race this time?|I did! He was laughing too hard to run. We split the first slice.
+path22|Let him have the first one next time.|I will. I might even toast it for him.|Did your brother get his toast?|Yes. He made me some too. We both burnt the edges.
+
+neighborly_lantern neighborly 0 any
+What do you like about evenings?|I like watching the lights come on. I know who's home by which window lights up first.
+Who's usually first?|An older lady who lives on her own. I haven't seen her light for a few nights, actually.|Might be worth checking in.|You're right. I'll knock on my way past.|How's your neighbour with the lantern?|She's fine! Her daughter's had a baby. She's been over there helping out.
+I love that time of day too.|It's when I used to run home for supper. I could smell it from the end of the road.|What was cooking?|Usually onions. I should ask my mum what she put in with them.|Did you get your mum's recipe?|Yes. Very short recipe. Onions, butter and a lot of patience.
+Have a lovely evening.|You too. I hope you get a nice sunset.
+path11|Does she need a hand with anything?|I'll ask if she'd like me to do a bit of shopping.|Did you get to help out?|I did the shopping. Got to meet the baby, too. Tiny little fingers!
+path12|I bet she's proud.|Oh, yes. I had to promise to come round for the whole story.|Did you get the whole story?|Every bit of it. The little one's got her name. She cried when she told me.
+path21|Did you try making it?|I'm going to tonight. I'll leave the window open.|Did it smell like home?|Exactly like it. I opened the door and stood outside for a minute.
+path22|I bet she'd like some cooked for her.|That's a lovely thought. I'll ask her over.|How did dinner with your mum go?|She ate every bite. Then she washed up while I was saying goodbye.
+
+neighborly_birthday neighborly 1 any
+Got anything planned this week?|It's my friend's birthday. She hates a fuss, but last year nobody remembered and it hurt.
+How about breakfast, just you two?|She loves pancakes. I can make those without setting anything on fire. Usually.|Does she like fruit on them?|Berries. I'll go and pick some before she wakes up.|How was the birthday breakfast?|She came out in her slippers and hugged me before I got the plate down.
+Write down what you like about her.|Oh, I could fill a page. She'd turn bright red if I read it out.|Slip it under her door.|Perfect. I'll let her read it in peace.|Did she find the birthday letter?|Yes. She told me she read it twice before she got dressed.
+Wish her a happy birthday for me.|I will. That's sweet of you.
+path11|Did the pancakes survive?|Most of them. We're going to try again together.|How did the second batch turn out?|We made twice as many and ate the lot. Neither of us wanted lunch.
+path12|Maybe do it on ordinary days too.|I love that. I'll see when she's free.|Had pancakes together again?|Yes, on a perfectly ordinary Tuesday. She turned up in her slippers on purpose.
+path21|What was her favourite part?|The bit about how she always saves a seat for me. I want to thank her properly.|Did you get to thank her?|I got there first for once. You should've seen her face when I waved her over.
+path22|Did you sign it?|I did. She's threatened to write me one back.|Get a letter back yet?|This morning. I'm keeping it for a day when I need to hear something nice.
+
+neighborly_spare neighborly 2 any
+Met anyone nice lately?|A traveller stopped to help me carry my things. We talked all the way back and I forgot to ask their name.
+Do you know where they were going?|Just up the road to see a friend. They had a little dog with one ear up.|I'd ask about the dog.|That's a good idea. Everybody remembers a dog.|Did you find that little dog?|Yes! I asked his name and his owner told me. Guess what I forgot to ask again.
+Maybe you'll run into them again.|I hope so. I wanted to return the favour somehow.|Keep an eye out on the way here.|I will. We met on a day a lot like this one.|See that traveller again?|I did! This time they were the one carrying too much. We shared the load.
+Sounds like a good day.|It really was. Thanks for asking.
+path11|At least you can say hi to the dog.|And he'll come running. I'll try again tomorrow.|Any luck getting the owner's name?|Yes. They introduced themselves first. They'd forgotten to ask mine, too.
+path12|What was the dog's name?|Pickle. I'll have to ask how he got it.|Why did they call the dog Pickle?|He got his head stuck in a pickle jar. His ear's been sticking up ever since.
+path21|Did you get a name this time?|Yes! And an invitation to come walking again.|Have you been out walking together?|Yesterday. Neither of us brought anything heavy. It was lovely.
+path22|What were they carrying?|Books for a friend who can't get out much. I'm going to lend them a few of mine.|Did they like your books?|So much that I've been asked to read the next one aloud. I'm going over tomorrow.
+
+neighborly_dad neighborly 3 any
+Something on your mind?|I heard someone laugh just like my dad today. For a second I turned round to look for him.
+Do you want to tell me about him?|He was hopeless at telling jokes. He'd get halfway through and start laughing.|My favourite kind of joke.|Mine too. I wish I could remember how even one of them ended.|Remember any of your dad's jokes?|My sister filled me in on one. Turns out he was getting the beginning wrong too.
+That must've caught you off guard.|It did. I sat down for a bit. I felt better after that.|I'm glad you told me.|Me too. I'll go see my sister. She'll know the laugh I mean.|Did you talk to your sister?|Yes. We stayed up late trying to remember all the things that made him laugh.
+We can talk another time.|I'd like that. Thanks for listening.
+path11|Did you laugh anyway?|We did. I'll see if I can get through it next time.|Ready to tell me that joke?|Right. Two ducks walk into a... Oh, I'm doing it too. Give me a minute.
+path12|I bet your sister knows more.|She does. She's writing some down for me.|Did you get the list of jokes?|Yes. Next to half of them she's written “Dad starts laughing here.”
+path21|What always got him laughing?|My sister doing an impression of him. She said she'd show me again.|Can she still do the impression?|Yes. For a little while it sounded like we were all together again.
+path22|You should spend more time together.|I'd love to. I'll ask her over for supper.|Did you get to see your sister?|We had supper together. We talked about Dad a little, then we caught up on everything else.
+
+neighborly_extra neighborly 5 any
+Do you know what I like about us?|Tell me. I've got a feeling I'm going to like this conversation.
+I can be myself around you.|Oh, I feel exactly the same way. I used to plan what I'd say on the walk over.|What did you plan for today?|Nothing at all. I was just happy I was going to see you.|What were you thinking on the way here?|That I hoped you'd ask me that again. I've got something I want to tell you.
+We pick right up where we left off.|Yes! Even after ages apart. I had a friend like that when I was little.|Are you still in touch?|We write at birthdays. I think I'll send a letter a little early this year.|Did you hear from your childhood friend?|I did. First line was the end of a story they started telling me last year.
+I'm just glad we're friends.|Oh, me too. Very glad.
+path11|I'm listening.|I had a hard day yesterday. Knowing I'd get to see you helped. I wanted you to know.|How are you doing today?|Much better. Thanks for remembering. How are you getting on?
+path12|Something good, I hope?|Very good. I've been telling my friends about you. They'd love to meet you.|What did you tell everyone about me?|That you always remember the little things. Like asking about this.
+path21|What was the story about?|A pie that went missing at a picnic. I'll ask if they ever caught the thief.|Did they solve the pie mystery?|Yes. Same friend who wrote the letter. Took them a year to admit it.
+path22|You should go see them.|I think I will. I'll see if they're free soon.|Did you meet up with your old friend?|We did. We picked up where we left off. Just like you said.

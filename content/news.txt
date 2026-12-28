@@ -1,0 +1,47 @@
+neighborly
+ask|How are things with %s?|Heard from %s lately?|What's %s been up to?
+friend|I miss our walks. Have you seen %s around here lately?|I've been meaning to catch up with %s. Have you seen each other recently?|I keep thinking of things to tell %s. Did they stop by while I was away?
+rival|I do miss having someone to compete with. Have you seen %s?|I'm looking forward to our next little contest. Has %s been by?|I think about %s every time I win at something. How are they doing?
+seen|Oh, lovely. I'm glad you two get along.|That makes me happy. I knew you'd like each other.|Good. I feel better knowing someone's been keeping them company.
+hello|Thank you. Tell %s I miss our walks.|That'd be lovely. I hope we can all meet up here soon.|I'd appreciate that. I'll do the same for you.
+passed|Did they? Oh, that makes my day. I was just thinking about %s.|Thanks for telling me. I'll have to catch up with %s soon.|It's been a while since I saw %s. I'm glad they asked about me.
+
+shy
+ask|Have you seen %s?|How are you and %s getting on?|Do you still talk to %s?
+friend|I miss %s a little. Have you seen each other since we came here together?|I keep meaning to ask %s out for another walk. Have they been here?|I hope I didn't talk too much last time. Has %s been by?
+rival|We're still keeping score. I can't wait to see %s again. Have you seen them?|I hope %s wants to play again. Have they been round?|%s makes losing fun, somehow. Have you two talked lately?
+seen|Oh, good. I hope they're doing well.|That's nice. I'm glad they came to see you.|Maybe next time I could come too. If that's okay.
+hello|Thank you. I'm a bit shy about asking.|Would you? That'd be really nice.|Thanks. It'd be nice to see them soon.
+passed|Really? I thought maybe %s had forgotten about me. I'm glad I was wrong.|Oh, good. I might ask %s to come along next time.|Thanks. I've missed %s. I think I'll go and say hi myself.
+
+grand
+ask|Any news of %s?|Seen much of %s lately?|Have you heard from %s?
+friend|I do miss our little outings. Has %s called in recently?|I was just wondering the same thing. Have you seen %s lately?|An absolute darling. I owe %s a visit, in fact. Have you two been in touch?
+rival|A most worthy opponent. Has %s been this way lately?|We have a score to settle, quite amicably. Any news of %s?|I'm rather looking forward to our next contest. Has %s been in?
+seen|Splendid. I hope you had a lovely time.|How delightful. I must arrange a visit myself.|I'm so pleased. I had a feeling you two would hit it off.
+hello|How kind. Please give %s my very best.|I'd be most grateful. We really must all get together.|Do, please. I shall be sure to return the favour.
+passed|Oh, how lovely of %s to ask after me. And how kind of you to remember.|My dear %s! I shall have to extend an invitation to tea.|What a delightful surprise. I was just thinking how much I'd like to see %s again.
+
+rude
+ask|How's %s doing?|Seen %s around?|Still hanging out with %s?
+friend|Haven't seen %s for a bit. Starting to miss the company. You seen them?|%s owes me a visit. I'm almost tempted to go looking. Heard anything?|I was hoping %s would be here. You two talked lately?
+rival|Oh, next time I'm winning. You seen %s around?|Bet %s is already planning how to beat me next time. Heard anything?|Good fun, that one. Don't tell %s I said that. Been here lately?
+seen|Good. I was starting to worry a bit.|Yeah? Good. I'd hate to think they were missing out.|Glad to hear it. I like knowing who looks out for my friends.
+hello|Thanks. And tell %s to come see me.|Fine. You can even say I asked. Once.|Thanks. I mean it.
+passed|Took %s long enough. Yeah, all right, I'm glad they asked.|%s could come say it in person, you know. I'd like that.|I wondered when I'd hear from %s. Thanks for letting me know.
+
+curious
+ask|What's new with %s?|Any adventures with %s lately?|Have you heard from %s?
+friend|I was going to ask you! Have you seen %s since we came together?|I keep wondering what %s is up to. Have you heard anything?|I found something I want to show %s. Have they been here?
+rival|I'd love to play again! Any idea when %s is coming by?|I can't wait to try again. Have you seen %s around?|I thought of a new game for us. Any chance you've seen %s?
+seen|Oh! I wonder if you heard the same stories I did.|That's great! We should all get together next time.|You did? I'll have to ask what you talked about!
+hello|Yes, please! Tell %s I've got something to show them.|Oh, thanks! Maybe it'll be my turn to bring a friend again soon.|Would you? I was hoping you'd say that.
+passed|Oh! I wonder if I can catch %s on the way back.|I knew %s would come back! Thanks for remembering.|%s was here? I want to hear all about it when we meet up.
+
+dry
+ask|Seen much of %s?|How's %s these days?|Still in touch with %s?
+friend|Good company. Quite a high compliment from me. Any sign of %s?|We keep missing each other. Have you had any luck finding %s?|I seem to have grown fond of %s. Have they been back yet?
+rival|An excellent rival. Awful habit of winning. Have you seen %s?|I still owe %s a rematch. Have they been in?|We're still on speaking terms. I checked. Have you seen %s?
+seen|Good. I see we have similar taste in company.|I thought you two might get along. A rare correct guess on my part.|Good. I shall try to arrive at the right time next time.
+hello|Thanks. Give them a solemn nod from me.|I'd appreciate that. I'll say hello in person when I catch up.|Please do. You can even imply I miss them.
+passed|I'd hoped to run into %s. This is a respectable second choice.|Thank you. A message from %s has just improved my mood. Please keep that quiet.|I miss %s. There. That's quite enough sentiment for today.

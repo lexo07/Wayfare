@@ -77,6 +77,7 @@ public final class WayfareSettings extends Screen {
         pages.add(List.of(
                 timer(Wayfare.WAIT, "Base patience", "How long guests wait for food before personality and friendship adjustments."),
                 opt(Wayfare.RUDE, "Anger chance (%)", "Chance a guest gets angry at a rude reply."),
+                opt(Wayfare.SOCIAL, "Social visits (%)", "Chance for a Best Friend or Favorite to drop by between orders."),
                 opt(Wayfare.SEASONAL, "Seasonal orders", "Let weather and the seasons influence requests.")));
         pages.add(List.of());
         pages.add(List.of(

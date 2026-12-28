@@ -72,6 +72,7 @@ final class AfterMeal {
 
   static Component thanks(Mob m) {
     var n = Visits.data(m);
+    if (n.getBoolean("gaveKeepsake") && !n.getBoolean("justFavorite")) return Social.line(n, "keepsake");
     if (!n.contains("closing")) return Talk.voice(m, "thanks");
     return Component.translatable(n.getString("closing"), n.getString("sentBy"));
   }
@@ -121,6 +122,7 @@ final class AfterMeal {
   static Component taste(Mob m) {
     var n = Visits.data(m);
     if (n.getBoolean("late")) return Component.translatable("wayfare.taste.late");
+    if (n.getBoolean("surprised")) return Tastes.words(n, "surprise", Talk.dish(m));
     if (n.getInt("feeling") < 0) return Component.translatable("wayfare.taste.quiet");
     if (n.getString("kind").equals("chicken") && n.getString("mood").equals("grand")
         && Voice.draw(n, "leftovers", 3, 0) == 0)

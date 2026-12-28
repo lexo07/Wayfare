@@ -1,0 +1,269 @@
+0
+I ran past that tree the other day. I wish I'd had time to stop and see %s.|Every time it rains I think of %s asking if the tree was taken.
+I hope %s knows I'd be just as happy to meet somewhere else.|I think I hurt %s's feelings. Do you think asking them to lunch would help?
+I keep remembering things I meant to tell %s. We could've stayed another hour.|I want to take %s back there when the leaves turn. I bet it'll be beautiful.
+
+1
+I took the long way today. It's quicker when %s and I aren't arguing over it.|I could use a rematch. Has %s been by today?
+I miss having %s along. Getting lost by yourself is no fun at all.|I went back and counted. There are three forks in that road. Do you think %s knows?
+I had a lovely view of the village this morning. Don't tell %s I went up the hill on my own.|I saved some of those strawberries for %s. Wonder which way they're coming today.
+
+2
+Do you ever go out walking with %s? They're good company on a bad day.|I wonder how %s is doing. I was thinking of taking the long way home together.
+I think I finally know what to do for %s. I just need a free afternoon.|Whatever %s is planning, I hope we get to do it together.
+I wish you'd heard the story %s told me on our walk. Ask them about it when you get a chance.|I had such a good time with %s. I nearly went back to ask for another walk.
+
+3
+I tried calling that hen by the name %s gave her. She waited until I said the whole thing.|I wonder if %s is still calling the Duchess by her nickname. She seems to prefer it.
+I don't think %s meant to hurt my feelings. That second duck nearly got me laughing too.|I owe %s an apology. Preferably somewhere without ducks.
+%s and I had to get up early today. The Duchess likes her breakfast at sunrise.|I heard %s calling for the Duke and the Earl this morning. Two very important ducks, those two.
+
+4
+Had a whole loaf to myself today. Still caught myself cutting the middle in half for %s.|I found a baker who makes extra crunchy rolls. I ought to take %s there.
+I wish I'd known %s liked the crust as much as I do. I'm going to make up for it.|I think %s is about to spend the rest of the week trying to give me bread.
+I found those tiny rolls again. I can't wait to tell %s.|I tried baking little loaves like the one %s brought over. Getting closer.
+
+5
+That tune's stuck in my head again. I can hear %s coming in on the high part.|I could hear %s singing from quite a way off today. I think they've got it now.
+I wish I'd listened the first time %s said no. I miss singing together.|I hope %s knows I still want to sing with them.
+I took the usual path home yesterday. I missed hearing %s sing the high notes.|I taught %s another song. This one's just for the two of us.
+
+6
+I found another heart for %s today. A proper stone this time.|I wish you could've seen %s trying to keep a straight face while I washed that potato.
+I keep looking for that funny crooked stone. I wonder where %s put it.|I saved one stone for %s. I think I know a good place to leave it.
+I keep the heart %s left me in my pocket now. It's going everywhere with me.|I saw %s turn that little heart over twice before putting it away. I knew they'd remember.
+
+7
+I was going to ask %s round for supper. Do you think it's safe to serve potatoes again?|If %s asks, I've got half a sack of potatoes left. Don't let them buy any.
+I think %s wanted a quiet evening. I'll ask before inviting anyone else next time.|I got to talk to %s while we put the dishes away. I'd been looking forward to that all day.
+%s has been looking for two little bowls to match our pot. Have you seen any?|I think %s and I have finally worked out how much soup two people can eat.
+
+8
+I tried to teach someone the fish face %s showed me. I'd forgotten how hard it is to do without laughing.|Do you think %s remembers when I used to talk to fish? I hope I never have to demonstrate.
+I know what %s said, but it still feels rude to walk past those fish without saying hello.|I might go down to the river with %s tomorrow. I'd quite like to meet this trout.
+I'm still thinking about that trout. Even %s had to admit it looked like it was saying hello.|I think %s was right about that trout. It knows us now.
+
+9
+I'm glad I asked %s to come along. I'd nearly talked myself out of it.|It's much easier talking to %s once we're actually walking together.
+I hope %s knows I'd love to go out again. I should probably just tell them.|I haven't seen %s in a while. We both keep waiting for the other one to ask.
+I've started looking forward to my walk with %s all week.|I'm meeting %s tomorrow. It's the first time neither of us had to ask.
+
+10
+If I ever lose anything, I'm going straight to %s. That mitten was tiny.|I'm glad %s was there when we gave the mitten back. That little wave made my day.
+I've got a feeling I've seen that spoon somewhere before. I wish I could tell %s where.|I said I'd give it one more try. %s looked so disappointed when I stopped asking.
+I've tucked that spoon away. %s will never let me hear the end of it if I lose it again.|Has %s told you about the spoon? Ask them who it belonged to.
+
+11
+I heard %s say hello from the other side of the hill today. I knew that voice straight away.|I usually know how %s is doing by the way they say hello back.
+If you see %s, will you tell them I missed hearing that big hello today?|I'm hoping %s will let me try again. I can do a quiet hello.
+I spotted %s waving from way down the road. Made me smile before I even got there.|You should see %s wave back. I thought I was the enthusiastic one.
+
+12
+I promised %s I'd share my stew recipe. I wonder how close it is to theirs.|I'd love to cook with %s again. Been here lately?
+I can still hear %s laughing over that sneeze. How are they doing?|I never did ask %s if the hat washed up all right. Any news?
+I was just telling %s we should invite you over for supper too.|I was just thinking about asking %s over for stew. Have you two caught up?
+
+13
+I found a lovely spot to sit and watch for rabbits. Has %s been by?|When you see %s, don't say I let them win. That's between us, all right?
+I keep looking for that little white foot. Have you seen %s since then?|I'm starting to think %s was right. There might've been two rabbits. Have they been back?
+I miss watching the babies with %s. Seen much of them lately?|I wonder if %s still goes to see the little ones. Have they said anything?
+
+14
+I caught myself singing that tune again. Any idea how %s is doing?|I was hoping I'd see %s here. I thought of another verse.
+Have you seen %s? I found somebody else who knows the verse about the chicken.|I wish you could hear %s sing the part about the wedding. Have they been round?
+I think %s would sing it for you if I joined in. I'll ask next time.|I'd like to write another song with %s. Do you think they'd want to?
+
+15
+How's %s doing? I'm trying to give our sunflowers a day off from being measured.|I was going to ask %s how often to water mine. Have they been here?
+I tried talking to my sunflower too. I can see why %s does it.|I wish I knew how %s got theirs so tall. Have they said anything?
+I made %s promise we'd go to our favourite place again.|I saved some seeds for %s. I'd like to plant ours side by side next time.
+
+16
+I saved the crispiest biscuit for %s. They like them just a little bit burnt, same as me.|Quite well, I hope. I've been looking forward to having %s round for tea.
+I found a saucer for that old cup. I think %s would love it. Have you seen them?|I've a spare saucer that might suit that little cup of theirs. Has %s called in?
+I'd love to know where %s put my invitation. Have they told you?|Have you seen %s? I do hope they know how much I enjoyed that invitation.
+
+17
+I'm testing a new pie filling. Has %s been looking for tasters too?|Do let me know if %s calls in. I'm keen to hear how the baking's coming along.
+I still reckon the best part was the crust. Don't tell %s I said that. Seen them lately?|I've been meaning to have a word with %s about those judges. Any sign of them?
+I thought we could try a cherry pie next. What's %s been up to?|I'm rather proud of our recipe. Has %s had a chance to try it again?
+
+18
+I hope I thanked %s properly for carrying my apples. Have you seen them since then?|How's %s? Still carrying too much at once?
+I made another jar of apple butter. Has %s been by for a visit?|If %s mentions the empty jar, tell them I washed it first. How are they?
+Every time I see that little apple on the lid I think of %s. Have they come by?|I meant to ask if that lid stays on. Seen %s lately?
+
+19
+I know a new one about a sheep. Think %s would laugh this time?|If %s is still telling that cow joke, you've got my sympathy. Seen them around?
+Did %s tell you that was a cough? I know a laugh when I hear one.|Hope %s isn't coming down with something. That sneeze scared the daylights out of me.
+Has %s done the voice for you? Oh, you have to hear it.|%s can have half the credit for that joke. Only half. Have they been in?
+
+20
+There's another little spring on the hill. Has %s mentioned it?|I want to show %s what I found in the stream. When did you last see them?
+I think we left a hat by the waterfall. Has %s been looking for one?|Have you seen %s? I want to try singing behind the waterfall and see if we can hear it outside.
+I picked up a shell for %s. We had such a lovely walk to the sea. Been in lately?|Did %s tell you how far we walked? I'm looking for a shorter way back.
+
+21
+I'm letting %s pick the bee next time. I keep choosing the sleepy ones.|I wonder if %s has tried the big yellow flowers. Have you seen them today?
+Any word from %s? I haven't seen our bee in days.|I'm sure I can pick the right flower next time. Did %s tell you their guess?
+I found another hive to show %s. Have you two talked lately?|I want to know if %s would play our game with butterflies. Have they been here?
+
+22
+I walked past that oak today and thought of %s. Are they doing all right?|I hope %s got here without me. The odds are better that way.
+I'm taking the long way now. Has %s mentioned our little squirrel?|I'm quite fond of our detour now. Has %s been in?
+I saved a few acorns for our squirrel. I might ask %s to come along.|How's %s? They were still worrying about the squirrel when I left.
+
+23
+I saw a cloud shaped just like a cat. I'd love to hear what %s would call it. Seen them?|Has %s been by? I've finally seen a cloud that looks like a sheep.
+I keep trying to spot another dragon. Any news of %s?|I owe %s an apology. Looking back, that was definitely the tail. Have they been in?
+We should get you to play too. When did you last see %s?|I get hungry every time I look at the clouds now. Is %s having the same trouble?
+
+24
+I caught myself practising what to say to %s again. Have they been by?|I think %s is getting a bit more comfortable around me. Have you seen them?
+I wanted to ask %s to walk with me this time. I even wrote it out. Have they been here?|Do you know if %s likes flowers? I thought I'd draw one on the next note.
+I took that path by myself today. It felt a bit odd without %s. Are they doing okay?|I know %s will wait for me. I still get that little rush when I see them there.
+
+25
+I drew another sheep. This one's a bit better. I hope %s wants to try again.|I'm still trying to get the legs right. Did %s show you the drawing?
+I was going to ask if %s liked the portrait, but I got nervous. Did they say anything?|I wish I could tell %s how much I like that drawing without going bright red.
+I put my portrait up where I can see it every morning. How's %s doing?|I found a frame that fits the picture %s drew of me. I want to show them.
+
+26
+I don't think I'd have come in on my own that day. I'm glad %s asked me along.|I did enjoy our walk over. Has %s been in for a visit?
+I took ages to finish a story over lunch. %s waited for me. It felt really nice.|%s has some wonderful stories. I'm afraid I've been doing rather too much of the talking.
+I'd like to ask %s out to lunch again. Do you think twice in a row would be too much?|I'm still rather touched that %s invited me. We must do it again soon.
+
+27
+I hope %s still wants to play cards. I might've got a little carried away.|A very quick study, that one. Has %s mentioned our little game?
+I'm glad %s told me they'd rather lose properly. I was running out of ways to miss a pair.|I'm rather hoping %s will give me another lesson. How the tables have turned.
+I think I was happier when %s won than when I did. Is that odd?|Has %s told you about my victory? I won by the narrowest of margins.
+
+28
+I know %s likes to grumble. I was so happy to hear that voice in the fog.|Did %s get home all right? That fog was thick enough to get lost in twice.
+I can do our whistle now. Only if I take a big breath first. How's %s?|I've got the whistle down. If %s asks, it took five minutes. It took all day.
+I was so glad I could help %s for a change. Did they make it back okay?|I owe %s one. Thought I was going to be stuck out there all night.
+
+29
+I'd give up my turn on the rock if %s wanted it. I just don't know how to say so.|I saved that spot by the river for %s. Don't go making a big deal out of it.
+I could see %s waving from the other side. I kind of wanted to go straight back.|Bit stupid, sitting on opposite sides of a river. Is %s still going over there?
+It's nice sitting together. I'm glad %s thought of it.|I went to the river on my own. Got bored in five minutes. Where's %s been?
+
+30
+I was worried %s wouldn't like my little spot. Then the fireflies came out.|Do you know if %s has been back to the clearing? I want to go again!
+I like how excited %s gets when two of the lights come on together.|I thought of a way we could count them! Does %s still go out to see the fireflies?
+I thought I had to keep talking so %s would have a good time. I didn't.|I nearly asked %s a hundred things. Then I saw how happy they looked just watching.
+
+31
+I've been practising keeping a straight face. Has %s figured out how I pick a cup yet?|I think %s caught me watching for that little smile. I'll need a new trick!
+I wish I'd thanked %s for showing me the trick before I won all those games.|%s learnt my trick way faster than I did. I want a rematch.
+I guessed blue because it's my favourite colour. Has %s worked that out yet?|Do you know how %s guessed the colour? I checked. You can't see through those cups!
+
+32
+I nearly started that letter all over again. %s talked me out of it.|I hope %s kept the first draft. It was lovely. The other six were lovely too.
+I couldn't have handed it over without %s. We took the long way home together.|%s sent the letter. I was even more nervous than they were. Do keep that to yourself.
+I'd like to send %s a thank-you note now. Just one draft this time.|I'm relieved %s got a reply. Now there's talk of a thank-you letter. I may be some time.
+
+33
+I found a nice flat stone for %s. Maybe this one will skip.|Has %s been practising? I've been giving the river a chance to recover.
+I was hoping %s would keep that pink stone. Did they show it to you?|%s gave me a lovely stone. I was meant to throw it away. Seemed a shame.
+We found a matching pair. I wonder where %s keeps theirs.|I still have my half of the prize. Has %s managed to throw theirs in yet?
+
+34
+I'm afraid we were both rather overdressed. %s looked absolutely splendid, though.|Do you know where %s had that outfit made? I've been meaning to ask.
+I can't wait to hear the music %s has chosen. Have you had an invitation yet?|%s is arranging the flowers. I do hope there's room left for the food.
+Quite the party, wasn't it? I must thank %s for the music.|A marvellous evening. Has %s recovered? I slept through lunch the following day.
+
+35
+I lost my queen rather early on. Do you know if %s has been practising in secret?|I do hope %s is free to finish our game. I've a splendid move in mind.
+I'm still a pawn short. I'm most grateful to %s for the loan of a button.|I've given %s a button to play with. Knowing my luck it'll end up on the far side of the board.
+I found the most exquisite little frame for my button. Has %s asked for a rematch?|I believe I lost to a coat button. I shall be asking %s for a rematch at once.
+
+36
+The stitches are so neat I can hardly find the tear. I must thank %s again.|Has %s managed to keep that coat in one piece? It was a good coat.
+I've carried my little book of poems everywhere since %s put in that pocket.|If %s asks about another pocket, tell them to buy a bag. I mean it this time.
+I'm so pleased the thimble fits. I wonder if %s noticed the tiny scissors.|I use that thimble every day. You can tell %s I said that.
+
+37
+I only wanted to buy %s lunch. What a fuss! I'll have to think of something else.|Still trying to pay for my lunch, is %s? Don't let them.
+I wonder whether %s found the chocolates. I tucked them under the sandwich.|I found the chocolates. If %s thinks I can't sneak a present into a bag too, just wait.
+Quite marvellous little cakes. I do wish %s would tell me where they came from.|Did %s like the cakes? I left the good ones in there. Ate the lopsided one.
+
+38
+I've been asked some splendid questions in my time. Only %s has ever asked how to address a duck.|I still want to ask %s if a duck can inherit a castle.
+I wish you could have seen %s bow to that duck. A perfect bow, too.|I want to show %s how the duck bowed. Hard to do without going headfirst into a pond.
+I'm afraid %s will have me bestowing titles on the entire pond by the end of the week.|I got %s to say it! The Duke of Pip! Now we need names for the rest.
+
+39
+I ought to have asked %s for a few tips myself. I know very little about wildflowers.|Do you know when %s planted those roses? I want to try growing a few myself.
+%s was an absolute dear about the roses. I'd have been quite lost without the help.|I'm dying to know if the roses perked up. Did %s say anything?
+I'd love to enter the show with %s next year. We'd make a splendid team.|I want to try growing one of those huge sunflowers. Do you think %s would help?
+
+40
+I've been looking for an excuse to take %s to the theatre again. Any news?|Has %s mentioned the play? I'm a little worried we'll be asked to sit at the front again.
+%s brought the house down with a single word. I've never been so proud.|I'm waiting to hear what role %s has in mind for me next. A hedge, perhaps.
+I shall be playing opposite %s. I'm under strict instructions to watch where I'm going.|I'll be sharing the stage with %s. I've been practising my leaves.
+
+41
+I've been looking forward to that picnic. Has %s told you why we each need two forks?|I seem to have promised %s a formal picnic. I may have to iron the blanket.
+I'm still a napkin short. Did %s ever manage to get it out of that tree?|I haven't seen %s run that fast since a bee landed in the jam.
+I'd trust %s to choose the spot for our next dinner. I'll be supplying the paperweights.|I believe %s rather liked my picnic after all. I've been asked back.
+
+42
+I can't walk past that smithy without laughing. How's %s?|Haven't seen %s in a bit. Try asking the blacksmith for a loaf of bread. You'll see why.
+I can never stay mad at %s for long. Don't tell them that.|I still feel lousy about that row. Did %s say anything?
+If %s asks, the end of the loaf is still mine. I don't care how many we buy.|I bought two loaves to keep %s happy. You know what? I'd missed the arguing.
+
+43
+Still waiting for %s to admit that was a complaint. How are they doing?|I got the stone out of my shoe. Has %s found anything else to complain about?
+Has %s told you about the bee? I want a fair hearing this time.|I suppose choking on a bee would put me in a bad mood too. Is %s all right?
+I keep thinking about what %s said. Didn't know I could make somebody's day better.|If you see %s, tell them I meant it. Even the bit about being a good friend.
+
+44
+That bat %s made me look for? Smaller than my lunch. Cute little thing, though.|I want to take %s back to that cave. Have you ever seen a bat catch a moth?
+If %s says I jumped, I was getting out of the way. That's all.|One of the bats came so close to %s! Did they tell you about it?
+Forty-three. You can tell %s I counted every last one.|I think %s likes watching the bats as much as I do! Maybe we can go together again.
+
+45
+I found a bigger bit of bark for the boat. You seen %s? I'm ready to race.|I need to know how %s got that sail to stay up. Mine makes the boat tip over!
+That branch is gone now. If %s wants another race, I'm in.|Did %s get the sail untangled? I've got a spare if they need one.
+I can't get that duck out of my head. Has %s dried off yet?|I owe %s a dry pair of socks. And a new boat if that duck comes back.
+
+46
+It was good of %s to sit with me. You can tell them that. I'd just mess it up.|I hope %s is having a better day. I can always sit around and do nothing again.
+%s seemed better after our talk. We got through every sandwich I could think of.|I really needed that chat with %s. I now know seven different ways to eat cheese.
+I said more to %s on that walk than I have to anyone in ages. Felt good.|I ought to thank %s for that walk. I may even ask for another.
+
+47
+Has %s quit telling people I snore? That fox was leaving anyway.|I wonder if %s got any sleep. One of us ought to.
+If you see %s practising making eggs, you'll know who's worried about losing.|I've agreed to cook breakfast if I'm the louder one. Has %s mentioned how they like their eggs?
+Apparently %s and I snore together. Should've asked someone who sleeps better.|I had a lovely night's sleep. I believe %s and I were the only ones.
+
+48
+I've found more of those tracks! Do you think %s would help me follow them?|I'm still hoping it was an otter. Did %s find any more prints?
+I can't wait to tell %s I found a steeper hill. Do you think the fox knows about it?|I asked %s to try the slide with me. I'm hoping they'll say yes!
+I still don't know how %s got up so much speed. I only made it halfway!|Did %s tell you the fox had a turn with us? I want to see if it'll do it again.
+
+49
+I found longer sticks for our towers. What do you think %s will build this time?|I wonder if %s tried triangles too. Have you seen the towers?
+%s built the tallest tower. I want to know how high we could get if we worked together.|I keep thinking about those corner supports. Has %s shown you how they work?
+I asked %s to bring more apples. I want to see how much our bridge will hold!|I want to add another bridge. I wonder if %s has any more sticks?
+
+50
+I found another spiral in a rock. Do you think %s would like to keep this one?|Has %s come up with a better explanation than my exceptionally ambitious snail?
+%s says there might've been an ocean up there! I want to look for teeth next.|I hope %s hasn't got too excited about finding a shark. We only have the one little fish.
+Do you think %s would come along if I took you up there? You could find your own fossil!|There are two of us backing the snail now. Has %s admitted we might have a point?
+
+51
+I want to learn that bird call. Have you ever heard %s whistle?|Has %s picked a bird yet? I've picked the one that gets up last.
+I can't believe how much %s sounds like a real bird. Did they do the whistle for you?|I was disqualified for whistling. I do hope %s appreciated the performance.
+Next time I'm picking the rooster. Unless %s got there first. Did they say?|I'll be listening from bed next time. %s has kindly agreed to handle the outdoors.
+
+52
+Do you know if %s can still feel their arms? I'm starting to get mine back.|Next time %s asks me to help a friend move, I'm asking what they play first.
+I must say %s had the right idea wearing nice clothes. Nobody asks you to lift a piano in velvet.|I quite enjoyed the concert. Might even ask %s to go again if the piano stays put.
+It's just dinner this time. I've checked. I do hope %s believes me.|I'd quite like to see %s again before our next heavy lifting assignment.
+
+53
+Has %s settled the rules on sneezing yet? I've a feeling it's going to come up.|I thought I'd beat %s at sitting still. Have you ever tried to ignore an itch?
+I'm thinking of challenging %s to another round. I could use the sleep.|I rather enjoyed our last contest. Has %s stopped disputing the result?
+I'll be defending my title after lunch. Has %s found us a sunny spot?|If %s is looking for me, I'm having a practice nap.

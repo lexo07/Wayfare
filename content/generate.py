@@ -59,6 +59,16 @@ def groups(name):
 moods=['neighborly','shy','grand','rude','curious','dry']
 events=set(('ask remind call greet wait follow stay happy huff forgive agree firm no kindbye '
             'plainbye sourbye angry missing timeout thanks pay invite slow late word').split())
+calls = groups('calls.txt')
+assert set(calls) == set(moods)
+occasions = set('snow storm rain spring summer autumn winter wet dry two three with dawn'.split())
+for mood, lines in calls.items():
+    assert len(lines) == len(occasions) and {row.split('|')[0] for row in lines} == occasions
+    for row in lines:
+        occasion, line = row.split('|')
+        assert 0 < len(line) <= 62 and line.count('%s') == int(occasion == 'with'), (mood, line)
+        lang[f'wayfare.arrival.{mood}.{occasion}'] = line
+
 voices=groups('voices.txt')
 assert set(voices)==set(moods)
 for key,lines in voices.items():
@@ -97,8 +107,22 @@ from tabletalk import conversations
 conversations(lang,groups,moods)
 from story_index import compile_book
 files['wayfare-stories.txt']=compile_book(root,groups,moods,lang)
+from personal import compile_personal
+compile_personal(groups, lang, moods)
+from companions import compile_pairs
+files['wayfare-pairs.txt']=compile_pairs(groups, moods, lang)
 from company import compile_company
 compile_company(root,groups,moods,lang)
+memories = groups('remembrance.txt')['notes']
+letters = {row.split('|')[0] for row in groups('slips.txt')['notes']}
+seen = set()
+for line in memories:
+    task, opening, ask, end = line.split('|')
+    assert task not in seen and len(ask) <= 42 and max(len(opening),len(end)) <= 122, line
+    seen.add(task)
+    for field, words in zip(('memoryNote','memoryNoteAsk','memoryNoteEnd'),(opening,ask,end)):
+        lang['wayfare.memory.'+task+'.'+field] = words
+assert seen == letters | {'padding_other','rattling_other','iron_other','wax_other'}, seen ^ letters
 from favors import compile_favors
 files['wayfare-favors.txt']=compile_favors(groups,lang)
 paper_sounds = {

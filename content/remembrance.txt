@@ -1,0 +1,64 @@
+notes
+seed|I know who this is for. That little girl used to follow along with a bucket almost as big as she was.|How's her garden?|She's planted a few things on her own. Every row has a little sign.
+bone_meal|I helped plant those carrots. We were out there till it was too dark to see.|Did they ever come up?|A few. I stop and pull the weeds when I go past.
+apple|Oh, the cider. You could smell the apples all down the road every autumn.|Did you ever try it?|Every year. I'd bring the bottles back and we'd have a good long chat.
+catch|The boot! I heard that story at least a dozen times. I'd give a lot to hear it again.|What was so funny about it?|It was my boot. I'd lost it a week earlier.
+string|That was my line. I kept meaning to fix it myself. I didn't know I was missed that much.|Do you still go fishing?|Sometimes. I take two lines out of habit.
+tide|I remember checking the water together. We'd take a little jar down every morning.|Was the water clear again?|Yes. You could see the stones at the bottom. It was a beautiful morning.
+copper|I remember those gloves. We went round the stalls looking for a buckle big enough.|Did you find one?|No. That's when the pencil came out. There was a sketch on the back of my shopping list.
+padding|That was my shoulder. I said it hurt once, weeks before this.|Do you still wear that armour?|Yes. I tucked a piece of cloth under the strap. It helps.
+padding_other|I remember that guard. She always rubbed her shoulder when she came off duty.|Did they know each other well?|They'd grown up together. She still comes by on her way home.
+rattling|I used to get teased about that rattle. You could hear me coming from the other end of the village.|Did it ever stop?|Mostly. I notice how quiet it is on the walk back now.
+rattling_other|I knew exactly who was outside when I heard that armour. We used to have breakfast together.|All three of you?|Every chance we got. We always saved the seat by the window.
+meat|I was coming to that dinner. I was meant to bring the bread.|Did you all know each other?|Some of us were new here. That was the whole idea. Nobody had to eat alone.
+berry|I remember that sauce. We got red stains on every spoon we owned trying to get it right.|Did it taste like the original?|Almost. We thought it needed a little more cinnamon.
+stews|There was always room for one more. I was the extra guest once.|How did you meet?|I asked for directions. By the time I left I'd had two helpings of stew.
+chart|We spent an evening arguing about that bend in the river. I thought it went west.|Were you right?|I finally walked out there. It goes east. I'd been looking forward to admitting I was wrong.
+paper|I saw the mountains on that table. Little goats and everything.|Did anyone mind?|Oh, there was talk of scrubbing it. Then a tiny path appeared between the mountains.
+compass|I remember the day it rained. I had to go looking. We laughed all the way home.|Where did you find each other?|About ten steps from home. On opposite sides of a hedge.
+bone|We started those herbs from seed. There was just one little green shoot for ages.|Is anything still growing?|The mint. There's enough of it for the whole village now.
+honey|I was the one who couldn't sing. I thought nobody would notice.|Have you got your voice back?|I have. I wish I could sing one more song for the person who wrote this.
+quiet_night|That was for me. I hadn't slept properly in days.|Did you manage to get some rest?|Someone used to sit outside my door until I fell asleep. I miss that.
+feather|I remember the little archer. She'd turn up for lessons before anyone else was awake.|What did she want to learn?|Everything at once. They were a good pair, those two.
+flint|I watched the two of them making arrowheads. Every good one went in a little box.|Does the boy still have it?|Yes. There's a crooked one at the bottom. The first one they made together.
+silk|I'm the friend who took the long way round. I used to have company on that walk.|Do you still take the long way?|Yes. There's a nice view halfway up. We used to stop there.
+hide|I remember those scuffs. She earned every one of them climbing trees.|Did you climb with her?|I stood underneath and worried. There used to be two of us doing that.
+wax|Those were my boots. I never asked for help with them. Look at that.|Are your feet dry these days?|Most days. I know which puddles to walk round now.
+wax_other|We used to hang those boots up to dry at the end of every shift. They took all night.|Who helped you?|The person who wrote this. We'd sit and talk while the water dripped out.
+strap|That strap was quite a puzzle. I remember us sitting there pulling it in opposite directions.|Did you ever work it out?|We had a few ideas. I still have a little sketch somewhere.
+ink|That's me. I was always thinking of one more story. I wish I'd asked for one in return.|Which story did you tell last?|The one about my first day here. We both remembered it a little differently.
+binding|I've read that story. Three different kinds of handwriting on every page.|Was it any good?|I loved it. Every time a character got into trouble, one of the children wrote in a dog to help.
+letter|I remember the little bee. We spent ages looking through old letters for another one.|Did you find a match?|No. But we read some lovely letters that afternoon.
+clay|I helped the little ones wash the clay off. It got everywhere.|Did you make a handprint too?|Two of us did. We pressed our hands into the same piece of clay.
+sand|Oh. That window was for me. I only mentioned once how hard it was to see my stitches after supper.|What were you making?|A scarf. It was going to be a thank-you. I've still got it.
+moss|We walked that path together when the stones first went down. I was sworn to secrecy about the moss.|Why keep it a secret?|It was meant to look a hundred years old by morning. We had a good laugh about that.
+grain|I remember that sheep. We used to sit very still and wait for her to come over.|Did she ever come close?|Once. She put her chin on a knee and went straight to sleep. Neither of us dared move.
+wool|I saw the start of that blanket. There was a different colour for everyone who'd helped.|Which one was yours?|Green. Just a little strip at the edge. I was so pleased to be in it.
+missing|June with the crooked ear. I still look for her when I pass a flock.|Would you know her by sight?|I'd know her voice. We used to hear her before we saw her.
+coal|One of those tools was mine. I was in no hurry to get it back.|Why's that?|It gave me an excuse to stop by. I used to do that a lot.
+handle|I remember measuring the children's hands for those tools. They kept stretching their fingers.|Did they want bigger tools?|They wanted to be big enough to help. That meant a lot to both of us.
+shovel|The pond was my idea. I didn't know anybody was looking for another shovel.|Did you ever start digging?|I did. There's a little water in it now. I wish I could show it off.
+iron|That's my sword. I kept saying it would last another year. I suppose I was being stubborn.|Why keep the old one?|It was the first thing we worked on together.
+iron_other|I remember that sword. Every time the guard came past we'd get a good look at the edge.|Was it really that bad?|Worse. We were trying to think of a way to surprise her with a new one.
+bones|I used to bring the archers something warm on those long nights.|Did they appreciate it?|They did. I'd always get my cup back washed and filled with something for the walk home.
+whetstone|That apprentice was so proud. He'd been waiting months to try making a knife.|Did he keep at it?|Yes. I see him practising the way he was taught. Very carefully.
+pot|There were roots on every windowsill. I got called over to look at each one.|Did you take a cutting?|Yes. Mine's got a new leaf. I nearly went round to tell someone this morning.
+paper_boat|We used to race those boats. One of us would run downstream to catch them.|Do you remember how to fold one?|I remember the first few folds. Maybe the rest will come back to me.
+apprentice|We practised what to say to a new teacher. Over and over, until we both knew it by heart.|What did you practise?|“I don't know how yet, but I can learn.” I say that to myself sometimes.
+blue|Blue is my favourite. I never knew about the flowers.|Did you two pick flowers together?|Every spring. We'd come back with more than we could carry.
+snow|I remember the little one asking about snow. He wanted to know if you could sleep on it.|What did you tell him?|We told him to try a pillow first. He laughed so hard.
+cookies|Oh, that cookie. It was mine. I was only teasing about wanting it back.|Did you get to say that?|I did. We shared the next one. I didn't know there was a plan to make more.
+bread|I remember packing food for those travellers. There was always a little extra for the way back.|Did any of them come back?|One did. We sat together for a while and talked about who used to see us off.
+creepers|“We want you back in one piece.” I used to hear that every time I went out after dark.|Who said it first?|The one who wrote this. Now I say it to anyone who'll listen.
+kindling|I was the new neighbour. I didn't know how many people had been asked to help.|How was your first night here?|Someone came to check I was warm enough. I'll always remember that knock.
+raiders|We walked home together for a while. I was glad of the company.|What did you talk about?|Mostly what we'd have for supper. It made the road feel a lot shorter.
+stone|I know that step. I used to get a warning every single time we walked past it.|Did you trip on it too?|Just once. There was a hand there to catch me.
+undead|I got walked all the way home more times than I can count.|Do you have company on the way home now?|I walk with someone new. I make sure they get right to their door.
+word|I remember waiting for word that night. We kept going outside to look down the road.|Did everyone get home?|They did. We were so relieved. I still remember that morning.
+arrows|One arrow between them. They spent more time looking for it than shooting it.|Were you there for practice?|Yes. We took turns fetching the arrow and pretending it wasn't funny.
+bandages|I helped cut the last lot of bandages. We talked for hours while we worked.|Did you know each other well?|By the end of that afternoon, yes. Funny how quickly that can happen.
+nightwatch|I remember the watch changing that night. It was so cold nobody could get their gloves off.|How did you stay warm?|We passed a hot cup back and forth. I still have that cup.
+scouts|We used to get told off for going out alone. I can almost hear it reading this.|Did you listen?|Eventually. It took me a while to realise how much someone worried about me.
+supply|I helped count those supplies. We checked everything twice and once more for luck.|Did it all add up?|Yes. We were both too tired to celebrate, so we just sat down for a while.
+torches|We used to count the lights on the way back. You could tell how close you were to home.|Do you still count them?|Every time. I used to have someone to count the last few with me.
+wolves|I was there the first night the wolves came close. We took turns watching the flock.|What do you remember most?|Someone put a coat round my shoulders when I fell asleep. I woke up warm.

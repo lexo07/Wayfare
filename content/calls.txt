@@ -1,0 +1,89 @@
+neighborly
+snow|You warm enough over there? It's freezing out.
+storm|That was close! Are you all right?
+rain|Sorry, I'm dripping everywhere. How've you been?
+spring|First flowers are out. I picked a few for a friend.
+summer|I could sit in the shade and talk all afternoon.
+autumn|I found a pumpkin so big it took two of us to roll it.
+winter|I hope you've had something hot to eat, too.
+wet|I've forgotten what dry socks feel like.
+dry|Have you had a chance to get out of the heat?
+two|Mind if I bring a friend along?
+three|There's three of us today. Is that all right?
+with|I'm with %s. I've heard so much about you!
+dawn|Oh, it's light out! I'll see you tonight.
+
+shy
+snow|I like how quiet it gets when it snows.
+storm|Can I wait near you till the thunder stops?
+rain|Is it okay if I wait here? I'm a bit wet.
+spring|I saw a baby rabbit today. We both froze.
+summer|I was hoping to find a little shade.
+autumn|I like kicking the leaves up when nobody's looking.
+winter|My nose is so cold it hurts.
+wet|I thought the rain might let up for a bit.
+dry|I'd love something cool, if you've got it.
+two|Is there room for both of us?
+three|We can come back if three's too many.
+with|Hi. %s said it'd be okay if I came too.
+dawn|I should go. Could I come back tonight?
+
+grand
+snow|Lovely weather for admiring from indoors.
+storm|I do hope you won't mind a little company till it passes.
+rain|Oh dear. I was rather pleased with my hair today.
+spring|Have you seen the blossom? Quite glorious.
+summer|Such a lovely afternoon for a picnic.
+autumn|I do love this time of year. Especially the pies.
+winter|I could murder a cup of tea.
+wet|I'm beginning to regret lending out my umbrella.
+dry|A little shade would be heavenly.
+two|Might you have room for two?
+three|I've brought two friends. I do hope we shan't be a bother.
+with|I'm here with %s. How lovely to meet you at last.
+dawn|Good heavens, is that the sun? I must dash.
+
+rude
+snow|I can't feel my feet. Please tell me you're open.
+storm|Fine. That one made me jump.
+rain|I'm soaked. Please tell me it was worth the walk.
+spring|First nice day in ages and I can't stop sneezing.
+summer|Too hot to cook. Lucky for me, you're here.
+autumn|I slipped on some leaves. Nobody saw. Far as I know.
+winter|I'd turn round and go home if I could feel my toes.
+wet|I hung my washing out three days ago. Still wet.
+dry|I'd give anything for a cold drink right now.
+two|Two of us. We won't be long.
+three|Yeah, there's three of us. Blame the other two.
+with|%s talked me into this. Smells good, though.
+dawn|Oh, great. Sunrise. I'll try again tonight.
+
+curious
+snow|Did you see how big those flakes are?
+storm|Did you count the seconds after that flash?
+rain|Do you get more people coming by when it rains?
+spring|How do the bees find the very first flower?
+summer|What do you like to eat when it's this hot?
+autumn|How many pies can you get out of one pumpkin?
+winter|What's the best thing you make on a cold day?
+wet|Do you think the frogs ever get tired of rain?
+dry|Where do the frogs go when it gets this dry?
+two|Have you met my friend yet?
+three|Have you ever had three of us at once?
+with|I'm with %s. What's your favourite thing to make?
+dawn|Is that sunrise already? I'll be back tonight!
+
+dry
+snow|Had a lovely walk. Can't feel my nose.
+storm|Well, I'm awake now.
+rain|I waited for it to stop. As you can see, I gave up.
+spring|The birds are back. One of them lives by my bed.
+summer|I was going to run over. Then I stepped outside.
+autumn|I tried to catch a falling leaf. Got a faceful.
+winter|I miss complaining about the heat.
+wet|Nice day for a swim. Didn't really have a choice.
+dry|I owe the rain an apology.
+two|There's two of us. One of us is excellent company.
+three|There were two of us until we mentioned lunch.
+with|I came with %s. I was promised lunch.
+dawn|That'll be the sun. Lovely. See you tonight.

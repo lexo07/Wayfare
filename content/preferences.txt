@@ -1,0 +1,59 @@
+neighborly
+usual|I was hoping you'd have %s again. Can I get some?|I'd love my usual today. Remember that %s you made me?
+fresh|Have you got any %s left? I'd love to try some.|Could you make %s again? It sounds so good.
+like|%s is my favourite, especially the way you make it.|If you're making %s, save me some!
+avoid|I'm happy to skip the %s, though.|I'll pass on anything with %s in it.
+yes|Go on, then! What did you pick?|I'd love that. What do you have for me?
+surprise|Oh, %s was a lovely idea. I'd happily have that again.|You can put %s down as my new favourite.
+fond|I do! I went home and tried to make it. My %s still needs a bit of work.|Of course. I told a friend about your %s and now we both want some.
+hold|Sure! Bring me a different dish and I'll give it a try.|I'd love to try something new. Show me what you've made.
+
+shy
+usual|Could I have %s again? I really liked it.|I was hoping for %s, if that's all right.
+fresh|Do you have any more %s? I was curious about it.|I'd quite like to try %s. If it's easy to make, I mean.
+like|I really like %s. I would've asked for it sooner.|I could eat %s every day, I think.
+avoid|I'd rather skip the %s, if that's okay.|I'm a little picky about %s.
+yes|Okay. I trust you.|You've got me curious now. What is it?
+surprise|Oh, I love %s! How did you know?|Can we have %s again sometime? I really liked that.
+fond|Yes. I had a hard day that day, and your %s made it a bit better.|I still think about that %s sometimes. I was so glad I came by.
+hold|Okay. Could you show me the other dish first?|I think I'd like that. Can I see what you made?
+
+grand
+usual|My usual, if you please. I've been looking forward to your %s.|I simply couldn't pass up another helping of %s.
+fresh|I hear you've been making %s. May I try some?|Might I trouble you for some of that splendid %s?
+like|I'm terribly fond of %s.|I'd happily travel quite a distance for your %s.
+avoid|I don't much care for %s, I'm afraid.|I can quite happily do without %s.
+yes|By all means. I have every confidence in your taste.|How intriguing. What did you have in mind?
+surprise|%s! An inspired choice, my dear. I shall have to order that again.|I rather think your %s deserves a permanent place on the menu.
+fond|Indeed I do. I've had %s elsewhere since then. Yours was far superior.|I've been singing the praises of your %s ever since. Quite deservedly, too.
+hold|How intriguing. Might I see the other dish first?|By all means. Do show me what you've prepared.
+
+rude
+usual|You know what I like. %s, please.|%s again. Last time I barely got home before I wanted more.
+fresh|Still got any %s? Save me some.|How about %s? I want to know what all the fuss is about.
+like|%s. I could eat two, easily.|I'd pick %s every time.
+avoid|Just keep the %s away from me.|Can't stand %s, though.
+yes|Fine. Let's see what you've got.|Go on. You're usually right about this stuff.
+surprise|All right, %s was a good call. You win.|I was ready to complain. Then I tried the %s. Got any more?
+fond|Yeah. You ruined %s for me. Everyone else's tastes wrong now.|I remember the %s. I nearly came back for seconds before I got halfway home.
+hold|All right. Let's see what else you've got.|Go on then. Bring me something different.
+
+curious
+usual|Can I have %s again? I want to see if I can guess what's in it this time.|How do you get %s to taste like that? Can I have some more?
+fresh|I heard there's %s! Can I try it?|How did that %s turn out? I'd love to try some.
+like|%s! Have you tried making it any other ways?|I love %s. What do you like best?
+avoid|I'm still trying to like %s. No luck so far.|The one thing I always pick out is %s.
+yes|Yes! Do I get a hint?|Oh, what are we trying? Is it something new?
+surprise|I wouldn't have guessed %s! Can you show me how to make it sometime?|How did you know I'd like %s? Even I didn't know that.
+fond|Yes! I've tried to work out how you made that %s. I have about five questions.|I told a friend about your %s. We spent half the walk guessing what went in it.
+hold|Yes! Can I see the other dish?|Oh, what did you make? Show me!
+
+dry
+usual|%s, please. I gave the other options a fair three seconds.|I've decided to be adventurous and order %s again.
+fresh|I hear there's %s. I'd be happy to offer a second opinion.|Any %s going? I've cleared my afternoon.
+like|%s. A remarkably easy decision.|I have a great deal of time for %s.
+avoid|I can live without %s. Quite happily.|My feelings about %s are less generous.
+yes|All right. I'll practise looking surprised.|I was hoping you'd do the deciding for me.
+surprise|Excellent %s. I made a very good decision letting you choose.|I'd tell you what was wrong with that %s, but I ate all the evidence.
+fond|Yes. Every time someone mentions %s I get hungry. You've done it again.|I remember your %s. I was planning to eat half and save the rest. Ambitious of me.
+hold|I do enjoy surprises. Could I see this one first?|I'll risk it. Let's see what else you've got.

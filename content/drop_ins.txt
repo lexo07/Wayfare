@@ -1,0 +1,71 @@
+neighborly
+hello|I had a bit of time to myself and thought I'd come see you. How's your day going?|Oh, good, you're here! I've already eaten. I just wanted to catch up.|I kept thinking I should come over for a chat. So here I am.|I had a lovely walk over here. Want to sit and talk a while?|It's lovely to see you. Have you got a minute to yourself?
+reply|Me too. Tell me how you've been.|Oh, good. I've missed our chats.|I'm glad I came. It's nice to spend a little time together.|So am I. I always feel welcome here.|It's good to hear you say that. How are things?
+call|Hello! Just here for a chat.|Got time for a visit?|There you are! How've you been?
+bye|See you soon. Take care of yourself.|Thanks for the company. I'll be back.|It was lovely to see you. Bye!
+stay|Of course. I'll be right here.|I'd like that. You get on with whatever you were doing.
+offer|I brought you some fresh bread. Thought you might like a bite.|I've already eaten. I brought a little something for you this time.
+take|You baked this for me?|What did you bring?
+gift|All yours. I saved you a whole loaf.|Of course! Try a slice while it's still warm.
+welcome|You're welcome! Save me a seat if you want some company.|Any time. It's my turn to spoil you a little.
+keepsake|I brought you something I've had for a while. I'd like you to keep it.|Thank you, love. Here, I've been saving this for you.
+
+shy
+hello|Hi. Is it okay if I just stay a little? I'm not hungry today.|I came over because I missed you. I almost made up another reason.|You don't have to make anything. I just wanted to see a familiar face.|I was hoping you'd be here. I'd love some company.|I know you might be busy. I wanted to say hi anyway.
+reply|Oh, good. I was hoping you'd say that.|Thanks. I missed this.|Me too. I always feel better once I get here.|Could we just take it easy for a bit?|It's nice knowing you like seeing me too.
+call|Hi. Just me.|I'm here if you'd like to talk.|No rush. I just came to say hi.
+bye|I'm glad I came by. See you soon.|Thanks for letting me stay a bit.|Bye. I hope the rest of your day goes well.
+stay|Yes, please. This spot's nice.|Okay. I like being near you.
+offer|I picked an apple for you. I hope you like the crunchy ones.|I brought you something. I tried to find the nicest one.
+take|How'd you know I like the crunchy ones?|Can I see?
+gift|I took a guess. Here, I made sure it wasn't bruised.|Yes. It's the reddest apple I could find.
+welcome|You're welcome. I was hoping you'd like it.|Of course. You've made me so many nice things.
+keepsake|I wanted you to have this. I've been carrying it around for days.|This means a lot to me. I'd like you to keep it.
+
+grand
+hello|I hope you'll forgive the unexpected visit. I've come purely for the pleasure of your company.|No need to put the kettle on, my dear. I simply fancied a chat.|I've a little time to spare. Might I spend it here?|What a pleasure to see you. I've already dined, so I shan't be keeping you busy.|I was passing and thought, why on earth haven't I called in lately?
+reply|How lovely to hear that. Do tell me all your news.|Likewise, my dear. I've missed our little chats.|Splendid. Then I shan't feel obliged to make a polite excuse and leave.|As am I. It's rather nice to drop in on an old friend.|Well, that's made my day. How have you been?
+call|A social call, my dear!|A moment to spare for an old friend?|How lovely to see you again.
+bye|I've had a lovely time. Until next time, my dear.|Do take care. It's been a pleasure.|I'll leave you to it. Thank you for having me.
+stay|With pleasure. I'm quite comfortable here.|Delighted. I've nowhere I'd rather be.
+offer|I took the liberty of bringing you a pumpkin pie. I do hope you've room for a slice.|I've come to see you, of course. The pie is merely a bonus.
+take|You baked me a pie?|Did you make it yourself?
+gift|Naturally. A whole pie, mind you. I couldn't possibly turn up with a slice.|I did. Try a little of the pastry first. I'm rather proud of it.
+welcome|The pleasure's all mine. Do let me know what you think of the crust.|You're most welcome, my dear. My gran taught me that recipe.
+keepsake|I'd be delighted if you'd accept this. It's a particular favourite of mine.|A small thank-you for your many kindnesses. I chose it especially for you.
+
+rude
+hello|Relax. I already ate. I came to see you.|I had a lousy day. Thought I'd come talk to somebody I actually like.|No order today. Got a minute or am I going to have to entertain myself?|I missed you. Don't make me say it twice.|Almost walked right past. Then I remembered you're the whole reason I came this way.
+reply|Good. I nearly talked myself out of it.|Yeah, me too. Don't tell anyone I said that.|Right. So what's been going on with you?|Well, that's nice. I thought I might be in the way.|You always say that like you mean it. I like that.
+call|Hey. No cooking today.|Got a minute? Just visiting.|There you are. I came to see you.
+bye|All right, I'm off. Eat something, will you?|See you. Don't be a stranger.|Glad I stopped by. Take it easy.
+stay|Sure. I can do nothing for a while.|Fine by me. I like it here.
+offer|Here. I brought you a baked potato.|I already ate. I figured you might want something too.
+take|You cooked for me?|Is that a baked potato?
+gift|Don't look so surprised. It's a potato.|Yeah. Eat it while it's hot. Took me two tries to get it right.
+welcome|Yeah, well… you're welcome.|You're welcome. If you like it, I'll make you another one.
+keepsake|Here. Keep it. I'm terrible at this part.|I want you to have this. Don't go losing it, all right?
+
+curious
+hello|Do you get many visitors who aren't hungry? You do now!|I was thinking about our last chat. Can we talk some more?|No food for me today. I want to hear what you've been up to.|I came all this way to ask you something and now I can't remember what it was. Hi!|You know who I wanted to see today? You. What are you up to?
+reply|Great! What's the most interesting thing that's happened today?|Good! I've got a bit of time if you do.|Oh, good. Can I keep you company for a while?|I've already forgotten what I wanted to ask. What's new with you?|Me too! Where should we start?
+call|Just visiting! What's new?|Hey! Have you got a minute?|I came to catch up!
+bye|See you soon! I'll have more questions by then.|Bye! Tell me what happens next time.|Thanks for the chat. I love coming here.
+stay|Yes! I'll stay out of the way.|Sure. I like watching what you're up to.
+offer|I found some sweet berries on the way. Guess who they're for?|I brought you something from a very prickly bush.
+take|Are those for me?|Did you go berry picking?
+gift|Yes! You've got to tell me if they're as sweet as they look.|Here! I tried one. Okay, three. You get the rest.
+welcome|You're welcome! Have you tried them on a slice of cake?|Any time! You should see how many are still on the bush.
+keepsake|I saved this for you. Think you'll like it?|Look what I saved for you! Want to know why I picked it? Read the little tag.
+
+dry
+hello|I'm here for the conversation. Saves you the washing up.|I've eaten. Now I'd quite like someone to talk to.|This is a friendly visit. Apparently I can do those.|I thought I'd stop by while I still remember what I came to say.|I've got an hour to waste. Care to join me?
+reply|So am I. That's two excellent decisions today.|Good. I was hoping for that answer.|Lovely. I rehearsed a graceful exit for nothing.|Me too. I may have forgotten what I came to say.|Good. I was all set to talk to myself.
+call|Just visiting. You can hide the pans.|Hello again. No order this time.|Room for a chat?
+bye|I'll be off. That was time well spent.|See you soon. Probably hungry next time.|Thanks for the company. You make it look easy.
+stay|I think I can manage standing here.|All right. I'm exceptionally good at staying put.
+offer|I brought you a cookie. It was a very long walk with a cookie.|Today I'm catering. I hope you like cookies.
+take|Did it make it here in one piece?|You brought me a cookie?
+gift|Yes. You'll notice the impressive lack of bite marks.|All yours. I had several chances to eat it and here it is.
+welcome|You're welcome. I did consider eating it on the way.|Any time. I've kept a spare for myself, naturally.
+keepsake|This is for you. I'll spare us both the speech.|I kept this for someone special. You've probably guessed who by now.

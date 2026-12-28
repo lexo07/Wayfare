@@ -85,6 +85,8 @@ public final class Talk {
     public Component resolve(DialogueContext ctx) {
       if (!(ctx.target() instanceof Mob m)) return Component.empty();
       var p = ctx.player();
+      Patience.reading(p, m);
+      if (part.startsWith("memoryNote")) return Remembrance.line(p, m, part);
       if (part.startsWith("favor") && !Visits.guest(m)) return Errands.line(p, m, part);
       if (!Visits.guest(m) && GuardTalk.handles(m))
         return part.startsWith("watch") ? GuardTalk.line(p, m, part) : Neighbors.line(p, m, part);
@@ -106,6 +108,8 @@ public final class Talk {
       boolean pet = !Visits.guest(m);
       return switch (part) {
         case "dish" -> dish(m);
+        case "passHello", "heardHello", "newsAsk", "newsAbout", "newsAnswer" -> Relationships.news(p, n, part);
+        case "tasteOffer", "tasteMemory", "tasteRecall", "tasteGive", "tasteLikes" -> Tastes.line(m, part);
         case "story", "topic" -> Rapport.story(m, part.equals("topic"));
         case "label", "prompt", "pick1", "pick2", "answer" -> Rapport.moment(m, part);
         case "invite" ->
@@ -114,6 +118,8 @@ public final class Talk {
         case "chatLabel" -> n.contains("reply") ? Component.translatable("wayfare.resume")
             : n.getBoolean("tableTalk") ? TableTalk.line(m, "topic")
             : Component.translatable("wayfare.defaultTopic");
+        case "paused", "resume", "resumed" -> TableTalk.resumed(n, part);
+        case "replyTo1", "replyTo2", "response" -> TableTalk.chapterLine(n, part);
         case "followup", "ending", "later", "return" -> TableTalk.part(m, part);
         case "companyLabel", "company", "delayed", "friendLabel", "friendStory", "friendQuestion", "friendReply", "check",
             "check1", "check2", "checking", "listening", "listen", "peace", "reunion", "frog",
@@ -129,8 +135,14 @@ public final class Talk {
                             : voice(m, "pay"))
                     .append("\n")
                     .append(Payment.describe(m));
+        case "backLabel" -> Component.translatable(n.getBoolean("social")
+            ? "wayfare.dropin.back" : "wayfare.choice.order");
+        case "snackAsk" -> Social.line(n, "take");
+        case "snack" -> Social.line(n, "gift");
+        case "snackThanks" -> Component.translatable("wayfare.dropin.thanks", n.getString("name"));
+        case "welcome" -> Social.line(n, "welcome");
         case "order" -> {
-          Component request = order(m);
+          Component request = n.getBoolean("social") ? Social.greeting(n) : order(m);
           n.putBoolean("greeted", true);
           yield request;
         }
@@ -202,7 +214,7 @@ public final class Talk {
 
     public boolean opensScreen() {
       return switch (choice) {
-        case "accept", "refuse", "sorry", "follow", "stay", "give" -> false;
+        case "accept", "refuse", "sorry", "follow", "stay", "give", "tasteGive", "socialBye", "socialStay" -> false;
         default -> true;
       };
     }
@@ -232,15 +244,22 @@ public final class Talk {
       if (!Visits.owns(p, m) || !Visits.waiting(m) || !Menu.ensure(p, m)) return;
       var n = Visits.data(m);
       boolean visitor = Visits.guest(m);
+      if (choice.startsWith("social")) {
+        Social.respond(p, m, choice);
+        return;
+      }
+      if (n.getBoolean("social") && Social.mealAction(choice)) return;
       switch (choice) {
         case "more" -> TableTalk.next(p, m);
         case "moment" -> Rapport.share(p, m, 0);
         case "pick1", "pick2" -> Rapport.share(p, m, choice.equals("pick1") ? 1 : 2);
         case "invite" -> Rapport.invite(p, m);
         case "chat" -> TableTalk.start(p, m);
+        case "chapter1", "chapter2" -> TableTalk.continueChapter(p, m, choice.equals("chapter1") ? 1 : 2);
+        case "resume" -> TableTalk.resume(p, m);
         case "recall" -> TableTalk.recall(p, m);
         case "worn", "good", "miss", "worry", "small", "silence", "speak", "check1", "check2",
-            "friend", "reunion", "peace", "memory", "delayed" -> Company.respond(p, m, choice);
+            "friend", "passHello", "newsSeen", "newsHello", "reunion", "peace", "memory", "delayed" -> Company.respond(p, m, choice);
         case "warm", "joke", "brusque" ->
             Conversation.respond(p, m, choice.equals("warm") ? 1 : choice.equals("joke") ? 2 : 3);
         case "apology" -> Conversation.apologize(p, m);
@@ -261,15 +280,24 @@ public final class Talk {
           p.displayClientMessage(Component.translatable("wayfare.remember", dish(m)), true);
         }
         case "refuse", "sorry" -> Conversation.decline(p, m, choice.equals("sorry"));
-        case "give" -> {
+        case "tasteMemory" -> {
+          if (Tastes.available(p, m, choice)) {
+            n.putLong("recalledDay", m.level().getGameTime());
+            Conversation.page(p, m, "memorable");
+          }
+        }
+        case "tasteOffer" -> Tastes.offer(p, m);
+        case "give", "tasteGive" -> {
           Item dish = Menu.dish(m);
           if (n.getBoolean("serving") || Eating.busy(p)) return;
           n.putBoolean("serving", true);
-          if (!Menu.serve(p, dish, servings(m))) {
+          boolean surprise = choice.equals("tasteGive");
+          if (surprise ? !Tastes.serve(p, m) : !Menu.serve(p, dish, servings(m))) {
             n.remove("serving");
             Conversation.page(p, m, "missing");
             return;
           }
+          Tastes.cooked(p, Menu.dish(m));
           Visits.finish(p, m, false);
           if (visitor) {
             Payment.pay(p, m);

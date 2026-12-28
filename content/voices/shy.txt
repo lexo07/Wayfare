@@ -13,7 +13,7 @@ check.miss|I was thinking about the person you miss. Do you feel like talking ab
 check.worry|That thing you were nervous about… did you get a chance to try it?|You did? I was nervous for you, too.|That's okay. I won't keep asking.
 check.small|How have you felt since that day you didn't do very much?|I'm glad you got some.|I get that way too. Can we do one little thing together?
 quiet|Oh, good. Can I sit close?|I'd like that. Thank you for asking.|Of course. I was trying to think how to ask you the same thing.
-near|Is this close enough?|I like listening to you cook.|I'm happy here.
+near|Is this close enough?|I like having you close by.|I'm happy here.
 welcome|Oh! I thought of something to tell you.|Okay. I'd like to hear about your day.|Can I tell you a little something?
 again|Do you feel like talking today, or shall we do what we did last time?|I liked sitting quietly with you. Could we do that again sometime?|I don't mind if we have another quiet day.
 away|Oh! Hi. It's really good to see you again.|It's been a while. I was hoping we'd run into each other.|I almost waved at someone the other day. I thought it was you.

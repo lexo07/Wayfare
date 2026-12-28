@@ -9,6 +9,8 @@ public final class StoryRotation {
   private static final String[] VOICES = "neighborly shy grand rude curious dry".split(" ");
 
   public static void main(String[] args) {
+    pairings();
+    neighborhoods();
     int count = 0;
     int[] least = new int[7];
     Arrays.fill(least, Integer.MAX_VALUE);
@@ -34,6 +36,67 @@ public final class StoryRotation {
     }
     System.out.println(StoryDeck.SCENES.size() + " stories. " + count
         + " profiles checked. Minimum per rank " + Arrays.toString(least));
+  }
+
+  private static void pairings() {
+    int count = 0;
+    for (String a : VOICES) {
+      var close = new StoryDeck.Reader("wolf", a, 5, "birding", Set.of("visitor", "social"));
+      var favorite = new StoryDeck.Reader("wolf", a, 6, "music", Set.of("visitor", "social"));
+      var episodes = StoryDeck.SCENES.values().stream().filter(s -> s.fits(favorite)).toList();
+      if (episodes.size() < 12 || episodes.stream().anyMatch(s -> !s.voice().equals(a) || !s.has("serial"))
+          || episodes.stream().noneMatch(s -> !s.fits(close)))
+        throw new AssertionError("Missing personal stories for " + a);
+      rotation(favorite, episodes.size());
+      for (String b : VOICES) {
+        var seen = new ArrayList<Integer>();
+        var bonds = new HashSet<String>();
+        int matches = (int) PairDeck.STORIES.values().stream().filter(s -> s.matches(a, b)).count();
+        for (int i = 0; i < matches + PairDeck.ORIGINAL; ++i) {
+          int id = PairDeck.choose(a, b, seen, Set.of(), -9271L + i);
+          if (!PairDeck.known(id)) throw new AssertionError("Unknown pair story " + id);
+          if (seen.contains(id)) throw new AssertionError("Repeat for " + a + " and " + b);
+          if (i < matches) {
+            var arc = PairDeck.STORIES.get(id);
+            if (arc == null || !arc.matches(b, a)) throw new AssertionError("Mismatched voices " + id);
+            bonds.add(arc.bond());
+          }
+          seen.add(id);
+        }
+        if (!bonds.equals(Set.of("friend", "rival"))) throw new AssertionError(a + " " + b + " " + bonds);
+        if (seen.subList(seen.size() - 5, seen.size()).contains(PairDeck.choose(a,b,seen,Set.of(),5L)))
+          throw new AssertionError("Repeated recent story " + a + " " + b);
+        count++;
+      }
+    }
+    System.out.println(count + " ordered pairs, " + (PairDeck.ORIGINAL + PairDeck.STORIES.size()) + " voiced stories");
+  }
+
+  private static void neighborhoods() {
+    for (String job : ("farmer fisherman armorer butcher cartographer cleric fletcher leatherworker librarian "
+        + "mason shepherd toolsmith weaponsmith none nitwit young watch.kind watch.quiet watch.proper "
+        + "watch.stern watch.keen watch.wry").split(" ")) {
+      int size = job.equals("young") ? 30 : 14;
+      for (int seed : new int[]{Integer.MIN_VALUE, -3, 0, 10, Integer.MAX_VALUE}) {
+        var shared = new HashSet<String>();
+        for (int round = 0; round < 6; ++round) {
+          var topics = new HashSet<String>();
+          for (int i = 0; i < size; ++i) {
+            String key = NeighborTopics.subject(job, seed, i + round * size);
+            if (!topics.add(key)) throw new AssertionError("Repeated " + key);
+            if (key.startsWith("common.") || key.startsWith("watch.common.")) shared.add(key);
+            if (key.startsWith("street.")) {
+              String ending = NeighborTopics.sequel(key + ".then2");
+              if (ending.isEmpty() || !NeighborTopics.sequel(ending + ".end").isEmpty())
+                throw new AssertionError("Missing or looping ending " + key);
+            }
+          }
+          long fresh = topics.stream().filter(k -> k.startsWith("street." + job + ".")).count();
+          if (fresh != (job.startsWith("watch.") ? 3 : 6)) throw new AssertionError(topics);
+        }
+        if (!job.equals("young") && shared.size() != 28) throw new AssertionError("Lost stories " + job);
+      }
+    }
   }
 
   private static void rotation(StoryDeck.Reader reader, int n) {

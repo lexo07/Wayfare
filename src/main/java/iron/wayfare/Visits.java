@@ -67,6 +67,7 @@ public final class Visits {
 
   static boolean occupiesPlace(Mob m) {
     var n = data(m);
+    if (n.getBoolean("social")) return false;
     return waiting(m) || (LEAVE.equals(n.getString("state")) && !n.contains("departed"));
   }
 
@@ -189,6 +190,7 @@ public final class Visits {
     for (Mob current : here) {
       var info = data(current);
       names.add(info.getString("name"));
+      if (info.getBoolean("social")) continue;
       if (stand != null && occupiesPlace(current)) {
         places--;
         continue;
@@ -214,7 +216,8 @@ public final class Visits {
     Regulars.Guest host = null;
     var arrived = new ArrayList<Mob>();
     for (int i = 0; i < Math.min(count, places); i++) {
-      var face = Regulars.choose(p, requested, mood, pool, names, recall, i > 0 && host != null);
+      var face = i > 0 && natural ? Relationships.bring(p, arrived.getFirst(), names, pool) : null;
+      if (face == null) face = Regulars.choose(p, requested, mood, pool, names, recall, i > 0 && host != null);
       if (face == null) {
         if (i == 0)
           return fail(
@@ -222,7 +225,7 @@ public final class Visits {
         break;
       }
       var leader = i == 0 ? null : arrived.getFirst();
-      Mob m = arrive(p, face, stand, leader, reserved);
+      Mob m = arrive(p, face, stand, leader, reserved, false);
       if (m == null) break;
       arrived.add(m);
       if (stand != null) reserved.add(data(m).getLong("seat"));
@@ -279,6 +282,7 @@ public final class Visits {
                     " is walking over from " + m.blockPosition().toShortString() + ".")
                 .withStyle(ChatFormatting.GREEN));
     }
+    Relationships.introduce(p, arrived);
     mem.put(PARTY, party);
     var firstGuest = arrived.getFirst();
     mem.putUUID(ACTIVE, firstGuest.getUUID());
@@ -286,12 +290,12 @@ public final class Visits {
     return arrived.size();
   }
 
-  private static Mob arrive(
+  static Mob arrive(
       ServerPlayer p,
       Regulars.Guest face,
       BlockPos stand,
       Mob leader,
-      Set<Long> reserved) {
+      Set<Long> reserved, boolean social) {
     var l = p.serverLevel();
     Mob m = face.entry().create(l);
     if (m == null) return null;
@@ -301,8 +305,8 @@ public final class Visits {
     var route = VisitorTravel.inbound(p, m, leader, target, stand != null);
     if (route == null) return null;
     BlockPos start = m.blockPosition();
-    var n =
-        order(p, m, face.kind(), face.mood(), Cookbook.item(face.memory().getString("favorite")));
+    var n = social ? Social.meeting(p, m, face) :
+        order(p, m, face.kind(), face.mood(), face.memory());
     if (n == null) return null;
     m.addTag(FLAG);
     m.setPersistenceRequired();
@@ -316,7 +320,7 @@ public final class Visits {
       n.putLong("seat", target.asLong());
     }
     if (!l.addFreshEntity(m) || m.isRemoved()) return null;
-    Menu.remember(p, Menu.dish(m));
+    if (!social) Menu.remember(p, Menu.dish(m));
     nav.moveTo(route, VisitorTravel.pace(m));
     return m;
   }
@@ -332,14 +336,17 @@ public final class Visits {
   }
 
   static CompoundTag order(ServerPlayer p, Mob m, String kind, String mood) {
-    return order(p, m, kind, mood, Items.AIR);
+    return order(p, m, kind, mood, new CompoundTag());
   }
 
-  static CompoundTag order(ServerPlayer p, Mob m, String kind, String mood, Item favorite) {
+  static CompoundTag order(ServerPlayer p, Mob m, String kind, String mood, CompoundTag past) {
     var specials = Specials.at(p);
-    Item item = Menu.choose(p, kind, favorite, specials);
-    if (item == null) return null;
     CompoundTag n = new CompoundTag();
+    n.putInt("voiceSeed", past.contains("voiceSeed") ? past.getInt("voiceSeed") : p.getRandom().nextInt());
+    n.putBoolean("loyal", past.getInt("hearts") >= 5);
+    Tastes.load(n, past);
+    Item item = Menu.choose(p, kind, n, specials);
+    if (item == null) return null;
     n.putString("craving", specials.remark(item));
     n.putUUID("owner", p.getUUID());
     n.putString("kind", kind);
@@ -348,7 +355,6 @@ public final class Visits {
     n.putString("state", WAITING);
     n.putString("item", BuiltInRegistries.ITEM.getKey(item).toString());
     n.putLong("until", p.level().getGameTime() + 20L * Wayfare.WAIT.get());
-    n.putInt("voiceSeed", p.getRandom().nextInt());
     n.putBoolean("tableTalk", true);
     n.putBoolean("newStories", true);
     n.putBoolean("storyBook", true);
@@ -366,7 +372,7 @@ public final class Visits {
     var past = m.getPersistentData().getCompound("wayfare:companion");
     if (!past.hasUUID("owner") || !past.getUUID("owner").equals(p.getUUID())) past = new CompoundTag();
     String mood = past.getString("mood");
-    var n = order(p, m, kind, MOODS.contains(mood) ? mood : "random");
+    var n = order(p, m, kind, MOODS.contains(mood) ? mood : "random", past);
     if (n == null) return;
     n.putBoolean("home", true);
     n.putString("name", m.getName().getString());
@@ -375,7 +381,7 @@ public final class Visits {
     VillageFriends.pet(n);
     n.putInt("turn", past.getInt("visits"));
     n.putInt("memory", past.getInt("memory"));
-    n.putBoolean("usual", n.getString("item").equals(past.getString("lastMeal")));
+    n.putBoolean("usual", n.getString("item").equals(past.getString("favorite")));
     TableTalk.load(n, past, p.level().getGameTime());
     past.putUUID("owner", p.getUUID());
     past.putInt("voiceSeed", n.getInt("voiceSeed"));
@@ -414,6 +420,7 @@ public final class Visits {
           n.putInt("meals", n.getInt("meals") + 1);
           pet.putInt("meals", n.getInt("meals"));
           pet.putString("lastMeal", n.getString("item"));
+          Tastes.remember(p, n, pet, Patience.HEART);
           VillageFriends.pet(n);
           Wayfare.mark(p, m);
         }
@@ -458,6 +465,7 @@ public final class Visits {
     long now = l.getGameTime();
     ServerPlayer p =
         n.hasUUID("owner") ? l.getServer().getPlayerList().getPlayer(n.getUUID("owner")) : null;
+    Gestures.tick(m, n, now);
     if (guest(m) && LEAVE.equals(n.getString("state"))) {
       boolean busy = p != null && p.level() == l
           && (DialogueManager.isTalkingTo(p, m) || Eating.dining(p, m));
@@ -489,6 +497,10 @@ public final class Visits {
     }
     var nav = m.getNavigation();
     String phase = n.getString("state");
+    boolean social = n.getBoolean("social");
+    boolean talk = DialogueManager.isTalkingTo(p, m);
+    boolean reading = talk || Patience.reading(p);
+    if (WAITING.equals(phase) && reading) Patience.hold(n, now);
     if (WAITING.equals(phase)
         && m.tickCount % 10 == 1
         && now < n.getLong("until")
@@ -510,19 +522,20 @@ public final class Visits {
         && (nocturnal(n.getString("kind")) || n.getBoolean("nightGuest"))
         && !night(l)
         && !n.getBoolean("accepted")
-        && !DialogueManager.isTalkingTo(p, m)) {
-      say(m, Component.literal("Sun's up! I'll try again tonight."), false);
+        && !talk) {
+      if (social) { Social.leave(p, m); return; }
+      say(m, Regulars.remark(n, "dawn"), false);
       finish(p, m, false);
       phase = LEAVE;
     }
     if (WAITING.equals(phase) && now >= n.getLong("until")) {
+      if (social) { Social.leave(p, m); return; }
       Regulars.missed(p, m);
       DialogueManager.interrupt(m);
       say(m, Talk.voice(m, "timeout"), false);
       finish(p, m, false);
       phase = LEAVE;
     }
-    boolean talk = DialogueManager.isTalkingTo(p, m);
     if (LEAVE.equals(phase)) return;
     if (ANGER.equals(phase) && now >= n.getLong("end")) {
       finish(p, m, false);
@@ -536,7 +549,7 @@ public final class Visits {
     } else if (m.tickCount % 10 == 1) {
       if (WAITING.equals(phase)) {
         boolean follow = n.getBoolean("follow");
-        BlockPos stand = follow || n.contains("stay") ? null : Stand.nearby(p);
+        BlockPos stand = social || follow || n.contains("stay") ? null : Stand.nearby(p);
         if (n.contains("stand")) {
           var old = BlockPos.of(n.getLong("stand"));
           if (!Stand.assignedTo(p, old)
@@ -585,28 +598,32 @@ public final class Visits {
             n.putLong("repath", now + (found ? (follow ? 10 : 20) : 60));
           }
         }
-        if (now >= n.getLong("speak") && canSpeak(n, now)
+        if (!reading && (!social || n.getInt("calls") < 2 && !Talk.discussed(n))
+            && now >= n.getLong("speak") && canSpeak(n, now)
             && (n.getInt("calls") > 0 || d < 64)
             && m.distanceToSqr(p) < 28 * 28 && Tables.current.canCall(p, n, now)) {
           int i = n.getInt("calls");
           int credit = Patience.credit(n, now);
           Component line;
           boolean arriving = i == 0 && !Talk.discussed(n);
-          if (credit <= 0) line = Rapport.patience(n, credit, 0);
+          if (credit > 0 && n.getInt("feeling") >= 0 && Relationships.banter(p, m, now)) {
+            controls(m);
+            return;
+          }
+          if (social) line = Social.line(n, "call");
+          else if (credit <= 0) line = Rapport.patience(n, credit, 0);
           else if (arriving && n.contains("sentBy"))
             line = Component.translatable("wayfare.sentby.call", n.getString("sentBy"));
           else if (arriving && n.contains("company"))
-            line =
-                Component.literal(
-                    n.getBoolean("leader")
-                        ? "Room for " + (n.getInt("partySize") == 3 ? "three" : "two") + "?"
-                        : "I came with " + n.getString("company") + "!");
+            line = n.getBoolean("leader")
+                ? Regulars.remark(n, n.getInt("partySize") == 3 ? "three" : "two")
+                : Regulars.remark(n, "with", n.getString("company"));
           else if (arriving && n.getInt("meals") > 0) line = Rapport.arrival(m);
           else if (i == 1 && !Talk.discussed(n) && !n.getString("craving").isEmpty())
-            line = Component.literal(Regulars.remark(m));
+            line = Regulars.weather(n);
           else line = Talk.call(m, i);
           say(m, line, false);
-          int gap = Talk.discussed(n) ? 490 : n.contains("stand") ? 345 : n.contains("company") ? 205 : 115;
+          int gap = social ? 980 : Talk.discussed(n) ? 490 : n.contains("stand") ? 345 : n.contains("company") ? 205 : 115;
           long next = now + gap + m.getRandom().nextInt(65);
           n.putInt("calls", i + 1);
           n.putLong("speak", Patience.nextCall(n, credit, next));
@@ -641,7 +658,7 @@ public final class Visits {
       WaitingLine.advance(l, m, new Vec3(move.getWantedX(), move.getWantedY(), move.getWantedZ()));
     }
     if (talk || m.distanceToSqr(p) < 9) {
-      m.getLookControl().setLookAt(p, 30, 30);
+      Gestures.look(m, p, n, now);
     } else if (WAITING.equals(phase) && nav.isDone() && n.contains("stand") && n.contains("seat")
         && WaitingLine.inPlace(m, BlockPos.of(n.getLong("seat")))) {
       var counter = BlockPos.of(n.getLong("stand"));
