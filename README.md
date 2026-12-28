@@ -17,7 +17,12 @@
   <a href="#other-mods">Other mods</a>
 </p>
 
-<h2 align="center">13,654 Unique Lines of Dialogue &nbsp;·&nbsp; 1,000 Stories &nbsp;·&nbsp; 58 Errands</h2>
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/stats-compact.png">
+    <img src="docs/stats.png" alt="58 Errands · 13,654 Unique Lines of Dialogue · 1,000 Stories">
+  </picture>
+</p>
 
 <p align="center">
   <img src="docs/serving-table.png" width="800" alt="A cat, a fox and a creeper waiting at the Serving Table in a kitchen.">
