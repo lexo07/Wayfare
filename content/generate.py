@@ -123,8 +123,9 @@ for line in memories:
     for field, words in zip(('memoryNote','memoryNoteAsk','memoryNoteEnd'),(opening,ask,end)):
         lang['wayfare.memory.'+task+'.'+field] = words
 assert seen == letters | {'padding_other','rattling_other','iron_other','wax_other'}, seen ^ letters
-from favors import compile_favors
+from favors import compile_favors, compile_requests
 files['wayfare-favors.txt']=compile_favors(groups,lang)
+files['wayfare-requests.txt'], files['wayfare-pay.txt'] = compile_requests(groups, lang)
 paper_sounds = {
     'lift': 'Paper rustles',
     'flex': 'Paper crinkles',

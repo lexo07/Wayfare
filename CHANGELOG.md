@@ -2,7 +2,7 @@
 
 ## 0.9.0
 
-Wayfare now has **1,000 stories** and **13,654 unique lines of dialogue**. [Meet the regulars](README.md#meet-the-regulars) or [see who’s on duty](README.md#guard-personalities).
+Wayfare now has **1,000 stories** and **14,332 unique lines of dialogue**. [Meet the regulars](README.md#meet-the-regulars) or [see who’s on duty](README.md#guard-personalities).
 
 ### Friends and regulars
 
@@ -18,6 +18,10 @@ Wayfare now has **1,000 stories** and **13,654 unique lines of dialogue**. [Meet
 ### Around the village
 
 - Added 114 continuing stories for villagers, children and guards. Adults talk about their own work more often. Guards have different stories depending on their personality.
+- The 58 village errands now have 200 different requests. Items, quantities, hunts and delivery distances vary. Villagers ask for help with their trade, and each guard personality has four requests of its own.
+- When you come back from a hunt or a delivery, you can tell the person who sent you what happened. Ask them about it later to hear how things turned out.
+- Harder errands pay more emeralds. The person asking also offers a gift from their own supplies. You can see both rewards before you accept.
+- Wayfare remembers recent requests and skips hunts on Peaceful. Existing notes keep their original terms, even if you need a new copy.
 - When a villager or guard dies, their errand ends and the space opens up for another one. Their name is crossed out on the note.
 - Hold on to that note. If you show it to a neighbor who knew them, they may tell you why the errand mattered.
 

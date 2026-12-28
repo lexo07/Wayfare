@@ -59,7 +59,7 @@ def other_speech(key, retired):
     if group == 'memory':
         return rest[0] not in retired and rest[-1] in ('memoryNote','memoryNoteEnd')
     if group == 'favor':
-        return rest[0] not in retired and rest[-1] in ('ask','reply','remind','thanks','after')
+        return rest[0] not in retired and rest[-1] in ('ask','reply','remind','thanks','after','askBack')
     if group == 'errands':
         return rest[0] in ('replacement','noRoom','closed','check','full','villager','watch')
     return group in (
@@ -76,6 +76,8 @@ def count(jar):
         strings = json.loads(pack.read('assets/wayfare/lang/en_us.json'))
         errands = dict(line.split('|')[:2] for line in pack.read('wayfare-favors.txt').decode().splitlines())
         retired = {key for key, job in errands.items() if job == 'legacy'}
+        requests = [row.split('|') for row in pack.read('wayfare-requests.txt').decode().splitlines()]
+        assert {row[0] for row in requests} == set(errands) - retired
         guests = {row.split()[0] for row in pack.read('wayfare-stories.txt').decode().splitlines()}
     starts = defaultdict(dict)
     keys = defaultdict(set)
@@ -106,7 +108,10 @@ def count(jar):
         'Spoken lines within stories': len(spoken),
         'Player prompts and choices within stories': len(choices),
         'Spoken lines across the English catalogue': len(spoken | other),
-        'Available errands': len(errands) - len(retired)
+        'Errand foundations': len(errands) - len(retired),
+        'Written requests': len(requests),
+        'Requests including quantities and distances': sum(
+            1 + (int(row[6]) - int(row[5])) // int(row[7]) for row in requests)
     }
 
 

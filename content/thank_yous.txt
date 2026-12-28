@@ -1,0 +1,22 @@
+pockets
+farmer|bread:2 carrot:5 potato:6 beetroot:6|pumpkin_pie:2 hay_block:2 baked_potato:6 honey_bottle:2|golden_carrot:3 cake:1 honey_block:2 pumpkin_pie:5
+fisherman|cooked_cod:2 kelp:8 dried_kelp:5 salmon:2|fishing_rod:1 cooked_salmon:4 cod_bucket:1 campfire:1|pufferfish_bucket:1 sea_lantern:2 tropical_fish_bucket:1 prismarine_crystals:8
+armorer|iron_nugget:6 chain:1 charcoal:4 leather:2|chainmail_boots:1 iron_ingot:2 chain:4 shield:1|chainmail_chestplate:1 iron_helmet:1 iron_boots:1 iron_ingot:5
+butcher|cooked_chicken:2 cooked_rabbit:2 cooked_mutton:2 cooked_porkchop:2|cooked_beef:4 rabbit_stew:1 cooked_porkchop:4 cooked_mutton:4|smoker:1 cooked_beef:8 cooked_chicken:10 cooked_porkchop:8
+cartographer|paper:5 feather:3 ink_sac:2 glass_pane:8|map:1 compass:1 glass:10 book:2|spyglass:1 clock:1 item_frame:5 map:3
+cleric|redstone:5 glass_bottle:3 lapis_lazuli:3 glowstone_dust:3|experience_bottle:2 glowstone:2 lapis_lazuli:7 redstone:12|ender_pearl:2 experience_bottle:5 golden_apple:1 glowstone:5
+fletcher|arrow:6 flint:3 feather:4 string:3|bow:1 arrow:16 spectral_arrow:6 target:1|crossbow:1 spectral_arrow:16 arrow:36 target:3
+leatherworker|leather:2 rabbit_hide:4 string:4 brown_dye:3|item_frame:2 lead:1 leather_boots:1 leather:4|saddle:1 leather_horse_armor:1 item_frame:6 lead:3
+librarian|paper:7 ink_sac:2 book:1 candle:3|bookshelf:1 book:3 writable_book:1 lantern:1|bookshelf:3 name_tag:1 experience_bottle:4 lectern:1
+mason|bricks:5 stone_bricks:10 terracotta:6 brick:8|polished_andesite:16 chiseled_stone_bricks:10 quartz:7 flower_pot:4|stonecutter:1 quartz_block:6 cyan_glazed_terracotta:8 bricks:18
+shepherd|white_wool:3 light_gray_wool:3 yellow_dye:4 red_dye:4|shears:1 blue_wool:6 white_bed:1 lime_wool:6|painting:3 white_banner:3 brown_bed:1 black_wool:12
+toolsmith|coal:4 iron_nugget:8 copper_ingot:3 torch:6|iron_shovel:1 shears:1 iron_ingot:2 bucket:1|iron_pickaxe:1 iron_axe:1 iron_ingot:5 clock:1
+weaponsmith|gravel:8 coal:4 flint:3 iron_nugget:8|iron_ingot:2 iron_sword:1 grindstone:1 arrow:14|iron_axe:1 crossbow:1 iron_ingot:5 shield:1
+none|bread:2 apple:3 torch:6 oak_planks:10|campfire:1 baked_potato:5 lantern:1 chest:2|clock:1 golden_carrot:3 lead:2 honey_bottle:5
+nitwit|cookie:6 honey_bottle:1 sweet_berries:8 apple:3|pumpkin_pie:2 glow_berries:6 cake:1 firework_rocket:5|name_tag:1 golden_carrot:3 rabbit_foot:1 firework_rocket:12
+watch_kind|bread:2 baked_potato:3 honey_bottle:1 cooked_chicken:2|honey_bottle:3 cooked_beef:4 shield:1 campfire:1|golden_apple:1 golden_carrot:4 honey_bottle:6 cooked_beef:8
+watch_quiet|torch:6 arrow:6 string:3 flint:3|bow:1 spyglass:1 arrow:16 lantern:1|crossbow:1 spectral_arrow:16 arrow:36 iron_boots:1
+watch_proper|chain:1 bread:2 copper_ingot:3 iron_nugget:7|shield:1 iron_ingot:2 compass:1 lantern:1|clock:1 iron_helmet:1 iron_ingot:5 chainmail_leggings:1
+watch_stern|arrow:6 flint:3 iron_nugget:7 leather:2|iron_sword:1 iron_ingot:2 arrow:16 shield:1|iron_axe:1 iron_boots:1 iron_ingot:5 crossbow:1
+watch_keen|arrow:7 feather:4 string:3 cooked_chicken:2|target:1 bow:1 spectral_arrow:6 arrow:16|crossbow:1 spectral_arrow:18 arrow:40 iron_sword:1
+watch_wry|cooked_cod:2 torch:6 cookie:6 coal:4|campfire:1 lantern:1 iron_ingot:2 pumpkin_pie:3|golden_carrot:4 spyglass:1 iron_ingot:5 cooked_porkchop:9

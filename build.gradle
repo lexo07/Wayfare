@@ -59,3 +59,11 @@ def verifyNoteMotion = tasks.register('verifyNoteMotion', JavaExec) {
     mainClass = 'iron.wayfare.NoteMotion'
 }
 check.dependsOn verifyNoteMotion
+
+def verifyErrands = tasks.register('verifyErrands', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output
+    mainClass = 'iron.wayfare.ErrandRotation'
+    maxHeapSize = '128m'
+}
+check.dependsOn verifyErrands

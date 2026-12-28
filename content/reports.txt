@@ -1,0 +1,66 @@
+message
+tide|Did the farmers hear about the water?|Yes. The first carrots are yours.
+tide.shepherd|Any word from the shepherd?|The sheep are coming down after lunch.
+tide.fisherman_cleric|Are they coming back to see the spring?|Yes. They'd like to see it running clear.
+stews|Well? Should I set another place for supper?|Yes! They'll come as soon as they can.
+stews.fisherman_fletcher|Will our friends be joining us for stew?|Yes, and they're bringing the bowls.
+stews.mason_toolsmith|How much longer does the crew have to work? I'd hate for them to miss supper.|They're putting their tools away now.
+chart|Did I get that bend in the river right?|It's been there for years.
+chart.fisherman_cartographer|Can I leave that little island on the map?|Yes. Someone tied a boat there yesterday.
+chart.mason_farmer|What's the news about the bridge?|The first cart's already crossed it.
+strap|Did you find out where I'm going wrong with this strap?|Try a row of stitches along each edge.
+strap.shepherd_leatherworker|Any luck with this twist in the strap?|Flip the end over before you buckle it.
+strap.armorer_weaponsmith|What can I do to keep the strap from digging in?|Cut a wider one to spread the weight.
+letter|Who signs a letter with a little bee?|Bea. She'll come by for her letter.
+letter.farmer_cartographer|Did anyone recognize the hives in the drawing?|Bea's. Her husband painted the heart.
+letter.fletcher_shepherd|Well, who's the little bee with the bow?|Bea. She won an archery contest.
+missing|Have you heard anything about June?|She's safe. Someone's feeding her.
+missing.fisherman_butcher|Did anyone see June down by the river?|She followed someone home. She's safe.
+missing.librarian_cleric|Any news of my missing sheep?|June stayed for story time.
+apprentice|What did they say? Would they mind having a beginner around?|They'll let you watch them work.
+apprentice.librarian_cartographer|Did you get a chance to tell them about my handwriting?|They'd like to see a sample.
+apprentice.farmer_shepherd|Do I get to go along for the day?|Yes. They said to bring lunch.
+word|Were you able to tell everyone we got home safely?|Yes. They'd love to see you again.
+word.shepherd_fisherman|Did they know we'd made it home when they saw the boat?|They weren't sure. They know now.
+word.armorer_toolsmith|What did the smiths say when you told them the wheel held?|They're sending oil for the squeak.
+supply|Did we catch them before they sent the extra supplies?|Yes. They're keeping the spares.
+supply.farmer_butcher|Are they still sending us food?|Just a pie that's already in the oven.
+supply.leatherworker_shepherd|Were they able to hold off on the new coats?|Yes. They saved the cloth for repairs.
+supply.watch_kind.cleric|Could the cleric use that extra medicine?|Yes. A few people have a cough.
+supply.watch_quiet.cartographer|Will the dry crossing be on the map?|Yes. The cartographer says thanks.
+supply.watch_proper.librarian|Has the librarian managed to put the accounts in order?|Yes. Everything adds up now.
+supply.watch_keen.fletcher|Did the fletcher have any arrows to spare?|They're coming on the next cart.
+supply.watch_wry.butcher|Go on, give me the good news. What's for supper?|The butcher promised a pie next time.
+
+hunt
+quiet_night|Do you think my friend will get a little sleep tonight?|It should be quieter now.
+quiet_night.zombie|I haven't heard a zombie in a while. Was that you?|Yes. How's your friend doing?
+quiet_night.skeleton|Sorry, could you keep your voice down? He's finally asleep.|Of course. I dealt with the skeletons.
+silk|Do you think my friend can take the short way home now?|Yes. I took care of the spiders.
+silk.creeper|I keep thinking about those creepers. How did it go?|I got them. Take it slow on the trail.
+silk.skeleton|Is it safe to go out and cut down those webs?|I got the skeletons. Go ahead.
+bones|Are our archers holding up all right?|Yes. I took care of the skeletons.
+bones.pillager|How did the archers get on against those pillagers?|I helped them fight the pillagers off.
+bones.zombie|Do our archers still have their hands full?|I've dealt with the zombies.
+creepers|How did it go with the creepers?|I got them. You can head home.
+creepers.spider|Can I let the kids out to play again?|I cleared the spiders out.
+creepers.zombie|Any more zombies hiding in the grass?|I got the ones I could find.
+raiders|Did you manage to do anything about those raiders?|I took out a group of them.
+raiders.pillager|Do we still need to go the long way round?|I dealt with the pillagers.
+raiders.witch|How did you get on with the witches?|I got them. How's your friend?
+undead|How did things go out there after dark?|I took care of the undead.
+undead.skeleton|Can we walk home together tonight without dodging arrows?|Yes. I've dealt with the skeletons.
+undead.zombie|Do you think my neighbor could try walking home alone again?|I cleared the zombies away.
+nightwatch|How did it go out there? Can I let the others rest?|Yes. I took care of the undead.
+nightwatch.skeleton|Can the night watch come in safely now?|Yes. I got the skeletons.
+nightwatch.creeper|How did you get on with those creepers?|I dealt with them. Who's on watch?
+scouts|What should I tell the next patrol?|I took care of those raiders.
+scouts.pillager|Any news about the pillager scouts?|I got them. How's the new route?
+scouts.spider|I can still see webs out there. How about the spiders?|The spiders are taken care of.
+nightwatch.watch_kind.zombie|How did it go? You've done enough for one night, I think.|I got the zombies. Did he get to sleep?
+nightwatch.watch_quiet.spider|Do you still hear anything up there?|No. I took care of the spiders.
+scouts.watch_proper.pillager|How did you fare against the pillagers?|I've dealt with them. How's the patrol?
+scouts.watch_stern.witch|Did you get the witches?|Yes. How are the scouts?
+nightwatch.watch_stern.skeleton|Did you take down the skeletons?|I did. Did everyone make it through?
+scouts.watch_keen.creeper|Can I take the others out now? We're all ready!|Yes. I dealt with the creepers.
+nightwatch.watch_wry.creeper|You're back. Am I allowed to say how the night's going yet?|I got the creepers. Don't risk it.

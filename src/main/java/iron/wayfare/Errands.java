@@ -9,6 +9,7 @@ import net.minecraft.nbt.*;
 import net.minecraft.network.chat.*;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.Difficulty;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.Mob;
@@ -171,6 +172,7 @@ final class Errands {
     book.put("open", open);
     String uuid = job.getString("giver");
     if (job.contains("slip")) ErrandGivers.get(p.serverLevel().getServer()).forget(p, uuid);
+    book.getCompound("offers").remove(uuid);
     var all = book.getCompound("past");
     if (!all.contains(uuid) && all.size() >= HISTORY)
       all.getAllKeys().stream().min(Comparator.comparingLong(k -> all.getCompound(k).getLong("time")))
@@ -179,6 +181,8 @@ final class Errands {
     row.putLong("time", p.level().getGameTime());
     row.putInt("day", today(p));
     row.putString("task", job.getString("task"));
+    TableTalk.track(row, "requests", job.getString("task"), 16);
+    TableTalk.track(book, "recent", job.getString("task"), 10);
     if (completed) {
       row.putString("news", job.getString("task"));
       row.putInt("helped", row.getInt("helped") + 1);
@@ -210,18 +214,64 @@ final class Errands {
     return row.isEmpty() || row.getInt("day") != today(p) && !row.contains("news");
   }
 
-  // An offer is stable across reopened menus and server restarts. Mostly draw from their own trade.
+  private static List<String> keys(CompoundTag tag, String field) {
+    return tag.getList(field, Tag.TAG_STRING).stream().map(Tag::getAsString).toList();
+  }
+
+  private static boolean suitable(ErrandDeck.Request request, String gift) {
+    var item = Cookbook.item(gift);
+    return item != Items.AIR && !ALL.get(request.key()).accepts(item.getDefaultInstance());
+  }
+
+  // Never roll again when reading, replacing or handing in a note.
   private static CompoundTag proposal(ServerPlayer p, Mob m) {
     String type = m instanceof Villager v ? Talk.job(v) : "watch";
-    var random = new Random(m.getUUID().getMostSignificantBits() ^ (today(p) * 0x9e3779b97f4a7c15L));
-    String pool = !type.equals("watch") && random.nextInt(4) == 0 ? "common" : type;
-    var row = past(p, m.getStringUUID());
-    var tasks = ALL.values().stream().filter(t -> t.job().equals(pool)
-        && !t.id().equals(row.getString("task"))
-        && active(p).stream().noneMatch(n -> ((CompoundTag)n).getString("task").equals(t.id()))).toList();
-    if (tasks.isEmpty()) tasks = ALL.values().stream().filter(t -> t.job().equals(type)).toList();
-    Task t = tasks.get(random.nextInt(tasks.size()));
-    return make(t, m.getStringUUID(), DialogueSpeakers.nameOf(m).getString(), m.blockPosition(), dim(p));
+    String voice = m instanceof Villager ? "" : GuardTalk.voice(m);
+    String giver = m.getStringUUID();
+    var book = data(p);
+    int day = today(p);
+    boolean peaceful = p.level().getDifficulty() == Difficulty.PEACEFUL;
+    var open = new HashSet<String>();
+    for (var entry : active(p)) open.add(((CompoundTag) entry).getString("task"));
+
+    // A conversation can close before the player accepts. Remember that day's price
+    // even if they help another neighbour or restart the game in the meantime.
+    var offers = book.getInt("offerDay") == day ? book.getCompound("offers") : new CompoundTag();
+    var previous = offers.getCompound(giver);
+    var request = ErrandDeck.REQUESTS.get(previous.getString("task"));
+    if (request != null && type.equals(previous.getString("trade"))
+        && !(peaceful && request.kind().equals("hunt"))
+        && open.stream().noneMatch(k -> ErrandDeck.baseOf(k).equals(request.base())))
+      return promised(p, m, previous);
+
+    var row = past(p, giver);
+    var seen = keys(row, "requests");
+    if (seen.isEmpty() && row.contains("task")) seen = List.of(row.getString("task"));
+    var history = new ErrandDeck.History(open, seen, keys(book, "recent"));
+    long seed = m.getUUID().getMostSignificantBits() ^ Long.rotateLeft(m.getUUID().getLeastSignificantBits(), 23)
+        ^ p.getUUID().getLeastSignificantBits() ^ day * 0x9e3779b97f4a7c15L;
+    var offer = ErrandDeck.choose(type, voice, seed, peaceful, history, Errands::suitable);
+    var terms = new CompoundTag();
+    terms.putString("trade", type);
+    terms.putString("task", offer.request().key());
+    terms.putInt("amount", offer.amount());
+    terms.putInt("coins", offer.emeralds());
+    if (offer.gift().count() > 0) {
+      terms.putString("gift", offer.gift().item());
+      terms.putInt("units", offer.gift().count());
+    }
+    if (offers.size() >= HISTORY && !offers.contains(giver)) offers.remove(offers.getAllKeys().iterator().next());
+    offers.put(giver, terms);
+    book.put("offers", offers);
+    book.putInt("offerDay", day);
+    save(p, book);
+    return promised(p, m, terms);
+  }
+
+  private static CompoundTag promised(ServerPlayer p, Mob m, CompoundTag terms) {
+    var job = make(task(terms), m.getStringUUID(), DialogueSpeakers.nameOf(m).getString(), m.blockPosition(), dim(p));
+    job.merge(terms);
+    return job;
   }
 
   static boolean available(ServerPlayer p, Mob m, String action) {
@@ -244,7 +294,8 @@ final class Errands {
   private static boolean matches(ServerPlayer p, Mob m, String step, CompoundTag job) {
     var s = p.getPersistentData().getCompound(SESSION);
     return s.getString("npc").equals(m.getStringUUID()) && s.getString("step").equals(step)
-        && task(s.getCompound("job")) != null && (job == null || task(s.getCompound("job")) == task(job));
+        && task(s.getCompound("job")) != null && (job == null ||
+            job.getString("slip").equals(s.getCompound("job").getString("slip")));
   }
 
   private static void page(ServerPlayer p, Mob m, CompoundTag job, String step) {
@@ -282,7 +333,11 @@ final class Errands {
     String step = s.getString("step");
     if (t == null || !s.getString("npc").equals(m.getStringUUID())) return text("closed");
     int qty = job.getInt("amount");
-    if (field.equals("favorFinish")) return t.fetch() ? text("bring", qty, t.line("what")) : text("finish");
+    boolean report = !t.fetch() && ErrandDeck.REQUESTS.containsKey(t.id());
+    if (field.equals("favorFinish")) {
+      if (t.fetch()) return text("bring", qty, t.line("what"));
+      return report ? t.line("report") : text("finish");
+    }
     if (step.equals("check") || step.equals("closed") || step.equals("full") || step.equals("noRoom"))
       return text(step);
     if (step.equals("replaced")) {
@@ -290,13 +345,19 @@ final class Errands {
       return text("replacement." + GuardTalk.voice(m));
     }
     if (step.equals("yes") || step.equals("no")) {
-      int i = Math.floorMod(m.getUUID().hashCode() + t.id().hashCode(), 3);
-      return text((m instanceof Villager ? "villager." : "watch.") + step + "." + i);
+      int seed = m.getUUID().hashCode() + t.id().hashCode() + qty;
+      if (m instanceof Villager) return text("villager." + step + "." + Math.floorMod(seed, 3));
+      if (Math.floorMod(seed, 4) == 0) return text("watch." + step + "." + Math.floorMod(seed, 3));
+      return text("watch." + GuardTalk.voice(m) + "." + step + "." + ((seed >>> 2) & 1));
     }
     if (!step.equals("ask") && !step.equals("remind")) return t.line(step);
-    MutableComponent result = Component.empty().append(t.line(step)).append("\n")
-        .append(t.objective(qty).copy().withStyle(ChatFormatting.DARK_AQUA));
-    if (step.equals("remind")) result.append("  " + progress(p.getInventory().items, job) + "/" + t.need(job));
+    boolean reminder = step.equals("remind");
+    int count = reminder ? progress(p.getInventory().items, job) : 0;
+    boolean done = reminder && report && count >= t.need(job);
+    var objective = done && t.letter() ? text("wrote") : t.objective(qty);
+    MutableComponent result = Component.empty().append(t.line(done ? "askBack" : step)).append("\n")
+        .append(objective.copy().withStyle(ChatFormatting.DARK_AQUA));
+    if (reminder && !t.letter()) result.append("  " + count + "/" + t.need(job));
     return result.append("\n").append(t.pay(job).copy().withStyle(ChatFormatting.DARK_GREEN));
   }
 
@@ -363,7 +424,7 @@ final class Errands {
         if (t.fetch() && !collect(t, p.getInventory().items, t.need(job))) return;
         end(p, job, true);
         p.getInventory().setChanged();
-        p.getInventory().placeItemBackInInventory(new ItemStack(Items.EMERALD, t.emeralds()));
+        p.getInventory().placeItemBackInInventory(new ItemStack(Items.EMERALD, t.coins(job)));
         var bonus = t.bonus(job);
         if (!bonus.isEmpty()) p.getInventory().placeItemBackInInventory(bonus);
         VillageFriends.shared(p, m, VillageFriends.Kind.FAVOR);

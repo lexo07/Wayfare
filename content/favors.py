@@ -43,7 +43,9 @@ def compile_favors(groups, lang):
         'wayfare.errands.flip': 'Drag sideways or click to turn over',
         'wayfare.errands.payOne': "I'll get an emerald.",
         'wayfare.errands.payMany': "I'll get %s emeralds.",
-        'wayfare.errands.paid': "I'll get %s emeralds and %s × %s.",
+        'wayfare.errands.paid': "I'll get %s and %s × %s.",
+        'wayfare.errands.coin': '1 emerald',
+        'wayfare.errands.coins': '%s emeralds',
         'wayfare.errands.place': 'Near %s, %s, %s',
         'wayfare.errands.bagNote': "I've got %s of %s.",
         'wayfare.errands.huntNote': '%s down out of %s.',
@@ -59,7 +61,7 @@ def compile_favors(groups, lang):
         'wayfare.errands.bonus': '%s and %s × %s',
         'wayfare.errands.fetch': 'Bring %s × %s',
         'wayfare.errands.hunt': 'Defeat %s × %s',
-        'wayfare.errands.speak': 'Find a %s at least %s blocks away.',
+        'wayfare.errands.speak': '%s · at least %s blocks away',
         'wayfare.errands.away': 'At least %s blocks away',
         'wayfare.errands.targets': 'Speak to %s',
         'wayfare.errands.or': '%s or %s',
@@ -102,6 +104,24 @@ def compile_favors(groups, lang):
         'wayfare.errands.offerHint': 'Sneak + empty hand',
         'wayfare.errands.wrote': 'Message delivered',
     })
+    # Guards keep their usual manner even if the player turns the errand down.
+    for voice, (accepted, declined) in {
+        'kind': (["Thank you. Take care of yourself while you're out there.", "That's a weight off my mind. Thank you."],
+                 ["Of course. You've got enough to do.", "That's all right. I'm glad you stopped to ask."]),
+        'quiet': (["Thanks. I'll be here.", "Good. I was hoping you'd say yes."],
+                  ["All right. See you around.", "No trouble. I'll ask someone else."]),
+        'proper': (["Excellent. I'll make a note of it.", "Much obliged. I shall look forward to hearing how you got on."],
+                   ["Quite all right. Thank you for your time.", "Of course. Do have a safe journey."]),
+        'stern': (["Good. Report back to me when it's done.", "Right. If anything changes, I need to know."],
+                  ["All right. I'll make other arrangements.", "Understood. Back to my post, then."]),
+        'keen': (["You will? Great! I'll tell the others.", "Thanks! Come straight to me when you're done. I want to hear all about it."],
+                 ["Oh. Well, maybe next time!", "That's okay! I'll see who else is free."]),
+        'wry': (["Thanks. You've just spared me a long afternoon.", "I'll put in a good word for you. I know the entire night shift."],
+                ["Fair enough. I'd have asked for a bit more, myself.", "Can't blame you. I was hoping to get out of it too."]),
+    }.items():
+        for step, replies in (('yes', accepted), ('no', declined)):
+            for i, line in enumerate(replies):
+                lang[f'wayfare.errands.watch.{voice}.{step}.{i}'] = line
     for who, results in {
         'watch': {
             'yes': ["Good. If anything changes, come find me.", "I'll let the others know you're helping.", "Thanks. Take care out there."],
@@ -116,3 +136,89 @@ def compile_favors(groups, lang):
             for i, text in enumerate(lines):
                 lang[f'wayfare.errands.{who}.{k}.{i}'] = text
     return ('\n'.join(index) + '\n').encode()
+
+
+def compile_requests(groups, lang):
+    """Keep original IDs readable. A new branch has its own words and a stable target key."""
+    jobs = groups('favors.txt')
+    bases = {}
+    for owner, rows in jobs.items():
+        if owner != 'legacy':
+            for line in rows:
+                name, kind, target, *_ = line.split('|')
+                bases[name] = (owner, kind, target)
+    profiles = groups('requests.txt')
+    assert profiles.keys() == bases.keys(), profiles.keys() ^ bases.keys()
+    rules = []
+    ids = set()
+    professions = set(groups('village.txt'))
+    def variant(owner, name, row, personal=False):
+        _, kind, original = bases[name]
+        target, span, price, *words = row.split('|')
+        lo, hi, step = map(int, span.split(':'))
+        assert 1 <= lo <= hi <= (512 if kind == 'message' else 64), (name, span)
+        assert 0 < step and (hi - lo) % step == 0 and 1 <= int(price) <= 900, row
+        if target == '=':
+            assert not personal and not words
+            target = original
+            key = name
+        else:
+            assert personal or target != original
+            key = name + '.' + (owner + '.' if personal else '') + target.replace(',', '_')
+            fields = ['what', 'ask', 'remind', 'thanks', 'after', 'note']
+            if personal:
+                fields.insert(0, 'title')
+            if kind == 'message':
+                fields.extend(['tell', 'reply'])
+            for field, value in zip(fields, words, strict=True):
+                maximum = {'title': 38, 'what': 24, 'tell': 42, 'note': 146}.get(field, 138)
+                assert value and len(value) <= maximum and value == value.strip(), (key, field, value)
+                assert value.count('%') == value.count('%s') == int(field == 'note' and hi != 1), (key, field, value)
+                lang[f'wayfare.favor.{key}.{field}'] = value
+        if kind == 'message':
+            assert set(target.split(',')) <= professions and lo >= 48, (name, target)
+        elif kind == 'hunt':
+            assert target in {'skeleton','spider','creeper','undead','raiders','zombie','pillager','witch'}, row
+        else:
+            assert re.fullmatch('[a-z_]+', target)
+        assert key not in ids and (lo > 1 or hi == 1), key
+        ids.add(key)
+        rules.append('|'.join(map(str, (name, owner, kind, target, key, lo, hi, step, price))))
+
+    for name, rows in profiles.items():
+        assert rows[0].startswith('=|') and len(rows) >= 3, name
+        for row in rows:
+            variant(bases[name][0], name, row)
+    voices = groups('watch_requests.txt')
+    assert set(voices) == {'stern', 'quiet', 'kind', 'wry', 'keen', 'proper'}
+    for voice, rows in voices.items():
+        assert len(rows) >= 4
+        for line in rows:
+            name, row = line.split('|', 1)
+            assert bases[name][0] == 'watch'
+            variant('watch_' + voice, name, row, personal=True)
+    reports = groups('reports.txt')
+    assert set(reports) == {'message', 'hunt'}
+    for kind, entries in reports.items():
+        expected = {row.split('|')[4] for row in rules if row.split('|')[2] == kind}
+        for row in entries:
+            key, opening, report = row.split('|')
+            expected.remove(key)
+            assert 0 < len(opening) <= 105 and 0 < len(report) <= 42 and '%' not in row, row
+            lang[f'wayfare.favor.{key}.askBack'] = opening
+            lang[f'wayfare.favor.{key}.report'] = report
+        assert not expected, expected
+    pay = groups('thank_yous.txt')['pockets']
+    payers = set()
+    for row in pay:
+        job, low, medium, high = row.split('|')
+        assert job not in payers
+        payers.add(job)
+        for tier in (low, medium, high):
+            gifts = tier.split()
+            assert len(gifts) >= 3 and len({g.split(':')[0] for g in gifts}) == len(gifts), row
+            for gift in gifts:
+                item, amount = gift.split(':')
+                assert re.fullmatch('[a-z_]+', item) and 1 <= int(amount) <= 64, gift
+    assert payers == professions | {'watch_' + v for v in voices}, payers
+    return ('\n'.join(rules)+'\n').encode(), ('\n'.join(pay)+'\n').encode()

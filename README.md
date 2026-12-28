@@ -20,7 +20,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 640px)" srcset="docs/stats-compact.png">
-    <img src="docs/stats.png" alt="58 Errands · 13,654 Unique Lines of Dialogue · 1,000 Stories">
+    <img src="docs/stats.png" alt="58 Errands · 14,332 Unique Lines of Dialogue · 1,000 Stories">
   </picture>
 </p>
 
@@ -38,7 +38,7 @@ Put out a Serving Table and you might find a fox waiting for supper. Feed her a 
 - **275 stories from the village.** A farmer’s little brother wants to sell his first pumpkin. A guard has just found out someone’s been working double shifts. Ask what happened next time you see them.
 - **99 little moments.** Make up a secret greeting or find just the right spot to scratch a cat’s chin. They’ll remember which one you picked.
 
-Of the 13,654 lines, **9,073** are part of these stories. You’ll hear the rest when you take orders, help with errands or just stop to say hello. A line counts once even if several guests can say it. You also get **6,994 different things to ask, say or do** in the stories.
+Of the 14,332 lines, **9,073** are part of these stories. You’ll hear the rest when you take orders, help with errands or just stop to say hello. A line counts once even if several guests can say it. You also get **6,994 different things to ask, say or do** in the stories.
 
 </details>
 
@@ -162,7 +162,13 @@ A Favorite can bring you a keepsake. Read the item’s tooltip to find out why t
 
 Right-click a villager to talk or trade. Look for a gold **!** over someone who needs help. You might gather sand for a new window, carry a message to another village or clear a road of skeletons. Children have their own stories, too.
 
-Wayfare has **58 handwritten errands**. Villagers usually pick one at random based on their job. A farmer might ask for seeds, bone meal or apples. There’s a 1 in 4 chance a villager will pick from seven shared favors instead, like gathering firewood. Guards have six errands of their own.
+**Who you ask matters.** A farmer might ask for carrots, beetroot seeds or pumpkin seeds so her niece can start a garden. A quiet guard might admit their hands shake when someone gets hurt and ask for leather to make a bandage pouch they can open with one hand.
+
+There are **58 errands** with **200 different requests**. Villagers usually ask for help with their trade. About a quarter of the time, they’ll ask for something the whole village needs. Guards share some duties, and each personality has four requests of its own.
+
+One farmer might need six carrots while another needs twenty. A message might take you 80 blocks down the road or 240 blocks to the next village. Between the items, hunt targets, quantities and delivery distances, there are **1,434 combinations** before rewards.
+
+You’ll see the pay before you say yes. Longer trips, rarer supplies and tougher fights earn more emeralds. You’ll also get something from the person who asked. A farmer might throw in a pumpkin pie, while a fletcher could give you a bow or a bundle of arrows.
 
 **Each errand comes on a separate piece of paper.** You can carry up to three errands with no deadline. Each gets one of three worn notes, so it’s easy to tell them apart in your hotbar.
 

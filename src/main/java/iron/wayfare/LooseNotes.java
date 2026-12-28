@@ -163,10 +163,11 @@ public final class LooseNotes extends Screen {
     }
     if (count >= t.need(job)) write(text("report"));
     var reward = t.bonus(job);
+    int coins = t.coins(job);
     lines.add(FormattedCharSequence.EMPTY);
     write(reward.isEmpty()
-        ? text(t.emeralds()==1 ? "payOne" : "payMany", t.emeralds())
-        : text("paid", t.emeralds(), reward.getCount(), reward.getHoverName()));
+        ? text(coins == 1 ? "payOne" : "payMany", coins)
+        : text("paid", text(coins == 1 ? "coin" : "coins", coins), reward.getCount(), reward.getHoverName()));
   }
 
   // Print three quick passes of the pen on the sheet itself, following the actual name width.

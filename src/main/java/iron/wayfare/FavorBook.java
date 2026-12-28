@@ -31,6 +31,13 @@ final class FavorBook {
         var task = new Task(f[0], f[1], f[2], f[3], Integer.parseInt(f[4]), Integer.parseInt(f[5]));
         if (tasks.put(task.id, task) != null) throw new IOException(task.id);
       }
+      // Old notes use the original ID and payment. Extra requests have a permanent
+      // ID of their own, so they also work in follow-ups and on crossed-out notes.
+      for (var r : ErrandDeck.REQUESTS.values()) {
+        if (r.key().equals(r.base())) continue;
+        var task = new Task(r.key(), r.owner(), r.kind(), r.target(), r.min(), r.price(r.min()));
+        if (tasks.put(task.id, task) != null) throw new IOException(task.id);
+      }
     } catch (IOException e) {
       throw new UncheckedIOException(e);
     }
@@ -73,7 +80,8 @@ final class FavorBook {
     boolean hunt() { return kind.equals("hunt"); }
 
     Component line(String key) {
-      return Component.translatable("wayfare.favor." + id + "." + key);
+      String branch = key.equals("title") && !job.startsWith("watch_") ? ErrandDeck.baseOf(id) : id;
+      return Component.translatable("wayfare.favor." + branch + "." + key);
     }
 
     Component destination() {
@@ -98,7 +106,8 @@ final class FavorBook {
         case "creeper" -> Items.GUNPOWDER;
         case "spider" -> Items.SPIDER_EYE;
         case "skeleton" -> Items.BONE;
-        case "raiders" -> Items.CROSSBOW;
+        case "raiders", "pillager" -> Items.CROSSBOW;
+        case "witch" -> Items.GLASS_BOTTLE;
         case "wolf" -> Items.LEATHER;
         default -> Items.ROTTEN_FLESH;
       };
@@ -108,13 +117,20 @@ final class FavorBook {
       return letter() ? 1 : entry.getInt("amount");
     }
 
+    int coins(CompoundTag entry) {
+      return entry.contains("coins") ? entry.getInt("coins") : emeralds;
+    }
+
     Component pay(CompoundTag entry) {
-      var gems = emeralds == 1 ? text("one") : text("payment", emeralds);
+      int count = coins(entry);
+      var gems = count == 1 ? text("one") : text("payment", count);
       var bonus = bonus(entry);
       return bonus.isEmpty() ? gems : text("bonus", gems, bonus.getCount(), bonus.getHoverName());
     }
 
     ItemStack bonus(CompoundTag entry) {
+      if (entry.contains("gift"))
+        return new ItemStack(Cookbook.item(entry.getString("gift")), entry.getInt("units"));
       if (!entry.getBoolean("legacy")) return ItemStack.EMPTY;
       return switch (id) {
         case "ink" -> new ItemStack(Items.BOOK, 2);
@@ -132,6 +148,10 @@ final class FavorBook {
       return switch (target) {
         case "undead" -> type.is(EntityTypeTags.UNDEAD) || type.is(COMMON_UNDEAD);
         case "raiders" -> victim instanceof Raider || type.is(EntityTypeTags.RAIDERS);
+        case "pillager" -> type == EntityType.PILLAGER;
+        case "zombie" -> type == EntityType.ZOMBIE || type == EntityType.HUSK || type == EntityType.DROWNED
+            || type == EntityType.ZOMBIE_VILLAGER;
+        case "witch" -> type == EntityType.WITCH;
         case "creeper" -> type == EntityType.CREEPER;
         case "spider" -> type == EntityType.SPIDER || type == EntityType.CAVE_SPIDER;
         case "skeleton" -> type.is(EntityTypeTags.SKELETONS);

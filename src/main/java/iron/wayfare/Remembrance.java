@@ -24,7 +24,7 @@ final class Remembrance {
       return;
     }
     if (!(p.serverLevel().getEntity(id) instanceof Mob writer) || !writer.isAlive()) return;
-    String kind = job.getString("task");
+    String kind = ErrandDeck.baseOf(job.getString("task"));
     var nearby = p.serverLevel().getEntitiesOfClass(Mob.class, writer.getBoundingBox().inflate(24, 9, 24),
         m -> m != writer && m.isAlive() && !m.isBaby() && !Visits.guest(m)
             && (m instanceof Villager || GuardTalk.handles(m)));
@@ -52,7 +52,7 @@ final class Remembrance {
   static Component line(ServerPlayer p, Mob m, String part) {
     var note = held(p, m);
     if (note == null) return Component.empty();
-    String key = note.getString("task") + (note.getBoolean("bystander") ? "_other" : "");
+    String key = ErrandDeck.baseOf(note.getString("task")) + (note.getBoolean("bystander") ? "_other" : "");
     return Component.translatable("wayfare.memory." + key + "." + part);
   }
 }
