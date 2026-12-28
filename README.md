@@ -17,15 +17,13 @@
   <a href="#other-mods">Other mods</a>
 </p>
 
+<h2 align="center">13,654 Unique Lines of Dialogue &nbsp;·&nbsp; 1,000 Stories &nbsp;·&nbsp; 58 Errands</h2>
+
 <p align="center">
   <img src="docs/serving-table.png" width="800" alt="A cat, a fox and a creeper waiting at the Serving Table in a kitchen.">
 </p>
 
 Put out a Serving Table and you might find a fox waiting for supper. Feed her a few times and she may bring a friend along. Ask how the walk went and you’ll get two different answers about whose idea it was to take that shortcut.
-
-<p align="center">
-  <strong>13,654 unique lines of English dialogue &nbsp;·&nbsp; 1,000 stories to follow &nbsp;·&nbsp; 58 errands</strong>
-</p>
 
 <details>
 <summary>What’s in those 1,000 stories?</summary>
@@ -158,6 +156,8 @@ A Favorite can bring you a keepsake. Read the item’s tooltip to find out why t
 </p>
 
 Right-click a villager to talk or trade. Look for a gold **!** over someone who needs help. You might gather sand for a new window, carry a message to another village or clear a road of skeletons. Children have their own stories, too.
+
+Wayfare has **58 handwritten errands**. Villagers usually pick one at random based on their job. A farmer might ask for seeds, bone meal or apples. There’s a 1 in 4 chance a villager will pick from seven shared favors instead, like gathering firewood. Guards have six errands of their own.
 
 **Each errand comes on a separate piece of paper.** You can carry up to three errands with no deadline. Each gets one of three worn notes, so it’s easy to tell them apart in your hotbar.
 

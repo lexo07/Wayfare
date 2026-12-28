@@ -2,7 +2,7 @@
 
 ## 0.9.0
 
-Wayfare now has **1,000 stories to follow** and **13,654 unique lines of English dialogue**. [Meet the regulars](README.md#meet-the-regulars) or [see who’s on duty](README.md#guard-personalities).
+Wayfare now has **1,000 stories** and **13,654 unique lines of dialogue**. [Meet the regulars](README.md#meet-the-regulars) or [see who’s on duty](README.md#guard-personalities).
 
 ### Friends and regulars
 
