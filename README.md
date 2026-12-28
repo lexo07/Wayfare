@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>Minecraft Java 1.21.1 &nbsp;·&nbsp; NeoForge &nbsp;·&nbsp; Singleplayer and multiplayer</strong><br>
-  <a href="https://github.com/lexo07/Wayfare/releases"><strong>GitHub downloads</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/lexo07/Wayfare/releases/tag/v0.9"><strong>Download Wayfare 0.9 Beta</strong></a> &nbsp;·&nbsp;
   <a href="#serving-table">Serving Table</a> &nbsp;·&nbsp;
   <a href="#meet-the-regulars">Regulars</a> &nbsp;·&nbsp;
   <a href="#friendship">Friendship</a> &nbsp;·&nbsp;
@@ -44,7 +44,7 @@ Of the 14,332 lines, **9,073** are part of these stories. You’ll hear the rest
 
 **To play**, install Wayfare and [RPG Dialogue](https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue) 1.1.4 or newer in the 1.x series on both the client and server. Use Minecraft 1.21.1 and NeoForge 21.1.244 or later in the 21.1 series.
 
-[What’s new in Wayfare 0.9.0](CHANGELOG.md)
+[What’s new in Wayfare 0.9 Beta](CHANGELOG.md)
 
 ## Serving Table
 
@@ -81,7 +81,7 @@ To try something new, hold a different prepared meal in either hand. Choose **Ca
 ### Order Ticket
 
 <p align="center">
-  <img src="docs/order-ticket.png" width="684" alt="Scout’s Order Ticket lists bread, a beef patty, cabbage, a tomato and an onion. Green numbers show which ingredients you have.">
+  <img src="docs/order-ticket.png" width="800" alt="Scout’s Order Ticket lists bread, a beef patty, cabbage, a tomato and an onion. Green numbers show which ingredients you have.">
 </p>
 
 Your first order comes with a ticket. **One ticket holds all your current orders.** Keep it in your offhand to check the recipe while you cook. If you lose it, craft another with paper, leather and string.
@@ -114,8 +114,8 @@ Two wolves can have very different ideas about what counts as polite. One might 
 <summary>How did Lady Bea and Bram meet?</summary>
 
 <p align="center">
-  <img src="docs/lady-bea.png" width="700" alt="Lady Bea remembers tearing her best coat on a thorn. She still admires Bram’s neat stitches.">
-  <img src="docs/bram.png" width="700" alt="Bram says he couldn’t stand to watch Lady Bea trying to hold her coat together with string.">
+  <img src="docs/lady-bea.png" width="800" alt="Lady Bea remembers tearing her best coat on a thorn. She still admires Bram’s neat stitches.">
+  <img src="docs/bram.png" width="800" alt="Bram says he couldn’t stand to watch Lady Bea trying to hold her coat together with string.">
 </p>
 
 Ask Bram about the coat next time they come in. Lady Bea would quite like a pocket.
@@ -127,7 +127,7 @@ Ask Bram about the coat next time they come in. Lady Bea would quite like a pock
 Ask a guest about their day. You might find out why they’re scared to use their best teacup or how they lost a pie contest. On their next visit, ask how it went. Your answer can change the ending when they come back a third time.
 
 <p align="center">
-  <img src="docs/garrick.gif" width="800" alt="When the cook says they’ve been too busy to eat, Garrick offers to handle anyone who complains about the wait.">
+  <img src="docs/garrick.gif" width="800" alt="Garrick finds two names on his old lunch pail. He remembers the sandwiches his son used to bring him in the fields.">
 </p>
 
 The hearts under each portrait track your friendship. A **Stranger** can become an **Acquaintance**, a **Regular**, a **Friend**, a **Close Friend** and a **Best Friend**.
@@ -140,7 +140,7 @@ The hearts under each portrait track your friendship. A **Stranger** can become 
 **Best Friends** can stop by in Survival just to see you. You can talk, ask them to stay a little longer or say goodbye. Sometimes they bring you a snack. These visits leave the Serving Table free and never cost you a heart for taking your time.
 
 <p align="center">
-  <img src="docs/visit.png" width="800" alt="Lady Bea brings pumpkin pie and catches up on news of Bram.">
+  <img src="docs/visit.png" width="800" alt="Lady Bea brings pumpkin pie. You can ask her how Bram is doing.">
 </p>
 
 A close friend might leave you a message. Turn past the orders on your ticket to read the last eight.
@@ -157,7 +157,7 @@ A Favorite can bring you a keepsake. Read the item’s tooltip to find out why t
 ## Village errands
 
 <p align="center">
-  <img src="docs/window.png" width="800" alt="Rosa offers two emeralds for 16 sand so she can make a larger window for a friend who sews.">
+  <img src="docs/window.png" width="800" alt="Rosa offers two emeralds and five bricks for 12 sand. She wants to make a larger window for a friend who sews.">
 </p>
 
 Right-click a villager to talk or trade. Look for a gold **!** over someone who needs help. You might gather sand for a new window, carry a message to another village or clear a road of skeletons. Children have their own stories, too.
@@ -173,7 +173,7 @@ You’ll see the pay before you say yes. Longer trips, rarer supplies and toughe
 **Each errand comes on a separate piece of paper.** You can carry up to three errands with no deadline. Each gets one of three worn notes, so it’s easy to tell them apart in your hotbar.
 
 <p align="center">
-  <img src="docs/errand-note.gif" width="612" alt="Nell’s handwritten request for wool turns over to show where to find her, how much wool you have and what she’ll pay.">
+  <img src="docs/errand-note.gif" width="800" alt="Nell’s handwritten request for wool turns over to show where to find her, how much wool you have and what she’ll pay.">
 </p>
 
 Right-click a note to read it. **Drag sideways** to turn it over. A click or the **Space** key works too. The back shows where you met, your progress and the reward. A green **?** means you can turn in the errand. Check back later to hear how it went.

@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.0
+## [0.9 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9)
 
 Wayfare now has **1,000 stories** and **14,332 unique lines of dialogue**. [Meet the regulars](README.md#meet-the-regulars) or [see who’s on duty](README.md#guard-personalities).
 
@@ -31,63 +31,3 @@ Wayfare now has **1,000 stories** and **14,332 unique lines of dialogue**. [Meet
 - Kept unfinished village conversations through player deaths, job changes and children growing up.
 - A story shared by two guests advances once per outing, even if you hear both sides.
 - Added **Social visits (%)** to the settings. The default is a 22% chance between orders when a close enough friend is available. Set it to 0 to turn it off.
-
-## [0.8.1](https://github.com/lexo07/Wayfare/releases/tag/v0.8.1)
-
-### Features
-
-- Expanded guest conversations from 96 to 500 stories. What you hear depends on the visitor, your friendship and what’s happening around you.
-- Guests can ask about your day and check in next time. When two friends visit together, you can hear both sides of the same story.
-- Close friends can leave you messages. Flip past your orders on the Order Ticket to read the last eight.
-- Added conversations and friendship hearts for villagers, children and guards. Talk on different days, follow up on a story or help with an errand to earn hearts.
-- You can talk to villagers and trade with them without RPG Villagers. Wayfare still requires RPG Dialogue 1.1.4 or later in the 1.x series.
-- Added 58 errands, including six for village guards. Gather supplies, deliver messages or hunt mobs. Visit again later to hear how it went.
-- Carry up to three errands at once, with no time limit. Each one gets its own handwritten note. A gold **!** marks a new request and a green **?** shows where to turn it in.
-- Drag a note sideways, click it or press **Space** to turn it over. The back shows your progress, payment and where to return.
-- Right-click a note to read it. If you lose it, ask the villager or guard who gave it to you for another copy. You keep your progress.
-- Wayfare can pick up supported unfinished errands after you remove RPG Errands.
-- With Guard Villagers installed, sneak and right-click a guard with an empty main hand. Ask them to escort you, guard a spot or return to their post. Willing guards can follow you without Hero of the Village. Some may refuse.
-- Added a Village settings tab for errands, markers, guard conversations, patrols and escorts.
-- The Order Ticket now looks like handmade paper. Notes and tickets rustle when you pick them up, bend them or turn a page.
-- With Punchy installed, the ticket sways as you sidestep and settles back into your hand when you land.
-
-### Bug Fixes
-
-- Fixed friendship hearts sometimes missing when you opened a conversation.
-- Fixed villagers repeating a follow-up you’d already heard and guests forgetting your answer if you skipped a visit.
-- Rewrote unclear greetings, conversations and requests. Errand notes now match what the villager asked for.
-- Fixed JEI items and controls covering the Order Ticket at crafting tables and other workstations.
-
-## [1.7.3](https://github.com/lexo07/Wayfare/releases/tag/v1.7.3)
-
-### Serving Table
-
-- Setting a Serving Table now attracts guests without a bed, including in Creative.
-- Fixed the first visit ignoring your settings. Changing the interval also updates the current countdown. Check it with `/wayfare status`.
-- Up to three visitors now line up in front of the table. The next guest waits until the one ahead finishes eating.
-- Guests take turns calling out their orders so you can read the words above their heads.
-- Fixed visitors getting stuck on paths, snow and lower slabs.
-
-### Conversations and rewards
-
-- Added 96 conversations with follow-up questions. Returning guests remember which advice you gave them.
-- Guests have new lines for ordering, waiting, trading and making up after a rough start.
-- Added 84 optional goodbye exchanges. You can check in with a shy guest, tease a friend or apologize for a long wait.
-- Extra servings, difficult meals and tips now pay out in items that fit the visitor.
-
-## 1.7.2
-
-- Order Tickets render faster in either hand with Punchy! installed.
-- Turning back to an order reuses the previous page. Ingredient counts still update as you cook.
-
-## 1.7.1
-
-- Right-click a ticket in either hand to free your cursor. Click the printed arrows to turn pages, click ingredients to see their recipes and use the mouse wheel to scroll.
-- The order number and visitor’s name now sit together in the middle of the ticket header.
-
-## 1.7.0
-
-- Visitors walk up to you or your Serving Table and head home after their meal.
-- Guests are less likely to order a dish you’ve just served.
-- Hold an Order Ticket in either hand and right-click to take a closer look. With Punchy! installed, the ticket follows your hand as you draw it and put it away.
-- Payment goes straight into your inventory. If you’re out of space, the rest lands at your feet.

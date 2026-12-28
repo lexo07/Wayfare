@@ -11,7 +11,7 @@ Put the NeoForge 1.21.1 JARs in `libs/` or use `-PmodsDir` to point to an existi
 | Integration | Versions |
 | --- | --- |
 | Dialogue and guards | RPG Dialogue 1.1.4, Guard Villagers 2.4.14 |
-| Hands-On workstations | Diegesis 1.0.0-beta.33, Hands-On Delight 1.11.1, Hands-On Vanilla 1.6.1 |
+| Hands-On workstations | Diegesis 1.0.0-beta.35, Hands-On Delight 1.11.1, Hands-On Vanilla 1.6.3 |
 | Cooking and seasons | Farmer’s Delight 1.3.4, Vinery 1.5.7, Serene Seasons 10.1.0.3 |
 | Order Ticket | Punchy 3.2c, Just Enough Items 19.76.1.484 |
 | Libraries | Architectury 13.0.12, Cloth Config 15.0.166 |
@@ -32,10 +32,11 @@ From the repository root, run the command for your system. Omit the `-PmodsDir` 
 ./gradlew build -Ppython=python3 "-PmodsDir=/path/to/instance/mods"
 ```
 
-The finished JAR is in `build/libs/`. The build runs two checks that don’t need a Minecraft client.
+The finished JAR is in `build/libs/`. The build runs three checks that don’t need a Minecraft client.
 
 - `verifyStories` checks story selection across guest types, personalities, interests and friendship ranks. It checks rotation before the pool runs out, every pairing of guest personalities and the mix of village topics for each profession and guard personality.
 - `verifyNoteMotion` checks turning a note in both directions, stopping partway, changing direction, grabbing it mid-turn and using the keyboard.
+- `verifyErrands` checks the selection and rotation of requests for villagers and guards.
 
 ## Editing dialogue
 
@@ -78,7 +79,7 @@ The physical item identifies a single errand. Its paper design stays with that e
 
 ## Counting dialogue
 
-Run `python content/count_dialogue.py build/libs/wayfare-neoforge-1.21.1-0.9.0.jar` on the finished build. Use the new filename when you change the version.
+Run `python content/count_dialogue.py build/libs/wayfare-neoforge-1.21.1-0.9.jar` on the finished build. Use the new filename when you change the version.
 
 Every guest story, village story, shared outing and little moment counts once. The two sides of a conversation, later visits and alternate endings all belong to the same story. The counter checks for duplicate openings and checks the guest IDs against the story index.
 
