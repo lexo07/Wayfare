@@ -119,6 +119,8 @@ final class TicketPrint extends AbstractTexture {
     if (row < 0 || row >= SHOWN || sheet.page() == null) return false;
     var source = sheet.page().source();
     if (source != null) return row == SHOWN - 1 && source.recipe != null;
+    var crop = sheet.page().crop();
+    if (crop != null) return row == SHOWN - 1 && crop.recipe != null;
     return row + sheet.offset() < sheet.page().rows().size();
   }
 

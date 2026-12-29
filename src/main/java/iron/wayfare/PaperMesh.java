@@ -9,6 +9,7 @@ import com.pockyl.diegesis.platform.ClientPlatform;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.renderer.*;
 import net.minecraft.client.renderer.texture.OverlayTexture;
+import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.*;
 import org.joml.Matrix4f;
@@ -283,10 +284,9 @@ final class PaperMesh implements Ink {
   }
 
   @Override
-  public void water(int x, int y, int size) {
-    var sprite = SourceCard.waterSprite();
+  public void sprite(TextureAtlasSprite sprite, int x, int y, int size, int color) {
     image(sprite.atlasLocation(), x, y, size, size, sprite.getU0(), sprite.getV0(),
-        sprite.getU1(), sprite.getV1(), 0xff3f76e4);
+        sprite.getU1(), sprite.getV1(), color);
   }
 
   @Override

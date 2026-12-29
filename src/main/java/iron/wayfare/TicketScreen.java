@@ -6,6 +6,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.*;
+import net.minecraft.client.renderer.texture.TextureAtlasSprite;
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -25,9 +26,9 @@ public final class TicketScreen {
     Page step(ItemStack stack) { return steps.get(stack.getItem()); }
   }
 
-  record Page(ItemStack stack, int count, String station, List<Line> rows, SourceCard source) {
+  record Page(ItemStack stack, int count, String station, List<Line> rows, SourceCard source, CropCard crop) {
     Page(ItemStack stack, int count, String station, List<Line> rows) {
-      this(stack, count, station, rows, null);
+      this(stack, count, station, rows, null, null);
     }
 
     static Page parse(CompoundTag tag) {
@@ -53,7 +54,10 @@ public final class TicketScreen {
           Page step = child.contains("rows") ? parse(child) : null;
           if (guide != null) {
             step = new Page(icon, Cookbook.containers(amount, unit), guide.station(),
-                List.of(), new SourceCard(guide, step));
+                List.of(), new SourceCard(guide, step), null);
+          } else if (unit.isEmpty()) {
+            var crop = CropCard.forItem(item, step);
+            if (crop != null) step = new Page(icon, amount, "Wild crops", List.of(), null, crop);
           }
           if (step != null) steps.put(item, step);
         }
@@ -113,6 +117,10 @@ public final class TicketScreen {
   }
 
   static void receive(CompoundTag data) {
+    if (data.contains(CropLocations.KEY, Tag.TAG_COMPOUND)) {
+      CropCard.load(data.getCompound(CropLocations.KEY));
+      return;
+    }
     if (data.contains(Keepsakes.KEY)) {
       notes.clear();
       former = null;
@@ -184,6 +192,7 @@ public final class TicketScreen {
 
   @SubscribeEvent
   public static void logout(ClientPlayerNetworkEvent.LoggingOut e) {
+    CropCard.clear();
     orders.clear();
     notes.clear();
     select(null);
@@ -336,7 +345,11 @@ public final class TicketScreen {
     void crop(ResourceLocation texture, int x, int y, int width, int height,
         int u, int v, int w, int h, int textureWidth, int textureHeight);
 
-    void water(int x, int y, int size);
+    void sprite(TextureAtlasSprite sprite, int x, int y, int size, int color);
+
+    default void water(int x, int y, int size) {
+      sprite(SourceCard.waterSprite(), x, y, size, 0xff3f76e4);
+    }
   }
 
   record GuiInk(GuiGraphics g, TicketPrint printer) implements Ink {
@@ -366,8 +379,9 @@ public final class TicketScreen {
       g.blit(texture, x, y, width, height, u, v, w, h, textureWidth, textureHeight);
     }
 
-    public void water(int x, int y, int size) {
-      g.blit(x, y, 0, size, size, SourceCard.waterSprite(), 63 / 255f, 118 / 255f, 228 / 255f, 1f);
+    public void sprite(TextureAtlasSprite sprite, int x, int y, int size, int color) {
+      g.blit(x, y, 0, size, size, sprite, (color >> 16 & 255) / 255f,
+          (color >> 8 & 255) / 255f, (color & 255) / 255f, 1f);
     }
 
     public void icon(ItemStack item, int x, int y, int size) {
@@ -562,6 +576,12 @@ public final class TicketScreen {
     if (stop < 75) return;
     g.start(69);
     for (int i = 14; i < 130; i += 5) rect(g, i, 63, 3, 1, 0xffcaab7a);
+    if (sheet.crop != null) {
+      g.end();
+      sheet.crop.paint(g, stop, view.offset, my, hover);
+      footer(g, view, stop, mx, my);
+      return;
+    }
     boolean more = sheet.rows.size() > SHOWN;
     String station = sheet.station.isEmpty() ? "Order" : sheet.station;
     label(g, station, 14, 67, more ? 83 : 116, RUST);
@@ -656,7 +676,8 @@ public final class TicketScreen {
     if (!expand && line.options.size() <= 1 && mc().font.width(name) <= width) return;
     hover.add(Component.literal(name + "  " + amount));
     if (expand)
-      hover.add(Component.literal("Click for " + line.step(stack).station)
+      hover.add(Component.literal(line.step(stack).crop != null ? "Click to see where it grows"
+              : "Click for " + line.step(stack).station)
           .withStyle(net.minecraft.ChatFormatting.YELLOW));
     if (line.options.size() > 1) {
       hover.add(Component.literal("Right-click for alternatives")
@@ -771,7 +792,9 @@ public final class TicketScreen {
     }
     if (page == null) return;
     int delta = amount < 0 ? 1 : -1;
-    if (!small() && v >= 64 && v < FOOT && page.rows.size() > SHOWN) scroll(delta);
+    if (!small() && v >= 64 && v < FOOT && page.crop != null) {
+      if (former == null) offset = page.crop.move(offset, v, delta, true);
+    } else if (!small() && v >= 64 && v < FOOT && page.rows.size() > SHOWN) scroll(delta);
     else cycle(delta);
   }
 
@@ -826,6 +849,16 @@ public final class TicketScreen {
 
   static boolean recipeClick(float v, int button) {
     if (page == null || former != null || v >= FOOT || (inHand() && letter >= 0)) return false;
+    if (page.crop != null && v >= 64) {
+      if (v >= SourceCard.LINK && page.crop.recipe != null)
+        return button == 0 && enter(page.crop.recipe);
+      if (button != 0 && button != 1) return false;
+      int next = page.crop.move(offset, v, button == 0 ? 1 : -1, false);
+      if (next == offset) return false;
+      offset = next;
+      PaperSounds.flex();
+      return true;
+    }
     if (v < START) {
       if (button == 0 && v >= 40 && v < 64 && !previous.isEmpty()) {
         var back = previous.pop();

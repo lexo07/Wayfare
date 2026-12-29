@@ -468,6 +468,7 @@ final class Cookbook {
         || k.endsWith("_colony") || k.endsWith("_ore")
         || k.endsWith("_crate") || k.endsWith("_sack") || k.endsWith("_bag")
         || k.endsWith("_bale") || k.endsWith("_basket") || k.endsWith("_bundle")
+        || k.equals("farm_and_charm:oat_ball") || k.equals("farm_and_charm:barley_ball")
         || k.equals("minecraft:hay_block") || k.endsWith("_block");
   }
 }

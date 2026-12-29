@@ -1,8 +1,18 @@
 # Changelog
 
-## [0.9 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9)
+## [0.9.1 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9.1)
 
-**Already playing 0.9?** Replace the old JAR on both the client and server. The updated file has the same name.
+### Finding wild crops
+
+- Click a crop on an Order Ticket to see the wild plant, the biomes where it can grow and a tip for finding or harvesting it. For example, look for wild rice in shallow water.
+- If more than one plant gives you the same ingredient, click the picture to switch plants. Scroll over the biome list for more locations.
+- The ticket uses your server’s biome settings. It covers Farmer’s Delight, Farm & Charm, Vinery, Brewery, HerbalBrews, Candlelight, Beachparty, Farmer’s Respite, Cultural Delights and Rustic Delight.
+- You can still open a recipe from the bottom of the crop page. Click the ingredient at the top to go back.
+- Fixed a recipe loop for Farm & Charm oats and barley. The ticket now points you to the wild grain instead of a storage bundle.
+
+Install 0.9.1 on both the client and server. Existing tickets work after the update.
+
+## [0.9 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9)
 
 ### Order Tickets
 

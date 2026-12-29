@@ -8,8 +8,9 @@
 
 <p align="center">
   <strong>Minecraft Java 1.21.1 &nbsp;·&nbsp; NeoForge &nbsp;·&nbsp; Client and server</strong><br>
-  <a href="https://github.com/lexo07/Wayfare/releases/tag/v0.9">Download 0.9 Beta</a> &nbsp;·&nbsp;
-  <a href="https://www.curseforge.com/minecraft/mc-mods/wayfare/gallery">CurseForge gallery</a> &nbsp;·&nbsp;
+  <a href="https://github.com/lexo07/Wayfare/releases/tag/v0.9.1">Download 0.9.1 Beta</a> &nbsp;·&nbsp;
+  <a href="https://www.curseforge.com/minecraft/mc-mods/wayfare">CurseForge</a> &nbsp;·&nbsp;
+  <a href="https://www.curseforge.com/minecraft/mc-mods/wayfare/gallery">Gallery</a> &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -68,10 +69,18 @@ Your first order comes with a ticket. Keep it in your offhand to see the recipe 
 | Switch orders | Click the arrows at the bottom. |
 | Read a longer recipe | Scroll with the mouse wheel. |
 | Find or make an ingredient | Click a row with an arrow. Click the item at the top to go back. |
+| Find a wild crop | Click the crop. Scroll over the biome list to see more places. |
 | Find a substitute | Right-click the ingredient, then click the new choice for its instructions. |
 | Put the ticket away | Click outside the paper or press Esc. |
 
-Click a milk bucket to see how to milk a cow, or a honey bottle to see what to take to a hive. For mob drops, look at the tool beside the animal. An **iron sword** marks a regular drop. An **iron knife** marks a special cut, like ham from a pig in Farmer’s Delight.
+**Where does it grow?** Click rice to see the tall stalks to look for in shallow water. The ticket lists biomes from your world. If two mods add wild carrots, click the plant to switch between them. When there’s also a recipe, click the workstation at the bottom to open it.
+
+<p align="center">
+  <a href="docs/tickets/wild-rice.png"><img src="docs/tickets/wild-rice.png" width="48%" alt="Wild rice from Farmer’s Delight with its shallow water hint and biome list."></a>
+  <a href="docs/tickets/wild-corn.png"><img src="docs/tickets/wild-corn.png" width="48%" alt="Wild corn from Farm &amp; Charm shown from stalk to tassel."></a>
+</p>
+
+**What should I bring?** Click a milk bucket to see how to milk a cow, or a honey bottle to see what to take to a hive. For mob drops, look at the tool beside the animal. An **iron sword** marks a regular drop. An **iron knife** marks a special cut, like ham from a pig in Farmer’s Delight.
 
 <details>
 <summary>See the tickets for milk, ham, salmon and fire dragon flesh</summary>
@@ -183,6 +192,8 @@ A willing guard can join you without Hero of the Village. Some want to know you 
 - **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - keeps the ticket in view at a crafting table.
 - **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - shows the ticket beside a cutting board, cooking pot or skillet.
 - **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - shows the ticket beside the Farm & Charm mincer and Candlelight cooking pan.
+- **Farmer’s Delight, Farmer’s Respite, Cultural Delights and Rustic Delight** - see the wild plants that give you an ingredient or its seeds.
+- **Let’s Do** - find crops from Farm & Charm, grapes and fruit trees from Vinery, and wild ingredients from Brewery, HerbalBrews, Beachparty and Candlelight. The ticket also recognizes fruit trees from Let’s Do Dynamic Trees.
 - **Create** - tickets show the machine and how much liquid the recipe needs.
 - **Bountiful Fares** - tickets show when to use the Gristmill or Fermentation Vessel.
 - **Tide** - whole fish appear on the ticket just as they look in your inventory.

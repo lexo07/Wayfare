@@ -37,7 +37,7 @@ The finished JAR is in `build/libs/`. The build runs four checks that don’t ne
 - `verifyStories` checks story selection across guest types, personalities, interests and friendship ranks. It checks rotation before the pool runs out, every pairing of guest personalities and the mix of village topics for each profession and guard personality.
 - `verifyNoteMotion` checks turning a note in both directions, stopping partway, changing direction, grabbing it mid-turn and using the keyboard.
 - `verifyErrands` checks the selection and rotation of requests for villagers and guards.
-- `verifyIngredients` checks the tools and pictures on Order Tickets for gathering, fishing and mob drops. It also checks that ingredients like minced beef keep their preparation steps.
+- `verifyIngredients` checks the tools and pictures on Order Tickets for gathering, fishing and mob drops. It checks wild plants, seeds and shared harvests, and makes sure prepared foods keep their recipes.
 
 ## Editing dialogue
 
@@ -78,9 +78,15 @@ Add the task under the appropriate profession in [favors.txt](content/favors.txt
 
 The physical item identifies a single errand. Its paper design stays with that errand across saves. The Order Ticket holds meal orders and messages from friends.
 
+## Adding a wild crop
+
+In [WildCrops.java](src/main/java/iron/wayfare/WildCrops.java), match the placed feature to the wild block and the ingredients it supplies. Use the block’s own item model or point to a ripe block texture. Check the wild block’s loot table before writing the hint. Some plants drop seeds that players have to grow first.
+
+The server reads the biome placements after NeoForge applies biome modifiers. The client gets that list when it joins and after a data reload. To check a new crop in game, open an order that uses it. Verify the plant picture, biome pages and any recipe link. If two mods supply the same ingredient, check both plants and then return to the original order.
+
 ## Counting dialogue
 
-Run `python content/count_dialogue.py build/libs/wayfare-neoforge-1.21.1-0.9.jar` on the finished build. Use the new filename when you change the version.
+Run `python content/count_dialogue.py build/libs/wayfare-neoforge-1.21.1-0.9.1.jar` on the finished build. Use the new filename when you change the version.
 
 Every guest story, village story, shared outing and little moment counts once. The two sides of a conversation, later visits and alternate endings all belong to the same story. The counter checks for duplicate openings and checks the guest IDs against the story index.
 

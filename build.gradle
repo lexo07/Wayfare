@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.49-beta'
 }
 
-version = '0.9'
+version = '0.9.1'
 group = 'io.github.lexlavelock'
 base.archivesName = 'wayfare-neoforge-1.21.1'
 

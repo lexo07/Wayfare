@@ -344,6 +344,7 @@ public final class Wayfare {
     Pantry.byIngredient.clear();
     Pantry.foods.clear();
     Cookbook.clear();
+    CropLocations.clear();
     Meals.clear();
     Tastes.clear();
     Patience.clear();
@@ -355,6 +356,7 @@ public final class Wayfare {
     if (e.getPlayer() == null) {
       Menu.refresh(e.getPlayerList().getServer());
       for (ServerPlayer p : e.getPlayerList().getPlayers()) {
+        PacketDistributor.sendToPlayer(p, CropLocations.update());
         Chits.check(p, true);
         Errands.sync(p);
       }
@@ -378,6 +380,7 @@ public final class Wayfare {
       Errands.restoreNotes(p);
       LegacyErrands.migrate(p);
       Errands.sync(p);
+      PacketDistributor.sendToPlayer(p, CropLocations.update());
       Chits.check(p, true);
     }
   }

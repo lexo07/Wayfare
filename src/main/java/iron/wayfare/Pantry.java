@@ -36,6 +36,7 @@ final class Pantry {
     byIngredient.clear();
     foods.clear();
     Cookbook.clear();
+    CropLocations.index(server);
     Cookbook.boards();
     for (var h : server.getRecipeManager().getRecipes()) {
       try {
