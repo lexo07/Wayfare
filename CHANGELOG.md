@@ -10,6 +10,14 @@
 - You can still open a recipe from the bottom of the crop page. Click the ingredient at the top to go back.
 - Fixed a recipe loop for Farm & Charm oats and barley. The ticket now points you to the wild grain instead of a storage bundle.
 
+### Mob drops and gathering
+
+- Left-click an ingredient on an Order Ticket to see where it comes from and what to bring. Right-click the ingredient to cycle through substitutes.
+- For milk, right-click an adult cow with an empty bucket. For water, use the bucket on a water source.
+- For honey, right-click a full beehive or bee nest with a glass bottle. Use shears for honeycomb. Campfire smoke keeps the bees calm.
+- An iron sword beside a mob marks a regular drop, like beef from a cow. An iron knife marks a special drop. In Farmer’s Delight, killing a pig or hoglin with a knife gives you a chance to get ham.
+- Cuts of meat show the animal’s face. Whole fish, squid and snails use their item icons.
+
 Install 0.9.1 on both the client and server. Existing tickets work after the update.
 
 ## [0.9 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9)
