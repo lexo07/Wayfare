@@ -116,8 +116,10 @@ final class TicketPrint extends AbstractTexture {
 
   boolean gold() { return sheet.order() != null && sheet.order().hearts() == Regulars.FAVORITE; }
   boolean hasRow(int row) {
-    return row >= 0 && row < SHOWN && sheet.page() != null
-        && row + sheet.offset() < sheet.page().rows().size();
+    if (row < 0 || row >= SHOWN || sheet.page() == null) return false;
+    var source = sheet.page().source();
+    if (source != null) return row == SHOWN - 1 && source.recipe != null;
+    return row + sheet.offset() < sheet.page().rows().size();
   }
 
   private void print(Sheet view) {

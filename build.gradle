@@ -67,3 +67,10 @@ def verifyErrands = tasks.register('verifyErrands', JavaExec) {
     maxHeapSize = '128m'
 }
 check.dependsOn verifyErrands
+
+def verifyIngredients = tasks.register('verifyIngredients', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output
+    mainClass = 'iron.wayfare.IngredientSources'
+}
+check.dependsOn verifyIngredients

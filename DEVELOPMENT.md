@@ -32,11 +32,12 @@ From the repository root, run the command for your system. Omit the `-PmodsDir` 
 ./gradlew build -Ppython=python3 "-PmodsDir=/path/to/instance/mods"
 ```
 
-The finished JAR is in `build/libs/`. The build runs three checks that don’t need a Minecraft client.
+The finished JAR is in `build/libs/`. The build runs four checks that don’t need a Minecraft client.
 
 - `verifyStories` checks story selection across guest types, personalities, interests and friendship ranks. It checks rotation before the pool runs out, every pairing of guest personalities and the mix of village topics for each profession and guard personality.
 - `verifyNoteMotion` checks turning a note in both directions, stopping partway, changing direction, grabbing it mid-turn and using the keyboard.
 - `verifyErrands` checks the selection and rotation of requests for villagers and guards.
+- `verifyIngredients` checks the tools and pictures on Order Tickets for gathering, fishing and mob drops. It also checks that ingredients like minced beef keep their preparation steps.
 
 ## Editing dialogue
 

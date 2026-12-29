@@ -67,9 +67,23 @@ Your first order comes with a ticket. Keep it in your offhand to see the recipe 
 | Read it up close | Right-click with the ticket in hand. |
 | Switch orders | Click the arrows at the bottom. |
 | Read a longer recipe | Scroll with the mouse wheel. |
-| Make an ingredient | Click its arrow. Click the dish to go back. |
-| Find a substitute | Right-click the ingredient. |
+| Find or make an ingredient | Click a row with an arrow. Click the item at the top to go back. |
+| Find a substitute | Right-click the ingredient, then click the new choice for its instructions. |
 | Put the ticket away | Click outside the paper or press Esc. |
+
+Click a milk bucket to see how to milk a cow, or a honey bottle to see what to take to a hive. For mob drops, look at the tool beside the animal. An **iron sword** marks a regular drop. An **iron knife** marks a special cut, like ham from a pig in Farmer’s Delight.
+
+<details>
+<summary>See the tickets for milk, ham, salmon and fire dragon flesh</summary>
+
+<p align="center">
+  <a href="docs/tickets/milk.png"><img src="docs/tickets/milk.png" width="48%" alt="An empty bucket and a cow for milk."></a>
+  <a href="docs/tickets/ham.png"><img src="docs/tickets/ham.png" width="48%" alt="A pig and an iron knife for Farmer’s Delight ham."></a>
+  <a href="docs/tickets/salmon.png"><img src="docs/tickets/salmon.png" width="48%" alt="Raw salmon with instructions for hunting or fishing."></a>
+  <a href="docs/tickets/fire-dragon.png"><img src="docs/tickets/fire-dragon.png" width="48%" alt="A fire dragon and instructions for collecting its meat with an empty hand."></a>
+</p>
+
+</details>
 
 If you lose the ticket, craft another with paper, leather and string. When you serve the meal, the guest eats and drops your payment. A wolf might bring wool or bones. A skeleton might offer arrows. More involved recipes pay better.
 
@@ -169,6 +183,10 @@ A willing guard can join you without Hero of the Village. Some want to know you 
 - **[Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)** - keeps the ticket in view at a crafting table.
 - **[Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)** - shows the ticket beside a cutting board, cooking pot or skillet.
 - **[Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)** - shows the ticket beside the Farm & Charm mincer and Candlelight cooking pan.
+- **Create** - tickets show the machine and how much liquid the recipe needs.
+- **Bountiful Fares** - tickets show when to use the Gristmill or Fermentation Vessel.
+- **Tide** - whole fish appear on the ticket just as they look in your inventory.
+- **Ice and Fire** - tickets use the bestiary portraits for all three dragons and explain how to collect their meat.
 - **[Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)** - the season helps guests decide what to order.
 - **[Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers)** - befriend guards, run errands and ask for protection. Use 2.4.14 or newer in the 2.x series.
 - **[RPG Villagers](https://www.curseforge.com/minecraft/mc-mods/rpg-villagers)** - choose **Any news from the village?** to start a Wayfare conversation. Use 1.3.3 or newer in the 1.x series.

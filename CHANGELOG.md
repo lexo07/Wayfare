@@ -2,6 +2,17 @@
 
 ## [0.9 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9)
 
+**Already playing 0.9?** Replace the old JAR on both the client and server. The updated file has the same name.
+
+### Order Tickets
+
+- Click an ingredient to see where to find it and what to bring. Milk shows a cow and an empty bucket. Honey shows a full hive and a glass bottle.
+- An iron sword marks a regular mob drop. An iron knife marks a special cut, like ham from a pig in Farmer’s Delight.
+- Whole fish, squid and snails use their item icons. Cuts of meat show the animal’s face. Fire, ice and lightning dragons use their portraits from the Ice and Fire bestiary.
+- Right-click an ingredient to cycle through substitutes. Left-click your choice to open its own instructions.
+- Fixed recipe loops and misleading steps, like sending you to an apple press for honey or asking you to unpack crops from a crate.
+- Fixed missing liquids and amounts in Create recipes. Tickets now show the knife for Farm & Charm cutting boards and the right workstation for milling and fermenting in Bountiful Fares.
+
 ### Visitors
 
 - Added 72 stories that pick up again over three visits. Your replies can lead to four endings.
@@ -11,13 +22,13 @@
 
 ### Village errands
 
-- Expanded the 58 errands to 200 requests. You can see the payment and gift before you accept.
+- The 58 errands now have 200 written requests. Items, amounts, targets and delivery distances vary. Tougher jobs pay more, and you can see the payment and gift before you accept.
 - A replacement note keeps your progress. If the person who gave you an errand dies, their name is crossed out and the slot opens up.
 - Villagers no longer offer hunts on Peaceful.
 
 ### Fixes
 
-- Guests now pause their wait while you’re in a Wayfare conversation, including everyone else in line.
+- Everyone in line stops losing patience while you’re in a Wayfare conversation.
 - Talking to both guests about the same outing now advances their story only once.
 - Unfinished village conversations survive job changes and children growing up.
 

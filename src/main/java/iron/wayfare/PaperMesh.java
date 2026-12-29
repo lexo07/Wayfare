@@ -265,6 +265,30 @@ final class PaperMesh implements Ink {
     mc().font.drawInBatch(text, x, y, color, false, m, buffers, Font.DisplayMode.NORMAL, 0, light);
   }
 
+  private void image(ResourceLocation tex, int x, int y, int w, int h,
+      float u0, float v0, float u1, float v1, int color) {
+    var out = vertices(tex);
+    float z = inkDepth += .035f;
+    point(out, x, y, z, u0, v0, color);
+    point(out, x, y + h, z, u0, v1, color);
+    point(out, x + w, y + h, z, u1, v1, color);
+    point(out, x + w, y, z, u1, v0, color);
+  }
+
+  @Override
+  public void crop(ResourceLocation texture, int x, int y, int width, int height,
+      int u, int v, int w, int h, int textureWidth, int textureHeight) {
+    image(texture, x, y, width, height, (float) u / textureWidth, (float) v / textureHeight,
+        (float) (u + w) / textureWidth, (float) (v + h) / textureHeight, -1);
+  }
+
+  @Override
+  public void water(int x, int y, int size) {
+    var sprite = SourceCard.waterSprite();
+    image(sprite.atlasLocation(), x, y, size, size, sprite.getU0(), sprite.getV0(),
+        sprite.getU1(), sprite.getV1(), 0xff3f76e4);
+  }
+
   @Override
   public void icon(ItemStack item, int x, int y, int size) {
     var renderer = mc().getItemRenderer();

@@ -3,13 +3,19 @@ package iron.wayfare;
 import com.mojang.logging.LogUtils;
 import java.util.*;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.tags.TagKey;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.nbt.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.crafting.*;
+import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.item.alchemy.Potions;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.fluids.FluidStack;
+import net.neoforged.neoforge.fluids.crafting.SizedFluidIngredient;
 
 /** Only the server chooses a recipe. Never walk the recipe manager in the render or tick loop. */
 final class Cookbook {
@@ -103,10 +109,14 @@ final class Cookbook {
       if (in.isEmpty()) continue;
       var choices = options(in);
       if (choices.isEmpty()) return null;
+      String unit = choices.contains(Items.POTION)
+              && in.test(PotionContents.createItemStack(Items.POTION, Potions.WATER))
+          ? "bottle" : "";
       int i = 0;
-      while (i < rows.size() && !rows.get(i).choices.equals(choices)) i++;
-      if (i == rows.size()) rows.add(new Need(choices, 1, ""));
-      else rows.set(i, new Need(choices, rows.get(i).count + 1, ""));
+      while (i < rows.size()
+          && (!rows.get(i).choices.equals(choices) || !rows.get(i).unit.equals(unit))) i++;
+      if (i == rows.size()) rows.add(new Need(choices, 1, unit));
+      else rows.set(i, new Need(choices, rows.get(i).count + 1, unit));
     }
     String type = source.type;
     String station =
@@ -114,6 +124,15 @@ final class Cookbook {
           case "minecraft:crafting_shapeless", "minecraft:crafting_shaped" ->
               assemblies.contains(source.id) ? "Cutting Board" : "Crafting Table";
           case "minecraft:smelting" -> "Furnace";
+          case "create:filling" -> "Spout";
+          case "create:mixing" -> "Mechanical Mixer";
+          case "create:milling" -> "Millstone";
+          case "create:crushing" -> "Crushing Wheels";
+          case "create:cutting" -> "Mechanical Saw";
+          case "create:splashing" -> "Bulk Washing";
+          case "minecraft:blasting" -> "Blast Furnace";
+          case "bountifulfares:milling" -> "Gristmill";
+          case "bountifulfares:fermenting" -> "Fermentation Vessel";
           case "minecraft:smoking" -> "Smoker";
           case "minecraft:campfire_cooking" -> "Campfire";
           case "farmersdelight:cooking", "farm_and_charm:pot_cooking" -> "Cooking Pot";
@@ -140,7 +159,15 @@ final class Cookbook {
             yield Character.toUpperCase(path.charAt(0)) + path.substring(1);
           }
         };
+    if (type.startsWith("create:") && !addFluids(recipe, rows, type)) return null;
     if (type.startsWith("barbequesdelight:") && rows.isEmpty()) Preparation.barbecue(recipe, rows);
+    if (type.equals("bountifulfares:fermenting") && rows.isEmpty()
+        && call(recipe, "getIngredient") instanceof Ingredient ingredient)
+      rows.add(new Need(options(ingredient), 1, ""));
+    if (type.equals("farm_and_charm:cutting_board")) {
+      var tools = Preparation.tag("c:tools/knife");
+      if (!tools.isEmpty()) rows.add(new Need(tools, 1, "tool"));
+    }
     if (type.equals("bakery:jam_cooking")) vessel(rows, item("bakery:jar"));
     if (type.equals("brewery:brewing")) add(rows, Items.WATER_BUCKET, 1, "");
     if (type.equals("culturaldelights:aging")
@@ -184,6 +211,25 @@ final class Cookbook {
     return rows.isEmpty() || rows.stream().anyMatch(n -> n.choices.isEmpty())
         ? null
         : new Plan(station, source.yield, rows);
+  }
+
+  // Create keeps fluids out of getIngredients(). Never present a spout recipe
+  // that would turn an empty bottle into a drink without any liquid.
+  private static boolean addFluids(Recipe<?> recipe, List<Need> rows, String type) {
+    Object inputs = call(recipe, "getFluidIngredients");
+    if (!(inputs instanceof List<?> fluids) || fluids.isEmpty())
+      return !type.equals("create:filling");
+    for (var input : fluids) {
+      if (!(input instanceof SizedFluidIngredient fluid)) return false;
+      var buckets = Arrays.stream(fluid.getFluids())
+          .filter(stack -> !stack.isEmpty())
+          .map(stack -> stack.getFluid().getBucket())
+          .filter(bucket -> bucket != null && bucket != Items.AIR)
+          .distinct().sorted(Comparator.comparing(Cookbook::key)).toList();
+      if (buckets.isEmpty()) return false;
+      rows.add(new Need(buckets, fluid.amount(), "mB"));
+    }
+    return true;
   }
 
   static List<Plan> plans(Item item) {
@@ -249,56 +295,130 @@ final class Cookbook {
     stock.merge(off.getItem(), off.getCount(), Integer::sum);
   }
 
+  private static final TagKey<Item> TIDE_FISH =
+      TagKey.create(Registries.ITEM, ResourceLocation.parse("tide:fish"));
+  private static final TagKey<Item> RAW_FISH =
+      TagKey.create(Registries.ITEM, ResourceLocation.parse("c:foods/raw_fish"));
+
+  // A field guide is a terminal step. It must never count as a new dish or affect its price.
+  static Gathering gathering(Item item, String unit) {
+    if (unit.equals("tool")) return null;
+    if (item == Items.POTION && unit.equals("bottle")) return Gathering.WATER_BOTTLE;
+    var id = BuiltInRegistries.ITEM.getKey(item);
+    var guide = Gathering.forItem(id.toString());
+    if (guide != null) return guide;
+    // Fish tags can contain fillets or cooked items. Require the matching live species.
+    var entry = BuiltInRegistries.ITEM.wrapAsHolder(item);
+    if ((entry.is(TIDE_FISH) || entry.is(RAW_FISH) || entry.is(ItemTags.FISHES))
+        && BuiltInRegistries.ENTITY_TYPE.containsKey(id)) return Gathering.fish(id.toString());
+    return null;
+  }
+
+  static int containers(int amount, String unit) {
+    return switch (unit) {
+      case "mB" -> Math.ceilDiv(amount, 1000);
+      case "water" -> Math.ceilDiv(amount, 50);
+      default -> amount;
+    };
+  }
+
+  // Never advise taking a finished product apart to obtain a basic crop or raw material.
+  private static boolean raw(Item item) {
+    if (item == Items.STONE || item == Items.COBBLESTONE || item == Items.BLACKSTONE
+        || item == Items.BROWN_MUSHROOM || item == Items.RED_MUSHROOM || item == Items.PUMPKIN
+        || item == Items.MELON || item == Items.RAW_IRON || item == Items.RAW_GOLD
+        || item == Items.RAW_COPPER) return true;
+    var id = key(item);
+    return id.equals("farmersdelight:cabbage")
+        || id.equals("farm_and_charm:lettuce")
+        || id.endsWith("_mushroom_block") || id.endsWith("_ore")
+        || id.endsWith("_log") || id.endsWith("_stem");
+  }
+
   private int score(Plan plan, int count) {
     int missing = 0;
     for (var n : plan.rows) {
-      int need = units(n, count, plan);
+      int need = containers(units(n, count, plan), n.unit);
       for (Item i : n.choices) need -= stock.getOrDefault(i, 0);
       if (need > 0) missing++;
     }
-    return missing * 100 / plan.rows.size()
-        + (plan.station.equals("Campfire") ? 3 : plan.station.equals("Furnace") ? 2 : 0);
+    // If the pantry fits both routes, prefer ordinary kitchen tools over machinery.
+    int setup = switch (plan.station) {
+      case "Mechanical Mixer", "Millstone", "Crushing Wheels", "Mechanical Saw",
+          "Spout", "Bulk Washing", "Alloying" -> 160;
+      case "Campfire" -> 3;
+      case "Furnace" -> 2;
+      default -> 0;
+    };
+    return (missing * 100 / plan.rows.size()) * 512 + setup + plan.rows.size() * 4;
   }
 
-  // One finite preparation tree per ticket. Skip unpacking/storage loops and reusable equipment.
+  private int preference(Item item, String unit, String namespace) {
+    String id = key(item);
+    if (unit.equals("tool")) {
+      if (id.equals(Gathering.KNIFE)) return 0;
+      if (id.endsWith(":iron_cleaver")) return 1;
+      if (id.startsWith("minecraft:iron_")) return 2;
+      return 3;
+    }
+    // Candlelight accepts a large tag. Show an actual wine before a generic potion icon.
+    if (item == Items.POTION || item == Items.LINGERING_POTION || item == Items.SPLASH_POTION)
+      return 4;
+    if (id.startsWith("minecraft:")) return 0;
+    if (id.startsWith(namespace)) return 1;
+    return id.startsWith("farmersdelight:") ? 2 : 3;
+  }
+
+  // Give the selected recipe priority, then fill in substitutes. A large food tag must
+  // never crowd the other ingredients out of the packet or send us round a recipe loop.
+  private record Branch(CompoundTag line, Item item, int count, Set<Item> path) {}
+  private final Deque<Branch> alternatives = new ArrayDeque<>();
   private int remaining;
 
   CompoundTag page(Item dish, int count) {
-    remaining = 32;
-    return page(dish, count, new HashSet<>());
+    alternatives.clear();
+    remaining = 48;
+    var result = page(dish, count, new HashSet<>());
+    while (remaining > 0 && !alternatives.isEmpty()) {
+      var next = alternatives.removeFirst();
+      var child = page(next.item, next.count, new HashSet<>(next.path));
+      if (!child.contains("rows")) continue;
+      var other = next.line.getCompound("alternatives");
+      other.put(key(next.item), child);
+      next.line.put("alternatives", other);
+    }
+    alternatives.clear();
+    return result;
+  }
+
+  private boolean prepare(Item item, String unit, String station) {
+    return !unit.equals("tool") && !unit.equals("serve")
+        && (gathering(item, unit) == null || item == Items.PORKCHOP
+            || key(item).equals("farmersdelight:smoked_ham"))
+        && !raw(item)
+        && (!storage(item) || station.equals("Plate the feast"))
+        && item != Items.BOWL && item != Items.GLASS_BOTTLE
+        && !item.getDefaultInstance().isDamageableItem();
   }
 
   private CompoundTag page(Item dish, int count, Set<Item> path) {
     var out = new CompoundTag();
     out.putString("item", key(dish));
     out.putInt("count", count);
-    if (path.size() >= 5 || remaining <= 0 || !path.add(dish)) return out;
-    remaining--;
+    if (path.size() >= 7 || remaining <= 0 || !path.add(dish)) return out;
     Plan best = null;
     int value = Integer.MAX_VALUE;
     for (var plan : path.size() == 1 ? Meals.eligible(dish) : plans(dish)) {
       if (plan.rows.size() > 32
           || plan.rows.stream().anyMatch(n -> n.choices.stream().allMatch(path::contains)))
         continue;
-      if (path.size() > 1
-          && plan.rows.stream()
-              .anyMatch(
-                  n ->
-                      n.choices.stream()
-                          .allMatch(
-                              i -> {
-                                String k = key(i);
-                                return k.contains(":wild_")
-                                    || k.endsWith("_colony")
-                                    || k.endsWith("_ore")
-                                    || k.endsWith("_ball")
-                                    || k.endsWith("_crate")
-                                    || k.equals("minecraft:hay_block");
-                              }))) continue;
-      if (plan.rows.size() == 1
-          && plan.rows.getFirst().choices.stream().allMatch(Cookbook::storage)
-          && plan.yield >= 4
-          && !plan.station.equals("Cutting Board")) continue;
+      // Pork is available directly, but the board can also turn a whole ham into cuts.
+      if (path.size() > 1 && (dish == Items.PORKCHOP || key(dish).equals("farmersdelight:smoked_ham"))
+          && plan.rows.stream().noneMatch(n -> n.choices.contains(item("farmersdelight:ham"))))
+        continue;
+      if (path.size() > 1 && !plan.station.equals("Plate the feast")
+          && plan.rows.stream().anyMatch(n -> n.choices.stream().allMatch(Cookbook::unpacking)))
+        continue;
       int score = score(plan, count);
       if (score < value) {
         best = plan;
@@ -306,31 +426,33 @@ final class Cookbook {
       }
     }
     if (best != null) {
+      remaining--;
       out.putString("station", best.station);
       var rows = new ListTag();
+      String namespace = BuiltInRegistries.ITEM.getKey(dish).getNamespace() + ":";
       for (var n : best.rows) {
         int need = units(n, count, best);
+        int amount = containers(need, n.unit);
         var options = new ArrayList<>(n.choices);
-        if (!n.unit.equals("tool"))
-          options.sort(
-              Comparator.<Item>comparingInt(i -> -Math.min(need, stock.getOrDefault(i, 0)))
-                  .thenComparing(i -> !key(i).startsWith("minecraft:")));
+        options.removeIf(path::contains);
+        options.sort(Comparator.<Item>comparingInt(i -> -Math.min(amount, stock.getOrDefault(i, 0)))
+            .thenComparingInt(i -> preference(i, n.unit, namespace)));
         var line = new CompoundTag();
         line.putInt("count", need);
         line.putString("unit", n.unit);
         var choices = new ListTag();
         for (Item item : options) choices.add(StringTag.valueOf(key(item)));
         line.put("choices", choices);
-        Item item = options.getFirst();
-        if ((n.unit.isEmpty() || n.unit.equals("juice") || n.unit.equals("each"))
-            && !path.contains(item)
-            && (!storage(item) || best.station.equals("Plate the feast"))
-            && remaining > 0
-            && item != Items.BOWL
-            && item != Items.GLASS_BOTTLE
-            && !item.getDefaultInstance().isDamageableItem()) {
-          var prep = page(item, need, path);
-          if (prep.contains("rows")) line.put("prep", prep);
+        if (remaining > 0 && path.size() < 7) {
+          for (Item item : options) {
+            if (!prepare(item, n.unit, best.station)) continue;
+            if (item == options.getFirst()) {
+              var prep = page(item, amount, path);
+              if (prep.contains("rows")) line.put("prep", prep);
+            } else if (alternatives.size() < 96 && !plans(item).isEmpty()) {
+              alternatives.addLast(new Branch(line, item, amount, Set.copyOf(path)));
+            }
+          }
         }
         rows.add(line);
       }
@@ -338,5 +460,14 @@ final class Cookbook {
     }
     path.remove(dish);
     return out;
+  }
+
+  private static boolean unpacking(Item i) {
+    String k = key(i);
+    return k.contains(":wild_") || k.contains(":crate_of_") || k.contains(":crateof_")
+        || k.endsWith("_colony") || k.endsWith("_ore")
+        || k.endsWith("_crate") || k.endsWith("_sack") || k.endsWith("_bag")
+        || k.endsWith("_bale") || k.endsWith("_basket") || k.endsWith("_bundle")
+        || k.equals("minecraft:hay_block") || k.endsWith("_block");
   }
 }

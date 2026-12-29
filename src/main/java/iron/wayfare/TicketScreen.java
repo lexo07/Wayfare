@@ -10,6 +10,8 @@ import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.*;
+import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.item.alchemy.Potions;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.*;
 import net.neoforged.fml.ModList;
@@ -19,25 +21,43 @@ import net.neoforged.neoforge.client.event.*;
 /** Shared orders, interaction and lettering for the held ticket, in-world pad and workstation overlay. */
 @EventBusSubscriber(modid = "wayfare", value = Dist.CLIENT)
 public final class TicketScreen {
-  record Line(List<ItemStack> options, int amount, String unit, Page prep) {}
+  record Line(List<ItemStack> options, int amount, String unit, Map<Item, Page> steps) {
+    Page step(ItemStack stack) { return steps.get(stack.getItem()); }
+  }
 
-  record Page(ItemStack stack, int count, String station, List<Line> rows) {
+  record Page(ItemStack stack, int count, String station, List<Line> rows, SourceCard source) {
+    Page(ItemStack stack, int count, String station, List<Line> rows) {
+      this(stack, count, station, rows, null);
+    }
+
     static Page parse(CompoundTag tag) {
       List<Line> rows = new ArrayList<>();
       for (Tag raw : tag.getList("rows", Tag.TAG_COMPOUND)) {
-        CompoundTag l = (CompoundTag) raw;
-        List<ItemStack> items = new ArrayList<>();
-        for (Tag choice : l.getList("choices", Tag.TAG_STRING)) {
-          Item i = Cookbook.item(choice.getAsString());
-          if (i != Items.AIR) items.add(i.getDefaultInstance());
+        CompoundTag line = (CompoundTag) raw;
+        String unit = line.getString("unit");
+        int amount = line.getInt("count");
+        var first = line.getCompound("prep");
+        var other = line.getCompound("alternatives");
+        var items = new ArrayList<ItemStack>();
+        var steps = new IdentityHashMap<Item, Page>();
+        for (Tag choice : line.getList("choices", Tag.TAG_STRING)) {
+          String id = choice.getAsString();
+          Item item = Cookbook.item(id);
+          if (item == Items.AIR) continue;
+          var icon = item == Items.POTION && unit.equals("bottle")
+              ? PotionContents.createItemStack(Items.POTION, Potions.WATER)
+              : item.getDefaultInstance();
+          items.add(icon);
+          var guide = Cookbook.gathering(item, unit);
+          var child = first.getString("item").equals(id) ? first : other.getCompound(id);
+          Page step = child.contains("rows") ? parse(child) : null;
+          if (guide != null) {
+            step = new Page(icon, Cookbook.containers(amount, unit), guide.station(),
+                List.of(), new SourceCard(guide, step));
+          }
+          if (step != null) steps.put(item, step);
         }
-        if (!items.isEmpty())
-          rows.add(
-              new Line(
-                  items,
-                  l.getInt("count"),
-                  l.getString("unit"),
-                  l.contains("prep") ? parse(l.getCompound("prep")) : null));
+        if (!items.isEmpty()) rows.add(new Line(items, amount, unit, steps));
       }
       return new Page(
           Cookbook.item(tag.getString("item")).getDefaultInstance(),
@@ -312,6 +332,11 @@ public final class TicketScreen {
     void print(String text, int x, int y, int color);
 
     void icon(ItemStack item, int x, int y, int size);
+
+    void crop(ResourceLocation texture, int x, int y, int width, int height,
+        int u, int v, int w, int h, int textureWidth, int textureHeight);
+
+    void water(int x, int y, int size);
   }
 
   record GuiInk(GuiGraphics g, TicketPrint printer) implements Ink {
@@ -334,6 +359,15 @@ public final class TicketScreen {
 
     public void print(String text, int x, int y, int color) {
       g.drawString(mc().font, text, x, y, color, false);
+    }
+
+    public void crop(ResourceLocation texture, int x, int y, int width, int height,
+        int u, int v, int w, int h, int textureWidth, int textureHeight) {
+      g.blit(texture, x, y, width, height, u, v, w, h, textureWidth, textureHeight);
+    }
+
+    public void water(int x, int y, int size) {
+      g.blit(x, y, 0, size, size, SourceCard.waterSprite(), 63 / 255f, 118 / 255f, 228 / 255f, 1f);
     }
 
     public void icon(ItemStack item, int x, int y, int size) {
@@ -538,6 +572,11 @@ public final class TicketScreen {
       if (rangeTip != null) rangeTip.add(Component.literal(station + "  •  Scroll for more"));
     }
     g.end();
+    if (sheet.source != null) {
+      sheet.source.paint(g, stop, my, hover);
+      footer(g, view, stop, mx, my);
+      return;
+    }
     for (int i = 0; i < SHOWN; i++) {
       int top = START + i * ROW;
       if (stop < top + 15) break;
@@ -559,7 +598,7 @@ public final class TicketScreen {
       String name = line.unit.equals("water") ? "Water" : stack.getHoverName().getString();
       if (line.unit.equals("mB") && name.endsWith(" Bucket"))
         name = name.substring(0, name.length() - 7);
-      boolean expand = line.prep != null && variant == 0;
+      boolean expand = line.step(stack) != null;
       int width = at - 35 - (expand ? 6 : 0);
       label(g, name, 32, top + 6, width, INK);
       if (expand) arrow(g, 34 + Math.min(width, font.width(name)), top + 6, true, BROWN);
@@ -617,7 +656,7 @@ public final class TicketScreen {
     if (!expand && line.options.size() <= 1 && mc().font.width(name) <= width) return;
     hover.add(Component.literal(name + "  " + amount));
     if (expand)
-      hover.add(Component.literal("Click for " + line.prep.station)
+      hover.add(Component.literal("Click for " + line.step(stack).station)
           .withStyle(net.minecraft.ChatFormatting.YELLOW));
     if (line.options.size() > 1) {
       hover.add(Component.literal("Right-click for alternatives")
@@ -796,6 +835,10 @@ public final class TicketScreen {
       }
       return false;
     }
+    if (page.source != null) {
+      if (button != 0 || v < SourceCard.LINK || page.source.recipe == null) return false;
+      return enter(page.source.recipe);
+    }
     int index = rowAt(v) + offset;
     if (index >= page.rows.size()) return false;
     var line = page.rows.get(index);
@@ -803,13 +846,15 @@ public final class TicketScreen {
       variants.put(line, (variants.getOrDefault(line, 0) + 1) % line.options.size());
       return true;
     }
-    if (button == 0 && line.prep != null && variants.getOrDefault(line, 0) == 0) {
-      previous.push(new Bookmark(page, offset));
-      page = line.prep;
-      offset = 0;
-      return true;
-    }
-    return false;
+    return button == 0 && enter(line.step(option(line)));
+  }
+
+  private static boolean enter(Page step) {
+    if (step == null) return false;
+    previous.push(new Bookmark(page, offset));
+    page = step;
+    offset = 0;
+    return true;
   }
 
   @SubscribeEvent(priority = EventPriority.HIGHEST)
