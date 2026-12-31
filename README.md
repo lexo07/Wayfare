@@ -11,7 +11,9 @@
 
 <p align="center"><strong><a href="https://github.com/lexo07/Wayfare/releases/tag/v0.9.1">Download 0.9.1 Beta</a></strong> · NeoForge 1.21.1 · Client and server<br>Requires <a href="https://www.curseforge.com/minecraft/mc-mods/rpg-dialogue">RPG Dialogue</a> 1.1.4+ (1.x) and NeoForge 21.1.244+ (21.1.x).</p>
 
-<p align="center"><a href="docs/showcase/kitchen.png"><img src="docs/showcase/kitchen.png" alt="A fox, a cat and a creeper at the Serving Table" width="800"></a><br><em>Kitchen furniture and cookware from Let’s Do and Farmer’s Delight.</em></p>
+<p align="center"><picture><source media="(max-width: 640px)" srcset="docs/stats-compact.png"><img src="docs/stats.png" alt="58 Errands · 14,332 Unique Lines of Dialogue · 1,000 Stories"></picture></p>
+
+<p align="center"><a href="docs/showcase/picnic.png"><img src="docs/showcase/picnic.png" alt="A fox, a cat and a creeper at a Serving Table in the woods" width="800"></a></p>
 
 ## Features
 
@@ -21,7 +23,7 @@
 - Handheld Order Tickets with recipes, ingredient swaps and gathering hints
 - Wild crop locations, mob drops and animal products on the ticket
 
-<p align="center"><a href="docs/showcase/approach.gif"><img src="docs/showcase/approach.gif" alt="A creeper walking up to an open stand" width="368"></a> <a href="docs/order-ticket.png"><img src="docs/order-ticket.png" alt="A hamburger order on a handheld ticket" width="368"></a><br><em>Visitors and Order Tickets</em></p>
+<p align="center"><a href="docs/showcase/supper.gif"><img src="docs/showcase/supper.gif" alt="A fox enjoying a bowl of mushroom stew" width="368"></a> <a href="docs/showcase/clearing.gif"><img src="docs/showcase/clearing.gif" alt="A creeper arriving as a fox leaves the clearing" width="368"></a></p>
 
 - Returning guests with different personalities, tastes and memories
 - Conversations that carry over between visits, messages and keepsakes
@@ -30,19 +32,52 @@
 - Escorts and guard posts with Guard Villagers
 - Settings for visitor types, group visits and how often guests stop by
 
-<p align="center"><a href="docs/garrick.gif"><img src="docs/garrick.gif" alt="A conversation with Garrick" width="368"></a> <a href="docs/errand-note.gif"><img src="docs/errand-note.gif" alt="Turning an Errand Note over to see its reward" width="368"></a><br><em>Conversations and village errands</em></p>
+<p align="center"><a href="docs/showcase/order-book.gif"><img src="docs/showcase/order-book.gif" alt="Opening a fried rice order, checking where wild rice grows and viewing the recipe" width="810"></a><br><em>Order Ticket</em></p>
+
+<p align="center"><a href="docs/showcase/wild-rice.png"><img src="docs/showcase/wild-rice.png" alt="Wild rice and its biomes" width="368"></a> <a href="docs/showcase/milking.png"><img src="docs/showcase/milking.png" alt="How to fill a milk bucket" width="368"></a><br><em>Gathering hints</em></p>
 
 ## Recommended
 
-[Farmer’s Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) and the Let’s Do mods [Farm & Charm](https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm), [Bakery](https://www.curseforge.com/minecraft/mc-mods/lets-do-bakery-farm-charm-compat), HerbalBrews, Candlelight, Brewery, Beachparty and Vinery.
+- [Farmer’s Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
+- [Let’s Do Bakery](https://www.curseforge.com/minecraft/mc-mods/lets-do-bakery-farm-charm-compat)
+- [Let’s Do Beachparty](https://www.curseforge.com/minecraft/mc-mods/lets-do-beachparty)
+- [Let’s Do Brewery](https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat)
+- [Let’s Do Candlelight](https://www.curseforge.com/minecraft/mc-mods/lets-do-candlelight-farm-charm-compat)
+- [Let’s Do Farm & Charm](https://www.curseforge.com/minecraft/mc-mods/lets-do-farm-charm)
+- [Let’s Do HerbalBrews](https://www.curseforge.com/minecraft/mc-mods/lets-do-herbal-brews)
+- [Let’s Do Vinery](https://www.curseforge.com/minecraft/mc-mods/lets-do-vinery)
 
 ## Compatibility
 
-- <strong>Cooking and gathering</strong> · Create, Bountiful Fares, Tide, Ice and Fire, Farmer’s Respite, Cultural Delights, Rustic Delight and Let’s Do Dynamic Trees
-- <strong>Visitors and errands</strong> · <a href="https://www.curseforge.com/minecraft/mc-mods/guard-villagers">Guard Villagers</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/rpg-villagers">RPG Villagers</a>, RPG Errands and <a href="https://www.curseforge.com/minecraft/mc-mods/serene-seasons">Serene Seasons</a>
-- <strong>Tickets and workstations</strong> · <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla">Hands-On Vanilla</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-delight">Hands-On Delight</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do">Hands-On Let’s Do</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/punchy">Punchy</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/diegesis">Diegesis</a> and <a href="https://www.curseforge.com/minecraft/mc-mods/jei">JEI</a>
+### Recipes and ingredients
 
-<p align="center"><a href="docs/tickets/wild-rice.png"><img src="docs/tickets/wild-rice.png" alt="Finding wild rice from Farmer’s Delight" width="368"></a> <a href="docs/tickets/milk.png"><img src="docs/tickets/milk.png" alt="Gathering milk for an order" width="368"></a><br><em>Ingredient hints on the Order Ticket</em></p>
+- [Bountiful Fares](https://www.curseforge.com/minecraft/mc-mods/bountiful-fares)
+- [Create](https://www.curseforge.com/minecraft/mc-mods/create)
+- [Cultural Delights](https://www.curseforge.com/minecraft/mc-mods/cultural-delights)
+- [Farmer’s Respite (Unofficial Port)](https://www.curseforge.com/minecraft/mc-mods/farmers-respite-unofficial-port)
+
+### Gathering hints
+
+- [Dynamic Trees for Let’s Do](https://www.curseforge.com/minecraft/mc-mods/dynamic-trees-for-lets-do)
+- [Ice and Fire Community Edition](https://www.curseforge.com/minecraft/mc-mods/iceandfire-ce)
+- [Rustic Delight](https://www.curseforge.com/minecraft/mc-mods/rustic-delight)
+- [Tide](https://www.curseforge.com/minecraft/mc-mods/tide)
+
+### Visitors and errands
+
+- [Guard Villagers](https://www.curseforge.com/minecraft/mc-mods/guard-villagers)
+- [RPG Errands](https://www.curseforge.com/minecraft/mc-mods/rpg-errands)
+- [RPG Villagers](https://www.curseforge.com/minecraft/mc-mods/rpg-villagers)
+- [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons)
+
+### Crafting and animations
+
+- [Diegesis](https://www.curseforge.com/minecraft/mc-mods/diegesis)
+- [Hands-On Delight](https://www.curseforge.com/minecraft/mc-mods/hands-on-delight)
+- [Hands-On Let’s Do](https://www.curseforge.com/minecraft/mc-mods/hands-on-lets-do)
+- [Hands-On Vanilla](https://www.curseforge.com/minecraft/mc-mods/hands-on-vanilla)
+- [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei)
+- [Punchy](https://www.curseforge.com/minecraft/mc-mods/punchy)
 
 ## FAQ
 
