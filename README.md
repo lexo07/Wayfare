@@ -20,21 +20,27 @@
 - A Serving Table you can open and close
 - Solo visitors, groups of friends and encounters away from your stand
 - Food orders, favorite dishes, substitutions and payment in items
-- Handheld Order Tickets with recipes, ingredient swaps and gathering hints
-- Wild crop locations, mob drops and animal products on the ticket
 
 <p align="center"><a href="docs/showcase/supper.gif"><img src="docs/showcase/supper.gif" alt="A fox enjoying a bowl of mushroom stew" width="368"></a> <a href="docs/showcase/clearing.gif"><img src="docs/showcase/clearing.gif" alt="A creeper arriving as a fox leaves the clearing" width="368"></a></p>
 
-- Returning guests with different personalities, tastes and memories
-- Conversations that carry over between visits, messages and keepsakes
-- Friendships with guests, villagers and your own pets
-- 58 village errands with rewards and two-sided Errand Notes
-- Escorts and guard posts with Guard Villagers
-- Settings for visitor types, group visits and how often guests stop by
+- Handheld Order Tickets with recipes, ingredient swaps and gathering hints
+- Wild crop locations, mob drops and animal products on the ticket
 
 <p align="center"><a href="docs/showcase/order-book.gif"><img src="docs/showcase/order-book.gif" alt="Opening a fried rice order, checking where wild rice grows and viewing the recipe" width="810"></a><br><em>Order Ticket</em></p>
 
 <p align="center"><a href="docs/showcase/wild-rice.png"><img src="docs/showcase/wild-rice.png" alt="Wild rice and its biomes" width="368"></a> <a href="docs/showcase/milking.png"><img src="docs/showcase/milking.png" alt="How to fill a milk bucket" width="368"></a><br><em>Gathering hints</em></p>
+
+- Returning guests with different personalities, tastes and memories
+- Conversations that carry over between visits, messages and keepsakes
+- Friendships with guests, villagers and your own pets
+
+<p align="center"><a href="docs/showcase/conversation.gif"><img src="docs/showcase/conversation.gif" alt="Talking with Silas Hill, a visiting creeper, and sharing some good news" width="810"></a><br><em>Conversations</em></p>
+
+- 58 village errands with rewards and two-sided Errand Notes
+- Escorts and guard posts with Guard Villagers
+- Settings for visitor types, group visits and how often guests stop by
+
+<p align="center"><a href="docs/showcase/errands.gif"><img src="docs/showcase/errands.gif" alt="Accepting Rowan’s errand, turning over the note and delivering six carrots" width="810"></a><br><em>Village errands</em></p>
 
 ## Recommended
 
