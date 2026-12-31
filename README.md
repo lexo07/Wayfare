@@ -47,34 +47,6 @@
 ## FAQ
 
 <details>
-<summary><strong>Do I need Farmer’s Delight?</strong></summary>
-
-No. Guests can order vanilla food. Cooking mods give them more to choose from.
-
-</details>
-
-<details>
-<summary><strong>Do I have to live in a village?</strong></summary>
-
-No. You can set up a Serving Table anywhere in the Overworld.
-
-</details>
-
-<details>
-<summary><strong>Why isn’t anyone visiting?</strong></summary>
-
-Check that the cloth is on, mob spawning is enabled and guests have a clear path to the front of the table. If you have commands enabled, /wayfare status will tell you what’s holding up the next visit.
-
-</details>
-
-<details>
-<summary><strong>Can I cook with the ticket in my offhand?</strong></summary>
-
-Yes. Right-click to bring it closer and click the arrows to switch orders.
-
-</details>
-
-<details>
 <summary><strong>Will you port Wayfare to Fabric or other Minecraft versions?</strong></summary>
 
 I’m focusing on NeoForge 1.21.1 for now. I’d consider a Fabric port if enough people want one.
