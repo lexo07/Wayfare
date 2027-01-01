@@ -2,23 +2,14 @@
 
 ## [0.9.1 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9.1)
 
-### Finding wild crops
+### Order Tickets
 
-- Click a crop on an Order Ticket to see the wild plant, the biomes where it can grow and a tip for finding or harvesting it. For example, look for wild rice in shallow water.
-- If more than one plant gives you the same ingredient, click the picture to switch plants. Scroll over the biome list for more locations.
-- The ticket uses your server’s biome settings. It covers Farmer’s Delight, Farm & Charm, Vinery, Brewery, HerbalBrews, Candlelight, Beachparty, Farmer’s Respite, Cultural Delights and Rustic Delight.
-- You can still open a recipe from the bottom of the crop page. Click the ingredient at the top to go back.
-- Fixed a recipe loop for Farm & Charm oats and barley. The ticket now points you to the wild grain instead of a storage bundle.
-
-### Mob drops and gathering
-
-- Left-click an ingredient on an Order Ticket to see where it comes from and what to bring. Right-click the ingredient to cycle through substitutes.
-- For milk, right-click an adult cow with an empty bucket. For water, use the bucket on a water source.
-- For honey, right-click a full beehive or bee nest with a glass bottle. Use shears for honeycomb. Campfire smoke keeps the bees calm.
-- An iron sword beside a mob marks a regular drop, like beef from a cow. An iron knife marks a special drop. In Farmer’s Delight, killing a pig or hoglin with a knife gives you a chance to get ham.
+- Left-click an ingredient to see its recipe or where to find it. Right-click to cycle through substitutes.
+- Added wild plant previews, harvest tips and biome lists based on your server’s settings. Click the preview to see other plants that give you the same ingredient.
+- For right-click interactions like milking cows and bottling honey, the ticket shows the mob or block beside the item you need.
+- An iron sword beside a mob marks a regular drop. An iron knife marks a special drop from Farmer’s Delight.
 - Cuts of meat show the animal’s face. Whole fish, squid and snails use their item icons.
-
-Install 0.9.1 on both the client and server. Existing tickets work after the update.
+- Fixed a recipe loop for Farm & Charm oats and barley. Both now link to the wild grain.
 
 ## [0.9 Beta](https://github.com/lexo07/Wayfare/releases/tag/v0.9)
 
